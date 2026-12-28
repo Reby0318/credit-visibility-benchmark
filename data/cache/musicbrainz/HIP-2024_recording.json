@@ -1,0 +1,807 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/5bc1547d-9fdc-493e-a505-b02606124e83?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "relations": [
+   {
+    "attribute-ids": {},
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "type": "engineer",
+    "source-credit": "",
+    "attributes": [],
+    "target-type": "artist",
+    "attribute-values": {},
+    "begin": null,
+    "target-credit": "",
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Anspach, Wil",
+     "country": "US",
+     "id": "dcd0bb08-f1ae-4116-8403-fcb2a24d1cef",
+     "name": "Wil Anspach",
+     "disambiguation": ""
+    },
+    "direction": "backward",
+    "ended": false,
+    "end": null
+   },
+   {
+    "target-credit": "",
+    "artist": {
+     "country": null,
+     "id": "17cc04e5-e007-49cc-89d7-07f001378eea",
+     "sort-name": "Kelso The Don",
+     "disambiguation": "",
+     "name": "Kelso The Don",
+     "type-id": null,
+     "type": null
+    },
+    "begin": null,
+    "attribute-values": {},
+    "attributes": [],
+    "target-type": "artist",
+    "end": null,
+    "ended": false,
+    "direction": "backward",
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "attribute-ids": {},
+    "source-credit": "",
+    "type": "engineer"
+   },
+   {
+    "ended": false,
+    "end": null,
+    "direction": "backward",
+    "attribute-values": {},
+    "begin": null,
+    "artist": {
+     "sort-name": "Pa$$ion, Project",
+     "country": null,
+     "id": "ed3638eb-8097-4561-973b-dd8e971680eb",
+     "name": "Project Pa$$ion",
+     "disambiguation": "",
+     "type-id": null,
+     "type": null
+    },
+    "target-credit": "",
+    "target-type": "artist",
+    "attributes": [],
+    "type": "engineer",
+    "source-credit": "",
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "attribute-ids": {}
+   },
+   {
+    "source-credit": "",
+    "type": "instrument",
+    "attribute-ids": {
+     "bass guitar": "17f9f065-2312-4a24-8309-6f6dd63e2e33"
+    },
+    "attribute-credits": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "direction": "backward",
+    "end": null,
+    "ended": false,
+    "target-type": "artist",
+    "attributes": [
+     "bass guitar"
+    ],
+    "target-credit": "",
+    "artist": {
+     "name": "Dammo Farmer",
+     "disambiguation": "producer, composer",
+     "sort-name": "Farmer, Dammo",
+     "id": "b47b6eab-527d-4379-812b-a062c74d0bfc",
+     "country": null,
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "attribute-values": {},
+    "begin": null
+   },
+   {
+    "direction": "backward",
+    "ended": false,
+    "end": null,
+    "target-type": "artist",
+    "attributes": [
+     "guitar"
+    ],
+    "begin": null,
+    "attribute-values": {},
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Agape Jerry",
+     "disambiguation": "",
+     "sort-name": "Jerry, Agape",
+     "id": "4ddaa2ee-5abb-4e0a-a342-4e762b76ad51",
+     "country": null
+    },
+    "target-credit": "",
+    "type": "instrument",
+    "source-credit": "",
+    "attribute-ids": {
+     "guitar": "63021302-86cd-4aee-80df-2270d54f4978"
+    },
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attribute-credits": {}
+   },
+   {
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "attribute-ids": {},
+    "type": "mix",
+    "source-credit": "",
+    "attribute-values": {},
+    "begin": null,
+    "target-credit": "",
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Ali, Derek",
+     "country": null,
+     "id": "39a9fdf6-4db1-4748-9b39-0cf0e9f510a0",
+     "name": "Derek Ali",
+     "disambiguation": "TDE mixing engineer"
+    },
+    "target-type": "artist",
+    "attributes": [],
+    "end": null,
+    "ended": false,
+    "direction": "backward"
+   },
+   {
+    "attributes": [],
+    "target-type": "artist",
+    "target-credit": "",
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "country": "US",
+     "id": "c3856b6d-292d-4645-9738-e30ff7e8d517",
+     "sort-name": "Taghipour, Cyrus “Nois”",
+     "disambiguation": "",
+     "name": "Cyrus “Nois” Taghipour"
+    },
+    "attribute-values": {},
+    "begin": null,
+    "direction": "backward",
+    "ended": false,
+    "end": null,
+    "attribute-ids": {},
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "source-credit": "",
+    "type": "mix"
+   },
+   {
+    "target-type": "artist",
+    "attributes": [],
+    "artist": {
+     "id": "f563a1a9-069b-41ed-8b3b-e1b1a6f5b34b",
+     "country": "US",
+     "sort-name": "André 3000",
+     "disambiguation": "",
+     "name": "André 3000",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person"
+    },
+    "target-credit": "",
+    "begin": null,
+    "attribute-values": {},
+    "direction": "backward",
+    "ended": false,
+    "end": null,
+    "attribute-ids": {},
+    "type-id": "628a9658-f54c-4142-b0c0-95f031b544da",
+    "source-credit": "",
+    "type": "performer"
+   },
+   {
+    "type-id": "628a9658-f54c-4142-b0c0-95f031b544da",
+    "attribute-ids": {},
+    "type": "performer",
+    "source-credit": "",
+    "attribute-values": {},
+    "begin": null,
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Future",
+     "disambiguation": "US rapper Nayvadius Cash",
+     "sort-name": "Future",
+     "id": "48262e82-db9f-4a92-b650-dfef979b73ec",
+     "country": "US"
+    },
+    "target-credit": "",
+    "target-type": "artist",
+    "attributes": [],
+    "end": null,
+    "ended": false,
+    "direction": "backward"
+   },
+   {
+    "type-id": "628a9658-f54c-4142-b0c0-95f031b544da",
+    "attribute-ids": {},
+    "type": "performer",
+    "source-credit": "",
+    "begin": null,
+    "attribute-values": {},
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "id": "8c94a5be-2932-477f-80f8-0a07c850cd78",
+     "country": "US",
+     "sort-name": "Kane, Eryn Allen",
+     "disambiguation": "",
+     "name": "Eryn Allen Kane"
+    },
+    "target-credit": "",
+    "target-type": "artist",
+    "attributes": [],
+    "end": null,
+    "ended": false,
+    "direction": "backward"
+   },
+   {
+    "attributes": [],
+    "target-type": "artist",
+    "attribute-values": {},
+    "begin": null,
+    "target-credit": "",
+    "artist": {
+     "country": "US",
+     "id": "47864525-aea7-439a-800f-17c57e51cbcc",
+     "sort-name": "Killer Mike",
+     "disambiguation": "",
+     "name": "Killer Mike",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person"
+    },
+    "direction": "backward",
+    "ended": false,
+    "end": null,
+    "attribute-ids": {},
+    "type-id": "628a9658-f54c-4142-b0c0-95f031b544da",
+    "type": "performer",
+    "source-credit": ""
+   },
+   {
+    "type": "producer",
+    "source-credit": "",
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "attribute-ids": {},
+    "ended": false,
+    "end": null,
+    "direction": "backward",
+    "begin": null,
+    "attribute-values": {},
+    "target-credit": "",
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "André 3000",
+     "disambiguation": "",
+     "sort-name": "André 3000",
+     "id": "f563a1a9-069b-41ed-8b3b-e1b1a6f5b34b",
+     "country": "US"
+    },
+    "target-type": "artist",
+    "attributes": []
+   },
+   {
+    "source-credit": "",
+    "type": "producer",
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "attribute-ids": {},
+    "end": null,
+    "ended": false,
+    "direction": "backward",
+    "artist": {
+     "disambiguation": "English singer and producer",
+     "name": "James Blake",
+     "id": "8dc08b1f-e393-4f85-a5dd-300f7693a8b8",
+     "country": "GB",
+     "sort-name": "Blake, James",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "target-credit": "",
+    "attribute-values": {},
+    "begin": null,
+    "target-type": "artist",
+    "attributes": []
+   },
+   {
+    "attribute-ids": {},
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "source-credit": "",
+    "type": "producer",
+    "target-type": "artist",
+    "attributes": [],
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "producer",
+     "name": "No I.D.",
+     "country": "US",
+     "id": "1cd913a1-5641-4b2a-9624-a0417914e3e7",
+     "sort-name": "No I.D."
+    },
+    "target-credit": "",
+    "attribute-values": {},
+    "begin": null,
+    "direction": "backward",
+    "ended": false,
+    "end": null
+   },
+   {
+    "target-type": "artist",
+    "attributes": [],
+    "target-credit": "",
+    "artist": {
+     "name": "DJ Paul",
+     "disambiguation": "US rap & Three 6 Mafia DJ",
+     "sort-name": "Paul, DJ",
+     "country": "US",
+     "id": "43906e48-a7c0-4b80-a5dd-37d1fe6ccdb9",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "begin": null,
+    "attribute-values": {},
+    "direction": "backward",
+    "end": null,
+    "ended": false,
+    "attribute-ids": {},
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "source-credit": "",
+    "type": "producer"
+   },
+   {
+    "attribute-ids": {},
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "source-credit": "",
+    "type": "producer",
+    "attributes": [],
+    "target-type": "artist",
+    "target-credit": "",
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Twhy Xclusive",
+     "country": "US",
+     "id": "118c1632-fe81-41cc-a1f8-3d37efe0aa25",
+     "sort-name": "Twhy Xclusive"
+    },
+    "begin": null,
+    "attribute-values": {},
+    "direction": "backward",
+    "ended": false,
+    "end": null
+   },
+   {
+    "target-type": "artist",
+    "attributes": [],
+    "begin": null,
+    "attribute-values": {},
+    "artist": {
+     "name": "RENEGADE EL REY",
+     "disambiguation": "",
+     "sort-name": "Renegade El Rey",
+     "id": "7b55e906-e583-4638-9f67-7ef417ac2b45",
+     "country": null,
+     "type": null,
+     "type-id": null
+    },
+    "target-credit": "",
+    "direction": "backward",
+    "end": null,
+    "ended": false,
+    "attribute-ids": {},
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "type": "recording",
+    "source-credit": ""
+   },
+   {
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "source-credit": "",
+    "type": "recording",
+    "target-type": "artist",
+    "attributes": [
+     "assistant"
+    ],
+    "artist": {
+     "name": "Sydney Wolfe",
+     "disambiguation": "recording engineer",
+     "sort-name": "Wolfe, Sydney",
+     "id": "8696ba5e-7d0b-4c99-9554-cca30c81792c",
+     "country": null,
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "target-credit": "",
+    "attribute-values": {},
+    "begin": null,
+    "direction": "backward",
+    "ended": false,
+    "end": null
+   },
+   {
+    "attribute-values": {},
+    "begin": null,
+    "target-credit": "",
+    "target-type": "work",
+    "attributes": [],
+    "end": null,
+    "ended": false,
+    "direction": "forward",
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "work": {
+     "languages": [
+      "eng"
+     ],
+     "title": "SCIENTISTS & ENGINEERS",
+     "relations": [
+      {
+       "attribute-ids": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "source-credit": "",
+       "type": "writer",
+       "attributes": [],
+       "target-type": "artist",
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "André Benjamin",
+        "disambiguation": "",
+        "sort-name": "Benjamin, André",
+        "id": "c0345ce5-eb29-4de3-bc26-5cd3c932ac33",
+        "country": "US"
+       },
+       "target-credit": "",
+       "begin": null,
+       "attribute-values": {},
+       "direction": "backward",
+       "end": null,
+       "ended": false
+      },
+      {
+       "attribute-ids": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "source-credit": "",
+       "type": "writer",
+       "target-type": "artist",
+       "attributes": [],
+       "artist": {
+        "country": "GB",
+        "id": "8dc08b1f-e393-4f85-a5dd-300f7693a8b8",
+        "sort-name": "Blake, James",
+        "disambiguation": "English singer and producer",
+        "name": "James Blake",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person"
+       },
+       "target-credit": "",
+       "attribute-values": {},
+       "begin": null,
+       "direction": "backward",
+       "ended": false,
+       "end": null
+      },
+      {
+       "type": "writer",
+       "source-credit": "",
+       "attribute-ids": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "direction": "backward",
+       "end": null,
+       "ended": false,
+       "target-type": "artist",
+       "attributes": [],
+       "attribute-values": {},
+       "begin": null,
+       "artist": {
+        "disambiguation": "producer",
+        "name": "No I.D.",
+        "country": "US",
+        "id": "1cd913a1-5641-4b2a-9624-a0417914e3e7",
+        "sort-name": "No I.D.",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "target-credit": "Dion Wilson"
+      },
+      {
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attribute-ids": {},
+       "source-credit": "",
+       "type": "writer",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "sort-name": "Paul, DJ",
+        "id": "43906e48-a7c0-4b80-a5dd-37d1fe6ccdb9",
+        "country": "US",
+        "name": "DJ Paul",
+        "disambiguation": "US rap & Three 6 Mafia DJ"
+       },
+       "target-credit": "Paul Beauregard",
+       "begin": null,
+       "attribute-values": {},
+       "target-type": "artist",
+       "attributes": [],
+       "ended": false,
+       "end": null,
+       "direction": "backward"
+      },
+      {
+       "source-credit": "",
+       "type": "writer",
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attribute-ids": {},
+       "ended": false,
+       "end": null,
+       "direction": "backward",
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Michael Render",
+        "disambiguation": "",
+        "sort-name": "Render, Michael",
+        "country": "US",
+        "id": "682cb2b6-a202-468b-b1df-ac28b40fd5be"
+       },
+       "target-credit": "",
+       "attribute-values": {},
+       "begin": null,
+       "attributes": [],
+       "target-type": "artist"
+      },
+      {
+       "attribute-ids": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "source-credit": "",
+       "type": "writer",
+       "target-type": "artist",
+       "attributes": [],
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Twhy Xclusive",
+        "disambiguation": "",
+        "sort-name": "Twhy Xclusive",
+        "country": "US",
+        "id": "118c1632-fe81-41cc-a1f8-3d37efe0aa25"
+       },
+       "target-credit": "Tim Moore",
+       "begin": null,
+       "attribute-values": {},
+       "direction": "backward",
+       "end": null,
+       "ended": false
+      }
+     ],
+     "type": "Song",
+     "iswcs": [],
+     "language": "eng",
+     "id": "73be4bc7-a2b9-4ada-b34b-c4c0cda8ae57",
+     "attributes": [],
+     "disambiguation": "",
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    "attribute-ids": {},
+    "type": "performance",
+    "source-credit": ""
+   }
+  ],
+  "title": "SCIENTISTS & ENGINEERS",
+  "length": 253000,
+  "artist-credit": [
+   {
+    "name": "Killer Mike",
+    "joinphrase": " ft. ",
+    "artist": {
+     "sort-name": "Killer Mike",
+     "country": "US",
+     "name": "Killer Mike",
+     "type": "Person",
+     "id": "47864525-aea7-439a-800f-17c57e51cbcc",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "aliases": []
+    }
+   },
+   {
+    "joinphrase": ", ",
+    "name": "André 3000",
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "aliases": [
+      {
+       "type": null,
+       "locale": null,
+       "ended": false,
+       "end": null,
+       "name": "Andre 3000",
+       "sort-name": "Andre 3000",
+       "begin": null,
+       "primary": null,
+       "type-id": null
+      }
+     ],
+     "id": "f563a1a9-069b-41ed-8b3b-e1b1a6f5b34b",
+     "disambiguation": "",
+     "type": "Person",
+     "country": "US",
+     "sort-name": "André 3000",
+     "name": "André 3000"
+    }
+   },
+   {
+    "artist": {
+     "name": "Future",
+     "sort-name": "Future",
+     "country": "US",
+     "type": "Person",
+     "disambiguation": "US rapper Nayvadius Cash",
+     "id": "48262e82-db9f-4a92-b650-dfef979b73ec",
+     "aliases": [
+      {
+       "begin": null,
+       "primary": true,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "locale": "en",
+       "type": "Artist name",
+       "end": null,
+       "ended": false,
+       "name": "Future",
+       "sort-name": "Future"
+      },
+      {
+       "name": "Meathead",
+       "sort-name": "Meathead",
+       "type": null,
+       "locale": null,
+       "end": null,
+       "ended": false,
+       "begin": null,
+       "type-id": null,
+       "primary": null
+      },
+      {
+       "sort-name": "Cash, N.",
+       "name": "N. Cash",
+       "end": null,
+       "ended": false,
+       "type": "Artist name",
+       "locale": null,
+       "primary": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "begin": null
+      },
+      {
+       "name": "Nayvadius Cash",
+       "sort-name": "Cash, Nayvadius",
+       "locale": null,
+       "type": "Artist name",
+       "end": null,
+       "ended": false,
+       "begin": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": null
+      },
+      {
+       "name": "Nayvadius D. Wilburn",
+       "sort-name": "Wilburn, Nayvadius D.",
+       "type": "Artist name",
+       "locale": null,
+       "end": "2022-11",
+       "ended": true,
+       "begin": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": null
+      },
+      {
+       "ended": false,
+       "end": null,
+       "locale": null,
+       "type": "Legal name",
+       "sort-name": "Cash, Nayvadius DeMun",
+       "name": "Nayvadius DeMun Cash",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "primary": null,
+       "begin": "2022-11"
+      },
+      {
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "primary": null,
+       "begin": null,
+       "ended": true,
+       "end": "2022-11",
+       "locale": null,
+       "type": "Legal name",
+       "sort-name": "Wilburn, Nayvadius Demun",
+       "name": "Nayvadius Demun Wilburn"
+      },
+      {
+       "sort-name": "Wilburn, Nayvadius",
+       "name": "Nayvadius Wilburn",
+       "end": null,
+       "ended": false,
+       "locale": null,
+       "type": null,
+       "primary": null,
+       "type-id": null,
+       "begin": null
+      },
+      {
+       "ended": false,
+       "end": null,
+       "locale": null,
+       "type": "Artist name",
+       "sort-name": "Cash, Nayvadius “Future”",
+       "name": "Nayvadius “Future” Cash",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": null,
+       "begin": null
+      }
+     ],
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "name": "Future",
+    "joinphrase": " & "
+   },
+   {
+    "joinphrase": "",
+    "name": "Eryn Allen Kane",
+    "artist": {
+     "type": "Person",
+     "name": "Eryn Allen Kane",
+     "country": "US",
+     "sort-name": "Kane, Eryn Allen",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "aliases": [
+      {
+       "end": null,
+       "ended": false,
+       "locale": null,
+       "type": "Legal name",
+       "sort-name": "Koehn, Eryn Allen",
+       "name": "Eryn Allen Koehn",
+       "primary": null,
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "begin": null
+      }
+     ],
+     "disambiguation": "",
+     "id": "8c94a5be-2932-477f-80f8-0a07c850cd78"
+    }
+   }
+  ],
+  "isrcs": [
+   "USC4R2332611"
+  ],
+  "aliases": [
+   {
+    "sort-name": "Scientists & Engineers",
+    "name": "Scientists & Engineers",
+    "end": null,
+    "ended": false,
+    "locale": null,
+    "type": null,
+    "primary": null,
+    "type-id": null,
+    "begin": null
+   }
+  ],
+  "video": false,
+  "id": "5bc1547d-9fdc-493e-a505-b02606124e83",
+  "first-release-date": "2023-06-16",
+  "disambiguation": ""
+ }
+}

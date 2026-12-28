@@ -1,0 +1,1363 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=5bc1547d-9fdc-493e-a505-b02606124e83&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "release-offset": 0,
+  "releases": [
+   {
+    "country": "XW",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "type": null,
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f"
+      },
+      "date": "2023-06-16"
+     }
+    ],
+    "cover-art-archive": {
+     "artwork": true,
+     "count": 1,
+     "back": false,
+     "darkened": false,
+     "front": true
+    },
+    "barcode": "00888072534049",
+    "relations": [
+     {
+      "attribute-ids": {},
+      "direction": "forward",
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "begin": null,
+      "url": {
+       "id": "248254d0-835e-4820-9bf7-4928f3c7eb2c",
+       "resource": "https://www.amazon.com/gp/product/B0C48GM8VS"
+      },
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "ended": false,
+      "type": "amazon asin",
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": ""
+     },
+     {
+      "attribute-ids": {},
+      "direction": "forward",
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "url": {
+       "resource": "https://open.spotify.com/album/2mBH7RhAS6vRKkSlA7IRIJ",
+       "id": "719c1345-f1d4-4b60-8f2a-b195090db961"
+      },
+      "begin": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "type": "free streaming",
+      "target-credit": "",
+      "target-type": "url",
+      "source-credit": ""
+     },
+     {
+      "target-credit": "",
+      "target-type": "url",
+      "source-credit": "",
+      "ended": false,
+      "type": "free streaming",
+      "url": {
+       "resource": "https://www.youtube.com/playlist?list=OLAK5uy_nOsGsZgtXoeZswe1zGPQJ0IQWH-gd1CGg",
+       "id": "20d890f6-268d-4bf6-ae33-b87bea765d6d"
+      },
+      "begin": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "attributes": [],
+      "end": null,
+      "direction": "forward",
+      "attribute-ids": {}
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "url": {
+       "id": "e3d97bfe-9476-414f-b9ec-30445f647eec",
+       "resource": "https://music.amazon.com/albums/B0C48GM8VS"
+      },
+      "begin": null,
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "type": "streaming",
+      "direction": "forward",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "attributes": [],
+      "end": null
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "label-info": [
+     {
+      "label": {
+       "sort-name": "Loma Vista Recordings",
+       "label-code": null,
+       "type": "Imprint",
+       "disambiguation": "",
+       "name": "Loma Vista Recordings",
+       "id": "9c3ec056-57dd-4987-bb53-cbea027ef81c",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      },
+      "catalog-number": null
+     }
+    ],
+    "date": "2023-06-16",
+    "quality": "normal",
+    "asin": "B0C48GM8VS",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "name": "Killer Mike",
+       "disambiguation": "",
+       "type": "Person",
+       "sort-name": "Killer Mike",
+       "country": "US",
+       "id": "47864525-aea7-439a-800f-17c57e51cbcc",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "name": "Killer Mike"
+     }
+    ],
+    "id": "186cef9a-7051-40a5-b251-2927d2069206",
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "disambiguation": "",
+    "release-group": {
+     "first-release-date": "2023-06-16",
+     "disambiguation": "",
+     "secondary-types": [],
+     "primary-type": "Album",
+     "title": "MICHAEL",
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "name": "Killer Mike",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "47864525-aea7-439a-800f-17c57e51cbcc",
+        "country": "US",
+        "type": "Person",
+        "sort-name": "Killer Mike",
+        "name": "Killer Mike",
+        "disambiguation": ""
+       },
+       "joinphrase": ""
+      }
+     ],
+     "id": "36c53ffe-7dc6-4311-a4fe-5a3717c8e5e8"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "MICHAEL",
+    "status": "Official"
+   },
+   {
+    "packaging-id": null,
+    "packaging": null,
+    "release-group": {
+     "title": "MICHAEL",
+     "primary-type": "Album",
+     "secondary-types": [],
+     "disambiguation": "",
+     "first-release-date": "2023-06-16",
+     "id": "36c53ffe-7dc6-4311-a4fe-5a3717c8e5e8",
+     "artist-credit": [
+      {
+       "name": "Killer Mike",
+       "joinphrase": "",
+       "artist": {
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "47864525-aea7-439a-800f-17c57e51cbcc",
+        "name": "Killer Mike",
+        "disambiguation": "",
+        "type": "Person",
+        "sort-name": "Killer Mike"
+       }
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": []
+    },
+    "disambiguation": "limited edition, purple smoke",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Michael",
+    "status": "Official",
+    "date": "2023-09-15",
+    "quality": "normal",
+    "asin": null,
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "47864525-aea7-439a-800f-17c57e51cbcc",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "US",
+       "sort-name": "Killer Mike",
+       "type": "Person",
+       "disambiguation": "",
+       "name": "Killer Mike"
+      },
+      "joinphrase": "",
+      "name": "Killer Mike"
+     }
+    ],
+    "id": "4b3ed59c-bd34-46a5-9623-9284c5f1404b",
+    "cover-art-archive": {
+     "back": false,
+     "darkened": false,
+     "front": false,
+     "artwork": false,
+     "count": 0
+    },
+    "barcode": "888072473010",
+    "relations": [
+     {
+      "attributes": [],
+      "attribute-values": {},
+      "end": null,
+      "direction": "forward",
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-credit": "",
+      "target-type": "url",
+      "type": "discogs",
+      "ended": false,
+      "url": {
+       "resource": "https://www.discogs.com/release/28310512",
+       "id": "5cf01b7a-18d5-4e8c-95c1-a858efdf48ec"
+      },
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "begin": null
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "label-info": [
+     {
+      "catalog-number": "LVR03129",
+      "label": {
+       "id": "9c3ec056-57dd-4987-bb53-cbea027ef81c",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "",
+       "name": "Loma Vista Recordings",
+       "sort-name": "Loma Vista Recordings",
+       "label-code": null,
+       "type": "Imprint"
+      }
+     },
+     {
+      "label": {
+       "label-code": null,
+       "sort-name": "Loma Vista Recordings",
+       "type": "Imprint",
+       "disambiguation": "",
+       "name": "Loma Vista Recordings",
+       "id": "9c3ec056-57dd-4987-bb53-cbea027ef81c",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      },
+      "catalog-number": "LVR03648"
+     }
+    ],
+    "country": "US",
+    "release-events": [
+     {
+      "date": "2023-09-15",
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "sort-name": "United States",
+       "type": null,
+       "disambiguation": "",
+       "name": "United States"
+      }
+     }
+    ]
+   },
+   {
+    "cover-art-archive": {
+     "front": false,
+     "darkened": false,
+     "back": false,
+     "count": 0,
+     "artwork": false
+    },
+    "barcode": "888072473010",
+    "relations": [
+     {
+      "ended": false,
+      "type": "discogs",
+      "target-credit": "",
+      "target-type": "url",
+      "source-credit": "",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "url": {
+       "resource": "https://www.discogs.com/release/28165741",
+       "id": "742f4fd1-da19-473f-bc68-deba31d92e77"
+      },
+      "begin": null,
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "attribute-ids": {},
+      "direction": "forward"
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "label-info": [
+     {
+      "catalog-number": "LVR03129",
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "9c3ec056-57dd-4987-bb53-cbea027ef81c",
+       "disambiguation": "",
+       "name": "Loma Vista Recordings",
+       "label-code": null,
+       "sort-name": "Loma Vista Recordings",
+       "type": "Imprint"
+      }
+     },
+     {
+      "catalog-number": "LVR03648",
+      "label": {
+       "id": "9c3ec056-57dd-4987-bb53-cbea027ef81c",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "sort-name": "Loma Vista Recordings",
+       "label-code": null,
+       "name": "Loma Vista Recordings",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "country": "US",
+    "release-events": [
+     {
+      "date": "2023-09-15",
+      "area": {
+       "sort-name": "United States",
+       "type": null,
+       "disambiguation": "",
+       "name": "United States",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98"
+      }
+     }
+    ],
+    "release-group": {
+     "id": "36c53ffe-7dc6-4311-a4fe-5a3717c8e5e8",
+     "artist-credit": [
+      {
+       "name": "Killer Mike",
+       "joinphrase": "",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "47864525-aea7-439a-800f-17c57e51cbcc",
+        "country": "US",
+        "type": "Person",
+        "sort-name": "Killer Mike",
+        "name": "Killer Mike",
+        "disambiguation": ""
+       }
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [],
+     "title": "MICHAEL",
+     "primary-type": "Album",
+     "disambiguation": "",
+     "secondary-types": [],
+     "first-release-date": "2023-06-16"
+    },
+    "disambiguation": "limited edition, green smoke",
+    "packaging-id": null,
+    "packaging": null,
+    "title": "Michael",
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "date": "2023-09-15",
+    "asin": null,
+    "id": "59c2031f-37c2-41d5-8607-dd39c102ae06",
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "",
+       "name": "Killer Mike",
+       "sort-name": "Killer Mike",
+       "type": "Person",
+       "country": "US",
+       "id": "47864525-aea7-439a-800f-17c57e51cbcc",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": "",
+      "name": "Killer Mike"
+     }
+    ],
+    "quality": "normal"
+   },
+   {
+    "disambiguation": "Deluxe",
+    "release-group": {
+     "id": "36c53ffe-7dc6-4311-a4fe-5a3717c8e5e8",
+     "artist-credit": [
+      {
+       "name": "Killer Mike",
+       "joinphrase": "",
+       "artist": {
+        "country": "US",
+        "id": "47864525-aea7-439a-800f-17c57e51cbcc",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Killer Mike",
+        "sort-name": "Killer Mike",
+        "type": "Person"
+       }
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [],
+     "title": "MICHAEL",
+     "primary-type": "Album",
+     "disambiguation": "",
+     "secondary-types": [],
+     "first-release-date": "2023-06-16"
+    },
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "status": "Official",
+    "title": "MICHAEL",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "date": "2023-09-15",
+    "artist-credit": [
+     {
+      "name": "Killer Mike",
+      "artist": {
+       "id": "47864525-aea7-439a-800f-17c57e51cbcc",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "US",
+       "sort-name": "Killer Mike",
+       "type": "Person",
+       "disambiguation": "",
+       "name": "Killer Mike"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "id": "7778354c-ae8f-4dd0-8ae9-5a6cf687a84f",
+    "asin": null,
+    "quality": "normal",
+    "barcode": "888072566088",
+    "cover-art-archive": {
+     "artwork": true,
+     "count": 1,
+     "back": false,
+     "darkened": false,
+     "front": true
+    },
+    "label-info": [
+     {
+      "label": {
+       "name": "Loma Vista Recordings",
+       "disambiguation": "",
+       "type": "Imprint",
+       "sort-name": "Loma Vista Recordings",
+       "label-code": null,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "9c3ec056-57dd-4987-bb53-cbea027ef81c"
+      },
+      "catalog-number": null
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "relations": [
+     {
+      "direction": "forward",
+      "attribute-ids": {},
+      "attributes": [],
+      "attribute-values": {},
+      "end": null,
+      "url": {
+       "id": "9a5eea66-dfb8-4eab-9e47-fcb70528ffc9",
+       "resource": "https://www.deezer.com/album/485346515"
+      },
+      "begin": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "source-credit": "",
+      "target-type": "url",
+      "target-credit": "",
+      "type": "free streaming",
+      "ended": false
+     }
+    ],
+    "country": "XW",
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "sort-name": "[Worldwide]",
+       "type": null,
+       "disambiguation": "",
+       "name": "[Worldwide]"
+      },
+      "date": "2023-09-15"
+     }
+    ]
+   },
+   {
+    "cover-art-archive": {
+     "artwork": true,
+     "count": 1,
+     "back": false,
+     "darkened": false,
+     "front": true
+    },
+    "barcode": "888072566095",
+    "relations": [
+     {
+      "attribute-ids": {},
+      "direction": "forward",
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "url": {
+       "id": "97745380-8213-45a1-a690-d5e50d750483",
+       "resource": "https://www.qobuz.com/us-en/album/michael-killer-mike/zhbed9xifae8a"
+      },
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "begin": null,
+      "ended": false,
+      "type": "purchase for download",
+      "target-credit": "",
+      "target-type": "url",
+      "source-credit": ""
+     },
+     {
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "type": "streaming",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "url": {
+       "resource": "https://music.apple.com/gb/album/1704084659",
+       "id": "52b9ba60-c1ef-4b51-8d88-6c596e1a0782"
+      },
+      "begin": null,
+      "attribute-values": {},
+      "attributes": [],
+      "end": null,
+      "direction": "forward",
+      "attribute-ids": {}
+     },
+     {
+      "url": {
+       "resource": "https://open.qobuz.com/album/zhbed9xifae8a",
+       "id": "a0f62615-c04f-4ee4-87a0-b4f4318dd768"
+      },
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "target-type": "url",
+      "type": "streaming",
+      "ended": false,
+      "direction": "forward",
+      "attribute-ids": {},
+      "attributes": [],
+      "attribute-values": {},
+      "end": null
+     },
+     {
+      "direction": "forward",
+      "attribute-ids": {},
+      "attributes": [],
+      "attribute-values": {},
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "url": {
+       "id": "97745380-8213-45a1-a690-d5e50d750483",
+       "resource": "https://www.qobuz.com/us-en/album/michael-killer-mike/zhbed9xifae8a"
+      },
+      "begin": null,
+      "source-credit": "",
+      "target-type": "url",
+      "target-credit": "",
+      "type": "streaming",
+      "ended": false
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "9c3ec056-57dd-4987-bb53-cbea027ef81c",
+       "name": "Loma Vista Recordings",
+       "disambiguation": "",
+       "type": "Imprint",
+       "label-code": null,
+       "sort-name": "Loma Vista Recordings"
+      }
+     }
+    ],
+    "country": null,
+    "release-events": [
+     {
+      "date": "2023-09-15",
+      "area": null
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "packaging": "None",
+    "release-group": {
+     "primary-type": "Album",
+     "title": "MICHAEL",
+     "first-release-date": "2023-06-16",
+     "disambiguation": "",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "type": "Person",
+        "sort-name": "Killer Mike",
+        "name": "Killer Mike",
+        "disambiguation": "",
+        "id": "47864525-aea7-439a-800f-17c57e51cbcc",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US"
+       },
+       "name": "Killer Mike"
+      }
+     ],
+     "id": "36c53ffe-7dc6-4311-a4fe-5a3717c8e5e8",
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "disambiguation": "Deluxe",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "MICHAEL",
+    "status": "Official",
+    "date": "2023-09-15",
+    "quality": "normal",
+    "asin": null,
+    "id": "8ce42a06-784d-4e7a-96b5-e4ebe61a7892",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "id": "47864525-aea7-439a-800f-17c57e51cbcc",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "US",
+       "sort-name": "Killer Mike",
+       "type": "Person",
+       "disambiguation": "",
+       "name": "Killer Mike"
+      },
+      "name": "Killer Mike"
+     }
+    ]
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type-id": null,
+       "name": "United States",
+       "disambiguation": "",
+       "type": null,
+       "sort-name": "United States"
+      },
+      "date": "2023-09-15"
+     }
+    ],
+    "country": "US",
+    "relations": [
+     {
+      "end": null,
+      "attributes": [],
+      "attribute-values": {},
+      "attribute-ids": {},
+      "direction": "forward",
+      "type": "discogs",
+      "ended": false,
+      "source-credit": "",
+      "target-credit": "",
+      "target-type": "url",
+      "begin": null,
+      "url": {
+       "id": "ab9b26a8-9fd8-4d99-a512-81c541b45aa9",
+       "resource": "https://www.discogs.com/release/28268197"
+      },
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc"
+     }
+    ],
+    "label-info": [
+     {
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "9c3ec056-57dd-4987-bb53-cbea027ef81c",
+       "name": "Loma Vista Recordings",
+       "disambiguation": "",
+       "type": "Imprint",
+       "sort-name": "Loma Vista Recordings",
+       "label-code": null
+      },
+      "catalog-number": "LVR03146"
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "barcode": "888072474581",
+    "cover-art-archive": {
+     "artwork": false,
+     "count": 0,
+     "back": false,
+     "front": false,
+     "darkened": false
+    },
+    "quality": "normal",
+    "asin": null,
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "name": "Killer Mike",
+       "disambiguation": "",
+       "type": "Person",
+       "sort-name": "Killer Mike",
+       "country": "US",
+       "id": "47864525-aea7-439a-800f-17c57e51cbcc",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "name": "Killer Mike"
+     }
+    ],
+    "id": "b50e7ace-6f80-4eec-a089-9dd17e070948",
+    "date": "2023-09-15",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "MICHAEL",
+    "status": "Official",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "packaging": "Jewel Case",
+    "release-group": {
+     "title": "MICHAEL",
+     "primary-type": "Album",
+     "secondary-types": [],
+     "disambiguation": "",
+     "first-release-date": "2023-06-16",
+     "id": "36c53ffe-7dc6-4311-a4fe-5a3717c8e5e8",
+     "artist-credit": [
+      {
+       "name": "Killer Mike",
+       "joinphrase": "",
+       "artist": {
+        "id": "47864525-aea7-439a-800f-17c57e51cbcc",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US",
+        "sort-name": "Killer Mike",
+        "type": "Person",
+        "disambiguation": "",
+        "name": "Killer Mike"
+       }
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": []
+    },
+    "disambiguation": ""
+   },
+   {
+    "country": "XW",
+    "release-events": [
+     {
+      "date": "2023-06-16",
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "type": null,
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "barcode": "888072534032",
+    "cover-art-archive": {
+     "front": true,
+     "darkened": false,
+     "back": false,
+     "count": 2,
+     "artwork": true
+    },
+    "relations": [
+     {
+      "attribute-ids": {},
+      "direction": "forward",
+      "end": null,
+      "attributes": [],
+      "attribute-values": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "url": {
+       "resource": "https://killermike.bandcamp.com/album/michael",
+       "id": "4c600a47-6e3a-41a1-9426-d91139f75c33"
+      },
+      "begin": null,
+      "type": "free streaming",
+      "ended": false,
+      "source-credit": "",
+      "target-credit": "",
+      "target-type": "url"
+     },
+     {
+      "end": "2024-10-16",
+      "attributes": [],
+      "attribute-values": {},
+      "attribute-ids": {},
+      "direction": "forward",
+      "type": "purchase for download",
+      "ended": true,
+      "source-credit": "",
+      "target-credit": "",
+      "target-type": "url",
+      "begin": null,
+      "url": {
+       "resource": "https://www.e-onkyo.com/music/album/uml00888072534032/",
+       "id": "85c9728f-10d7-4573-a869-0b52e345ac75"
+      },
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     },
+     {
+      "end": null,
+      "attributes": [],
+      "attribute-values": {},
+      "attribute-ids": {},
+      "direction": "forward",
+      "type": "purchase for download",
+      "ended": false,
+      "source-credit": "",
+      "target-type": "url",
+      "target-credit": "",
+      "url": {
+       "resource": "https://killermike.bandcamp.com/album/michael",
+       "id": "4c600a47-6e3a-41a1-9426-d91139f75c33"
+      },
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "begin": null
+     },
+     {
+      "url": {
+       "resource": "https://mora.jp/package/43000006/00888072534025/",
+       "id": "c4b00756-bd01-44ea-8466-f7f5be7b8456"
+      },
+      "begin": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "source-credit": "",
+      "target-credit": "",
+      "target-type": "url",
+      "type": "purchase for download",
+      "ended": false,
+      "direction": "forward",
+      "attribute-ids": {},
+      "attributes": [],
+      "attribute-values": {},
+      "end": null
+     },
+     {
+      "attribute-values": {},
+      "attributes": [],
+      "end": null,
+      "direction": "forward",
+      "attribute-ids": {},
+      "target-credit": "",
+      "target-type": "url",
+      "source-credit": "",
+      "ended": false,
+      "type": "purchase for download",
+      "begin": null,
+      "url": {
+       "id": "2d8bc0d7-5f74-440b-946b-70d6e2073945",
+       "resource": "https://mora.jp/package/43000006/00888072534032/"
+      },
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     },
+     {
+      "end": null,
+      "attributes": [],
+      "attribute-values": {},
+      "attribute-ids": {},
+      "direction": "forward",
+      "type": "purchase for download",
+      "ended": false,
+      "source-credit": "",
+      "target-type": "url",
+      "target-credit": "",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "url": {
+       "resource": "https://uk.7digital.com/artist/killer-mike/release/michael-explicit-30526544",
+       "id": "0b0f6973-7603-419d-9d40-acdb315d3a92"
+      },
+      "begin": null
+     },
+     {
+      "begin": null,
+      "url": {
+       "resource": "https://uk.7digital.com/artist/killer-mike/release/michael-explicit-30526571",
+       "id": "205e8252-dbda-45a8-b8f9-13703b320f20"
+      },
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "type": "purchase for download",
+      "target-credit": "",
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "direction": "forward",
+      "end": null,
+      "attribute-values": {},
+      "attributes": []
+     },
+     {
+      "attribute-values": {},
+      "attributes": [],
+      "end": null,
+      "direction": "forward",
+      "attribute-ids": {},
+      "target-credit": "",
+      "target-type": "url",
+      "source-credit": "",
+      "ended": false,
+      "type": "purchase for download",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "url": {
+       "resource": "https://www.prostudiomasters.com/album/page/190745",
+       "id": "9a8d8a37-0218-4f5e-8e4d-2cf6597d6197"
+      },
+      "begin": null
+     },
+     {
+      "type": "purchase for download",
+      "ended": false,
+      "source-credit": "",
+      "target-credit": "",
+      "target-type": "url",
+      "url": {
+       "resource": "https://www.qobuz.com/album/michael-killer-mike/ol1raanx3bw4a",
+       "id": "ce54340a-01e8-4f4d-808f-0191a61d0edb"
+      },
+      "begin": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "attributes": [],
+      "attribute-values": {},
+      "attribute-ids": {},
+      "direction": "forward"
+     },
+     {
+      "direction": "forward",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "attributes": [],
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "url": {
+       "resource": "https://music.apple.com/us/album/1686272676",
+       "id": "5693c802-5522-484f-9341-43d849414572"
+      },
+      "begin": null,
+      "target-credit": "",
+      "target-type": "url",
+      "source-credit": "",
+      "ended": false,
+      "type": "streaming"
+     },
+     {
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "attribute-ids": {},
+      "direction": "forward",
+      "ended": false,
+      "type": "streaming",
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "url": {
+       "resource": "https://play.qobuz.com/album/ol1raanx3bw4a",
+       "id": "6fa34a58-5fb9-4cb8-8556-0884e484ede7"
+      },
+      "begin": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb"
+     },
+     {
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "attribute-ids": {},
+      "direction": "forward",
+      "ended": false,
+      "type": "streaming",
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "url": {
+       "resource": "https://tidal.com/album/299066369",
+       "id": "683bcd19-2688-418d-b9bd-e585e1a59a95"
+      },
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "begin": null
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "label-info": [
+     {
+      "catalog-number": "LVR03615",
+      "label": {
+       "name": "Loma Vista Recordings",
+       "disambiguation": "",
+       "type": "Imprint",
+       "label-code": null,
+       "sort-name": "Loma Vista Recordings",
+       "id": "9c3ec056-57dd-4987-bb53-cbea027ef81c",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      }
+     }
+    ],
+    "date": "2023-06-16",
+    "quality": "normal",
+    "asin": null,
+    "artist-credit": [
+     {
+      "name": "Killer Mike",
+      "artist": {
+       "disambiguation": "",
+       "name": "Killer Mike",
+       "sort-name": "Killer Mike",
+       "type": "Person",
+       "country": "US",
+       "id": "47864525-aea7-439a-800f-17c57e51cbcc",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "id": "b538a21b-ad0a-4ecc-b412-74906dcfb4ae",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "packaging": "None",
+    "disambiguation": "explicit",
+    "release-group": {
+     "primary-type": "Album",
+     "title": "MICHAEL",
+     "first-release-date": "2023-06-16",
+     "disambiguation": "",
+     "secondary-types": [],
+     "id": "36c53ffe-7dc6-4311-a4fe-5a3717c8e5e8",
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "Killer Mike",
+        "type": "Person",
+        "disambiguation": "",
+        "name": "Killer Mike",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "47864525-aea7-439a-800f-17c57e51cbcc",
+        "country": "US"
+       },
+       "joinphrase": "",
+       "name": "Killer Mike"
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "MICHAEL",
+    "status": "Official"
+   },
+   {
+    "relations": [
+     {
+      "ended": false,
+      "type": "free streaming",
+      "target-credit": "",
+      "target-type": "url",
+      "source-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "url": {
+       "id": "28122722-d7f5-4e67-aef8-226c0c2ece39",
+       "resource": "https://open.spotify.com/album/1B6uVeKyZUZgjDyCzeVWDO"
+      },
+      "begin": null,
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "attribute-ids": {},
+      "direction": "forward"
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "label-info": [
+     {
+      "label": {
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c",
+       "id": "9d7a0c54-e23b-4121-9a1d-5c411550ea05",
+       "name": "FP",
+       "disambiguation": "",
+       "type": "Reissue Production",
+       "label-code": null,
+       "sort-name": "FP"
+      },
+      "catalog-number": null
+     }
+    ],
+    "cover-art-archive": {
+     "back": false,
+     "front": true,
+     "darkened": false,
+     "artwork": true,
+     "count": 1
+    },
+    "barcode": "00602465180220",
+    "release-events": [
+     {
+      "area": null,
+      "date": "2024-02-04"
+     }
+    ],
+    "country": null,
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "MICHAEL (Rap Album of the Year)",
+    "status": "Official",
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "disambiguation": "",
+    "release-group": {
+     "first-release-date": "2023-06-16",
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "title": "MICHAEL",
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "name": "Killer Mike",
+        "disambiguation": "",
+        "type": "Person",
+        "sort-name": "Killer Mike",
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "47864525-aea7-439a-800f-17c57e51cbcc"
+       },
+       "joinphrase": "",
+       "name": "Killer Mike"
+      }
+     ],
+     "id": "36c53ffe-7dc6-4311-a4fe-5a3717c8e5e8"
+    },
+    "quality": "normal",
+    "asin": null,
+    "id": "cf4b10fe-de8d-41ec-8984-4d26155fcea4",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "47864525-aea7-439a-800f-17c57e51cbcc",
+       "country": "US",
+       "type": "Person",
+       "sort-name": "Killer Mike",
+       "name": "Killer Mike",
+       "disambiguation": ""
+      },
+      "name": "Killer Mike"
+     }
+    ],
+    "date": "2024-02-04"
+   },
+   {
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "packaging": "None",
+    "disambiguation": "",
+    "release-group": {
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "id": "36c53ffe-7dc6-4311-a4fe-5a3717c8e5e8",
+     "artist-credit": [
+      {
+       "name": "Killer Mike",
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "",
+        "name": "Killer Mike",
+        "sort-name": "Killer Mike",
+        "type": "Person",
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "47864525-aea7-439a-800f-17c57e51cbcc"
+       }
+      }
+     ],
+     "first-release-date": "2023-06-16",
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "title": "MICHAEL"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "MICHAEL",
+    "status": "Official",
+    "date": "2023-06-16",
+    "quality": "normal",
+    "asin": null,
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "",
+       "name": "Killer Mike",
+       "sort-name": "Killer Mike",
+       "type": "Person",
+       "country": "US",
+       "id": "47864525-aea7-439a-800f-17c57e51cbcc",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": "",
+      "name": "Killer Mike"
+     }
+    ],
+    "id": "fb02eb99-3018-46df-beb3-b40746dd9fbd",
+    "barcode": "888072534025",
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "back": false
+    },
+    "relations": [
+     {
+      "source-credit": "",
+      "target-credit": "",
+      "target-type": "url",
+      "type": "free streaming",
+      "ended": false,
+      "begin": null,
+      "url": {
+       "resource": "https://soundcloud.com/killermikegto/sets/michael-604731278",
+       "id": "3c2c7972-f36d-4e1e-b302-da4d925c4c6e"
+      },
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attributes": [],
+      "attribute-values": {},
+      "end": null,
+      "direction": "forward",
+      "attribute-ids": {}
+     },
+     {
+      "url": {
+       "id": "cc3a7f70-ac32-4211-8037-97232255f785",
+       "resource": "https://www.deezer.com/album/451265235"
+      },
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "begin": null,
+      "source-credit": "",
+      "target-type": "url",
+      "target-credit": "",
+      "type": "free streaming",
+      "ended": false,
+      "direction": "forward",
+      "attribute-ids": {},
+      "attributes": [],
+      "attribute-values": {},
+      "end": null
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "",
+       "name": "Loma Vista Recordings",
+       "sort-name": "Loma Vista Recordings",
+       "label-code": null,
+       "type": "Imprint",
+       "id": "9c3ec056-57dd-4987-bb53-cbea027ef81c",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      }
+     }
+    ],
+    "country": null,
+    "release-events": [
+     {
+      "area": null,
+      "date": "2023-06-16"
+     }
+    ]
+   }
+  ],
+  "release-count": 9
+ }
+}

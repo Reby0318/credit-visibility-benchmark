@@ -1,0 +1,167 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=0c8ccde7-c7fb-4b22-a82b-cac0b22e54ca&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "release-count": 1,
+  "release-offset": 0,
+  "releases": [
+   {
+    "release-group": {
+     "disambiguation": "",
+     "artist-credit": [
+      {
+       "name": "Thomas Adès",
+       "artist": {
+        "name": "Thomas Adès",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "British composer, pianist and conductor",
+        "type": "Person",
+        "id": "7f557db7-8e75-434a-b96f-41b7873ce044",
+        "country": "GB",
+        "sort-name": "Adès, Thomas"
+       },
+       "joinphrase": "; "
+      },
+      {
+       "joinphrase": ", ",
+       "artist": {
+        "name": "Los Angeles Philharmonic",
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+        "disambiguation": "",
+        "type": "Orchestra",
+        "id": "98e4313e-dfb0-4084-805c-3e42ef9301d0",
+        "country": "US",
+        "sort-name": "Los Angeles Philharmonic"
+       },
+       "name": "Los Angeles Philharmonic"
+      },
+      {
+       "name": "Gustavo Dudamel",
+       "joinphrase": "",
+       "artist": {
+        "country": "VE",
+        "sort-name": "Dudamel, Gustavo",
+        "type": "Person",
+        "id": "4c8702d6-86f9-4ef0-a9ee-08042481c542",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "conductor and violinist",
+        "name": "Gustavo Dudamel"
+       }
+      }
+     ],
+     "secondary-types": [],
+     "first-release-date": "2023-04-21",
+     "secondary-type-ids": [],
+     "primary-type": "Album",
+     "id": "e361ebeb-fdb4-40f5-9293-d5c82ae8638a",
+     "title": "Dante",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "label-info": [
+     {
+      "label": {
+       "id": "c69cac59-f512-4edc-ab2c-d04c22dbce20",
+       "type": "Imprint",
+       "sort-name": "Nonesuch",
+       "label-code": 286,
+       "name": "Nonesuch",
+       "disambiguation": "imprint of Nonesuch Records Inc.",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "id": "5bd4bd75-77a1-4c88-908f-e73a836196e8",
+    "disambiguation": "",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "country": null,
+    "status": "Official",
+    "artist-credit": [
+     {
+      "name": "Thomas Adès",
+      "artist": {
+       "country": "GB",
+       "sort-name": "Adès, Thomas",
+       "type": "Person",
+       "id": "7f557db7-8e75-434a-b96f-41b7873ce044",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "British composer, pianist and conductor",
+       "name": "Thomas Adès"
+      },
+      "joinphrase": "; "
+     },
+     {
+      "artist": {
+       "sort-name": "Los Angeles Philharmonic",
+       "country": "US",
+       "id": "98e4313e-dfb0-4084-805c-3e42ef9301d0",
+       "type": "Orchestra",
+       "disambiguation": "",
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "name": "Los Angeles Philharmonic"
+      },
+      "joinphrase": ", ",
+      "name": "Los Angeles Philharmonic"
+     },
+     {
+      "artist": {
+       "name": "Gustavo Dudamel",
+       "disambiguation": "conductor and violinist",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "4c8702d6-86f9-4ef0-a9ee-08042481c542",
+       "type": "Person",
+       "sort-name": "Dudamel, Gustavo",
+       "country": "VE"
+      },
+      "joinphrase": "",
+      "name": "Gustavo Dudamel"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "area": null,
+      "date": "2023-04-21"
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "title": "Dante",
+    "cover-art-archive": {
+     "front": true,
+     "darkened": false,
+     "back": false,
+     "count": 2,
+     "artwork": true
+    },
+    "barcode": "075597904277",
+    "asin": null,
+    "date": "2023-04-21",
+    "packaging": "None",
+    "relations": [
+     {
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "attribute-values": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-ids": {},
+      "type": "streaming",
+      "url": {
+       "id": "9ad1361f-b1bd-4643-9632-219c1000bac4",
+       "resource": "https://music.apple.com/gb/album/1674664601"
+      },
+      "attributes": []
+     }
+    ]
+   }
+  ]
+ }
+}

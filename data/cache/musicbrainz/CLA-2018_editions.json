@@ -1,0 +1,705 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=708b5ad0-be21-4fc1-80cd-d951be69c0fe&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "release-offset": 0,
+  "release-count": 3,
+  "releases": [
+   {
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Shostakovich: Symphony no. 5 / Barber: Adagio",
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [
+      "Live"
+     ],
+     "primary-type": "Album",
+     "id": "b9d21ca5-dbe4-49ce-85ff-36ca9751f0a5",
+     "first-release-date": "2017-08-18",
+     "title": "Shostakovich: Symphony no. 5 / Barber: Adagio",
+     "artist-credit": [
+      {
+       "name": "Shostakovich",
+       "artist": {
+        "disambiguation": "composer",
+        "id": "519dd32e-8f30-4380-8826-7aa99169e1bb",
+        "name": "Дмитрий Дмитриевич Шостакович",
+        "country": "RU",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Shostakovich, Dmitri Dmitrievich"
+       },
+       "joinphrase": ", "
+      },
+      {
+       "joinphrase": "; ",
+       "artist": {
+        "name": "Samuel Barber",
+        "id": "74ed34ce-ee95-44e9-a87d-4d2d5056c24a",
+        "disambiguation": "American composer",
+        "sort-name": "Barber, Samuel",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US",
+        "type": "Person"
+       },
+       "name": "Barber"
+      },
+      {
+       "artist": {
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+        "sort-name": "Pittsburgh Symphony Orchestra",
+        "type": "Orchestra",
+        "country": "US",
+        "id": "8a6d633e-f768-474a-9dea-14c6bf2f3ec4",
+        "name": "Pittsburgh Symphony Orchestra",
+        "disambiguation": ""
+       },
+       "joinphrase": ", ",
+       "name": "Pittsburgh Symphony Orchestra"
+      },
+      {
+       "name": "Manfred Honeck",
+       "artist": {
+        "type": "Person",
+        "country": "AT",
+        "sort-name": "Honeck, Manfred",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "conductor",
+        "name": "Manfred Honeck",
+        "id": "25a960b3-4840-4ad8-91f1-f5837f9ea1ee"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "cover-art-archive": {
+     "darkened": false,
+     "back": false,
+     "front": true,
+     "artwork": true,
+     "count": 1
+    },
+    "barcode": "030911272425",
+    "asin": null,
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type-id": null,
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]"
+      },
+      "date": "2017-08-18"
+     }
+    ],
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": "FR-724",
+      "label": {
+       "id": "853cf50f-6114-4428-af24-dd59fe09801c",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "label-code": null,
+       "name": "Reference Recordings",
+       "sort-name": "Reference Recordings",
+       "disambiguation": "",
+       "type": "Original Production"
+      }
+     }
+    ],
+    "country": "XW",
+    "artist-credit": [
+     {
+      "artist": {
+       "country": "RU",
+       "type": "Person",
+       "sort-name": "Shostakovich, Dmitri Dmitrievich",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "composer",
+       "name": "Дмитрий Дмитриевич Шостакович",
+       "id": "519dd32e-8f30-4380-8826-7aa99169e1bb"
+      },
+      "name": "Shostakovich",
+      "joinphrase": ", "
+     },
+     {
+      "artist": {
+       "type": "Person",
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Barber, Samuel",
+       "disambiguation": "American composer",
+       "id": "74ed34ce-ee95-44e9-a87d-4d2d5056c24a",
+       "name": "Samuel Barber"
+      },
+      "joinphrase": "; ",
+      "name": "Barber"
+     },
+     {
+      "artist": {
+       "sort-name": "Pittsburgh Symphony Orchestra",
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "type": "Orchestra",
+       "country": "US",
+       "name": "Pittsburgh Symphony Orchestra",
+       "id": "8a6d633e-f768-474a-9dea-14c6bf2f3ec4",
+       "disambiguation": ""
+      },
+      "joinphrase": ", ",
+      "name": "Pittsburgh Symphony Orchestra"
+     },
+     {
+      "joinphrase": "",
+      "artist": {
+       "type": "Person",
+       "country": "AT",
+       "sort-name": "Honeck, Manfred",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "conductor",
+       "name": "Manfred Honeck",
+       "id": "25a960b3-4840-4ad8-91f1-f5837f9ea1ee"
+      },
+      "name": "Manfred Honeck"
+     }
+    ],
+    "relations": [
+     {
+      "attribute-values": {},
+      "target-type": "artist",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "design",
+      "attributes": [],
+      "direction": "backward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "9c02ea37-7680-4fb5-8555-e330c7aa885b",
+      "end": null,
+      "artist": {
+       "name": "Bill Roarty",
+       "id": "82da341f-5067-4373-870c-a008560bc9ee",
+       "disambiguation": "designer",
+       "sort-name": "Roarty, Bill",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": null,
+       "type": "Person"
+      }
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "01323b4f-7aba-410c-8c91-cb224b963a40",
+      "artist": {
+       "type": "Person",
+       "country": "AT",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Honeck, Manfred",
+       "disambiguation": "conductor",
+       "id": "25a960b3-4840-4ad8-91f1-f5837f9ea1ee",
+       "name": "Manfred Honeck"
+      },
+      "attribute-values": {},
+      "target-type": "artist",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "liner notes",
+      "direction": "backward"
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf",
+      "artist": {
+       "country": null,
+       "type": "Person",
+       "sort-name": "Sahaida, Michael",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "photographer",
+       "name": "Michael Sahaida",
+       "id": "352ada43-5bb2-4590-81d1-90c0a91ccdce"
+      },
+      "target-type": "artist",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "direction": "backward",
+      "begin": null,
+      "attributes": [],
+      "type": "photography"
+     },
+     {
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "id": "ab22a1fa-2886-4046-b4e3-ab4b4fa93735",
+       "resource": "https://open.spotify.com/album/4JHeGESKOlQt2gBAXtcTND"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {}
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "7d4b27a4-a608-4262-a1b6-7f90b7d91d11",
+       "resource": "https://itunes.apple.com/us/album/id1266357330"
+      },
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null
+     }
+    ],
+    "date": "2017-08-18",
+    "packaging": "None",
+    "disambiguation": "",
+    "id": "8bc483ec-b918-4088-b5e0-1e7a2be3da5b",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b"
+   },
+   {
+    "packaging-id": "dfb7da53-866f-4dfd-a016-80bafaeff3db",
+    "id": "9194773c-0a64-42f3-aebb-44c40ede9358",
+    "packaging": "Super Jewel Box",
+    "disambiguation": "",
+    "relations": [
+     {
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.allmusic.com/album/release/mr0004769716",
+       "id": "9e2640bc-b8e5-4b8f-9dd9-a6a386b6fa01"
+      },
+      "attributes": [],
+      "type": "allmusic",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "90ff18ad-3e9d-4472-a3d1-71d4df7e8484",
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "end": null,
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "attributes": [],
+      "type": "amazon asin",
+      "url": {
+       "resource": "https://www.amazon.co.uk/gp/product/B073FFSJ98",
+       "id": "8fef6220-12ae-4042-80c6-b708c1b3ba0c"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": ""
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "discogs",
+      "attributes": [],
+      "url": {
+       "id": "3db19b93-ecd0-4bc4-904a-3fae613870c8",
+       "resource": "https://www.discogs.com/release/10934175"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null
+     }
+    ],
+    "date": "2017-08-18",
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Shostakovich, Dmitri Dmitrievich",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "RU",
+       "type": "Person",
+       "name": "Дмитрий Дмитриевич Шостакович",
+       "id": "519dd32e-8f30-4380-8826-7aa99169e1bb",
+       "disambiguation": "composer"
+      },
+      "joinphrase": ", ",
+      "name": "Shostakovich"
+     },
+     {
+      "artist": {
+       "disambiguation": "American composer",
+       "name": "Samuel Barber",
+       "id": "74ed34ce-ee95-44e9-a87d-4d2d5056c24a",
+       "country": "US",
+       "type": "Person",
+       "sort-name": "Barber, Samuel",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": "; ",
+      "name": "Barber"
+     },
+     {
+      "artist": {
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "sort-name": "Pittsburgh Symphony Orchestra",
+       "type": "Orchestra",
+       "country": "US",
+       "id": "8a6d633e-f768-474a-9dea-14c6bf2f3ec4",
+       "name": "Pittsburgh Symphony Orchestra",
+       "disambiguation": ""
+      },
+      "name": "Pittsburgh Symphony Orchestra",
+      "joinphrase": ", "
+     },
+     {
+      "name": "Manfred Honeck",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Honeck, Manfred",
+       "country": "AT",
+       "type": "Person",
+       "id": "25a960b3-4840-4ad8-91f1-f5837f9ea1ee",
+       "name": "Manfred Honeck",
+       "disambiguation": "conductor"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": "FR-724SACD",
+      "label": {
+       "id": "853cf50f-6114-4428-af24-dd59fe09801c",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "label-code": null,
+       "name": "Reference Recordings",
+       "sort-name": "Reference Recordings",
+       "disambiguation": "",
+       "type": "Original Production"
+      }
+     }
+    ],
+    "country": "US",
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "sort-name": "United States",
+       "name": "United States",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2017-08-18"
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "asin": "B073FFSJ98",
+    "cover-art-archive": {
+     "darkened": false,
+     "back": false,
+     "front": true,
+     "count": 2,
+     "artwork": true
+    },
+    "barcode": "030911272425",
+    "release-group": {
+     "secondary-types": [
+      "Live"
+     ],
+     "disambiguation": "",
+     "id": "b9d21ca5-dbe4-49ce-85ff-36ca9751f0a5",
+     "primary-type": "Album",
+     "first-release-date": "2017-08-18",
+     "title": "Shostakovich: Symphony no. 5 / Barber: Adagio",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Person",
+        "country": "RU",
+        "sort-name": "Shostakovich, Dmitri Dmitrievich",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "composer",
+        "name": "Дмитрий Дмитриевич Шостакович",
+        "id": "519dd32e-8f30-4380-8826-7aa99169e1bb"
+       },
+       "name": "Shostakovich",
+       "joinphrase": ", "
+      },
+      {
+       "name": "Barber",
+       "artist": {
+        "type": "Person",
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Barber, Samuel",
+        "disambiguation": "American composer",
+        "id": "74ed34ce-ee95-44e9-a87d-4d2d5056c24a",
+        "name": "Samuel Barber"
+       },
+       "joinphrase": "; "
+      },
+      {
+       "artist": {
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+        "sort-name": "Pittsburgh Symphony Orchestra",
+        "type": "Orchestra",
+        "country": "US",
+        "id": "8a6d633e-f768-474a-9dea-14c6bf2f3ec4",
+        "name": "Pittsburgh Symphony Orchestra",
+        "disambiguation": ""
+       },
+       "name": "Pittsburgh Symphony Orchestra",
+       "joinphrase": ", "
+      },
+      {
+       "artist": {
+        "country": "AT",
+        "type": "Person",
+        "sort-name": "Honeck, Manfred",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "conductor",
+        "name": "Manfred Honeck",
+        "id": "25a960b3-4840-4ad8-91f1-f5837f9ea1ee"
+       },
+       "joinphrase": "",
+       "name": "Manfred Honeck"
+      }
+     ],
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ]
+    },
+    "title": "Shostakovich: Symphony no. 5 / Barber: Adagio",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   },
+   {
+    "release-events": [
+     {
+      "date": "2020-05-30",
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "JP"
+       ],
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+       "sort-name": "Japan",
+       "name": "Japan",
+       "disambiguation": "",
+       "type": null
+      }
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "asin": null,
+    "cover-art-archive": {
+     "artwork": false,
+     "count": 0,
+     "back": false,
+     "front": false,
+     "darkened": false
+    },
+    "barcode": "4909346021594",
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [
+      "Live"
+     ],
+     "primary-type": "Album",
+     "id": "b9d21ca5-dbe4-49ce-85ff-36ca9751f0a5",
+     "title": "Shostakovich: Symphony no. 5 / Barber: Adagio",
+     "first-release-date": "2017-08-18",
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "Shostakovich, Dmitri Dmitrievich",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "RU",
+        "type": "Person",
+        "name": "Дмитрий Дмитриевич Шостакович",
+        "id": "519dd32e-8f30-4380-8826-7aa99169e1bb",
+        "disambiguation": "composer"
+       },
+       "name": "Shostakovich",
+       "joinphrase": ", "
+      },
+      {
+       "joinphrase": "; ",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Barber, Samuel",
+        "country": "US",
+        "type": "Person",
+        "id": "74ed34ce-ee95-44e9-a87d-4d2d5056c24a",
+        "name": "Samuel Barber",
+        "disambiguation": "American composer"
+       },
+       "name": "Barber"
+      },
+      {
+       "artist": {
+        "disambiguation": "",
+        "id": "8a6d633e-f768-474a-9dea-14c6bf2f3ec4",
+        "name": "Pittsburgh Symphony Orchestra",
+        "country": "US",
+        "type": "Orchestra",
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+        "sort-name": "Pittsburgh Symphony Orchestra"
+       },
+       "joinphrase": ", ",
+       "name": "Pittsburgh Symphony Orchestra"
+      },
+      {
+       "artist": {
+        "disambiguation": "conductor",
+        "id": "25a960b3-4840-4ad8-91f1-f5837f9ea1ee",
+        "name": "Manfred Honeck",
+        "type": "Person",
+        "country": "AT",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Honeck, Manfred"
+       },
+       "joinphrase": "",
+       "name": "Manfred Honeck"
+      }
+     ],
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Shostakovich: Symphony no. 5 / Barber: Adagio",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "id": "c03a52d0-1402-44d6-86cc-cb6c79da3e53",
+    "packaging": "Jewel Case",
+    "disambiguation": "",
+    "relations": [],
+    "date": "2020-05-30",
+    "artist-credit": [
+     {
+      "name": "Shostakovich",
+      "artist": {
+       "name": "Дмитрий Дмитриевич Шостакович",
+       "id": "519dd32e-8f30-4380-8826-7aa99169e1bb",
+       "disambiguation": "composer",
+       "sort-name": "Shostakovich, Dmitri Dmitrievich",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "country": "RU"
+      },
+      "joinphrase": ", "
+     },
+     {
+      "joinphrase": "; ",
+      "artist": {
+       "disambiguation": "American composer",
+       "name": "Samuel Barber",
+       "id": "74ed34ce-ee95-44e9-a87d-4d2d5056c24a",
+       "country": "US",
+       "type": "Person",
+       "sort-name": "Barber, Samuel",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "name": "Barber"
+     },
+     {
+      "artist": {
+       "name": "Pittsburgh Symphony Orchestra",
+       "id": "8a6d633e-f768-474a-9dea-14c6bf2f3ec4",
+       "disambiguation": "",
+       "sort-name": "Pittsburgh Symphony Orchestra",
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "country": "US",
+       "type": "Orchestra"
+      },
+      "joinphrase": ", ",
+      "name": "Pittsburgh Symphony Orchestra"
+     },
+     {
+      "artist": {
+       "country": "AT",
+       "type": "Person",
+       "sort-name": "Honeck, Manfred",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "conductor",
+       "name": "Manfred Honeck",
+       "id": "25a960b3-4840-4ad8-91f1-f5837f9ea1ee"
+      },
+      "joinphrase": "",
+      "name": "Manfred Honeck"
+     }
+    ],
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "",
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "853cf50f-6114-4428-af24-dd59fe09801c",
+       "sort-name": "Reference Recordings",
+       "name": "Reference Recordings",
+       "label-code": null
+      },
+      "catalog-number": "KKC6201"
+     }
+    ],
+    "country": "JP"
+   }
+  ]
+ }
+}

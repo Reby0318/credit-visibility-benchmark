@@ -1,0 +1,200 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/e47e2c7f-c70a-4fe9-a6fe-39dee5a6247a?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-27",
+ "reply": {
+  "first-release-date": "2019-12-09",
+  "video": false,
+  "title": "10%",
+  "id": "e47e2c7f-c70a-4fe9-a6fe-39dee5a6247a",
+  "aliases": [],
+  "isrcs": [
+   "USRC11901973"
+  ],
+  "disambiguation": "",
+  "length": 186684,
+  "relations": [
+   {
+    "attribute-values": {},
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "artist": {
+     "type": "Person",
+     "id": "e56aee57-d90e-40cf-a70d-beb70f6f3c69",
+     "country": "CA",
+     "sort-name": "KAYTRANADA",
+     "name": "KAYTRANADA",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": ""
+    },
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "producer"
+   },
+   {
+    "end": null,
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "work": {
+     "type": "Song",
+     "iswcs": [],
+     "id": "a852aba7-1015-418e-b932-e621ee90ddc9",
+     "title": "10%",
+     "languages": [],
+     "attributes": [],
+     "relations": [
+      {
+       "direction": "backward",
+       "target-type": "artist",
+       "begin": null,
+       "target-credit": "Louis Celestin",
+       "ended": false,
+       "source-credit": "",
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "attributes": [],
+       "attribute-ids": {},
+       "type": "writer",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "KAYTRANADA",
+        "country": "CA",
+        "sort-name": "KAYTRANADA",
+        "type": "Person",
+        "id": "e56aee57-d90e-40cf-a70d-beb70f6f3c69"
+       }
+      }
+     ],
+     "language": null,
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "disambiguation": ""
+    },
+    "attribute-values": {},
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "begin": null,
+    "target-type": "work",
+    "direction": "forward",
+    "type": "performance",
+    "attribute-ids": {},
+    "attributes": []
+   }
+  ],
+  "artist-credit": [
+   {
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "KAYTRANADA",
+     "country": "CA",
+     "sort-name": "KAYTRANADA",
+     "type": "Person",
+     "id": "e56aee57-d90e-40cf-a70d-beb70f6f3c69",
+     "aliases": [
+      {
+       "locale": null,
+       "type": "Artist name",
+       "begin": null,
+       "ended": false,
+       "sort-name": "Kaytradamus",
+       "name": "Kaytradamus",
+       "primary": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null
+      },
+      {
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "Kaytranada",
+       "primary": null,
+       "sort-name": "Kaytranada",
+       "ended": false,
+       "begin": null,
+       "type": "Artist name",
+       "locale": null
+      },
+      {
+       "locale": null,
+       "begin": null,
+       "type": "Artist name",
+       "sort-name": "Celestin, Kevin",
+       "ended": false,
+       "primary": null,
+       "name": "Kevin Celestin",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null
+      },
+      {
+       "locale": null,
+       "sort-name": "Celestin, Louis Kevin",
+       "ended": false,
+       "begin": null,
+       "type": "Legal name",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "primary": null,
+       "name": "Louis Kevin Celestin",
+       "end": null
+      }
+     ]
+    },
+    "joinphrase": " feat. ",
+    "name": "KAYTRANADA"
+   },
+   {
+    "name": "Kali Uchis",
+    "artist": {
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Kali Uchis",
+     "country": "US",
+     "sort-name": "Uchis, Kali",
+     "aliases": [
+      {
+       "locale": null,
+       "type": "Artist name",
+       "begin": null,
+       "ended": false,
+       "sort-name": "Uchis, DJ Kali",
+       "name": "DJ Kali Uchis",
+       "primary": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null
+      },
+      {
+       "end": null,
+       "type-id": null,
+       "primary": null,
+       "name": "Karly Loaiza",
+       "ended": false,
+       "sort-name": "Loaiza, Karly",
+       "type": null,
+       "begin": null,
+       "locale": null
+      },
+      {
+       "end": null,
+       "primary": null,
+       "name": "Karly-Marina Loaiza",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "begin": null,
+       "type": "Legal name",
+       "sort-name": "Loaiza, Karly-Marina",
+       "ended": false,
+       "locale": null
+      }
+     ],
+     "id": "d0c7656d-8169-4f77-9dbe-b8f24e40105d",
+     "type": "Person"
+    },
+    "joinphrase": ""
+   }
+  ]
+ }
+}

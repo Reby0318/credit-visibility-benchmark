@@ -1,0 +1,872 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/1ab009f2-d713-4f85-b4a3-c383c344e24a?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "relations": [
+   {
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "type": "engineer",
+    "attributes": [
+     "assistant"
+    ],
+    "artist": {
+     "country": null,
+     "sort-name": "Ewins, Dan",
+     "type": "Person",
+     "id": "9e4a3779-ff0b-477f-bae5-32b8aeaa7083",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Dan Ewins"
+    },
+    "begin": null,
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "attribute-values": {},
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907"
+   },
+   {
+    "attribute-values": {},
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "artist": {
+     "disambiguation": "recording engineer, producer and mixer",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Oli Jacobs",
+     "sort-name": "Jacobs, Oli",
+     "country": "US",
+     "id": "c797a0d4-8be6-4178-ba66-0f156dd64aca",
+     "type": "Person"
+    },
+    "attributes": [
+     "assistant"
+    ],
+    "type": "engineer",
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    }
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "begin": null,
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "attribute-values": {},
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "end": null,
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "engineer",
+    "artist": {
+     "id": "0f18b368-f265-48ad-b88b-64534e926125",
+     "type": "Person",
+     "sort-name": "Lobel, Nick",
+     "country": null,
+     "name": "Nick Lobel",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    }
+   },
+   {
+    "attribute-values": {},
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "begin": null,
+    "target-credit": "Oliver Middleton",
+    "ended": false,
+    "source-credit": "",
+    "artist": {
+     "name": "Oli Middleton",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "engineer and mixer",
+     "type": "Person",
+     "id": "09f9fc68-b233-4d2f-978d-d8e8ca903152",
+     "country": "GB",
+     "sort-name": "Middleton, Oli"
+    },
+    "attributes": [
+     "assistant"
+    ],
+    "type": "engineer",
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    }
+   },
+   {
+    "target-credit": "Mark Rankin",
+    "ended": false,
+    "source-credit": "",
+    "begin": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "type": "engineer",
+    "attributes": [],
+    "artist": {
+     "id": "7984700a-3328-4588-a3a8-728e1f30f0d5",
+     "type": "Person",
+     "sort-name": "Rankin, Mark “Top”",
+     "country": "US",
+     "name": "Mark “Top” Rankin",
+     "disambiguation": "engineer",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    }
+   },
+   {
+    "end": null,
+    "attribute-values": {},
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "target-type": "artist",
+    "direction": "backward",
+    "artist": {
+     "country": null,
+     "sort-name": "Tuggle, Matt",
+     "type": "Person",
+     "id": "442772f8-260c-47f1-9aaf-c553171251cb",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Matt Tuggle"
+    },
+    "type": "engineer",
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "attributes": [
+     "assistant"
+    ]
+   },
+   {
+    "direction": "backward",
+    "target-type": "artist",
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "begin": null,
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "attribute-values": {},
+    "end": null,
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "engineer",
+    "artist": {
+     "name": "Sammy Witte",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "f123bfb1-3aa1-4b45-8a8e-344aba9afdfc",
+     "type": "Person",
+     "sort-name": "Witte, Sammy",
+     "country": null
+    }
+   },
+   {
+    "attributes": [
+     "percussion"
+    ],
+    "attribute-ids": {
+     "percussion": "8e9abdf1-0afc-4544-b201-c6fa768d01f4"
+    },
+    "attribute-credits": {},
+    "type": "instrument",
+    "artist": {
+     "country": "US",
+     "sort-name": "Chegwidden, Davey",
+     "type": "Person",
+     "id": "3d32b3c4-3c67-4e4f-b196-e1b187ba7aa6",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Davey Chegwidden"
+    },
+    "target-type": "artist",
+    "direction": "backward",
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "begin": null,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attribute-values": {},
+    "end": null
+   },
+   {
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Ivan Jackson",
+     "country": "US",
+     "sort-name": "Jackson, Ivan",
+     "type": "Person",
+     "id": "2a1933cc-9a53-4b84-9d27-e9f7c2138524"
+    },
+    "attributes": [
+     "horn"
+    ],
+    "type": "instrument",
+    "attribute-credits": {},
+    "attribute-ids": {
+     "horn": "e798a2bd-a578-4c28-8eea-6eca2d8b2c5d"
+    },
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attribute-values": {},
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "begin": null
+   },
+   {
+    "artist": {
+     "id": "ea9aa6dd-35a0-4558-8fe1-e1f3f3132920",
+     "type": "Person",
+     "sort-name": "Johnson, Tyler",
+     "country": "US",
+     "name": "Tyler Johnson",
+     "disambiguation": "US producer and songwriter",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "type": "instrument",
+    "attribute-credits": {},
+    "attribute-ids": {
+     "keyboard": "95b0c3d2-9606-4ef5-a019-9b7437f3adda"
+    },
+    "attributes": [
+     "keyboard"
+    ],
+    "end": null,
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "begin": null,
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "target-type": "artist",
+    "direction": "backward"
+   },
+   {
+    "attribute-credits": {},
+    "type": "instrument",
+    "attribute-ids": {
+     "electric guitar": "7ee8ebf5-3aed-4fc8-8004-49f4a8c45a87",
+     "acoustic guitar": "00beaf8e-a781-431c-8130-7c2871696b7d",
+     "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+    },
+    "attributes": [
+     "acoustic guitar",
+     "electric guitar",
+     "piano"
+    ],
+    "artist": {
+     "sort-name": "Kid Harpoon",
+     "country": "GB",
+     "id": "7b98b4c7-37e2-4dd0-9290-7312c55aa8da",
+     "type": "Person",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Kid Harpoon"
+    },
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461"
+   },
+   {
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attribute-values": {},
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "begin": null,
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Pino Palladino",
+     "country": "GB",
+     "sort-name": "Palladino, Pino",
+     "type": "Person",
+     "id": "0dfd6aab-9056-4764-89b0-80bee7c9f998"
+    },
+    "attributes": [
+     "bass guitar"
+    ],
+    "type": "instrument",
+    "attribute-credits": {},
+    "attribute-ids": {
+     "bass guitar": "17f9f065-2312-4a24-8309-6f6dd63e2e33"
+    }
+   },
+   {
+    "artist": {
+     "name": "Mitch Rowland",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "type": "Person",
+     "id": "6f57f751-8bd2-4446-adbc-c56f460c3a55",
+     "country": null,
+     "sort-name": "Rowland, Mitch"
+    },
+    "attribute-ids": {
+     "drums (drum set)": "12092505-6ee1-46af-a15a-b5b468b6b155"
+    },
+    "type": "instrument",
+    "attribute-credits": {
+     "drums (drum set)": "drums"
+    },
+    "attributes": [
+     "drums (drum set)"
+    ],
+    "end": null,
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "target-type": "artist",
+    "direction": "backward"
+   },
+   {
+    "end": null,
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "begin": null,
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "direction": "backward",
+    "target-type": "artist",
+    "artist": {
+     "name": "Mitch Rowland",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "type": "Person",
+     "id": "6f57f751-8bd2-4446-adbc-c56f460c3a55",
+     "country": null,
+     "sort-name": "Rowland, Mitch"
+    },
+    "type": "instrument",
+    "attribute-credits": {},
+    "attribute-ids": {
+     "electric guitar": "7ee8ebf5-3aed-4fc8-8004-49f4a8c45a87"
+    },
+    "attributes": [
+     "electric guitar"
+    ]
+   },
+   {
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "artist": {
+     "type": "Person",
+     "id": "6f57f751-8bd2-4446-adbc-c56f460c3a55",
+     "country": null,
+     "sort-name": "Rowland, Mitch",
+     "name": "Mitch Rowland",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": ""
+    },
+    "attributes": [
+     "slide guitar"
+    ],
+    "attribute-credits": {},
+    "type": "instrument",
+    "attribute-ids": {
+     "slide guitar": "41d2c709-81e2-415c-9456-a0a3d14f48bd"
+    }
+   },
+   {
+    "artist": {
+     "name": "Michael Freeman",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "US engineer, works with Mark Stent",
+     "type": "Person",
+     "id": "61ad9d62-0f0a-4278-b650-9fb309338caf",
+     "country": "US",
+     "sort-name": "Freeman, Michael"
+    },
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "type": "mix",
+    "attributes": [
+     "assistant"
+    ],
+    "end": null,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "attribute-values": {},
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "begin": null,
+    "target-type": "artist",
+    "direction": "backward"
+   },
+   {
+    "artist": {
+     "country": "GB",
+     "sort-name": "Stent, Mark “Spike”",
+     "type": "Person",
+     "id": "141ec521-1e17-4807-9eec-a6f3c9f6f5bd",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "producer, engineer",
+     "name": "Mark “Spike” Stent"
+    },
+    "attribute-ids": {},
+    "type": "mix",
+    "attributes": [],
+    "end": null,
+    "attribute-values": {},
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "begin": null,
+    "target-credit": "Spike Stent",
+    "ended": false,
+    "source-credit": "",
+    "target-type": "artist",
+    "direction": "backward"
+   },
+   {
+    "attribute-values": {},
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "begin": null,
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "artist": {
+     "disambiguation": "US producer and songwriter",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Tyler Johnson",
+     "sort-name": "Johnson, Tyler",
+     "country": "US",
+     "id": "ea9aa6dd-35a0-4558-8fe1-e1f3f3132920",
+     "type": "Person"
+    },
+    "attributes": [],
+    "type": "producer",
+    "attribute-ids": {}
+   },
+   {
+    "type": "producer",
+    "attribute-ids": {},
+    "attributes": [],
+    "artist": {
+     "name": "Kid Harpoon",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "type": "Person",
+     "id": "7b98b4c7-37e2-4dd0-9290-7312c55aa8da",
+     "country": "GB",
+     "sort-name": "Kid Harpoon"
+    },
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "attribute-values": {},
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0"
+   },
+   {
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-values": {},
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "begin": null,
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "US producer and songwriter",
+     "name": "Tyler Johnson",
+     "country": "US",
+     "sort-name": "Johnson, Tyler",
+     "type": "Person",
+     "id": "ea9aa6dd-35a0-4558-8fe1-e1f3f3132920"
+    },
+    "attributes": [
+     "background vocals"
+    ],
+    "attribute-ids": {
+     "background vocals": "75052401-7340-4e5b-a71d-ea024a128849"
+    },
+    "attribute-credits": {},
+    "type": "vocal"
+   },
+   {
+    "attributes": [
+     "background vocals"
+    ],
+    "type": "vocal",
+    "attribute-credits": {},
+    "attribute-ids": {
+     "background vocals": "75052401-7340-4e5b-a71d-ea024a128849"
+    },
+    "artist": {
+     "name": "Sarah Jones",
+     "disambiguation": "New Young Pony Club, Kissy Sell Out",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "059b7e2c-d808-4375-af06-55775f23db05",
+     "type": "Person",
+     "sort-name": "Jones, Sarah",
+     "country": "GB"
+    },
+    "target-type": "artist",
+    "direction": "backward",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-values": {},
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "end": null
+   },
+   {
+    "end": null,
+    "attribute-values": {},
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "begin": null,
+    "ended": false,
+    "target-credit": "Thomas Hull",
+    "source-credit": "",
+    "direction": "backward",
+    "target-type": "artist",
+    "artist": {
+     "name": "Kid Harpoon",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "type": "Person",
+     "id": "7b98b4c7-37e2-4dd0-9290-7312c55aa8da",
+     "country": "GB",
+     "sort-name": "Kid Harpoon"
+    },
+    "type": "vocal",
+    "attribute-credits": {},
+    "attribute-ids": {
+     "background vocals": "75052401-7340-4e5b-a71d-ea024a128849"
+    },
+    "attributes": [
+     "background vocals"
+    ]
+   },
+   {
+    "direction": "backward",
+    "target-type": "artist",
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "begin": null,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-values": {},
+    "end": null,
+    "attributes": [
+     "background vocals"
+    ],
+    "attribute-credits": {},
+    "type": "vocal",
+    "attribute-ids": {
+     "background vocals": "75052401-7340-4e5b-a71d-ea024a128849"
+    },
+    "artist": {
+     "name": "Harry Styles",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "type": "Person",
+     "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+     "country": "GB",
+     "sort-name": "Styles, Harry"
+    }
+   },
+   {
+    "end": null,
+    "attribute-values": {},
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "direction": "backward",
+    "target-type": "artist",
+    "artist": {
+     "name": "Harry Styles",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "type": "Person",
+     "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+     "country": "GB",
+     "sort-name": "Styles, Harry"
+    },
+    "attribute-ids": {},
+    "type": "vocal",
+    "attributes": []
+   },
+   {
+    "attribute-ids": {},
+    "type": "performance",
+    "attributes": [],
+    "end": null,
+    "work": {
+     "disambiguation": "",
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "language": "eng",
+     "relations": [
+      {
+       "artist": {
+        "type": "Person",
+        "id": "ea9aa6dd-35a0-4558-8fe1-e1f3f3132920",
+        "country": "US",
+        "sort-name": "Johnson, Tyler",
+        "name": "Tyler Johnson",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "US producer and songwriter"
+       },
+       "attributes": [],
+       "type": "writer",
+       "attribute-ids": {},
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "direction": "backward",
+       "target-type": "artist",
+       "begin": null,
+       "target-credit": "",
+       "source-credit": "",
+       "ended": false
+      },
+      {
+       "target-credit": "Thomas Hull",
+       "source-credit": "",
+       "ended": false,
+       "begin": null,
+       "target-type": "artist",
+       "direction": "backward",
+       "end": null,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attribute-values": {},
+       "attribute-ids": {},
+       "type": "writer",
+       "attributes": [],
+       "artist": {
+        "country": "GB",
+        "sort-name": "Kid Harpoon",
+        "type": "Person",
+        "id": "7b98b4c7-37e2-4dd0-9290-7312c55aa8da",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Kid Harpoon"
+       }
+      },
+      {
+       "attributes": [],
+       "type": "writer",
+       "attribute-ids": {},
+       "artist": {
+        "country": null,
+        "sort-name": "Rowland, Mitch",
+        "type": "Person",
+        "id": "6f57f751-8bd2-4446-adbc-c56f460c3a55",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Mitch Rowland"
+       },
+       "direction": "backward",
+       "target-type": "artist",
+       "begin": null,
+       "ended": false,
+       "target-credit": "",
+       "source-credit": "",
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null
+      },
+      {
+       "target-type": "artist",
+       "direction": "backward",
+       "begin": null,
+       "ended": false,
+       "target-credit": "",
+       "source-credit": "",
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "attributes": [],
+       "type": "writer",
+       "attribute-ids": {},
+       "artist": {
+        "name": "Harry Styles",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+        "type": "Person",
+        "sort-name": "Styles, Harry",
+        "country": "GB"
+       }
+      },
+      {
+       "target-credit": "",
+       "source-credit": "",
+       "ended": false,
+       "begin": null,
+       "direction": "backward",
+       "target-type": "url",
+       "end": null,
+       "type-id": "ca9c9f46-11bd-423a-b134-9109cbebe9d7",
+       "attribute-values": {},
+       "type": "allmusic",
+       "attribute-ids": {},
+       "url": {
+        "id": "658147b8-85f7-4c68-b22f-584ef483a8d9",
+        "resource": "https://www.allmusic.com/song/mt0057302086"
+       },
+       "attributes": []
+      },
+      {
+       "attribute-ids": {},
+       "type": "lyrics",
+       "url": {
+        "id": "d4ebb0ef-d01a-4338-af9d-1015d5f3d8f5",
+        "resource": "https://genius.com/Harry-styles-watermelon-sugar-lyrics"
+       },
+       "attributes": [],
+       "ended": false,
+       "target-credit": "",
+       "source-credit": "",
+       "begin": null,
+       "target-type": "url",
+       "direction": "backward",
+       "end": null,
+       "type-id": "e38e65aa-75e0-42ba-ace0-072aeb91a538",
+       "attribute-values": {}
+      },
+      {
+       "attributes": [],
+       "url": {
+        "resource": "https://www.wikidata.org/wiki/Q75219631",
+        "id": "4efcd9be-f828-4cc8-9b61-88432722cbb9"
+       },
+       "type": "wikidata",
+       "attribute-ids": {},
+       "direction": "backward",
+       "target-type": "url",
+       "source-credit": "",
+       "target-credit": "",
+       "ended": false,
+       "begin": null,
+       "type-id": "587fdd8f-080e-46a9-97af-6425ebbcb3a2",
+       "attribute-values": {},
+       "end": null
+      }
+     ],
+     "attributes": [],
+     "languages": [
+      "eng"
+     ],
+     "title": "Watermelon Sugar",
+     "iswcs": [
+      "T-930.707.905-6"
+     ],
+     "id": "26e96fd1-b331-4b2f-8ebb-475c5bbafe76",
+     "type": "Song"
+    },
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "attribute-values": {},
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "begin": null,
+    "target-type": "work",
+    "direction": "forward"
+   }
+  ],
+  "artist-credit": [
+   {
+    "name": "Harry Styles",
+    "artist": {
+     "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+     "aliases": [
+      {
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "name": "Harry Edward Styles",
+       "primary": null,
+       "end": null,
+       "locale": null,
+       "sort-name": "Styles, Harry Edward",
+       "ended": false,
+       "begin": null,
+       "type": "Legal name"
+      },
+      {
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": null,
+       "name": "Harry Styles",
+       "sort-name": "Harry Styles",
+       "ended": false,
+       "begin": null,
+       "type": "Artist name",
+       "locale": null
+      }
+     ],
+     "type": "Person",
+     "sort-name": "Styles, Harry",
+     "name": "Harry Styles",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "GB"
+    },
+    "joinphrase": ""
+   }
+  ],
+  "isrcs": [
+   "USSM11912587"
+  ],
+  "disambiguation": "",
+  "length": 174000,
+  "title": "Watermelon Sugar",
+  "id": "1ab009f2-d713-4f85-b4a3-c383c344e24a",
+  "aliases": [],
+  "video": false,
+  "first-release-date": "2019-11-16"
+ }
+}

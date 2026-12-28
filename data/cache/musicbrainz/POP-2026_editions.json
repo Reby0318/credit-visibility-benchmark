@@ -1,0 +1,6015 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=0ae5ee0e-084e-458b-87ba-76cef24cfff3&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "releases": [
+   {
+    "packaging": "Jewel Case",
+    "disambiguation": "",
+    "id": "01dcd216-9697-4f7e-a121-336799bbbf93",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "label-code": 4324,
+       "sort-name": "Polystar",
+       "name": "Polystar",
+       "id": "7fdf4b1f-37fb-4d5e-9445-b17b0a6930e4",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "disambiguation": "Germany"
+      },
+      "catalog-number": "0602488523370"
+     }
+    ],
+    "country": "AT",
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "artist": {
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "country": null,
+       "type": "Other",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "disambiguation": "add compilations to this artist"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "relations": [
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "amazon asin",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "047ac13c-5907-43e0-991d-52272e07b2d4",
+       "resource": "https://www.amazon.de/gp/product/B0F8LFLHR1"
+      },
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87"
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "cfed3760-767d-401e-a40c-4462f3596b56",
+       "resource": "https://www.discogs.com/release/34692915"
+      },
+      "type": "discogs",
+      "attributes": [],
+      "begin": null
+     }
+    ],
+    "date": "2025-07-11",
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "mul"
+    },
+    "release-events": [
+     {
+      "area": {
+       "id": "caac77d1-a5c8-3e6e-8e27-90b44dcc1446",
+       "iso-3166-1-codes": [
+        "AT"
+       ],
+       "type-id": null,
+       "name": "Austria",
+       "sort-name": "Austria",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2025-07-11"
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+       "iso-3166-1-codes": [
+        "DE"
+       ],
+       "type-id": null,
+       "name": "Germany",
+       "sort-name": "Germany"
+      },
+      "date": "2025-07-11"
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "CH"
+       ],
+       "id": "1333ff06-8e3d-3c8e-9f3a-13a2a38b41df",
+       "type-id": null,
+       "name": "Switzerland",
+       "sort-name": "Switzerland"
+      },
+      "date": "2025-07-11"
+     }
+    ],
+    "title": "Megahits 2025: Die Zweite",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "disambiguation": "add compilations to this artist",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "type": "Other",
+        "country": null,
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2025-07-11",
+     "title": "Megahits 2025: Die Zweite",
+     "primary-type": "Album",
+     "id": "a3b141be-c24a-45b4-90c8-c5987de2af4a",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ]
+    },
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "front": true,
+     "back": false,
+     "darkened": false
+    },
+    "barcode": "602488523370",
+    "asin": "B0F8LFLHR1"
+   },
+   {
+    "country": "AT",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "label-code": 4324,
+       "name": "Polystar",
+       "sort-name": "Polystar",
+       "id": "7fdf4b1f-37fb-4d5e-9445-b17b0a6930e4",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "disambiguation": "Germany"
+      },
+      "catalog-number": "0602488529419"
+     }
+    ],
+    "date": "2025-11-07",
+    "relations": [
+     {
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "id": "c1a9b03e-1f13-4456-80d8-95439f174ff0",
+       "resource": "https://www.discogs.com/release/35584441"
+      },
+      "attributes": [],
+      "type": "discogs",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {}
+     }
+    ],
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "type": "Other",
+       "country": null,
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist"
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "disambiguation": "",
+    "packaging": null,
+    "packaging-id": null,
+    "id": "03d345e8-a7a0-4f15-9cf4-ad976de696e9",
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "type": "Other",
+        "country": null,
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "disambiguation": "add compilations to this artist"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "title": "Bravo: The Hits 2025",
+     "first-release-date": "2025-11-07",
+     "primary-type": "Album",
+     "id": "33d1d2a7-f9ed-4b52-992a-9fe5bf89256c",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": ""
+    },
+    "title": "Bravo: The Hits 2025",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "asin": null,
+    "barcode": "0602488529419",
+    "cover-art-archive": {
+     "back": true,
+     "front": true,
+     "artwork": true,
+     "count": 4,
+     "darkened": false
+    },
+    "text-representation": {
+     "language": "mul",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "2025-11-07",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "Austria",
+       "sort-name": "Austria",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "AT"
+       ],
+       "id": "caac77d1-a5c8-3e6e-8e27-90b44dcc1446"
+      }
+     },
+     {
+      "date": "2025-11-07",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "sort-name": "Germany",
+       "name": "Germany",
+       "type-id": null,
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+       "iso-3166-1-codes": [
+        "DE"
+       ]
+      }
+     },
+     {
+      "date": "2025-11-07",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "Switzerland",
+       "sort-name": "Switzerland",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "CH"
+       ],
+       "id": "1333ff06-8e3d-3c8e-9f3a-13a2a38b41df"
+      }
+     }
+    ]
+   },
+   {
+    "packaging": "None",
+    "disambiguation": "",
+    "id": "0b3d94ff-1695-4d48-b4b6-15a8a462e7fc",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "sort-name": "Island",
+       "name": "Island",
+       "label-code": 407,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "dfd92cd3-4888-46d2-b968-328b1feb2642",
+       "type": "Imprint",
+       "disambiguation": "imprint of Island Records, a division of Universal Music Group"
+      }
+     }
+    ],
+    "country": "XW",
+    "artist-credit": [
+     {
+      "name": "Lola Young",
+      "artist": {
+       "disambiguation": "",
+       "name": "Lola Young",
+       "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3",
+       "country": "GB",
+       "type": "Person",
+       "sort-name": "Young, Lola",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "relations": [
+     {
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "url": {
+       "id": "2b72d1ed-0ccc-4960-a046-a76cc039cf83",
+       "resource": "https://open.spotify.com/album/29EyF9Puu6EeefvjUDZULV"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": ""
+     }
+    ],
+    "date": "2024-06-18",
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "release-events": [
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type-id": null,
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2024-06-18"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Good Books",
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [],
+     "primary-type": "Single",
+     "id": "e3614b36-d6d4-466e-b9f2-b1b752bb7c8e",
+     "first-release-date": "2024-06-18",
+     "title": "Good Books",
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "",
+        "name": "Lola Young",
+        "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3",
+        "country": "GB",
+        "type": "Person",
+        "sort-name": "Young, Lola",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "name": "Lola Young",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9"
+    },
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": true,
+     "count": 1,
+     "back": false,
+     "front": true
+    },
+    "barcode": "00602465948912",
+    "asin": null
+   },
+   {
+    "text-representation": {
+     "script": "Latn",
+     "language": null
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "2026-10-23",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f"
+      }
+     }
+    ],
+    "release-group": {
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "type": "Other",
+        "country": null,
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "disambiguation": "add compilations to this artist"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2026-10-23",
+     "title": "Sound Good, Feel Good",
+     "primary-type": "Album",
+     "id": "5f152a26-ed0c-428a-9cae-34063baf6934",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ]
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Sound Good, Feel Good",
+    "asin": null,
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": true,
+     "count": 1,
+     "front": true,
+     "back": false
+    },
+    "barcode": "00881061800668",
+    "packaging": "None",
+    "disambiguation": "",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "0f0e3101-5407-4feb-9c02-e9befbe43cfa",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c",
+       "id": "01f1d0d6-33d4-4522-b74e-7ed954d73e80",
+       "name": "uDiscover Music",
+       "sort-name": "uDiscover Music",
+       "label-code": null,
+       "disambiguation": "digital-only compilations by UMG Recordings, Inc.",
+       "type": "Reissue Production"
+      }
+     }
+    ],
+    "quality": "normal",
+    "country": "XW",
+    "relations": [
+     {
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "id": "e92814d0-d1e3-4487-82cf-5a7c08a49703",
+       "resource": "https://open.spotify.com/album/4BsjftAuSoNBnsA2njGLt5"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {}
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.deezer.com/album/1126282631",
+       "id": "964d353c-3b6b-4fd3-8376-7e237ee56ec1"
+      }
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "id": "2f415496-582c-4a72-ab0f-58708d15b481",
+       "resource": "https://music.amazon.com/albums/B0HNPTT3XF"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "streaming"
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "resource": "https://music.apple.com/us/album/6824960543",
+       "id": "f455bd7c-fbbc-4a52-80d2-329d53124552"
+      },
+      "direction": "forward"
+     },
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://tidal.com/album/571589293",
+       "id": "3deb121d-2031-4ed4-80d4-7de913164f8d"
+      },
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb"
+     }
+    ],
+    "date": "2026-10-23",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other",
+       "country": null,
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "disambiguation": "add compilations to this artist"
+      },
+      "name": "Various Artists"
+     }
+    ]
+   },
+   {
+    "id": "14de6ffa-8aca-464a-9043-0c91a639bd5e",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "packaging": "None",
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "type": "Other",
+       "country": null
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "relations": [
+     {
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://open.spotify.com/album/5r2C0nGm3M9ugm23569I0b",
+       "id": "9c906513-5721-44dc-89cb-d77e4ac7f429"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "ended": false,
+      "target-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null
+     },
+     {
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "resource": "https://www.deezer.com/album/812454691",
+       "id": "bba913ab-839d-4ad0-b58f-e55a0cf8c12a"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://music.apple.com/gb/album/1835458110",
+       "id": "d636f923-eade-4320-b7cc-c2641d20bbf6"
+      },
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb"
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "url": {
+       "resource": "https://tidal.com/album/457031094",
+       "id": "88d3b5e4-856d-4817-afee-61e60debbc24"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb"
+     }
+    ],
+    "date": "2025-09-05",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type": "Reissue Production",
+       "disambiguation": "digital-only compilations by UMG Recordings, Inc.",
+       "label-code": null,
+       "name": "uDiscover Music",
+       "sort-name": "uDiscover Music",
+       "id": "01f1d0d6-33d4-4522-b74e-7ed954d73e80",
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c"
+      }
+     }
+    ],
+    "country": null,
+    "release-events": [
+     {
+      "area": null,
+      "date": "2025-09-05"
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "cover-art-archive": {
+     "darkened": false,
+     "count": 1,
+     "artwork": true,
+     "front": true,
+     "back": false
+    },
+    "barcode": "602478976360",
+    "asin": null,
+    "title": "Mega Hits 2025",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Other",
+        "country": null,
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "disambiguation": "add compilations to this artist",
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377"
+       },
+       "name": "Various Artists",
+       "joinphrase": ""
+      }
+     ],
+     "title": "Mega Hits 2025",
+     "first-release-date": "2025-09-05",
+     "primary-type": "Album",
+     "id": "45589ab7-4f9a-4693-8acd-f3b79fa9d913",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": ""
+    }
+   },
+   {
+    "release-events": [
+     {
+      "date": "2025-02-14",
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "id": "caac77d1-a5c8-3e6e-8e27-90b44dcc1446",
+       "iso-3166-1-codes": [
+        "AT"
+       ],
+       "name": "Austria",
+       "sort-name": "Austria"
+      }
+     },
+     {
+      "area": {
+       "sort-name": "Germany",
+       "name": "Germany",
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+       "iso-3166-1-codes": [
+        "DE"
+       ],
+       "type-id": null,
+       "type": null,
+       "disambiguation": ""
+      },
+      "date": "2025-02-14"
+     },
+     {
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "Switzerland",
+       "sort-name": "Switzerland",
+       "type-id": null,
+       "id": "1333ff06-8e3d-3c8e-9f3a-13a2a38b41df",
+       "iso-3166-1-codes": [
+        "CH"
+       ]
+      },
+      "date": "2025-02-14"
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "asin": "B0DSCPLDD8",
+    "cover-art-archive": {
+     "front": true,
+     "back": true,
+     "artwork": true,
+     "count": 15,
+     "darkened": false
+    },
+    "barcode": "198028710121",
+    "release-group": {
+     "primary-type": "Album",
+     "id": "44bad47b-e9bb-4d8b-95c6-720d55c0bc16",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "add compilations to this artist",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "type": "Other",
+        "country": null,
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists"
+       },
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2025-02-14",
+     "title": "Bravo Hits 128"
+    },
+    "title": "Bravo Hits 128",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "id": "15090faf-e8c8-4243-99d7-380db1d757db",
+    "packaging": "Jewel Case",
+    "disambiguation": "",
+    "relations": [
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "amazon asin",
+      "attributes": [],
+      "url": {
+       "id": "007a15db-dc45-4d35-b1e4-075253aef876",
+       "resource": "https://www.amazon.de/gp/product/B0DSCPLDD8"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "end": null
+     },
+     {
+      "direction": "forward",
+      "url": {
+       "id": "7edb5e9d-a511-41f6-94d8-b209dc6c6333",
+       "resource": "https://www.discogs.com/release/33134385"
+      },
+      "type": "discogs",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "ended": false,
+      "target-credit": ""
+     }
+    ],
+    "date": "2025-02-14",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "type": "Other",
+       "country": null
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "label-info": [
+     {
+      "label": {
+       "name": "Sony Music",
+       "sort-name": "Sony Music",
+       "label-code": 10746,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af",
+       "type": "Imprint",
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment"
+      },
+      "catalog-number": "19802 87101 2"
+     }
+    ],
+    "quality": "normal",
+    "country": "AT"
+   },
+   {
+    "release-events": [
+     {
+      "date": "2025-03-21",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "Germany",
+       "sort-name": "Germany",
+       "iso-3166-1-codes": [
+        "DE"
+       ],
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+       "type-id": null
+      }
+     }
+    ],
+    "text-representation": {
+     "language": "mul",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "asin": "B0DXSNYT5H",
+    "barcode": "0602488519663",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": true,
+     "count": 2,
+     "artwork": true
+    },
+    "release-group": {
+     "title": "The Dome, Vol. 110",
+     "first-release-date": "2025-03-21",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "type": "Other",
+        "country": null,
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "disambiguation": "add compilations to this artist"
+       },
+       "name": "Various Artists",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "6fc7a1d7-481a-4aa5-92a9-d56fdc2314a4"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "The Dome, Vol. 110",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "id": "27595d14-f4ee-4b1b-971f-f31ce483e8f9",
+    "disambiguation": "",
+    "packaging": "Jewel Case",
+    "date": "2025-03-21",
+    "relations": [
+     {
+      "url": {
+       "id": "f7053adb-0a2a-4013-b0eb-916b3bdc79f5",
+       "resource": "https://www.amazon.de/gp/product/B0DXSNYT5H"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "amazon asin",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "end": null,
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "type": "discogs",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "5f57ebfa-f58a-4b03-8d14-d9256fb0f047",
+       "resource": "https://www.discogs.com/release/33440324"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url"
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "country": null,
+       "type": "Other",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "country": "DE",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type": "Imprint",
+       "disambiguation": "Germany",
+       "label-code": 4324,
+       "sort-name": "Polystar",
+       "name": "Polystar",
+       "id": "7fdf4b1f-37fb-4d5e-9445-b17b0a6930e4",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      }
+     }
+    ]
+   },
+   {
+    "relations": [
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "url": {
+       "id": "64377576-66db-412d-8eca-f41a9e62cb57",
+       "resource": "https://open.spotify.com/album/2ZA9At0a1IsXTyL8nInUBS"
+      },
+      "direction": "forward"
+     }
+    ],
+    "date": "2024-07-12",
+    "artist-credit": [
+     {
+      "name": "Lola Young",
+      "artist": {
+       "type": "Person",
+       "country": "GB",
+       "sort-name": "Young, Lola",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Lola Young",
+       "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "dfd92cd3-4888-46d2-b968-328b1feb2642",
+       "sort-name": "Island",
+       "name": "Island",
+       "label-code": 407,
+       "disambiguation": "imprint of Island Records, a division of Universal Music Group",
+       "type": "Imprint"
+      }
+     }
+    ],
+    "country": "XW",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "3000b8a9-14d1-4e64-85aa-65ce9fe876d1",
+    "packaging": "None",
+    "disambiguation": "",
+    "asin": null,
+    "cover-art-archive": {
+     "darkened": false,
+     "back": false,
+     "front": true,
+     "artwork": true,
+     "count": 1
+    },
+    "barcode": "00602468018117",
+    "release-group": {
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "artist-credit": [
+      {
+       "name": "Lola Young",
+       "artist": {
+        "type": "Person",
+        "country": "GB",
+        "sort-name": "Young, Lola",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Lola Young",
+        "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [],
+     "first-release-date": "2024-05-30",
+     "title": "Messy",
+     "id": "7a7ecae9-b72c-4e98-92e5-ce29ff8358cc",
+     "primary-type": "Single",
+     "secondary-types": [],
+     "disambiguation": ""
+    },
+    "title": "Messy",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "date": "2024-07-12",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f"
+      }
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official"
+   },
+   {
+    "id": "3a69fa3c-d8ae-488f-a87d-1b1872ae57f0",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "packaging": "None",
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "artist": {
+       "country": null,
+       "type": "Other",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "disambiguation": "add compilations to this artist",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists"
+      },
+      "joinphrase": "",
+      "name": "Various Artists"
+     }
+    ],
+    "relations": [
+     {
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://open.spotify.com/album/25TgDyAoVTXpSN5bpqwywI",
+       "id": "adabf6fb-465d-4cd5-a727-8fa599f5c1d4"
+      },
+      "target-credit": "",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null
+     },
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "eaa237db-a0e5-4343-a7f3-34568fe471ff",
+       "resource": "https://www.deezer.com/album/1104750742"
+      },
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "id": "1e624a8b-d51e-4a09-a67e-f0e35507b58c",
+       "resource": "https://music.apple.com/us/album/6813660942"
+      },
+      "direction": "forward"
+     },
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://tidal.com/album/562390391",
+       "id": "a9ae37f7-b082-450a-b399-eeb3ee41346c"
+      },
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb"
+     }
+    ],
+    "date": "2026-09-25",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "id": "01f1d0d6-33d4-4522-b74e-7ed954d73e80",
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c",
+       "label-code": null,
+       "name": "uDiscover Music",
+       "sort-name": "uDiscover Music",
+       "disambiguation": "digital-only compilations by UMG Recordings, Inc.",
+       "type": "Reissue Production"
+      }
+     }
+    ],
+    "quality": "normal",
+    "country": "XW",
+    "release-events": [
+     {
+      "date": "2026-09-25",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null
+      }
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "artwork": true,
+     "count": 1,
+     "darkened": false
+    },
+    "barcode": "00881061627784",
+    "asin": null,
+    "title": "Girl Therapy",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "id": "30d6dcf3-8b3b-41c4-8b44-b4d6cb998fcc",
+     "primary-type": "Album",
+     "first-release-date": "2026-09-25",
+     "title": "Girl Therapy",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "add compilations to this artist",
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "country": null,
+        "type": "Other",
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86"
+       },
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    }
+   },
+   {
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "type": "Other",
+       "country": null
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "relations": [
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "resource": "https://open.spotify.com/album/4aT4kIyFdtCOdyXhrrGa97",
+       "id": "cef9ef42-01c3-4f93-bd80-3f296ac7d1de"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming"
+     },
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.deezer.com/album/1154742661",
+       "id": "78a7df37-6d3c-460f-99b8-c4bc8b3011fa"
+      },
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null
+     },
+     {
+      "url": {
+       "resource": "https://music.apple.com/de/album/6838808387",
+       "id": "4c338015-da4b-42f4-895a-97d1cf2e77e9"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "id": "4692855b-fcb3-40a9-b3fe-4445b1461ea2",
+       "resource": "https://tidal.com/album/581974425"
+      },
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {}
+     }
+    ],
+    "date": "2026-11-27",
+    "label-info": [
+     {
+      "label": {
+       "type": "Reissue Production",
+       "disambiguation": "digital-only compilations by UMG Recordings, Inc.",
+       "name": "uDiscover Music",
+       "sort-name": "uDiscover Music",
+       "label-code": null,
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c",
+       "id": "01f1d0d6-33d4-4522-b74e-7ed954d73e80"
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "country": null,
+    "id": "3c3d44f6-b744-4ef9-a38b-a4e451aa178b",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "packaging": "None",
+    "disambiguation": "",
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "artwork": true,
+     "count": 1,
+     "darkened": false
+    },
+    "barcode": "00881061981503",
+    "asin": null,
+    "title": "Neujahr 2027",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "id": "6576cff8-14e6-4634-9e29-3da90c318f7e",
+     "primary-type": "Album",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "disambiguation": "add compilations to this artist",
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "country": null,
+        "type": "Other"
+       },
+       "name": "Various Artists"
+      }
+     ],
+     "first-release-date": "2026-11-27",
+     "title": "Neujahr 2027"
+    },
+    "release-events": [
+     {
+      "date": "2026-11-27",
+      "area": null
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    }
+   },
+   {
+    "asin": null,
+    "barcode": "00881061408741",
+    "cover-art-archive": {
+     "darkened": false,
+     "count": 1,
+     "artwork": true,
+     "front": true,
+     "back": false
+    },
+    "release-group": {
+     "first-release-date": "2026-08-07",
+     "title": "Die besten Songs 2026",
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "country": null,
+        "type": "Other"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "primary-type": "Album",
+     "id": "a6b8b65c-0ff9-4de7-8ced-27ddbfdb0651"
+    },
+    "title": "Die besten Songs 2026",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "date": "2026-08-07",
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "type": null
+      }
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "date": "2026-08-07",
+    "relations": [
+     {
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "id": "0477d04b-0eb1-451a-9055-afd51e30d1c8",
+       "resource": "https://open.spotify.com/album/0WHZne2taTnKv2WuS88pTi"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "ended": false,
+      "target-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "url": {
+       "id": "757539f1-9ada-44ad-947e-70cf244e483f",
+       "resource": "https://www.deezer.com/album/1047089482"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null
+     },
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "id": "0888faa4-5176-4285-ab2d-ffbc60f6bf8c",
+       "resource": "https://music.amazon.com/albums/B0HD2DKHHR"
+      },
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {}
+     },
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "id": "afc3deb1-aedf-4d57-b122-fc42d707d885",
+       "resource": "https://music.apple.com/us/album/6798386596"
+      },
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {}
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "id": "2b1705c0-a99b-48ce-b620-bf775968bd93",
+       "resource": "https://tidal.com/album/549565177"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {}
+     }
+    ],
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "country": null,
+       "type": "Other",
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "disambiguation": "add compilations to this artist",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377"
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "country": "XW",
+    "label-info": [
+     {
+      "label": {
+       "label-code": null,
+       "sort-name": "uDiscover Music",
+       "name": "uDiscover Music",
+       "id": "01f1d0d6-33d4-4522-b74e-7ed954d73e80",
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c",
+       "type": "Reissue Production",
+       "disambiguation": "digital-only compilations by UMG Recordings, Inc."
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "46b65b31-0eb4-4ed0-b922-48401574cac7",
+    "disambiguation": "",
+    "packaging": "None"
+   },
+   {
+    "title": "This Wasn’t Meant for You Anyway",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "artist-credit": [
+      {
+       "artist": {
+        "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3",
+        "name": "Lola Young",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Young, Lola",
+        "country": "GB",
+        "type": "Person"
+       },
+       "joinphrase": "",
+       "name": "Lola Young"
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2024-06-21",
+     "title": "This Wasn’t Meant for You Anyway",
+     "id": "1f428f20-2d3b-4535-a11d-85d28aa37203",
+     "primary-type": "Album",
+     "disambiguation": "",
+     "secondary-types": []
+    },
+    "barcode": "00602465730210",
+    "cover-art-archive": {
+     "artwork": true,
+     "count": 1,
+     "back": false,
+     "front": true,
+     "darkened": false
+    },
+    "asin": null,
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "release-events": [
+     {
+      "date": "2024-06-21",
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]"
+      }
+     }
+    ],
+    "country": "XW",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "imprint Day One Music Limited",
+       "type": "Imprint",
+       "id": "1c8a4460-757f-468f-8ed9-85e04d8835d7",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": null,
+       "sort-name": "Day One",
+       "name": "Day One"
+      }
+     },
+     {
+      "label": {
+       "type": "Imprint",
+       "disambiguation": "imprint of Island Records, a division of Universal Music Group",
+       "sort-name": "Island",
+       "name": "Island",
+       "label-code": 407,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "dfd92cd3-4888-46d2-b968-328b1feb2642"
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "sort-name": "Young, Lola",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "GB",
+       "type": "Person",
+       "name": "Lola Young",
+       "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3",
+       "disambiguation": ""
+      },
+      "name": "Lola Young"
+     }
+    ],
+    "date": "2024-06-21",
+    "relations": [
+     {
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "d7db6775-9207-4478-8dad-2896e379ec06",
+       "resource": "https://www.discogs.com/release/32588256"
+      },
+      "attributes": [],
+      "type": "discogs",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc"
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://music.youtube.com/playlist?list=OLAK5uy_kbgg1Rm7c2rR-u7_OltvhsYDA2Jtwg7a8",
+       "id": "6d26c880-84d6-4a6e-a5b0-1214868e7eac"
+      }
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "url": {
+       "id": "740a1b18-6255-40e3-a348-5cbbd8ee7472",
+       "resource": "https://open.spotify.com/album/3uTpTaMOynCYKV5AtgeO2U"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null
+     },
+     {
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "resource": "https://www.deezer.com/album/601338832",
+       "id": "88246bb8-0e7e-4466-a6f6-02ff5f4e3996"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://mora.jp/package/43000006/00602465730210/",
+       "id": "53c651e5-adda-4930-a89b-1304aee587b2"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": []
+     },
+     {
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://mora.jp/package/43000006/00602465730210_L/",
+       "id": "4ee01b7c-fecf-4d64-8d33-f83bcd21c189"
+      },
+      "target-credit": "",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null
+     },
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "id": "07cacc6c-5418-4713-8353-d7a6c8873a1a",
+       "resource": "https://music.apple.com/gb/album/1743250148"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {}
+     },
+     {
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "url": {
+       "resource": "https://music.apple.com/gb/album/1743250148",
+       "id": "07cacc6c-5418-4713-8353-d7a6c8873a1a"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://tidal.com/album/369340522",
+       "id": "c4f5d0b8-8396-46b8-9f8d-0ee5c4d1fb03"
+      },
+      "type": "streaming",
+      "attributes": [],
+      "begin": null
+     }
+    ],
+    "disambiguation": "explicit",
+    "packaging": "None",
+    "id": "48351084-aeb6-4a12-a8e7-eb166df6f47f",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b"
+   },
+   {
+    "packaging": "Jewel Case",
+    "disambiguation": "",
+    "id": "58141c4a-5c8a-461a-b091-62bb081c5980",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "name": "Sony Music",
+       "sort-name": "Sony Music",
+       "label-code": 10746,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af",
+       "type": "Imprint",
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment"
+      },
+      "catalog-number": "19802 94088 2"
+     },
+     {
+      "catalog-number": "198029408829",
+      "label": {
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment",
+       "type": "Imprint",
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 10746,
+       "name": "Sony Music",
+       "sort-name": "Sony Music"
+      }
+     }
+    ],
+    "country": "XE",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "country": null,
+       "type": "Other",
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86"
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "relations": [
+     {
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "resource": "https://www.discogs.com/release/35584459",
+       "id": "deb2e9e2-e648-4ed5-b325-8087fbb69566"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "discogs",
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc"
+     }
+    ],
+    "date": "2025-09-05",
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "sort-name": "Europe",
+       "name": "Europe",
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "type-id": null
+      },
+      "date": "2025-09-05"
+     },
+     {
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "sort-name": "Germany",
+       "name": "Germany",
+       "type-id": null,
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+       "iso-3166-1-codes": [
+        "DE"
+       ]
+      },
+      "date": "2025"
+     }
+    ],
+    "title": "Kuschelrock 39",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "id": "02d3e04b-15ad-462d-b4ca-8eca65c41db1",
+     "primary-type": "Album",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Other",
+        "country": null,
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "disambiguation": "add compilations to this artist",
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377"
+       },
+       "joinphrase": "",
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "title": "Kuschelrock 39",
+     "first-release-date": "2025-09-05"
+    },
+    "cover-art-archive": {
+     "darkened": false,
+     "back": false,
+     "front": true,
+     "artwork": true,
+     "count": 1
+    },
+    "barcode": "198029408829",
+    "asin": null
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null
+      },
+      "date": "2026-07-15"
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "barcode": "00881061280453",
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "back": false,
+     "front": true,
+     "darkened": false
+    },
+    "asin": null,
+    "title": "100% Pop",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "title": "100% Pop",
+     "first-release-date": "2026-07-15",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Other",
+        "country": null,
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "disambiguation": "add compilations to this artist",
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377"
+       },
+       "joinphrase": "",
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "id": "a37f51b8-c4bd-4ac3-b2f4-d4d8d9252189",
+     "primary-type": "Album"
+    },
+    "id": "62a4b09b-e56d-4684-9ef7-516ce44db724",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "disambiguation": "",
+    "packaging": "None",
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "country": null,
+       "type": "Other",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists"
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "date": "2026-07-15",
+    "relations": [
+     {
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "id": "3c561110-176b-46b5-b5ef-9343aaa6e2c5",
+       "resource": "https://open.spotify.com/album/6wEh2L2nX5qVc7fDgCMGNn"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "url": {
+       "id": "7877a4a5-7358-42a1-8538-c4e3cf696ce1",
+       "resource": "https://www.deezer.com/album/1028388422"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {}
+     },
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "id": "4a2ccc2e-62eb-45d3-ba88-50495f331618",
+       "resource": "https://music.apple.com/gb/album/6790581706"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {}
+     },
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-credit": "",
+      "ended": false,
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "fd51491b-7eae-496b-8e31-11f3b7238e99",
+       "resource": "https://tidal.com/album/542852527"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url"
+     }
+    ],
+    "country": "XW",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type": "Reissue Production",
+       "disambiguation": "digital-only compilations by UMG Recordings, Inc.",
+       "name": "uDiscover Music",
+       "sort-name": "uDiscover Music",
+       "label-code": null,
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c",
+       "id": "01f1d0d6-33d4-4522-b74e-7ed954d73e80"
+      }
+     }
+    ]
+   },
+   {
+    "status": "Official",
+    "text-representation": {
+     "language": "mul",
+     "script": null
+    },
+    "release-events": [
+     {
+      "date": "2025-06",
+      "area": {
+       "id": "08310658-51eb-3801-80de-5a0739207115",
+       "iso-3166-1-codes": [
+        "FR"
+       ],
+       "type-id": null,
+       "name": "France",
+       "sort-name": "France",
+       "disambiguation": "",
+       "type": null
+      }
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "NRJ Summer Hits Only 2025",
+    "release-group": {
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "add compilations to this artist",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "type": "Other",
+        "country": null,
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists"
+       },
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2025-06",
+     "title": "NRJ Summer Hits Only 2025",
+     "primary-type": "Album",
+     "id": "4779f44b-53bb-41fe-bdec-d90a323f8885",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ]
+    },
+    "cover-art-archive": {
+     "front": false,
+     "back": false,
+     "artwork": false,
+     "count": 0,
+     "darkened": false
+    },
+    "barcode": null,
+    "asin": null,
+    "packaging": null,
+    "disambiguation": "",
+    "id": "6376b198-5065-4b8f-ac38-1c18e397a135",
+    "packaging-id": null,
+    "label-info": [],
+    "quality": "normal",
+    "country": "FR",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "country": null,
+       "type": "Other",
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86"
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "relations": [],
+    "date": "2025-06"
+   },
+   {
+    "date": "2026-07-10",
+    "relations": [
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "4cf8f617-f2ca-4920-b7dc-ccb5019ef898",
+       "resource": "https://open.spotify.com/album/2ylt9bzdQiCXmBMuZSFidF"
+      }
+     },
+     {
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "url": {
+       "id": "627ed0fd-f07f-4651-8a47-c9fe875abb10",
+       "resource": "https://www.deezer.com/album/1024340781"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {}
+     },
+     {
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://music.apple.com/gb/album/6788859137",
+       "id": "25eb5669-5094-4716-82b3-ed68d87ee6b2"
+      },
+      "target-credit": "",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null
+     },
+     {
+      "url": {
+       "id": "32b7066a-42ea-4ff1-bd99-66b00af781b0",
+       "resource": "https://tidal.com/album/541367297"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "a3585c22-f506-4baa-a0a6-5497920173f5",
+       "resource": "https://www.qobuz.com/gb-en/album/british-songs-that-everybody-knows-various-artists/ztwz98uc73q0n"
+      }
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "type": "Other",
+       "country": null,
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "country": null,
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type": "Reissue Production",
+       "disambiguation": "digital-only compilations by UMG Recordings, Inc.",
+       "label-code": null,
+       "sort-name": "uDiscover Music",
+       "name": "uDiscover Music",
+       "id": "01f1d0d6-33d4-4522-b74e-7ed954d73e80",
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c"
+      }
+     }
+    ],
+    "quality": "normal",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "63b429af-1375-4e7e-849f-a96b55f97b64",
+    "disambiguation": "",
+    "packaging": "None",
+    "asin": null,
+    "barcode": "00881061251620",
+    "cover-art-archive": {
+     "darkened": false,
+     "back": false,
+     "front": true,
+     "artwork": true,
+     "count": 1
+    },
+    "release-group": {
+     "primary-type": "Album",
+     "id": "8cfe1447-8738-41a5-baa1-6b765f2b1734",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "country": null,
+        "type": "Other",
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "disambiguation": "add compilations to this artist"
+       },
+       "joinphrase": "",
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2026-07-10",
+     "title": "British Songs That Everybody Knows"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "British Songs That Everybody Knows",
+    "release-events": [
+     {
+      "date": "2026-07-10",
+      "area": null
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official"
+   },
+   {
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2026-05-09"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Vacation 2026",
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "primary-type": "Album",
+     "id": "a98987d0-3937-42dc-ac91-373b392ec543",
+     "first-release-date": "2026-05-09",
+     "title": "Vacation 2026",
+     "artist-credit": [
+      {
+       "artist": {
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "country": null,
+        "type": "Other",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist"
+       },
+       "name": "Various Artists",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "artwork": true,
+     "count": 1
+    },
+    "barcode": "00199957979375",
+    "asin": null,
+    "packaging": "None",
+    "disambiguation": "",
+    "id": "688adea1-886d-4343-9fd4-d8ac8542b431",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c",
+       "id": "01f1d0d6-33d4-4522-b74e-7ed954d73e80",
+       "sort-name": "uDiscover Music",
+       "name": "uDiscover Music",
+       "label-code": null,
+       "disambiguation": "digital-only compilations by UMG Recordings, Inc.",
+       "type": "Reissue Production"
+      }
+     }
+    ],
+    "country": "XW",
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "type": "Other",
+       "country": null,
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist"
+      },
+      "joinphrase": "",
+      "name": "Various Artists"
+     }
+    ],
+    "relations": [
+     {
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "id": "8caf714e-c0f0-460e-a0ff-fed0789a924a",
+       "resource": "https://open.spotify.com/album/37pJIv8pr85tHt5Code52l"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "11bf5d39-bbc9-458a-81c7-836d7a58ed17",
+       "resource": "https://www.deezer.com/album/978732021"
+      },
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "id": "7f5010b2-d155-491c-9f18-1611d926400b",
+       "resource": "https://music.apple.com/gb/album/6767668248"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {}
+     },
+     {
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "url": {
+       "id": "43e72698-6711-462b-a504-dc58ec48cdef",
+       "resource": "https://tidal.com/album/522860937"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-credit": "",
+      "ended": false
+     }
+    ],
+    "date": "2026-05-09"
+   },
+   {
+    "release-events": [
+     {
+      "date": "2025-04-25",
+      "area": null
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Withdrawn",
+    "asin": null,
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true,
+     "darkened": false
+    },
+    "barcode": "00602478260735",
+    "release-group": {
+     "id": "1a9a6bcc-1405-49f2-8156-c7d07bc9eb49",
+     "primary-type": "Album",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "country": null,
+        "type": "Other"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "title": "Sommerhits 2025",
+     "first-release-date": "2025-04-25"
+    },
+    "title": "Sommerhits 2025",
+    "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "6a7e8061-1054-4ab7-abe5-fd78ae706057",
+    "packaging": "None",
+    "disambiguation": "",
+    "relations": [
+     {
+      "url": {
+       "id": "ce63b084-e126-48b8-8126-d00620d51f45",
+       "resource": "https://open.spotify.com/album/2TETqHe9ThgunRWrrLMkuw"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "ended": false,
+      "target-credit": ""
+     }
+    ],
+    "date": "2025-04-25",
+    "artist-credit": [
+     {
+      "artist": {
+       "country": null,
+       "type": "Other",
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "disambiguation": "add compilations to this artist",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377"
+      },
+      "joinphrase": "",
+      "name": "Various Artists"
+     }
+    ],
+    "label-info": [
+     {
+      "label": {
+       "label-code": null,
+       "sort-name": "uDiscover Music",
+       "name": "uDiscover Music",
+       "id": "01f1d0d6-33d4-4522-b74e-7ed954d73e80",
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c",
+       "type": "Reissue Production",
+       "disambiguation": "digital-only compilations by UMG Recordings, Inc."
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "country": null
+   },
+   {
+    "packaging": "Digipak",
+    "disambiguation": "",
+    "id": "7c9d8cb3-06b8-4729-b3c0-5eb48915ac70",
+    "packaging-id": "8f931351-d2e2-310f-afc6-37b89ddba246",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "7fdf4b1f-37fb-4d5e-9445-b17b0a6930e4",
+       "sort-name": "Polystar",
+       "name": "Polystar",
+       "label-code": 4324,
+       "disambiguation": "Germany",
+       "type": "Imprint"
+      },
+      "catalog-number": "0602488529501"
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "sort-name": "Universal Music Group",
+       "name": "Universal Music Group",
+       "label-code": null,
+       "type-id": "43f31a62-97e4-36f6-9752-453c131b71ed",
+       "id": "19d052fa-570a-4b17-9a3d-8f2f029b7b57",
+       "type": "Holding",
+       "disambiguation": "has logo with just “Universal Music Group”"
+      }
+     }
+    ],
+    "country": "DE",
+    "artist-credit": [
+     {
+      "artist": {
+       "country": null,
+       "type": "Other",
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "disambiguation": "add compilations to this artist",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377"
+      },
+      "joinphrase": "",
+      "name": "Various Artists"
+     }
+    ],
+    "relations": [
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.amazon.de/gp/product/B0FW93NQDH",
+       "id": "83a1a22d-1a09-4520-92fd-b0118e024f87"
+      },
+      "type": "amazon asin",
+      "attributes": [],
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "end": null
+     }
+    ],
+    "date": "2025-11-21",
+    "status": "Official",
+    "text-representation": {
+     "language": "mul",
+     "script": "Latn"
+    },
+    "release-events": [
+     {
+      "date": "2025-11-21",
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "DE"
+       ],
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+       "type-id": null,
+       "sort-name": "Germany",
+       "name": "Germany"
+      }
+     }
+    ],
+    "title": "Die Ultimative Chartshow: Die erfolgreichsten Hits 2025 & Die besten Discofox Tracks",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "id": "f0dcc311-eeed-405d-bf30-58ee21ebca6b",
+     "primary-type": "Album",
+     "title": "Die Ultimative Chartshow: Die erfolgreichsten Hits 2025 & Die besten Discofox Tracks",
+     "first-release-date": "2025-11-21",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "artist": {
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "type": "Other",
+        "country": null
+       },
+       "joinphrase": "",
+       "name": "Various Artists"
+      }
+     ]
+    },
+    "cover-art-archive": {
+     "back": true,
+     "front": true,
+     "count": 2,
+     "artwork": true,
+     "darkened": false
+    },
+    "barcode": "0602488529501",
+    "asin": null
+   },
+   {
+    "id": "91b4d18d-f74d-4016-aa4a-c4299cea5ce9",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "packaging": "None",
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other",
+       "country": null,
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "disambiguation": "add compilations to this artist"
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "relations": [
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "url": {
+       "resource": "https://open.spotify.com/album/1FvS4x94IdF2yAsm3hTwrr",
+       "id": "2fc7391a-a9aa-47db-a31f-b857beed5ae5"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://www.deezer.com/album/997690511",
+       "id": "78c71d64-877a-45c0-b925-32c666e14bd0"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "ended": false,
+      "target-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null
+     },
+     {
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "fe809446-b773-40e6-9814-4ce86309c5aa",
+       "resource": "https://tidal.com/album/530733160"
+      },
+      "target-credit": "",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null
+     }
+    ],
+    "date": "2026-06-05",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c",
+       "id": "01f1d0d6-33d4-4522-b74e-7ed954d73e80",
+       "name": "uDiscover Music",
+       "sort-name": "uDiscover Music",
+       "label-code": null,
+       "disambiguation": "digital-only compilations by UMG Recordings, Inc.",
+       "type": "Reissue Production"
+      }
+     }
+    ],
+    "country": null,
+    "release-events": [
+     {
+      "date": "2026-06-05",
+      "area": null
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "mul"
+    },
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "front": true,
+     "back": false,
+     "darkened": false
+    },
+    "barcode": "00881061079668",
+    "asin": null,
+    "title": "WM 2026",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "artist-credit": [
+      {
+       "artist": {
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "country": null,
+        "type": "Other",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist"
+       },
+       "joinphrase": "",
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "WM 2026",
+     "first-release-date": "2026-06-05",
+     "primary-type": "Album",
+     "id": "f554be27-9a61-4666-b778-dea1f3d397bd",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ]
+    }
+   },
+   {
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "This Wasn’t Meant for You Anyway",
+    "release-group": {
+     "id": "1f428f20-2d3b-4535-a11d-85d28aa37203",
+     "primary-type": "Album",
+     "disambiguation": "",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "sort-name": "Young, Lola",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "GB",
+        "type": "Person",
+        "name": "Lola Young",
+        "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3",
+        "disambiguation": ""
+       },
+       "name": "Lola Young"
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2024-06-21",
+     "title": "This Wasn’t Meant for You Anyway"
+    },
+    "barcode": "602475764618",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": true,
+     "count": 5,
+     "artwork": true
+    },
+    "asin": null,
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "release-events": [
+     {
+      "date": "2025-02-07",
+      "area": {
+       "sort-name": "Europe",
+       "name": "Europe",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "type": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "country": "XE",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": "7576461",
+      "label": {
+       "disambiguation": "imprint of Island Records, a division of Universal Music Group",
+       "type": "Imprint",
+       "id": "dfd92cd3-4888-46d2-b968-328b1feb2642",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 407,
+       "name": "Island",
+       "sort-name": "Island"
+      }
+     }
+    ],
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "",
+       "name": "Lola Young",
+       "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3",
+       "country": "GB",
+       "type": "Person",
+       "sort-name": "Young, Lola",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "name": "Lola Young"
+     }
+    ],
+    "date": "2025-02-07",
+    "relations": [
+     {
+      "target-credit": "",
+      "ended": false,
+      "artist": {
+       "disambiguation": "graphic design and visual artist",
+       "name": "Studio Island",
+       "id": "95862a32-a8dd-4aee-b385-26e595b821f3",
+       "country": null,
+       "type": "Other",
+       "sort-name": "Studio Island",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86"
+      },
+      "end": null,
+      "type-id": "5acef56d-e676-4b4d-a581-db5d36afd213",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "artist",
+      "attributes": [],
+      "type": "artwork",
+      "begin": null,
+      "direction": "backward"
+     },
+     {
+      "begin": null,
+      "attributes": [],
+      "type": "photography",
+      "direction": "backward",
+      "attribute-values": {},
+      "target-type": "artist",
+      "attribute-ids": {},
+      "source-credit": "",
+      "end": null,
+      "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Jones, Sophie",
+       "type": "Person",
+       "country": null,
+       "id": "7d39ead8-4502-440c-8a1f-d7e30e54c329",
+       "name": "Sophie Jones",
+       "disambiguation": "photographer"
+      },
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "discogs",
+      "url": {
+       "id": "864ff8e3-79a8-4189-b12a-6b40b4c3fc76",
+       "resource": "https://www.discogs.com/release/33140412"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc"
+     }
+    ],
+    "disambiguation": "",
+    "packaging": null,
+    "id": "983ff939-7cf1-476c-a415-d26fc705a5ba",
+    "packaging-id": null
+   },
+   {
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "digital-only compilations by UMG Recordings, Inc.",
+       "type": "Reissue Production",
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c",
+       "id": "01f1d0d6-33d4-4522-b74e-7ed954d73e80",
+       "name": "uDiscover Music",
+       "sort-name": "uDiscover Music",
+       "label-code": null
+      },
+      "catalog-number": null
+     }
+    ],
+    "country": "XW",
+    "relations": [
+     {
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "url": {
+       "resource": "https://open.spotify.com/album/4Lv2zXJ1S1xzAcGdQxTVNQ",
+       "id": "7f74f788-ba12-4d75-be3a-d774eec01b9d"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": ""
+     },
+     {
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "7520fb28-46c3-47d0-a629-39a90f6baf0a",
+       "resource": "https://www.deezer.com/album/1008298871"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "id": "38c01134-5797-4301-911e-9df3d55ac206",
+       "resource": "https://music.apple.com/gb/album/6781434617"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb"
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "54e05324-92ea-4830-8f2f-f37c88bd79b3",
+       "resource": "https://tidal.com/album/534402872"
+      },
+      "type": "streaming",
+      "attributes": [],
+      "begin": null
+     }
+    ],
+    "date": "2026-06-19",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "type": "Other",
+       "country": null,
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist"
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "packaging": "None",
+    "disambiguation": "",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "987c1e95-748d-4766-bb6a-1f3e93525979",
+    "release-group": {
+     "id": "16bbbba5-36b2-45b7-9ce8-ec24532cd93d",
+     "primary-type": "Album",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "country": null,
+        "type": "Other"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "title": "getting ready in summer",
+     "first-release-date": "2026-06-19"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "getting ready in summer",
+    "asin": null,
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": true,
+     "count": 1,
+     "back": false,
+     "front": true
+    },
+    "barcode": "00881061142034",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null
+      },
+      "date": "2026-06-19"
+     }
+    ]
+   },
+   {
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "2025-03-28",
+      "area": null
+     }
+    ],
+    "release-group": {
+     "id": "8ca74660-95d1-42f9-9daa-2e78a61b5ebe",
+     "primary-type": "Album",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "country": null,
+        "type": "Other"
+       },
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "title": "flying & looking out of an airplane window",
+     "first-release-date": "2025-03-28"
+    },
+    "title": "flying & looking out of an airplane window",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "asin": null,
+    "cover-art-archive": {
+     "darkened": false,
+     "count": 1,
+     "artwork": true,
+     "front": true,
+     "back": false
+    },
+    "barcode": "00602478130496",
+    "packaging": "None",
+    "disambiguation": "",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "9c140cbd-0c3c-4aaf-8379-9e76efae4796",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "",
+       "type": "Reissue Production",
+       "id": "9d7a0c54-e23b-4121-9a1d-5c411550ea05",
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c",
+       "label-code": null,
+       "name": "FP",
+       "sort-name": "FP"
+      }
+     }
+    ],
+    "country": null,
+    "relations": [
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://open.spotify.com/album/5BbVaeT2XVVBmOZ28VQ56j",
+       "id": "5e1443c3-bbe0-4fd0-b338-61ada23509b3"
+      }
+     },
+     {
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "872cb794-8546-4a9c-b045-d01980b3824e",
+       "resource": "https://www.deezer.com/album/732316641"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "type": "streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://music.apple.com/us/album/1804194535",
+       "id": "ea94733f-ef82-4b0a-acb1-5516996feba8"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "id": "ac274037-42c0-43a3-ade7-bce02a750764",
+       "resource": "https://tidal.com/album/426015647"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "ended": false,
+      "target-credit": "",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null
+     }
+    ],
+    "date": "2025-03-28",
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "type": "Other",
+       "country": null
+      },
+      "joinphrase": "",
+      "name": "Various Artists"
+     }
+    ]
+   },
+   {
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "area": null,
+      "date": "2024-06-21"
+     }
+    ],
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [],
+     "id": "1f428f20-2d3b-4535-a11d-85d28aa37203",
+     "primary-type": "Album",
+     "first-release-date": "2024-06-21",
+     "title": "This Wasn’t Meant for You Anyway",
+     "artist-credit": [
+      {
+       "name": "Lola Young",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Young, Lola",
+        "country": "GB",
+        "type": "Person",
+        "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3",
+        "name": "Lola Young",
+        "disambiguation": ""
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "This Wasn’t Meant For You Anyway",
+    "asin": null,
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true,
+     "darkened": false
+    },
+    "barcode": "00602465730265",
+    "packaging": "None",
+    "disambiguation": "explicit",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "a4d1446e-1ab4-48cc-9c49-81dda8c0c774",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "1c8a4460-757f-468f-8ed9-85e04d8835d7",
+       "sort-name": "Day One",
+       "name": "Day One",
+       "label-code": null,
+       "disambiguation": "imprint Day One Music Limited",
+       "type": "Imprint"
+      }
+     },
+     {
+      "label": {
+       "type": "Imprint",
+       "disambiguation": "imprint of Island Records, a division of Universal Music Group",
+       "label-code": 407,
+       "sort-name": "Island",
+       "name": "Island",
+       "id": "dfd92cd3-4888-46d2-b968-328b1feb2642",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      },
+      "catalog-number": null
+     }
+    ],
+    "country": null,
+    "relations": [
+     {
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://mora.jp/package/43000006/00602465730265/",
+       "id": "2a04c149-3464-4407-988a-9cc44a4f0c3d"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://ototoy.jp/_/default/p/2162205",
+       "id": "b425e51d-3a54-430e-9b12-88555ac2af69"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url"
+     },
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "url": {
+       "resource": "https://ototoy.jp/_/default/p/2162206",
+       "id": "da3b34df-9358-46b4-9886-ddadbbbd6a08"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {}
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "url": {
+       "resource": "https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/o9p5nqaffs9vc",
+       "id": "072cc851-7627-4adc-8301-c2dd89e3f2b9"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "id": "07cacc6c-5418-4713-8353-d7a6c8873a1a",
+       "resource": "https://music.apple.com/gb/album/1743250148"
+      },
+      "type": "streaming",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {}
+     },
+     {
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://tidal.com/album/369342737",
+       "id": "04934215-4be7-4c7e-9f73-749f6839a252"
+      },
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb"
+     },
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "072cc851-7627-4adc-8301-c2dd89e3f2b9",
+       "resource": "https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/o9p5nqaffs9vc"
+      },
+      "type": "streaming",
+      "attributes": [],
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null
+     }
+    ],
+    "date": "2024-06-21",
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Young, Lola",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "country": "GB",
+       "name": "Lola Young",
+       "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3",
+       "disambiguation": ""
+      },
+      "joinphrase": "",
+      "name": "Lola Young"
+     }
+    ]
+   },
+   {
+    "disambiguation": "",
+    "packaging": "None",
+    "id": "a66c273e-3fdf-48cd-b8bb-f14d8859de5b",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "country": "XW",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "imprint of Island Records, a division of Universal Music Group",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "dfd92cd3-4888-46d2-b968-328b1feb2642",
+       "sort-name": "Island",
+       "name": "Island",
+       "label-code": 407
+      }
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Lola Young",
+      "artist": {
+       "disambiguation": "",
+       "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3",
+       "name": "Lola Young",
+       "type": "Person",
+       "country": "GB",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Young, Lola"
+      },
+      "joinphrase": " feat. "
+     },
+     {
+      "joinphrase": "",
+      "artist": {
+       "country": "US",
+       "type": "Person",
+       "sort-name": "Lil Yachty",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "US rapper",
+       "name": "Lil Yachty",
+       "id": "a668565b-41b8-44a8-9d5c-8e609dbf69fc"
+      },
+      "name": "Lil Yachty"
+     }
+    ],
+    "date": "2024-10-31",
+    "relations": [
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "url": {
+       "resource": "https://open.spotify.com/album/5P4MdgUXgsy3NWb3oi6XJT",
+       "id": "b91fde65-608c-4b11-a6d0-c7493c0a6db5"
+      },
+      "direction": "forward"
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "release-events": [
+     {
+      "date": "2024-10-31",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f"
+      }
+     }
+    ],
+    "title": "Charlie",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "first-release-date": "2024-10-31",
+     "title": "Charlie",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "Young, Lola",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "GB",
+        "name": "Lola Young",
+        "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3",
+        "disambiguation": ""
+       },
+       "joinphrase": " feat. ",
+       "name": "Lola Young"
+      },
+      {
+       "name": "Lil Yachty",
+       "artist": {
+        "sort-name": "Lil Yachty",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US",
+        "type": "Person",
+        "name": "Lil Yachty",
+        "id": "a668565b-41b8-44a8-9d5c-8e609dbf69fc",
+        "disambiguation": "US rapper"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "disambiguation": "",
+     "secondary-types": [],
+     "primary-type": "Single",
+     "id": "5e847117-e698-4863-8474-5b24aa104120"
+    },
+    "barcode": "00602475417507",
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": true,
+     "count": 1,
+     "back": false,
+     "front": true
+    },
+    "asin": null
+   },
+   {
+    "title": "Best Pop Songs 2025",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "first-release-date": "2025-01-24",
+     "title": "Best Pop Songs 2025",
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "country": null,
+        "type": "Other",
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "disambiguation": "add compilations to this artist"
+       },
+       "joinphrase": "",
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "id": "8cc940a5-1d97-45b8-894f-36bd30c37966",
+     "primary-type": "Album"
+    },
+    "barcode": "00602475829065",
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "back": false,
+     "front": true,
+     "darkened": false
+    },
+    "asin": null,
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "release-events": [
+     {
+      "date": "2025-01-24",
+      "area": {
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "country": "XW",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "label-code": null,
+       "name": "FP",
+       "sort-name": "FP",
+       "id": "9d7a0c54-e23b-4121-9a1d-5c411550ea05",
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c",
+       "type": "Reissue Production",
+       "disambiguation": ""
+      },
+      "catalog-number": null
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "artist": {
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "country": null,
+       "type": "Other",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "disambiguation": "add compilations to this artist"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "date": "2025-01-24",
+    "relations": [
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "url": {
+       "id": "f6537edc-9394-4290-8115-5965b96b5e6d",
+       "resource": "https://music.youtube.com/playlist?list=OLAK5uy_m4u8cbLxUhJmtKijtcTHvECtmcxso2unI"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "74ce38c5-9d4a-40cd-9dff-efeb9f9c4014",
+       "resource": "https://open.spotify.com/album/1rkhA0aCYzkIU1YrxHgF64"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null
+     },
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "582f89a7-5430-4003-9f10-25b587a4d1f2",
+       "resource": "https://www.deezer.com/album/698883931"
+      },
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "id": "32b5c120-4477-4951-8acb-1d3e83bae121",
+       "resource": "https://music.apple.com/us/album/1790463959"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {}
+     },
+     {
+      "url": {
+       "id": "b2089a90-6edd-4aee-84bc-7aa16117bbac",
+       "resource": "https://tidal.com/album/412156892"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "target-credit": ""
+     }
+    ],
+    "disambiguation": "",
+    "packaging": "None",
+    "id": "a96c77d8-ab95-4ab6-95cb-13660daef83d",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b"
+   },
+   {
+    "asin": null,
+    "barcode": "00881061196815",
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "artwork": true,
+     "count": 1,
+     "darkened": false
+    },
+    "release-group": {
+     "id": "2109004a-3bdf-4f4d-a669-fddd7313fad7",
+     "primary-type": "Album",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Other",
+        "country": null,
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "disambiguation": "add compilations to this artist",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists"
+       },
+       "name": "Various Artists",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2026-06-27",
+     "title": "girly pop summer by Digster Pop"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "girly pop summer by Digster Pop",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type-id": null,
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]"
+      },
+      "date": "2026-06-27"
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "date": "2026-06-27",
+    "relations": [
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "8791ffa4-8652-4dc7-ab1b-f35ae90f56f7",
+       "resource": "https://open.spotify.com/album/19a8poRKB638rzxhv5PYZA"
+      },
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "c3ec9483-a480-43b1-a9f7-3f0f005592c3",
+       "resource": "https://www.deezer.com/album/1015034611"
+      },
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "url": {
+       "id": "c19b063a-431c-4be6-b0f5-ac6d01ec45e4",
+       "resource": "https://music.apple.com/gb/album/6784507007"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "direction": "forward",
+      "url": {
+       "id": "296dd2b3-3a4a-47d7-ab60-6d9233a55003",
+       "resource": "https://tidal.com/album/536984030"
+      },
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "target-credit": ""
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "country": null,
+       "type": "Other",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist"
+      },
+      "joinphrase": "",
+      "name": "Various Artists"
+     }
+    ],
+    "country": "XW",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type": "Reissue Production",
+       "disambiguation": "digital-only compilations by UMG Recordings, Inc.",
+       "name": "uDiscover Music",
+       "sort-name": "uDiscover Music",
+       "label-code": null,
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c",
+       "id": "01f1d0d6-33d4-4522-b74e-7ed954d73e80"
+      }
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "afba9230-acce-4691-8436-122de76cabf3",
+    "disambiguation": "",
+    "packaging": "None"
+   },
+   {
+    "disambiguation": "",
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "b414fb7a-0796-4cbc-a5ce-6bbe0c156186",
+    "country": "XW",
+    "label-info": [
+     {
+      "label": {
+       "type": "Imprint",
+       "disambiguation": "imprint of Universal Music Enterprises",
+       "label-code": null,
+       "name": "UMe",
+       "sort-name": "UMe",
+       "id": "93ba13c1-5d3f-4618-a8e7-17aeffff1da6",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "date": "2026-05-08",
+    "relations": [
+     {
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "url": {
+       "resource": "https://open.spotify.com/album/6MawXYAqNl4U4exWOO8xCu",
+       "id": "91dea5a4-9204-42f9-a777-8b2d5ed52749"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "url": {
+       "id": "75883848-ee63-4661-ab2d-7ba8f0945a4d",
+       "resource": "https://www.deezer.com/album/973972241"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {}
+     },
+     {
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://music.apple.com/gb/album/6765760151",
+       "id": "8d1a0803-3cab-4b80-a5e1-6074045f8d6f"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "ended": false,
+      "target-credit": "",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "id": "3f84c581-32ca-4ca3-b4e0-3bd72a07463d",
+       "resource": "https://tidal.com/album/520913684"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {}
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "type": "Other",
+       "country": null,
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists"
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2026-05-08"
+     }
+    ],
+    "release-group": {
+     "first-release-date": "2026-05-08",
+     "title": "Greatest Pop Songs",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "disambiguation": "add compilations to this artist",
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "country": null,
+        "type": "Other"
+       },
+       "joinphrase": "",
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "6b9dcbe6-544f-459d-bb73-53ea6596e9ed"
+    },
+    "title": "Greatest Pop Songs",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "asin": null,
+    "barcode": "00199957972277",
+    "cover-art-archive": {
+     "darkened": false,
+     "count": 1,
+     "artwork": true,
+     "back": false,
+     "front": true
+    }
+   },
+   {
+    "barcode": "00602475804451",
+    "cover-art-archive": {
+     "back": false,
+     "front": true,
+     "artwork": true,
+     "count": 1,
+     "darkened": false
+    },
+    "asin": null,
+    "title": "Feminist Songs",
+    "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "id": "7f69f9f8-68a0-40e5-9b95-6fbc331a7bc5",
+     "primary-type": "Album",
+     "title": "Feminist Songs",
+     "first-release-date": "2025-01-21",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "add compilations to this artist",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "country": null,
+        "type": "Other",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists"
+       },
+       "name": "Various Artists",
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "release-events": [
+     {
+      "area": null,
+      "date": "2025-01-21"
+     }
+    ],
+    "status": "Withdrawn",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "artist": {
+       "type": "Other",
+       "country": null,
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "disambiguation": "add compilations to this artist",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "date": "2025-01-21",
+    "relations": [
+     {
+      "url": {
+       "id": "180caa0d-3a40-4737-8ee1-aeffd4aaec05",
+       "resource": "https://open.spotify.com/album/3DwSmFQXybAaYa2I6VXQDX"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "id": "0a41ca02-9b2a-40b7-8553-4c93a98f2bc6",
+       "resource": "https://music.apple.com/gb/album/1888570417"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "ended": true,
+      "target-credit": "",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb"
+     }
+    ],
+    "country": null,
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "type": "Reissue Production",
+       "disambiguation": "",
+       "label-code": null,
+       "name": "FP",
+       "sort-name": "FP",
+       "id": "9d7a0c54-e23b-4121-9a1d-5c411550ea05",
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c"
+      },
+      "catalog-number": null
+     }
+    ],
+    "id": "b66ec6c4-ddcf-40e9-8d41-2a9d64b2d4df",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "disambiguation": "",
+    "packaging": "None"
+   },
+   {
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "2024-11-22",
+      "area": {
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "release-group": {
+     "primary-type": "EP",
+     "id": "b29b134e-75b7-4704-b0fb-f300fa14236d",
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type-id": "6d0c5bf6-7a33-3420-a519-44fc63eedebf",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "",
+        "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3",
+        "name": "Lola Young",
+        "country": "GB",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Young, Lola"
+       },
+       "name": "Lola Young"
+      }
+     ],
+     "secondary-type-ids": [],
+     "title": "Messy EP",
+     "first-release-date": "2024-11-22"
+    },
+    "title": "Messy EP",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "asin": null,
+    "barcode": "00602475632306",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "artwork": true,
+     "count": 1
+    },
+    "disambiguation": "",
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "b9dc7147-3130-430f-a86e-b035606a8e62",
+    "country": "XW",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "sort-name": "Island",
+       "name": "Island",
+       "label-code": 407,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "dfd92cd3-4888-46d2-b968-328b1feb2642",
+       "type": "Imprint",
+       "disambiguation": "imprint of Island Records, a division of Universal Music Group"
+      },
+      "catalog-number": "24UM1IM27007"
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "id": "1c8a4460-757f-468f-8ed9-85e04d8835d7",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": null,
+       "sort-name": "Day One",
+       "name": "Day One",
+       "disambiguation": "imprint Day One Music Limited",
+       "type": "Imprint"
+      }
+     }
+    ],
+    "date": "2024-11-22",
+    "relations": [
+     {
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "1b2a4849-2b6f-44b2-a540-8d4df086c54a",
+       "resource": "https://open.spotify.com/album/1S7fb88qH3ph787NbiX3Vq"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "url": {
+       "resource": "https://www.deezer.com/album/670405571",
+       "id": "e601ce34-aed8-44b5-b058-a5d17bab9e42"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": ""
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "id": "5b78dbd2-a4bb-45e2-a6af-55ccf1164b01",
+       "resource": "https://music.apple.com/gb/album/1779924333"
+      },
+      "direction": "forward"
+     },
+     {
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://tidal.com/album/399668987",
+       "id": "2c467485-a957-431d-ab81-5e38f58c2896"
+      },
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb"
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Lola Young",
+      "artist": {
+       "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3",
+       "name": "Lola Young",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Young, Lola",
+       "country": "GB",
+       "type": "Person"
+      },
+      "joinphrase": ""
+     }
+    ]
+   },
+   {
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Summer Hits 2026",
+    "release-group": {
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "2cc36871-6154-4e3b-ac97-0cc7818849e0",
+     "first-release-date": "2026-03-27",
+     "title": "Summer Hits 2026",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "disambiguation": "add compilations to this artist",
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "country": null,
+        "type": "Other",
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86"
+       },
+       "joinphrase": ""
+      }
+     ]
+    },
+    "barcode": "199957695251",
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": true,
+     "count": 1,
+     "back": false,
+     "front": true
+    },
+    "asin": null,
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type-id": null
+      },
+      "date": "2026-03-27"
+     }
+    ],
+    "country": "XW",
+    "label-info": [
+     {
+      "label": {
+       "sort-name": "uDiscover Music",
+       "name": "uDiscover Music",
+       "label-code": null,
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c",
+       "id": "01f1d0d6-33d4-4522-b74e-7ed954d73e80",
+       "type": "Reissue Production",
+       "disambiguation": "digital-only compilations by UMG Recordings, Inc."
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "type": "Other",
+       "country": null,
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "date": "2026-03-27",
+    "relations": [
+     {
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "876d9ea2-97b6-489e-bfdc-1ffdcfbbf234",
+       "resource": "https://open.spotify.com/album/6YyB8xbgwbdWzL1xJQWcNF"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "url": {
+       "id": "8aeb839a-aed0-4d00-969d-57e3092e7538",
+       "resource": "https://www.deezer.com/album/947377911"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "direction": "forward",
+      "url": {
+       "resource": "https://music.apple.com/gb/album/1887946853",
+       "id": "fbc4ab82-aef0-4b07-932e-4d7a484196fe"
+      },
+      "type": "streaming",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "resource": "https://tidal.com/album/510108856",
+       "id": "988a148b-3112-4610-a0b2-d4182833e60b"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "type": "streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.qobuz.com/gb-en/album/summer-hits-2026-various-artists/fk6s0435fblks",
+       "id": "e682a5f5-ca91-42ec-82da-1721e157c6ba"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url"
+     }
+    ],
+    "disambiguation": "",
+    "packaging": "None",
+    "id": "cc1bdf3e-7997-4ec1-9bc4-69a4aabd3da5",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b"
+   },
+   {
+    "country": "XW",
+    "label-info": [
+     {
+      "label": {
+       "type": "Reissue Production",
+       "disambiguation": "digital-only compilations by UMG Recordings, Inc.",
+       "label-code": null,
+       "sort-name": "uDiscover Music",
+       "name": "uDiscover Music",
+       "id": "01f1d0d6-33d4-4522-b74e-7ed954d73e80",
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c"
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "date": "2025-10-31",
+    "relations": [
+     {
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "discogs",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.discogs.com/release/35545633",
+       "id": "3ed51763-ef86-4e17-9f9f-87c19abbe6b2"
+      },
+      "target-credit": "",
+      "ended": false,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null
+     },
+     {
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://open.spotify.com/album/0A34LkROC9aAWTGaTiOe19",
+       "id": "50cd2a48-35aa-4777-afe4-578ef386a02c"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "url": {
+       "resource": "https://www.deezer.com/album/843862032",
+       "id": "80684d7a-d283-4284-b8d9-9458c80e31fa"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "url": {
+       "id": "b2830391-dab7-4bd3-a17f-cca3ac6cf965",
+       "resource": "https://music.apple.com/gb/album/1848402655"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb"
+     },
+     {
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "resource": "https://tidal.com/album/469161685",
+       "id": "de1841f5-68cc-4464-acad-42e9fa2c4ba0"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "id": "cfa6b1ea-c34e-4cb6-b3a8-feea2bf49fb9",
+       "resource": "https://www.qobuz.com/gb-en/album/angry-songs-for-angry-girls-various-artists/ut4ia2dlzbndb"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "target-credit": "",
+      "ended": false
+     }
+    ],
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "country": null,
+       "type": "Other",
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86"
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "disambiguation": "",
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "d1098a75-684e-4ae0-92a8-932fad3a8e76",
+    "release-group": {
+     "id": "695fdc0e-a14d-4999-88e3-9acdd6448a0d",
+     "primary-type": "Album",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "type": "Other",
+        "country": null
+       },
+       "joinphrase": "",
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "first-release-date": "2025-10-31",
+     "title": "angry songs for angry girls"
+    },
+    "title": "angry songs for angry girls",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "asin": null,
+    "barcode": "602488314558",
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": true,
+     "count": 1,
+     "back": false,
+     "front": true
+    },
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "2025-10-31",
+      "area": {
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "type": null,
+       "disambiguation": ""
+      }
+     }
+    ]
+   },
+   {
+    "text-representation": {
+     "script": "Latn",
+     "language": "mul"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "id": "caac77d1-a5c8-3e6e-8e27-90b44dcc1446",
+       "iso-3166-1-codes": [
+        "AT"
+       ],
+       "name": "Austria",
+       "sort-name": "Austria",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2025-07-11"
+     },
+     {
+      "date": "2025-07-11",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "Germany",
+       "sort-name": "Germany",
+       "type-id": null,
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+       "iso-3166-1-codes": [
+        "DE"
+       ]
+      }
+     },
+     {
+      "area": {
+       "type-id": null,
+       "id": "1333ff06-8e3d-3c8e-9f3a-13a2a38b41df",
+       "iso-3166-1-codes": [
+        "CH"
+       ],
+       "name": "Switzerland",
+       "sort-name": "Switzerland",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2025-07-11"
+     }
+    ],
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "primary-type": "Album",
+     "id": "a3b141be-c24a-45b4-90c8-c5987de2af4a",
+     "title": "Megahits 2025: Die Zweite",
+     "first-release-date": "2025-07-11",
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Other",
+        "country": null,
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "disambiguation": "add compilations to this artist",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists"
+       },
+       "joinphrase": "",
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Megahits 2025: Die Zweite",
+    "asin": null,
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true
+    },
+    "barcode": "602488523417",
+    "packaging": "None",
+    "disambiguation": "",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "d4db66ef-3f5d-4586-b266-2b4246330af2",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "Germany",
+       "type": "Imprint",
+       "id": "7fdf4b1f-37fb-4d5e-9445-b17b0a6930e4",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 4324,
+       "sort-name": "Polystar",
+       "name": "Polystar"
+      },
+      "catalog-number": null
+     }
+    ],
+    "country": "AT",
+    "relations": [
+     {
+      "url": {
+       "id": "fd4667b7-4585-409f-ae78-35a5ab077369",
+       "resource": "https://audiomack.com/polystar-68cd18b51e0fe/album/megahits-2025-die-zweite-8263600"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "url": {
+       "resource": "https://www.deezer.com/album/782639071",
+       "id": "fcb56fd8-a169-4659-8456-c41aea69db23"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": ""
+     },
+     {
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://music.apple.com/de/album/1821774875",
+       "id": "9e78dd48-02f4-41c3-84d9-06e1479208a5"
+      },
+      "target-credit": "",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null
+     },
+     {
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://tidal.com/album/446010604",
+       "id": "00d7fcf1-f042-4b2d-b67d-e842e4186be8"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-credit": "",
+      "ended": false
+     }
+    ],
+    "date": "2025-07-11",
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "artist": {
+       "type": "Other",
+       "country": null,
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "disambiguation": "add compilations to this artist",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377"
+      },
+      "joinphrase": ""
+     }
+    ]
+   },
+   {
+    "date": "2025-08-31",
+    "relations": [],
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "disambiguation": "add compilations to this artist",
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other",
+       "country": null
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "country": "US",
+    "label-info": [
+     {
+      "label": {
+       "name": "The Brokie Project",
+       "sort-name": "The Brokie Project",
+       "label-code": null,
+       "type-id": null,
+       "id": "71ed74ef-3808-4a54-9dc1-4523c922f277",
+       "type": null,
+       "disambiguation": ""
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "packaging-id": "c1668fc7-8944-4a00-bc3e-46e8d861d211",
+    "id": "ddeb287c-2fe0-4477-a28a-1711a9bac082",
+    "disambiguation": "",
+    "packaging": "Box",
+    "asin": null,
+    "barcode": "",
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true,
+     "darkened": false
+    },
+    "release-group": {
+     "id": "8bc12fe7-e5ec-45b7-bcac-a796db7a667f",
+     "primary-type": "Album",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "Hit Music from every year!",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "add compilations to this artist",
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "country": null,
+        "type": "Other",
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86"
+       },
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "title": "NOW That's What We Call Music",
+     "first-release-date": "2025-08-31"
+    },
+    "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+    "title": "Now That's What WE Call Music! (25)",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "name": "United States",
+       "sort-name": "United States"
+      },
+      "date": "2025-08-31"
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Bootleg"
+   },
+   {
+    "artist-credit": [
+     {
+      "name": "Lola Young",
+      "artist": {
+       "disambiguation": "",
+       "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3",
+       "name": "Lola Young",
+       "type": "Person",
+       "country": "GB",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Young, Lola"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "relations": [
+     {
+      "attributes": [],
+      "type": "purchase for mail-order",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.target.com/p/-/A-94855536",
+       "id": "e31f2482-70d4-49c8-989b-5db153a09372"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "end": null,
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "target-credit": "",
+      "ended": false
+     }
+    ],
+    "date": "2025-12-02",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "type": "Imprint",
+       "disambiguation": "imprint of Island Records, a division of Universal Music Group",
+       "sort-name": "Island",
+       "name": "Island",
+       "label-code": 407,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "dfd92cd3-4888-46d2-b968-328b1feb2642"
+      },
+      "catalog-number": null
+     }
+    ],
+    "country": "US",
+    "id": "ee4be69a-0c7e-490e-bc47-49b9757af4da",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "packaging": "Gatefold Cover",
+    "disambiguation": "4”",
+    "cover-art-archive": {
+     "back": false,
+     "front": false,
+     "artwork": false,
+     "count": 0,
+     "darkened": false
+    },
+    "barcode": "602478711015",
+    "asin": null,
+    "title": "Messy",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "artist-credit": [
+      {
+       "name": "Lola Young",
+       "artist": {
+        "sort-name": "Young, Lola",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "GB",
+        "name": "Lola Young",
+        "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3",
+        "disambiguation": ""
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [],
+     "first-release-date": "2024-05-30",
+     "title": "Messy",
+     "primary-type": "Single",
+     "id": "7a7ecae9-b72c-4e98-92e5-ce29ff8358cc",
+     "secondary-types": [],
+     "disambiguation": ""
+    },
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "United States",
+       "sort-name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type-id": null
+      },
+      "date": "2025-12-02"
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    }
+   },
+   {
+    "release-events": [
+     {
+      "date": "2025-10",
+      "area": null
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "mul"
+    },
+    "barcode": null,
+    "cover-art-archive": {
+     "darkened": false,
+     "front": false,
+     "back": false,
+     "artwork": false,
+     "count": 0
+    },
+    "asin": "B0FNDR7NKD",
+    "title": "NRJ Music Awards 2025",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "title": "NRJ Music Awards 2025",
+     "first-release-date": "2025-10",
+     "artist-credit": [
+      {
+       "artist": {
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "disambiguation": "add compilations to this artist",
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "country": null,
+        "type": "Other"
+       },
+       "name": "Various Artists",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "id": "105cdc30-da9f-4913-9b46-202603bc1256",
+     "primary-type": "Album"
+    },
+    "id": "f2c3f7ce-7cdd-45ae-b48b-5f8b5c9a8666",
+    "packaging-id": null,
+    "disambiguation": "",
+    "packaging": null,
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "disambiguation": "add compilations to this artist",
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other",
+       "country": null
+      },
+      "joinphrase": "",
+      "name": "Various Artists"
+     }
+    ],
+    "date": "2025-10",
+    "relations": [
+     {
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "amazon asin",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "136434c0-263d-481d-84b0-598bfe2a9e7b",
+       "resource": "https://www.amazon.fr/gp/product/B0FNDR7NKD"
+      },
+      "target-credit": "",
+      "ended": false,
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "end": null
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "6cfa4999-aafd-481f-945d-d21c88ec798b",
+       "resource": "https://www.fnac.com/a21961534/Collectif-NRJ-Music-Awards-2025-CD-album"
+      },
+      "attributes": [],
+      "type": "purchase for mail-order",
+      "begin": null
+     }
+    ],
+    "country": null,
+    "label-info": [],
+    "quality": "normal"
+   },
+   {
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "2026-11-04",
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]"
+      }
+     }
+    ],
+    "release-group": {
+     "title": "hot girl winter",
+     "first-release-date": "2026-11-04",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "artist": {
+        "country": null,
+        "type": "Other",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "disambiguation": "add compilations to this artist",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists"
+       },
+       "name": "Various Artists",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "id": "fe3a7ced-104d-4c67-aaca-2881213a03ef",
+     "primary-type": "Album"
+    },
+    "title": "hot girl winter",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "asin": null,
+    "barcode": "00881061876465",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "artwork": true,
+     "count": 1
+    },
+    "disambiguation": "",
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "f7f1ea7f-9489-41cf-9e91-98aed51b45d9",
+    "country": "XW",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "digital-only compilations by UMG Recordings, Inc.",
+       "type": "Reissue Production",
+       "id": "01f1d0d6-33d4-4522-b74e-7ed954d73e80",
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c",
+       "label-code": null,
+       "name": "uDiscover Music",
+       "sort-name": "uDiscover Music"
+      },
+      "catalog-number": null
+     }
+    ],
+    "date": "2026-11-04",
+    "relations": [
+     {
+      "url": {
+       "id": "c4db3dfe-54d4-44ca-8baf-538cbd2016d5",
+       "resource": "https://www.allmusic.com/album/release/mr0007191025"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "allmusic",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "90ff18ad-3e9d-4472-a3d1-71d4df7e8484",
+      "end": null,
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "url": {
+       "resource": "https://open.spotify.com/album/4JQxzb9RBxZHvPFaotf4Ry",
+       "id": "35a67d7b-cf20-4dbb-85d3-328e205d7135"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "id": "6f0a8bda-d0e4-4907-8728-367a60435d50",
+       "resource": "https://www.deezer.com/album/1136866121"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {}
+     },
+     {
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "8a130718-17d7-4ef4-968a-200973e8b08b",
+       "resource": "https://www.qobuz.com/us-en/album/hot-girl-winter-various-artists/tyxhf8rzms13n"
+      },
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "c16aa803-ec68-40af-8e98-18fa9a898793",
+       "resource": "https://music.amazon.com/albums/B0HQ4TW37S"
+      },
+      "type": "streaming",
+      "attributes": [],
+      "begin": null
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://music.apple.com/us/album/6829812933",
+       "id": "967bc4ba-3234-457c-88dc-9735a267bced"
+      }
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "resource": "https://tidal.com/album/575358344",
+       "id": "e44f9d87-fef9-446b-8b2a-fcaa66d959fd"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "disambiguation": "add compilations to this artist",
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "country": null,
+       "type": "Other"
+      },
+      "joinphrase": "",
+      "name": "Various Artists"
+     }
+    ]
+   }
+  ],
+  "release-count": 37,
+  "release-offset": 0
+ }
+}

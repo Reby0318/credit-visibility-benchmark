@@ -1,0 +1,547 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=8279478c-7fd6-4b1a-8412-6edc54af2e21&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "release-count": 3,
+  "release-offset": 0,
+  "releases": [
+   {
+    "id": "9239e017-5380-42c9-bf6e-7f1401f01d4d",
+    "date": "2021-09-24",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "disambiguation": "",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "label-code": 173,
+       "sort-name": "Deutsche Grammophon",
+       "disambiguation": "",
+       "name": "Deutsche Grammophon",
+       "type": "Imprint",
+       "id": "5a584032-dcef-41bb-9f8b-19540116fb1c",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      }
+     }
+    ],
+    "barcode": "00028948619009",
+    "packaging": "None",
+    "title": "Symphonies nos. 1 & 3",
+    "asin": null,
+    "artist-credit": [
+     {
+      "name": "Florence Price",
+      "joinphrase": "; ",
+      "artist": {
+       "disambiguation": "American composer",
+       "country": "US",
+       "sort-name": "Price, Florence",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "b8f27069-283c-4a2d-979a-7ee9e0b49c75",
+       "name": "Florence Price"
+      }
+     },
+     {
+      "name": "Yannick Nézet‐Séguin",
+      "joinphrase": ", ",
+      "artist": {
+       "name": "Yannick Nézet‐Séguin",
+       "id": "84c4f3ea-1897-4649-befb-ccbc013910ed",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "sort-name": "Nézet‐Séguin, Yannick",
+       "country": "CA",
+       "disambiguation": "Canadian conductor"
+      }
+     },
+     {
+      "joinphrase": "",
+      "name": "The Philadelphia Orchestra",
+      "artist": {
+       "disambiguation": "",
+       "sort-name": "Philadelphia Orchestra, The",
+       "country": "US",
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "id": "ff3fcff7-6c85-49d6-b954-ed7011a44e5a",
+       "type": "Orchestra",
+       "name": "The Philadelphia Orchestra"
+      }
+     }
+    ],
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [],
+     "title": "Symphonies nos. 1 & 3",
+     "first-release-date": "2021-09-24",
+     "primary-type": "Album",
+     "id": "85b3e46c-3af3-4c7e-9484-b6daa8f115d0",
+     "artist-credit": [
+      {
+       "joinphrase": "; ",
+       "name": "Florence Price",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "b8f27069-283c-4a2d-979a-7ee9e0b49c75",
+        "type": "Person",
+        "name": "Florence Price",
+        "disambiguation": "American composer",
+        "sort-name": "Price, Florence",
+        "country": "US"
+       }
+      },
+      {
+       "artist": {
+        "name": "Yannick Nézet‐Séguin",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "84c4f3ea-1897-4649-befb-ccbc013910ed",
+        "type": "Person",
+        "sort-name": "Nézet‐Séguin, Yannick",
+        "country": "CA",
+        "disambiguation": "Canadian conductor"
+       },
+       "name": "Yannick Nézet‐Séguin",
+       "joinphrase": ", "
+      },
+      {
+       "joinphrase": "",
+       "name": "The Philadelphia Orchestra",
+       "artist": {
+        "disambiguation": "",
+        "sort-name": "Philadelphia Orchestra, The",
+        "country": "US",
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+        "id": "ff3fcff7-6c85-49d6-b954-ed7011a44e5a",
+        "type": "Orchestra",
+        "name": "The Philadelphia Orchestra"
+       }
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "cover-art-archive": {
+     "back": false,
+     "darkened": false,
+     "count": 1,
+     "front": true,
+     "artwork": true
+    },
+    "relations": [
+     {
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "url": {
+       "id": "d1289d6a-7b61-4ede-a6ea-81f7673e951e",
+       "resource": "https://open.spotify.com/album/4XjLUGkC8E9BXFamKyDCgE"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "target-type": "url",
+      "begin": null,
+      "end": null,
+      "ended": false,
+      "attribute-ids": {},
+      "attribute-values": {},
+      "source-credit": "",
+      "target-credit": "",
+      "direction": "forward"
+     },
+     {
+      "direction": "forward",
+      "target-credit": "",
+      "source-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "url": {
+       "resource": "https://www.deezer.com/album/259474242",
+       "id": "42320db4-b087-4656-9932-dd93dd6048f6"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "target-type": "url",
+      "begin": null,
+      "end": null,
+      "ended": false,
+      "attribute-ids": {},
+      "attribute-values": {}
+     },
+     {
+      "direction": "forward",
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "end": null,
+      "attribute-values": {},
+      "attribute-ids": {},
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "id": "5f069938-bd4d-4a4c-b455-59edb9c0bfe7",
+       "resource": "https://tidal.com/album/198429428"
+      },
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "begin": null,
+      "target-type": "url"
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type": null,
+       "name": "[Worldwide]",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "disambiguation": "",
+       "sort-name": "[Worldwide]"
+      },
+      "date": "2021-09-24"
+     }
+    ],
+    "status": "Official",
+    "quality": "normal",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "country": "XW"
+   },
+   {
+    "status": "Official",
+    "quality": "normal",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "country": "XE",
+    "release-events": [
+     {
+      "area": {
+       "name": "Europe",
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "type-id": null,
+       "type": null,
+       "sort-name": "Europe",
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "disambiguation": ""
+      },
+      "date": "2022-01-14"
+     }
+    ],
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "relations": [
+     {
+      "target-credit": "",
+      "source-credit": "",
+      "direction": "forward",
+      "begin": null,
+      "target-type": "url",
+      "type": "discogs",
+      "attributes": [],
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "url": {
+       "resource": "https://www.discogs.com/release/22131316",
+       "id": "3f5b0e2a-3aaa-47d1-9284-b1e0db862efc"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "ended": false,
+      "end": null
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "Florence Price",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "b8f27069-283c-4a2d-979a-7ee9e0b49c75",
+       "country": "US",
+       "sort-name": "Price, Florence",
+       "disambiguation": "American composer"
+      },
+      "name": "Florence Price",
+      "joinphrase": "; "
+     },
+     {
+      "name": "Yannick Nézet‐Séguin",
+      "joinphrase": ", ",
+      "artist": {
+       "type": "Person",
+       "id": "84c4f3ea-1897-4649-befb-ccbc013910ed",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Yannick Nézet‐Séguin",
+       "disambiguation": "Canadian conductor",
+       "country": "CA",
+       "sort-name": "Nézet‐Séguin, Yannick"
+      }
+     },
+     {
+      "name": "The Philadelphia Orchestra",
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "",
+       "country": "US",
+       "sort-name": "Philadelphia Orchestra, The",
+       "type": "Orchestra",
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "id": "ff3fcff7-6c85-49d6-b954-ed7011a44e5a",
+       "name": "The Philadelphia Orchestra"
+      }
+     }
+    ],
+    "asin": null,
+    "release-group": {
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "American composer",
+        "sort-name": "Price, Florence",
+        "country": "US",
+        "id": "b8f27069-283c-4a2d-979a-7ee9e0b49c75",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "name": "Florence Price"
+       },
+       "joinphrase": "; ",
+       "name": "Florence Price"
+      },
+      {
+       "artist": {
+        "disambiguation": "Canadian conductor",
+        "country": "CA",
+        "sort-name": "Nézet‐Séguin, Yannick",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "84c4f3ea-1897-4649-befb-ccbc013910ed",
+        "name": "Yannick Nézet‐Séguin"
+       },
+       "joinphrase": ", ",
+       "name": "Yannick Nézet‐Séguin"
+      },
+      {
+       "artist": {
+        "name": "The Philadelphia Orchestra",
+        "type": "Orchestra",
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+        "id": "ff3fcff7-6c85-49d6-b954-ed7011a44e5a",
+        "country": "US",
+        "sort-name": "Philadelphia Orchestra, The",
+        "disambiguation": ""
+       },
+       "name": "The Philadelphia Orchestra",
+       "joinphrase": ""
+      }
+     ],
+     "id": "85b3e46c-3af3-4c7e-9484-b6daa8f115d0",
+     "secondary-types": [],
+     "primary-type": "Album",
+     "first-release-date": "2021-09-24",
+     "title": "Symphonies nos. 1 & 3",
+     "disambiguation": ""
+    },
+    "cover-art-archive": {
+     "back": false,
+     "darkened": false,
+     "front": true,
+     "count": 1,
+     "artwork": true
+    },
+    "packaging": "Jewel Case",
+    "title": "Symphonies nos. 1 & 3",
+    "barcode": "00028948620296",
+    "label-info": [
+     {
+      "catalog-number": "486 2029",
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "5a584032-dcef-41bb-9f8b-19540116fb1c",
+       "type": "Imprint",
+       "name": "Deutsche Grammophon",
+       "disambiguation": "",
+       "sort-name": "Deutsche Grammophon",
+       "label-code": 173
+      }
+     }
+    ],
+    "disambiguation": "",
+    "date": "2022-01-14",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "id": "b741e46c-08ed-4ef0-a906-6d310ef86eff"
+   },
+   {
+    "title": "Symphonies nos. 1 & 3",
+    "packaging": "None",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "",
+       "sort-name": "Deutsche Grammophon",
+       "label-code": 173,
+       "id": "5a584032-dcef-41bb-9f8b-19540116fb1c",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "name": "Deutsche Grammophon"
+      }
+     }
+    ],
+    "barcode": "00028948619023",
+    "disambiguation": "",
+    "id": "de5da466-8f50-4061-9ce6-1d301284b753",
+    "date": "2021-09-24",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "quality": "normal",
+    "country": "XW",
+    "status": "Official",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type": null,
+       "name": "[Worldwide]",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "disambiguation": "",
+       "sort-name": "[Worldwide]"
+      },
+      "date": "2021-09-24"
+     }
+    ],
+    "relations": [
+     {
+      "ended": false,
+      "end": null,
+      "attribute-values": {},
+      "attribute-ids": {},
+      "attributes": [],
+      "type": "streaming",
+      "url": {
+       "resource": "https://music.apple.com/gb/album/1584343055",
+       "id": "3e06fedd-9bfc-41af-a3b2-d4e847a05be1"
+      },
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "begin": null,
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "direction": "forward"
+     }
+    ],
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [],
+     "primary-type": "Album",
+     "first-release-date": "2021-09-24",
+     "title": "Symphonies nos. 1 & 3",
+     "artist-credit": [
+      {
+       "joinphrase": "; ",
+       "name": "Florence Price",
+       "artist": {
+        "sort-name": "Price, Florence",
+        "country": "US",
+        "disambiguation": "American composer",
+        "name": "Florence Price",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "b8f27069-283c-4a2d-979a-7ee9e0b49c75",
+        "type": "Person"
+       }
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Yannick Nézet‐Séguin",
+       "artist": {
+        "name": "Yannick Nézet‐Séguin",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "84c4f3ea-1897-4649-befb-ccbc013910ed",
+        "country": "CA",
+        "sort-name": "Nézet‐Séguin, Yannick",
+        "disambiguation": "Canadian conductor"
+       }
+      },
+      {
+       "name": "The Philadelphia Orchestra",
+       "joinphrase": "",
+       "artist": {
+        "country": "US",
+        "sort-name": "Philadelphia Orchestra, The",
+        "disambiguation": "",
+        "name": "The Philadelphia Orchestra",
+        "type": "Orchestra",
+        "id": "ff3fcff7-6c85-49d6-b954-ed7011a44e5a",
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5"
+       }
+      }
+     ],
+     "id": "85b3e46c-3af3-4c7e-9484-b6daa8f115d0",
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "cover-art-archive": {
+     "darkened": false,
+     "back": false,
+     "count": 1,
+     "front": true,
+     "artwork": true
+    },
+    "asin": null,
+    "artist-credit": [
+     {
+      "joinphrase": "; ",
+      "name": "Florence Price",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "b8f27069-283c-4a2d-979a-7ee9e0b49c75",
+       "type": "Person",
+       "name": "Florence Price",
+       "disambiguation": "American composer",
+       "sort-name": "Price, Florence",
+       "country": "US"
+      }
+     },
+     {
+      "joinphrase": ", ",
+      "name": "Yannick Nézet‐Séguin",
+      "artist": {
+       "country": "CA",
+       "sort-name": "Nézet‐Séguin, Yannick",
+       "disambiguation": "Canadian conductor",
+       "name": "Yannick Nézet‐Séguin",
+       "type": "Person",
+       "id": "84c4f3ea-1897-4649-befb-ccbc013910ed",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      }
+     },
+     {
+      "artist": {
+       "name": "The Philadelphia Orchestra",
+       "type": "Orchestra",
+       "id": "ff3fcff7-6c85-49d6-b954-ed7011a44e5a",
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "country": "US",
+       "sort-name": "Philadelphia Orchestra, The",
+       "disambiguation": ""
+      },
+      "joinphrase": "",
+      "name": "The Philadelphia Orchestra"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,367 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=bae53e41-c5de-4d13-9b99-541fcbeee416&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "releases": [
+   {
+    "cover-art-archive": {
+     "artwork": true,
+     "back": false,
+     "darkened": false,
+     "front": true,
+     "count": 1
+    },
+    "barcode": "5059449176529",
+    "artist-credit": [
+     {
+      "joinphrase": "; ",
+      "name": "Gabriela Ortiz",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "sort-name": "Ortiz, Gabriela",
+       "country": "MX",
+       "id": "2b634db5-8d06-45d4-b00b-733be0fa660f",
+       "name": "Gabriela Ortiz",
+       "disambiguation": "Mexican composer"
+      }
+     },
+     {
+      "artist": {
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "type": "Orchestra",
+       "country": "US",
+       "sort-name": "Los Angeles Philharmonic",
+       "id": "98e4313e-dfb0-4084-805c-3e42ef9301d0",
+       "name": "Los Angeles Philharmonic",
+       "disambiguation": ""
+      },
+      "name": "Los Angeles Philharmonic",
+      "joinphrase": ", "
+     },
+     {
+      "joinphrase": ", ",
+      "name": "Gustavo Dudamel",
+      "artist": {
+       "country": "VE",
+       "sort-name": "Dudamel, Gustavo",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "conductor and violinist",
+       "name": "Gustavo Dudamel",
+       "id": "4c8702d6-86f9-4ef0-a9ee-08042481c542"
+      }
+     },
+     {
+      "artist": {
+       "name": "María Dueñas",
+       "id": "4118c9c3-7a29-4c9b-8b23-cac8e4a994bf",
+       "disambiguation": "violinist",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "ES",
+       "sort-name": "Dueñas, María"
+      },
+      "joinphrase": ", ",
+      "name": "María Dueñas"
+     },
+     {
+      "artist": {
+       "type": "Choir",
+       "type-id": "6124967d-7e3a-3eba-b642-c9a2ffb44d94",
+       "country": "US",
+       "sort-name": "Los Angeles Master Chorale",
+       "name": "Los Angeles Master Chorale",
+       "id": "1f934bfa-c92e-4e94-a664-a1f857928871",
+       "disambiguation": ""
+      },
+      "joinphrase": "",
+      "name": "Los Angeles Master Chorale"
+     }
+    ],
+    "title": "Revolución diamantina",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "relations": [
+     {
+      "url": {
+       "id": "ecef86ed-2013-46c5-ac62-19db56df30c8",
+       "resource": "https://open.spotify.com/album/3yVyzfq6GlUXIGWDwxRwDc"
+      },
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "begin": null,
+      "end": null,
+      "source-credit": "",
+      "target-credit": "",
+      "attributes": [],
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "type": "free streaming"
+     },
+     {
+      "end": null,
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-credit": "",
+      "source-credit": "",
+      "url": {
+       "resource": "https://www.deezer.com/album/580108201",
+       "id": "65d4e72f-b689-4f8c-8b30-3e4676edf829"
+      },
+      "attribute-ids": {},
+      "attribute-values": {},
+      "target-type": "url",
+      "direction": "forward"
+     },
+     {
+      "attributes": [],
+      "type": "purchase for download",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-credit": "",
+      "source-credit": "",
+      "end": null,
+      "begin": null,
+      "attribute-ids": {},
+      "attribute-values": {},
+      "target-type": "url",
+      "direction": "forward",
+      "url": {
+       "resource": "https://m.highresaudio.com/en/album/view/jsgyhy/los-angeles-philharmonic-los-angeles-master-chorale-maria-duenas-gustavo-dudamel-gabriela-ortiz-revolucin-diamantina",
+       "id": "f1114977-7eae-49e6-9473-95a891e7de19"
+      }
+     },
+     {
+      "type": "purchase for download",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attributes": [],
+      "target-credit": "",
+      "source-credit": "",
+      "end": null,
+      "begin": null,
+      "attribute-values": {},
+      "attribute-ids": {},
+      "target-type": "url",
+      "direction": "forward",
+      "url": {
+       "resource": "https://music.apple.com/us/album/1743964849",
+       "id": "038059f6-47ed-41a5-8612-6f6422266e23"
+      }
+     },
+     {
+      "attribute-ids": {},
+      "attribute-values": {},
+      "target-type": "url",
+      "direction": "forward",
+      "url": {
+       "id": "2fabb7c7-b3fb-42ba-bf8e-3c42e84bdc30",
+       "resource": "https://www.prestomusic.com/classical/products/9625769--gabriela-ortiz-revolucion-diamantina"
+      },
+      "attributes": [],
+      "type": "purchase for download",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "end": null,
+      "begin": null
+     },
+     {
+      "source-credit": "",
+      "target-credit": "",
+      "attributes": [],
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "type": "purchase for download",
+      "begin": null,
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "id": "8736f2d6-bbc2-4e20-9c07-a1ab3c464455",
+       "resource": "https://www.qobuz.com/album/gabriela-ortiz-revolucion-diamantina-los-angeles-philharmonic-gustavo-dudamel-and-maria-duenas/kot317yv6ggkb"
+      }
+     },
+     {
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://music.apple.com/us/album/1743964849",
+       "id": "038059f6-47ed-41a5-8612-6f6422266e23"
+      },
+      "source-credit": "",
+      "target-credit": "",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "type": "streaming",
+      "attributes": [],
+      "begin": null,
+      "end": null
+     },
+     {
+      "target-credit": "",
+      "source-credit": "",
+      "attributes": [],
+      "type": "streaming",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "begin": null,
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "id": "aa3a9211-df94-4584-ad52-80b59bc3724e",
+       "resource": "https://tidal.com/album/360387554"
+      }
+     }
+    ],
+    "label-info": [
+     {
+      "catalog-number": "LAPHIL02",
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "sort-name": "Los Angeles Philharmonic",
+       "label-code": null,
+       "id": "dd37c304-3acb-4d5f-8823-4623c2ce8607",
+       "name": "Los Angeles Philharmonic",
+       "disambiguation": ""
+      }
+     },
+     {
+      "label": {
+       "name": "Platoon",
+       "id": "256fb514-721c-4f3e-a44b-1960529c9dad",
+       "disambiguation": "",
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "label-code": 56253,
+       "sort-name": "Platoon"
+      },
+      "catalog-number": null
+     }
+    ],
+    "date": "2024-06-07",
+    "disambiguation": "",
+    "country": "XW",
+    "quality": "normal",
+    "asin": null,
+    "id": "0f9dee03-5202-4a90-970e-cd97b5e80af7",
+    "text-representation": {
+     "language": "spa",
+     "script": "Latn"
+    },
+    "packaging": "None",
+    "release-group": {
+     "disambiguation": "",
+     "title": "Revolución diamantina",
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "Ortiz, Gabriela",
+        "country": "MX",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "Mexican composer",
+        "name": "Gabriela Ortiz",
+        "id": "2b634db5-8d06-45d4-b00b-733be0fa660f"
+       },
+       "joinphrase": "; ",
+       "name": "Gabriela Ortiz"
+      },
+      {
+       "artist": {
+        "disambiguation": "",
+        "id": "98e4313e-dfb0-4084-805c-3e42ef9301d0",
+        "name": "Los Angeles Philharmonic",
+        "country": "US",
+        "sort-name": "Los Angeles Philharmonic",
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+        "type": "Orchestra"
+       },
+       "name": "Los Angeles Philharmonic",
+       "joinphrase": ", "
+      },
+      {
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "sort-name": "Dudamel, Gustavo",
+        "country": "VE",
+        "id": "4c8702d6-86f9-4ef0-a9ee-08042481c542",
+        "name": "Gustavo Dudamel",
+        "disambiguation": "conductor and violinist"
+       },
+       "name": "Gustavo Dudamel",
+       "joinphrase": ", "
+      },
+      {
+       "artist": {
+        "country": "ES",
+        "sort-name": "Dueñas, María",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "violinist",
+        "name": "María Dueñas",
+        "id": "4118c9c3-7a29-4c9b-8b23-cac8e4a994bf"
+       },
+       "joinphrase": ", ",
+       "name": "María Dueñas"
+      },
+      {
+       "artist": {
+        "disambiguation": "",
+        "name": "Los Angeles Master Chorale",
+        "id": "1f934bfa-c92e-4e94-a664-a1f857928871",
+        "sort-name": "Los Angeles Master Chorale",
+        "country": "US",
+        "type": "Choir",
+        "type-id": "6124967d-7e3a-3eba-b642-c9a2ffb44d94"
+       },
+       "joinphrase": "",
+       "name": "Los Angeles Master Chorale"
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-types": [],
+     "id": "c6994cfd-be5e-4968-adf3-88e9141abf18",
+     "first-release-date": "2024-06-07",
+     "secondary-type-ids": [],
+     "primary-type": "Album"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type": null
+      },
+      "date": "2024-06-07"
+     }
+    ]
+   }
+  ],
+  "release-count": 1,
+  "release-offset": 0
+ }
+}

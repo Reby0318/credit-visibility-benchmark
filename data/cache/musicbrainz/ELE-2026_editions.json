@@ -1,0 +1,1950 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=56c5e58b-c62b-4d86-bc75-f1501fd2f98f&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-27",
+ "reply": {
+  "releases": [
+   {
+    "status": "Official",
+    "cover-art-archive": {
+     "count": 0,
+     "artwork": false,
+     "darkened": false,
+     "back": false,
+     "front": false
+    },
+    "country": "XW",
+    "title": "End of Summer",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "label-info": [
+     {
+      "catalog-number": "44-3658866",
+      "label": {
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "type": "Imprint",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "name": "Columbia",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX"
+      }
+     }
+    ],
+    "disambiguation": "",
+    "date": "2025-07-17",
+    "asin": null,
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "sort-name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "disambiguation": "",
+       "type-id": null,
+       "name": "[Worldwide]"
+      },
+      "date": "2025-07-17"
+     }
+    ],
+    "quality": "normal",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "release-group": {
+     "secondary-types": [],
+     "primary-type": "Single",
+     "disambiguation": "",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "country": "AU",
+        "sort-name": "Tame Impala",
+        "type": "Person",
+        "name": "Tame Impala",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d"
+       },
+       "name": "Tame Impala"
+      }
+     ],
+     "id": "8d290602-2b68-4e71-b1fb-a926be4d9bbf",
+     "secondary-type-ids": [],
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "first-release-date": "2025-07-17",
+     "title": "End of Summer"
+    },
+    "relations": [
+     {
+      "begin": null,
+      "attributes": [],
+      "end": null,
+      "direction": "forward",
+      "type": "discogs",
+      "target-type": "url",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "url": {
+       "id": "57980b6c-9a65-499e-a850-502ad7d316f9",
+       "resource": "https://www.discogs.com/release/34606627"
+      },
+      "ended": false,
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "target-credit": ""
+     }
+    ],
+    "barcode": "198029437010",
+    "packaging": "Cardboard/Paper Sleeve",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Tame Impala",
+      "artist": {
+       "name": "Tame Impala",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+       "country": "AU",
+       "sort-name": "Tame Impala",
+       "type": "Person"
+      }
+     }
+    ],
+    "id": "06bb5686-3a7e-4222-b00a-5cffe2647074"
+   },
+   {
+    "asin": null,
+    "release-events": [
+     {
+      "date": "2025-10-17",
+      "area": {
+       "type": null,
+       "sort-name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "disambiguation": "",
+       "name": "United States",
+       "type-id": null
+      }
+     }
+    ],
+    "disambiguation": "indie exclusive clear vinyl",
+    "date": "2025-10-17",
+    "title": "Deadbeat",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "label-info": [
+     {
+      "catalog-number": "19802956001",
+      "label": {
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "type": "Imprint",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "name": "Columbia",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX"
+      }
+     }
+    ],
+    "status": "Official",
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "artwork": true,
+     "darkened": false,
+     "count": 1
+    },
+    "country": "US",
+    "id": "106bf337-a545-4f0e-b14b-7d988284e8be",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Tame Impala",
+      "artist": {
+       "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Tame Impala",
+       "disambiguation": "",
+       "sort-name": "Tame Impala",
+       "type": "Person",
+       "country": "AU"
+      }
+     }
+    ],
+    "barcode": "198029781618",
+    "packaging": "Gatefold Cover",
+    "release-group": {
+     "secondary-types": [],
+     "primary-type": "Album",
+     "disambiguation": "",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Tame Impala",
+        "disambiguation": "",
+        "sort-name": "Tame Impala",
+        "type": "Person",
+        "country": "AU"
+       },
+       "name": "Tame Impala"
+      }
+     ],
+     "id": "3ee3e2bb-2584-4f74-ba06-cdecc370a1ba",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2025-10-17",
+     "title": "Deadbeat"
+    },
+    "relations": [
+     {
+      "begin": null,
+      "type": "discogs",
+      "end": null,
+      "direction": "forward",
+      "attributes": [],
+      "target-type": "url",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "ended": false,
+      "url": {
+       "id": "acda921a-8076-4d71-b7d2-154bfe6faa5a",
+       "resource": "https://www.discogs.com/release/35383381"
+      }
+     },
+     {
+      "attributes": [],
+      "type": "purchase for mail-order",
+      "end": null,
+      "direction": "forward",
+      "begin": null,
+      "ended": false,
+      "url": {
+       "id": "65b39d1e-8e44-46d3-98d3-792e7477df5b",
+       "resource": "https://recordstoreday.com/UPC/198029781618"
+      },
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "target-type": "url",
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7"
+     }
+    ],
+    "quality": "normal",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    }
+   },
+   {
+    "id": "3407c88a-4aba-492a-958c-89454d4396c0",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Tame Impala",
+       "disambiguation": "",
+       "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+       "country": "AU",
+       "sort-name": "Tame Impala",
+       "type": "Person"
+      },
+      "name": "Tame Impala"
+     }
+    ],
+    "packaging": "Gatefold Cover",
+    "barcode": "198029781212",
+    "release-group": {
+     "title": "Deadbeat",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2025-10-17",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "Tame Impala",
+       "artist": {
+        "country": "AU",
+        "sort-name": "Tame Impala",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Tame Impala",
+        "disambiguation": "",
+        "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d"
+       }
+      }
+     ],
+     "id": "3ee3e2bb-2584-4f74-ba06-cdecc370a1ba",
+     "secondary-type-ids": [],
+     "secondary-types": [],
+     "primary-type": "Album",
+     "disambiguation": ""
+    },
+    "relations": [
+     {
+      "begin": null,
+      "attributes": [],
+      "end": null,
+      "direction": "forward",
+      "type": "discogs",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "target-type": "url",
+      "url": {
+       "resource": "https://www.discogs.com/release/35400394",
+       "id": "955853fb-21c7-4350-9b9f-0a197fed3eca"
+      },
+      "ended": false,
+      "attribute-values": {},
+      "target-credit": "",
+      "attribute-ids": {},
+      "source-credit": ""
+     },
+     {
+      "ended": false,
+      "url": {
+       "resource": "https://storeus.tameimpala.com/products/deadbeat-webstore-exclusive-bluejay-blue-vinyl",
+       "id": "e9875199-a008-45cb-8a5a-201c9d4b95a2"
+      },
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "target-type": "url",
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "attributes": [],
+      "type": "purchase for mail-order",
+      "end": null,
+      "direction": "forward",
+      "begin": null
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "quality": "normal",
+    "release-events": [
+     {
+      "date": "2025-10-17",
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type": null,
+       "sort-name": "[Worldwide]"
+      }
+     }
+    ],
+    "asin": null,
+    "date": "2025-10-17",
+    "disambiguation": "webstore exclusive bluejay blue vinyl",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "label-info": [
+     {
+      "label": {
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "type": "Imprint",
+       "name": "Columbia",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e"
+      },
+      "catalog-number": "19802978161"
+     }
+    ],
+    "title": "Deadbeat",
+    "country": "XW",
+    "status": "Official",
+    "cover-art-archive": {
+     "back": false,
+     "front": false,
+     "count": 0,
+     "artwork": false,
+     "darkened": false
+    }
+   },
+   {
+    "barcode": "198029781311",
+    "packaging": "Gatefold Cover",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Tame Impala",
+      "artist": {
+       "disambiguation": "",
+       "name": "Tame Impala",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+       "country": "AU",
+       "type": "Person",
+       "sort-name": "Tame Impala"
+      }
+     }
+    ],
+    "id": "440114b7-e469-4d62-9a42-dff1378b94bf",
+    "quality": "normal",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "relations": [
+     {
+      "attributes": [],
+      "end": null,
+      "direction": "forward",
+      "type": "discogs",
+      "begin": null,
+      "url": {
+       "id": "da291a96-0b1c-4bec-964a-858505e59129",
+       "resource": "https://www.discogs.com/release/35429665"
+      },
+      "ended": false,
+      "attribute-values": {},
+      "target-credit": "",
+      "attribute-ids": {},
+      "source-credit": "",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "target-type": "url"
+     },
+     {
+      "url": {
+       "id": "a8e0de76-1996-43a4-bff2-d31cd803140b",
+       "resource": "https://storeus.tameimpala.com/products/deadbeat-webstore-exclusive-smoke-vinyl"
+      },
+      "ended": true,
+      "attribute-values": {},
+      "target-credit": "",
+      "attribute-ids": {},
+      "source-credit": "",
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "target-type": "url",
+      "attributes": [],
+      "direction": "forward",
+      "end": null,
+      "type": "purchase for mail-order",
+      "begin": null
+     }
+    ],
+    "release-group": {
+     "title": "Deadbeat",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2025-10-17",
+     "id": "3ee3e2bb-2584-4f74-ba06-cdecc370a1ba",
+     "artist-credit": [
+      {
+       "artist": {
+        "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+        "name": "Tame Impala",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "sort-name": "Tame Impala",
+        "type": "Person",
+        "country": "AU"
+       },
+       "name": "Tame Impala",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [],
+     "secondary-types": [],
+     "primary-type": "Album",
+     "disambiguation": ""
+    },
+    "disambiguation": "webstore exclusive smoke vinyl",
+    "date": "2025-10-17",
+    "asin": null,
+    "release-events": [
+     {
+      "date": "2025-10-17",
+      "area": {
+       "sort-name": "United States",
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "name": "United States",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "status": "Official",
+    "cover-art-archive": {
+     "front": false,
+     "back": false,
+     "artwork": false,
+     "darkened": false,
+     "count": 0
+    },
+    "country": "US",
+    "title": "Deadbeat",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "label-info": [
+     {
+      "catalog-number": "19802956001-S2",
+      "label": {
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "name": "Columbia",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "type": "Imprint",
+       "sort-name": "Columbia",
+       "label-code": 162
+      }
+     }
+    ]
+   },
+   {
+    "label-info": [
+     {
+      "catalog-number": "19802980042",
+      "label": {
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "name": "Columbia",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "type": "Imprint"
+      }
+     }
+    ],
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "title": "Deadbeat",
+    "country": "US",
+    "status": "Official",
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": true,
+     "count": 1,
+     "front": true,
+     "back": false
+    },
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "sort-name": "United States",
+       "disambiguation": "",
+       "name": "United States",
+       "type-id": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ]
+      },
+      "date": "2025-10-17"
+     }
+    ],
+    "asin": null,
+    "date": "2025-10-17",
+    "disambiguation": "",
+    "release-group": {
+     "primary-type": "Album",
+     "secondary-types": [],
+     "disambiguation": "",
+     "secondary-type-ids": [],
+     "id": "3ee3e2bb-2584-4f74-ba06-cdecc370a1ba",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "Tame Impala",
+       "artist": {
+        "name": "Tame Impala",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+        "country": "AU",
+        "sort-name": "Tame Impala",
+        "type": "Person"
+       }
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2025-10-17",
+     "title": "Deadbeat"
+    },
+    "relations": [
+     {
+      "ended": false,
+      "url": {
+       "id": "9535eddc-61a1-4e8f-a09b-373d534edb41",
+       "resource": "https://www.discogs.com/release/35414122"
+      },
+      "target-credit": "",
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "target-type": "url",
+      "attributes": [],
+      "type": "discogs",
+      "end": null,
+      "direction": "forward",
+      "begin": null
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "quality": "normal",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "id": "51f8289e-7379-4c7b-ab50-564e2f875594",
+    "artist-credit": [
+     {
+      "artist": {
+       "country": "AU",
+       "sort-name": "Tame Impala",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Tame Impala",
+       "disambiguation": "",
+       "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d"
+      },
+      "name": "Tame Impala",
+      "joinphrase": ""
+     }
+    ],
+    "packaging": "Cardboard/Paper Sleeve",
+    "barcode": "198029800425"
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "[Worldwide]",
+       "type": null,
+       "name": "[Worldwide]",
+       "type-id": null,
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f"
+      },
+      "date": "2025-09-03"
+     }
+    ],
+    "asin": null,
+    "date": "2025-09-03",
+    "disambiguation": "",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type": "Imprint",
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "name": "Columbia",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      }
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "title": "Loser",
+    "country": "XW",
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "darkened": false,
+     "artwork": true,
+     "count": 1
+    },
+    "status": "Official",
+    "id": "5ece45f1-c59e-40ff-80d2-a5dd1e2f958d",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type": "Person",
+       "sort-name": "Tame Impala",
+       "country": "AU",
+       "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Tame Impala"
+      },
+      "name": "Tame Impala"
+     }
+    ],
+    "packaging": "None",
+    "barcode": "196873531793",
+    "release-group": {
+     "title": "Loser",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "first-release-date": "2025-09-01",
+     "artist-credit": [
+      {
+       "name": "Tame Impala",
+       "artist": {
+        "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Tame Impala",
+        "type": "Person",
+        "sort-name": "Tame Impala",
+        "country": "AU"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "id": "a4523c92-a07e-4498-9c9d-ea71fefe9975",
+     "secondary-type-ids": [],
+     "primary-type": "Single",
+     "secondary-types": [],
+     "disambiguation": ""
+    },
+    "relations": [
+     {
+      "direction": "forward",
+      "end": null,
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "attribute-ids": {},
+      "source-credit": "",
+      "url": {
+       "resource": "https://open.spotify.com/album/3xIGAElZCxV44QtMvXrPMa",
+       "id": "5a3d83de-acf6-458e-9edf-9f2f1c90ff8d"
+      },
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-type": "url"
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "quality": "normal",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   },
+   {
+    "id": "6766d2b2-bb64-415b-bd8e-a4e177405687",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "country": "AU",
+       "sort-name": "Tame Impala",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Tame Impala",
+       "disambiguation": "",
+       "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d"
+      },
+      "name": "Tame Impala"
+     }
+    ],
+    "barcode": "198029560015",
+    "packaging": "Gatefold Cover",
+    "relations": [
+     {
+      "end": null,
+      "direction": "forward",
+      "type": "discogs",
+      "attributes": [],
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "target-credit": "",
+      "url": {
+       "resource": "https://www.discogs.com/release/35381431",
+       "id": "22240b7d-ad4d-4a9d-9fa1-f1c49409227f"
+      },
+      "ended": false,
+      "target-type": "url",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc"
+     },
+     {
+      "target-credit": "",
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "ended": false,
+      "url": {
+       "id": "474ba2ed-7b19-49ce-91f5-4f63bd005ab0",
+       "resource": "https://www.target.com/p/-/A-94936229"
+      },
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "target-type": "url",
+      "type": "purchase for mail-order",
+      "direction": "forward",
+      "end": null,
+      "attributes": [],
+      "begin": null
+     }
+    ],
+    "release-group": {
+     "id": "3ee3e2bb-2584-4f74-ba06-cdecc370a1ba",
+     "artist-credit": [
+      {
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Tame Impala",
+        "disambiguation": "",
+        "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+        "country": "AU",
+        "sort-name": "Tame Impala",
+        "type": "Person"
+       },
+       "name": "Tame Impala",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type": "Album",
+     "secondary-types": [],
+     "disambiguation": "",
+     "title": "Deadbeat",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2025-10-17"
+    },
+    "quality": "normal",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "asin": null,
+    "release-events": [
+     {
+      "area": {
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "disambiguation": "",
+       "name": "United States",
+       "type-id": null,
+       "type": null,
+       "sort-name": "United States"
+      },
+      "date": "2025-10-17"
+     }
+    ],
+    "disambiguation": "",
+    "date": "2025-10-17",
+    "title": "Deadbeat",
+    "label-info": [
+     {
+      "label": {
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "name": "Columbia",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "sort-name": "Columbia",
+       "label-code": 162
+      },
+      "catalog-number": "19802956001"
+     }
+    ],
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "cover-art-archive": {
+     "front": true,
+     "back": true,
+     "artwork": true,
+     "darkened": false,
+     "count": 3
+    },
+    "status": "Official",
+    "country": "US"
+   },
+   {
+    "disambiguation": "",
+    "date": "2025-09-26",
+    "asin": null,
+    "release-events": [
+     {
+      "date": "2025-09-26",
+      "area": {
+       "sort-name": "[Worldwide]",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "name": "[Worldwide]",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "cover-art-archive": {
+     "back": false,
+     "front": true,
+     "count": 1,
+     "darkened": false,
+     "artwork": true
+    },
+    "status": "Official",
+    "country": "XW",
+    "title": "Dracula",
+    "label-info": [
+     {
+      "label": {
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "name": "Columbia",
+       "type": "Imprint",
+       "label-code": 162,
+       "sort-name": "Columbia"
+      },
+      "catalog-number": null
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "barcode": "196873623870",
+    "packaging": "None",
+    "artist-credit": [
+     {
+      "name": "Tame Impala",
+      "artist": {
+       "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+       "disambiguation": "",
+       "name": "Tame Impala",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "sort-name": "Tame Impala",
+       "country": "AU"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "id": "7b09cb74-5bae-465e-958a-05cd39663363",
+    "quality": "normal",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "relations": [
+     {
+      "begin": null,
+      "attributes": [],
+      "direction": "forward",
+      "end": null,
+      "type": "free streaming",
+      "target-type": "url",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "url": {
+       "id": "eda46fae-b441-4345-8005-ac5998a35085",
+       "resource": "https://open.spotify.com/album/2kCjkEVRnLdEV5UOaQSAG4"
+      },
+      "ended": false,
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "target-credit": ""
+     }
+    ],
+    "release-group": {
+     "disambiguation": "",
+     "primary-type": "Single",
+     "secondary-types": [],
+     "secondary-type-ids": [],
+     "id": "b21f14ec-2862-4078-ad5c-57ff33eae64d",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "country": "AU",
+        "type": "Person",
+        "sort-name": "Tame Impala",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Tame Impala",
+        "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d"
+       },
+       "name": "Tame Impala"
+      }
+     ],
+     "first-release-date": "2025-09-24",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "title": "Dracula"
+    }
+   },
+   {
+    "packaging": "Gatefold Cover",
+    "barcode": "198029800425",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "country": "AU",
+       "type": "Person",
+       "sort-name": "Tame Impala",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Tame Impala",
+       "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d"
+      },
+      "name": "Tame Impala"
+     }
+    ],
+    "id": "c73ed39b-6602-496a-a0b3-dff95d9eb5c6",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "quality": "normal",
+    "release-group": {
+     "title": "Deadbeat",
+     "first-release-date": "2025-10-17",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [],
+     "id": "3ee3e2bb-2584-4f74-ba06-cdecc370a1ba",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "Tame Impala",
+       "artist": {
+        "sort-name": "Tame Impala",
+        "type": "Person",
+        "country": "AU",
+        "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+        "name": "Tame Impala",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": ""
+       }
+      }
+     ],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "secondary-types": []
+    },
+    "relations": [
+     {
+      "end": null,
+      "direction": "backward",
+      "type": "mastering",
+      "attributes": [],
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "attribute-ids": {},
+      "source-credit": "",
+      "artist": {
+       "id": "63d1c844-d886-47f3-942c-9325fe8a3341",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Matt Colton",
+       "disambiguation": "UK mastering engineer",
+       "sort-name": "Colton, Matt",
+       "type": "Person",
+       "country": "GB"
+      },
+      "ended": false,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "target-type": "artist"
+     },
+     {
+      "begin": null,
+      "attributes": [],
+      "type": "performer",
+      "end": null,
+      "direction": "backward",
+      "type-id": "888a2320-52e4-4fe8-a8a0-7a4c8dfde167",
+      "target-type": "artist",
+      "artist": {
+       "sort-name": "Parker, Kevin",
+       "type": "Person",
+       "country": "AU",
+       "id": "b0ad6d5e-44f1-41a3-a452-1c378d350cb8",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Kevin Parker",
+       "disambiguation": "Australian singer and producer"
+      },
+      "ended": false,
+      "target-credit": "",
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {}
+     },
+     {
+      "begin": null,
+      "type": "discogs",
+      "end": null,
+      "direction": "forward",
+      "attributes": [],
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "target-type": "url",
+      "target-credit": "",
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "ended": false,
+      "url": {
+       "id": "33b7de2c-afe5-4c6e-bb37-7ef0b4641fa9",
+       "resource": "https://www.discogs.com/release/35398138"
+      }
+     },
+     {
+      "attributes": [],
+      "direction": "forward",
+      "end": null,
+      "type": "purchase for mail-order",
+      "begin": null,
+      "url": {
+       "resource": "https://www.target.com/p/-/A-1005951811",
+       "id": "d8ca3451-e529-4276-a7d0-cc0d5c5aa305"
+      },
+      "ended": false,
+      "attribute-values": {},
+      "target-credit": "",
+      "attribute-ids": {},
+      "source-credit": "",
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "target-type": "url"
+     }
+    ],
+    "date": "2025-10-17",
+    "disambiguation": "",
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "sort-name": "Europe",
+       "disambiguation": "",
+       "name": "Europe",
+       "type-id": null,
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "iso-3166-1-codes": [
+        "XE"
+       ]
+      },
+      "date": "2025-10-17"
+     }
+    ],
+    "asin": null,
+    "country": "XE",
+    "status": "Official",
+    "cover-art-archive": {
+     "back": true,
+     "front": true,
+     "count": 22,
+     "artwork": true,
+     "darkened": false
+    },
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "label-info": [
+     {
+      "catalog-number": "19802980042",
+      "label": {
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "name": "Columbia",
+       "type": "Imprint",
+       "label-code": 162,
+       "sort-name": "Columbia"
+      }
+     }
+    ],
+    "title": "Deadbeat"
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "sort-name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "disambiguation": "",
+       "type-id": null,
+       "name": "[Worldwide]"
+      },
+      "date": "2025-07-25"
+     }
+    ],
+    "asin": null,
+    "date": "2025-07-25",
+    "disambiguation": "",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "label-info": [
+     {
+      "label": {
+       "name": "Columbia",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "type": "Imprint"
+      },
+      "catalog-number": "G010005602447N"
+     }
+    ],
+    "title": "End of Summer",
+    "country": "XW",
+    "status": "Official",
+    "cover-art-archive": {
+     "artwork": true,
+     "darkened": false,
+     "count": 1,
+     "front": true,
+     "back": false
+    },
+    "id": "d2c47b50-31ed-43f5-86d1-6ecb544d0ebc",
+    "artist-credit": [
+     {
+      "artist": {
+       "country": "AU",
+       "sort-name": "Tame Impala",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Tame Impala",
+       "disambiguation": "",
+       "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d"
+      },
+      "name": "Tame Impala",
+      "joinphrase": ""
+     }
+    ],
+    "packaging": "None",
+    "barcode": "196873424460",
+    "relations": [
+     {
+      "begin": null,
+      "attributes": [],
+      "direction": "backward",
+      "end": null,
+      "type": "mastering",
+      "target-type": "artist",
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "artist": {
+       "country": "GB",
+       "sort-name": "Colton, Matt",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Matt Colton",
+       "disambiguation": "UK mastering engineer",
+       "id": "63d1c844-d886-47f3-942c-9325fe8a3341"
+      },
+      "ended": false,
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "target-credit": ""
+     },
+     {
+      "ended": false,
+      "url": {
+       "id": "faf6812a-ad41-47a6-ba99-1a3b821a17e1",
+       "resource": "https://www.discogs.com/release/34868963"
+      },
+      "target-credit": "",
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "target-type": "url",
+      "attributes": [],
+      "type": "discogs",
+      "end": null,
+      "direction": "forward",
+      "begin": null
+     },
+     {
+      "ended": false,
+      "url": {
+       "resource": "https://open.spotify.com/album/3kgOKo0TlU22INB7U0Rqdj",
+       "id": "bd1d0855-9c38-432a-8da0-5cdd6265130f"
+      },
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "target-type": "url",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attributes": [],
+      "type": "free streaming",
+      "end": null,
+      "direction": "forward",
+      "begin": null
+     },
+     {
+      "type": "free streaming",
+      "end": null,
+      "direction": "forward",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "ended": false,
+      "url": {
+       "resource": "https://www.deezer.com/album/791962031",
+       "id": "f5643dd7-6cb5-45ff-bcc8-e4263a21803c"
+      },
+      "target-type": "url",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "begin": null,
+      "type": "purchase for download",
+      "end": null,
+      "direction": "forward",
+      "attributes": [],
+      "target-type": "url",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "ended": false,
+      "url": {
+       "resource": "https://mora.jp/package/43000087/G010005602447N/",
+       "id": "e45b9050-c208-4659-8608-786daeac1c6d"
+      }
+     },
+     {
+      "attributes": [],
+      "type": "purchase for download",
+      "direction": "forward",
+      "end": null,
+      "begin": null,
+      "ended": false,
+      "url": {
+       "id": "ee4cc009-91ce-4d9f-ba5c-02905747c719",
+       "resource": "https://mora.jp/package/43000100/G010005602447N_44/"
+      },
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "target-type": "url",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     },
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "ended": false,
+      "url": {
+       "id": "330df865-92b4-44db-b644-8d7f8e41898c",
+       "resource": "https://mora.jp/package/43000100/G010005602447N_96/"
+      },
+      "target-type": "url",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "type": "purchase for download",
+      "direction": "forward",
+      "end": null,
+      "attributes": [],
+      "begin": null
+     },
+     {
+      "ended": false,
+      "url": {
+       "resource": "https://mora.jp/package/43000188/G010005602447N/",
+       "id": "0053632f-5aac-44a2-86e0-a51a35d6ab62"
+      },
+      "target-credit": "",
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-type": "url",
+      "attributes": [],
+      "type": "purchase for download",
+      "end": null,
+      "direction": "forward",
+      "begin": null
+     },
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "ended": false,
+      "url": {
+       "resource": "https://music.apple.com/jp/album/1827093356",
+       "id": "7662feb4-2a23-437f-bd96-d9bdb7146ec5"
+      },
+      "target-type": "url",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "type": "purchase for download",
+      "direction": "forward",
+      "end": null,
+      "attributes": [],
+      "begin": null
+     },
+     {
+      "attributes": [],
+      "type": "purchase for download",
+      "end": null,
+      "direction": "forward",
+      "begin": null,
+      "ended": false,
+      "url": {
+       "id": "16a03148-4e98-4c0d-b37e-0d2d4be46870",
+       "resource": "https://music.apple.com/us/album/1827093356"
+      },
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "target-type": "url",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     },
+     {
+      "type": "purchase for download",
+      "end": null,
+      "direction": "forward",
+      "attributes": [],
+      "begin": null,
+      "target-credit": "",
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "ended": false,
+      "url": {
+       "id": "f89ed6ab-1e33-43d4-8aa8-2983a97e364e",
+       "resource": "https://www.qobuz.com/us-en/album/end-of-summer-tame-impala/lsm42ut8u0o6a"
+      },
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-type": "url"
+     },
+     {
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "url": {
+       "resource": "https://music.apple.com/jp/album/1827093356",
+       "id": "7662feb4-2a23-437f-bd96-d9bdb7146ec5"
+      },
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {}
+     },
+     {
+      "url": {
+       "id": "16a03148-4e98-4c0d-b37e-0d2d4be46870",
+       "resource": "https://music.apple.com/us/album/1827093356"
+      },
+      "ended": false,
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "target-credit": "",
+      "target-type": "url",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attributes": [],
+      "end": null,
+      "direction": "forward",
+      "type": "streaming",
+      "begin": null
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-type": "url",
+      "target-credit": "",
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "ended": false,
+      "url": {
+       "id": "ba283ea2-34d6-4ac1-9bcf-799a26089399",
+       "resource": "https://play.qobuz.com/album/lsm42ut8u0o6a"
+      },
+      "begin": null,
+      "type": "streaming",
+      "end": null,
+      "direction": "forward",
+      "attributes": []
+     },
+     {
+      "target-type": "url",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "ended": false,
+      "url": {
+       "resource": "https://tidal.com/album/449482125",
+       "id": "476bcaa5-bc80-404d-9bed-b39537b02134"
+      },
+      "begin": null,
+      "type": "streaming",
+      "direction": "forward",
+      "end": null,
+      "attributes": []
+     }
+    ],
+    "release-group": {
+     "disambiguation": "",
+     "primary-type": "Single",
+     "secondary-types": [],
+     "id": "8d290602-2b68-4e71-b1fb-a926be4d9bbf",
+     "artist-credit": [
+      {
+       "artist": {
+        "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Tame Impala",
+        "disambiguation": "",
+        "sort-name": "Tame Impala",
+        "type": "Person",
+        "country": "AU"
+       },
+       "name": "Tame Impala",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [],
+     "first-release-date": "2025-07-17",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "title": "End of Summer"
+    },
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "quality": "normal",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   },
+   {
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "quality": "normal",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "secondary-types": [],
+     "primary-type": "Album",
+     "disambiguation": "",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "Tame Impala",
+       "artist": {
+        "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+        "disambiguation": "",
+        "name": "Tame Impala",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "sort-name": "Tame Impala",
+        "country": "AU"
+       }
+      }
+     ],
+     "id": "3ee3e2bb-2584-4f74-ba06-cdecc370a1ba",
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2025-10-17",
+     "title": "Deadbeat"
+    },
+    "relations": [
+     {
+      "begin": null,
+      "attributes": [],
+      "end": null,
+      "direction": "backward",
+      "type": "licensor",
+      "type-id": "eaaf08cf-a698-4e3b-a871-f9570f8fdab1",
+      "target-type": "artist",
+      "artist": {
+       "disambiguation": "",
+       "name": "Tame Impala",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+       "country": "AU",
+       "type": "Person",
+       "sort-name": "Tame Impala"
+      },
+      "ended": false,
+      "attribute-values": {},
+      "target-credit": "",
+      "attribute-ids": {},
+      "source-credit": ""
+     },
+     {
+      "attributes": [],
+      "type": "discogs",
+      "end": null,
+      "direction": "forward",
+      "begin": null,
+      "ended": false,
+      "url": {
+       "resource": "https://www.discogs.com/release/35424196",
+       "id": "220bb009-e4b8-4689-8fa0-4b9365f979fc"
+      },
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "target-type": "url",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc"
+     },
+     {
+      "type": "free streaming",
+      "end": null,
+      "direction": "forward",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "ended": false,
+      "url": {
+       "resource": "https://open.spotify.com/album/5WulAOx9ilWy1h8UGZ1gkI",
+       "id": "ad972490-b6c0-4839-8d2d-5eb1065d5c41"
+      },
+      "target-type": "url",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-type": "url",
+      "url": {
+       "resource": "https://www.deezer.com/album/837961612",
+       "id": "2814679e-7d9b-4da8-a798-4c8b4d09aca7"
+      },
+      "ended": false,
+      "attribute-values": {},
+      "target-credit": "",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "end": null,
+      "direction": "forward",
+      "type": "free streaming"
+     },
+     {
+      "begin": null,
+      "direction": "forward",
+      "end": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-type": "url",
+      "attribute-values": {},
+      "target-credit": "",
+      "attribute-ids": {},
+      "source-credit": "",
+      "url": {
+       "id": "74ce6b0e-a610-4a5b-a83b-f2c1640f28d9",
+       "resource": "https://music.apple.com/us/album/1836226516"
+      },
+      "ended": false
+     },
+     {
+      "ended": false,
+      "url": {
+       "id": "d3ce4515-044d-408e-b45c-6707e4e4b1df",
+       "resource": "https://www.qobuz.com/us-en/album/deadbeat-tame-impala/rh4fng8e2hwdc"
+      },
+      "target-credit": "",
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-type": "url",
+      "attributes": [],
+      "type": "purchase for download",
+      "direction": "forward",
+      "end": null,
+      "begin": null
+     },
+     {
+      "begin": null,
+      "type": "streaming",
+      "end": null,
+      "direction": "forward",
+      "attributes": [],
+      "target-type": "url",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "ended": false,
+      "url": {
+       "resource": "https://music.apple.com/us/album/1836226516",
+       "id": "74ce6b0e-a610-4a5b-a83b-f2c1640f28d9"
+      }
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-type": "url",
+      "url": {
+       "id": "05dfdd49-a027-41ff-b0d8-68c8a04a2697",
+       "resource": "https://tidal.com/album/466933846"
+      },
+      "ended": false,
+      "attribute-values": {},
+      "target-credit": "",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "end": null,
+      "direction": "forward",
+      "type": "streaming"
+     },
+     {
+      "target-type": "url",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "url": {
+       "id": "d3ce4515-044d-408e-b45c-6707e4e4b1df",
+       "resource": "https://www.qobuz.com/us-en/album/deadbeat-tame-impala/rh4fng8e2hwdc"
+      },
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "direction": "forward",
+      "end": null
+     }
+    ],
+    "packaging": "None",
+    "barcode": "196873555331",
+    "id": "e0cb9499-9a55-4384-8d4b-bf49bf560945",
+    "artist-credit": [
+     {
+      "name": "Tame Impala",
+      "artist": {
+       "type": "Person",
+       "sort-name": "Tame Impala",
+       "country": "AU",
+       "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Tame Impala"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "country": "XW",
+    "status": "Official",
+    "cover-art-archive": {
+     "back": false,
+     "front": true,
+     "count": 1,
+     "darkened": false,
+     "artwork": true
+    },
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "name": "Columbia",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "type": "Imprint"
+      }
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "title": "Deadbeat",
+    "date": "2025-10-17",
+    "disambiguation": "",
+    "release-events": [
+     {
+      "date": "2025-10-17",
+      "area": {
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "name": "[Worldwide]",
+       "type-id": null,
+       "disambiguation": "",
+       "sort-name": "[Worldwide]",
+       "type": null
+      }
+     }
+    ],
+    "asin": null
+   },
+   {
+    "asin": null,
+    "release-events": [
+     {
+      "area": {
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "disambiguation": "",
+       "name": "United States",
+       "type-id": null,
+       "type": null,
+       "sort-name": "United States"
+      },
+      "date": "2025-10-17"
+     }
+    ],
+    "disambiguation": "Dracula white fang vinyl",
+    "date": "2025-10-17",
+    "title": "Deadbeat",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "label-info": [
+     {
+      "label": {
+       "label-code": 162,
+       "sort-name": "Columbia",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "name": "Columbia",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e"
+      },
+      "catalog-number": "19802956001-S2"
+     }
+    ],
+    "status": "Official",
+    "cover-art-archive": {
+     "count": 0,
+     "darkened": false,
+     "artwork": false,
+     "back": false,
+     "front": false
+    },
+    "country": "US",
+    "id": "ebb812fb-17f8-4f6b-95dd-b7b1a9b992bc",
+    "artist-credit": [
+     {
+      "name": "Tame Impala",
+      "artist": {
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Tame Impala",
+       "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+       "country": "AU",
+       "type": "Person",
+       "sort-name": "Tame Impala"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "barcode": "198029781410",
+    "packaging": "Gatefold Cover",
+    "release-group": {
+     "primary-type": "Album",
+     "secondary-types": [],
+     "disambiguation": "",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "",
+        "name": "Tame Impala",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+        "country": "AU",
+        "type": "Person",
+        "sort-name": "Tame Impala"
+       },
+       "name": "Tame Impala"
+      }
+     ],
+     "id": "3ee3e2bb-2584-4f74-ba06-cdecc370a1ba",
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2025-10-17",
+     "title": "Deadbeat"
+    },
+    "relations": [
+     {
+      "target-credit": "",
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "ended": false,
+      "url": {
+       "id": "9a9d3c16-92af-474c-a5fe-2f202fba836c",
+       "resource": "https://www.discogs.com/release/35419597"
+      },
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "target-type": "url",
+      "type": "discogs",
+      "end": null,
+      "direction": "forward",
+      "attributes": [],
+      "begin": null
+     },
+     {
+      "target-credit": "",
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "ended": false,
+      "url": {
+       "resource": "https://storeus.tameimpala.com/products/deadbeat-dracula-white-fang-vinyl",
+       "id": "e233e126-49ed-4c1f-85d1-8bad2c8a4820"
+      },
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "target-type": "url",
+      "type": "purchase for mail-order",
+      "end": null,
+      "direction": "forward",
+      "attributes": [],
+      "begin": null
+     }
+    ],
+    "quality": "normal",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    }
+   }
+  ],
+  "release-offset": 0,
+  "release-count": 12
+ }
+}

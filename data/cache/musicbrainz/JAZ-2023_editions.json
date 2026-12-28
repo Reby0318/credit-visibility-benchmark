@@ -1,0 +1,364 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=b426f51f-8a36-4d0c-91cb-0e67409ee34e&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "release-count": 2,
+  "releases": [
+   {
+    "disambiguation": "",
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ],
+     "id": "926d3cf0-8e5a-48a3-bbc5-6d58896e0c33",
+     "artist-credit": [
+      {
+       "name": "Wayne Shorter",
+       "joinphrase": ", ",
+       "artist": {
+        "sort-name": "Shorter, Wayne",
+        "type": "Person",
+        "disambiguation": "US jazz saxophonist and composer",
+        "name": "Wayne Shorter",
+        "id": "2379937f-6e0d-46a2-b8ff-633fafd72002",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US"
+       }
+      },
+      {
+       "artist": {
+        "sort-name": "Carrington, Terri Lyne",
+        "type": "Person",
+        "disambiguation": "",
+        "name": "Terri Lyne Carrington",
+        "id": "7062af1b-b491-40a2-9d82-77dd63a33dcb",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US"
+       },
+       "joinphrase": " & ",
+       "name": "Terri Lyne Carrington"
+      },
+      {
+       "name": "Esperanza Spalding",
+       "artist": {
+        "country": "US",
+        "id": "5c12b265-5e59-44e0-b657-5cf4169f7316",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Esperanza Spalding",
+        "sort-name": "Spalding, Esperanza",
+        "type": "Person"
+       },
+       "joinphrase": " feat. "
+      },
+      {
+       "name": "Leo Genovese",
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "Argentine jazz pianist, keyboardist, and composer",
+        "name": "Leo Genovese",
+        "sort-name": "Genovese, Leo",
+        "type": "Person",
+        "country": "AR",
+        "id": "4dd70558-9e1f-48e4-81c4-2fffa19e56ed",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       }
+      }
+     ],
+     "secondary-types": [
+      "Live"
+     ],
+     "disambiguation": "",
+     "first-release-date": "2022-09-09",
+     "title": "Live at the Detroit Jazz Festival",
+     "primary-type": "Album"
+    },
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "status": "Official",
+    "title": "Live at the Detroit Jazz Festival",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "date": "2022-09-09",
+    "artist-credit": [
+     {
+      "name": "Wayne Shorter",
+      "joinphrase": ", ",
+      "artist": {
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "2379937f-6e0d-46a2-b8ff-633fafd72002",
+       "name": "Wayne Shorter",
+       "disambiguation": "US jazz saxophonist and composer",
+       "type": "Person",
+       "sort-name": "Shorter, Wayne"
+      }
+     },
+     {
+      "name": "Terri Lyne Carrington",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "7062af1b-b491-40a2-9d82-77dd63a33dcb",
+       "country": "US",
+       "sort-name": "Carrington, Terri Lyne",
+       "type": "Person",
+       "disambiguation": "",
+       "name": "Terri Lyne Carrington"
+      },
+      "joinphrase": " & "
+     },
+     {
+      "artist": {
+       "disambiguation": "",
+       "name": "Esperanza Spalding",
+       "sort-name": "Spalding, Esperanza",
+       "type": "Person",
+       "country": "US",
+       "id": "5c12b265-5e59-44e0-b657-5cf4169f7316",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": " feat. ",
+      "name": "Esperanza Spalding"
+     },
+     {
+      "artist": {
+       "country": "AR",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "4dd70558-9e1f-48e4-81c4-2fffa19e56ed",
+       "name": "Leo Genovese",
+       "disambiguation": "Argentine jazz pianist, keyboardist, and composer",
+       "type": "Person",
+       "sort-name": "Genovese, Leo"
+      },
+      "joinphrase": "",
+      "name": "Leo Genovese"
+     }
+    ],
+    "id": "2bbeb899-94f5-4c00-8587-921c7d63efd0",
+    "asin": null,
+    "quality": "normal",
+    "barcode": "708857303038",
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "back": false
+    },
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "",
+       "name": "Candid",
+       "label-code": 585,
+       "sort-name": "Candid",
+       "type": "Production",
+       "id": "809c7522-9b8c-42dc-9d3f-8e1f69771be8",
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678"
+      },
+      "catalog-number": null
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "relations": [
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "url": {
+       "resource": "https://music.apple.com/us/album/1633108567",
+       "id": "2eaa97ad-9a18-42f2-b5a9-97fd4e7216fc"
+      },
+      "begin": null,
+      "ended": false,
+      "type": "purchase for download",
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "attribute-ids": {},
+      "direction": "forward",
+      "end": null,
+      "attribute-values": {},
+      "attributes": []
+     },
+     {
+      "begin": null,
+      "url": {
+       "resource": "https://music.apple.com/us/album/1633108567",
+       "id": "2eaa97ad-9a18-42f2-b5a9-97fd4e7216fc"
+      },
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "type": "streaming",
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "attribute-ids": {},
+      "direction": "forward",
+      "end": null,
+      "attribute-values": {},
+      "attributes": []
+     }
+    ],
+    "country": "XW",
+    "release-events": [
+     {
+      "date": "2022-09-09",
+      "area": {
+       "type": null,
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null
+      }
+     }
+    ]
+   },
+   {
+    "barcode": "708857303021",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true
+    },
+    "label-info": [
+     {
+      "catalog-number": "CCD30302",
+      "label": {
+       "id": "809c7522-9b8c-42dc-9d3f-8e1f69771be8",
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678",
+       "disambiguation": "",
+       "name": "Candid",
+       "label-code": 585,
+       "sort-name": "Candid",
+       "type": "Production"
+      }
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "relations": [],
+    "country": "US",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "name": "United States",
+       "sort-name": "United States",
+       "type": null,
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98"
+      },
+      "date": "2022"
+     }
+    ],
+    "release-group": {
+     "id": "926d3cf0-8e5a-48a3-bbc5-6d58896e0c33",
+     "artist-credit": [
+      {
+       "name": "Wayne Shorter",
+       "joinphrase": ", ",
+       "artist": {
+        "type": "Person",
+        "sort-name": "Shorter, Wayne",
+        "name": "Wayne Shorter",
+        "disambiguation": "US jazz saxophonist and composer",
+        "id": "2379937f-6e0d-46a2-b8ff-633fafd72002",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US"
+       }
+      },
+      {
+       "name": "Terri Lyne Carrington",
+       "joinphrase": " & ",
+       "artist": {
+        "disambiguation": "",
+        "name": "Terri Lyne Carrington",
+        "sort-name": "Carrington, Terri Lyne",
+        "type": "Person",
+        "country": "US",
+        "id": "7062af1b-b491-40a2-9d82-77dd63a33dcb",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       }
+      },
+      {
+       "name": "Esperanza Spalding",
+       "artist": {
+        "sort-name": "Spalding, Esperanza",
+        "type": "Person",
+        "disambiguation": "",
+        "name": "Esperanza Spalding",
+        "id": "5c12b265-5e59-44e0-b657-5cf4169f7316",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US"
+       },
+       "joinphrase": " feat. "
+      },
+      {
+       "artist": {
+        "sort-name": "Genovese, Leo",
+        "type": "Person",
+        "disambiguation": "Argentine jazz pianist, keyboardist, and composer",
+        "name": "Leo Genovese",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "4dd70558-9e1f-48e4-81c4-2fffa19e56ed",
+        "country": "AR"
+       },
+       "joinphrase": "",
+       "name": "Leo Genovese"
+      }
+     ],
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "primary-type": "Album",
+     "title": "Live at the Detroit Jazz Festival",
+     "first-release-date": "2022-09-09",
+     "disambiguation": "",
+     "secondary-types": [
+      "Live"
+     ]
+    },
+    "disambiguation": "",
+    "packaging": "Gatefold Cover",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "status": "Official",
+    "title": "Live at the Detroit Jazz Festival",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "date": "2022",
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "Wayne Shorter",
+       "disambiguation": "US jazz saxophonist and composer",
+       "type": "Person",
+       "sort-name": "Shorter, Wayne",
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "2379937f-6e0d-46a2-b8ff-633fafd72002"
+      },
+      "joinphrase": "",
+      "name": "Wayne Shorter"
+     }
+    ],
+    "id": "3ae62495-5b4a-4cd4-8af7-9194075590eb",
+    "asin": null,
+    "quality": "normal"
+   }
+  ],
+  "release-offset": 0
+ }
+}

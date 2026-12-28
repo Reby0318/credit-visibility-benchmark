@@ -1,0 +1,670 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/397fe429-7c1b-4c5f-9a89-108ea5426d46?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "length": 242000,
+  "title": "Savage Remix",
+  "relations": [
+   {
+    "direction": "backward",
+    "end": null,
+    "ended": false,
+    "target-type": "artist",
+    "attributes": [],
+    "begin": null,
+    "attribute-values": {},
+    "artist": {
+     "name": "Selim Bouab",
+     "disambiguation": "",
+     "sort-name": "Bouab, Selim",
+     "id": "e15e084e-fa51-4432-916f-42efebf433e4",
+     "country": null,
+     "type": null,
+     "type-id": null
+    },
+    "target-credit": "",
+    "type": "artists and repertoire",
+    "source-credit": "",
+    "attribute-ids": {},
+    "type-id": "8dc10cef-3116-4b3d-8e3e-33ffb84a97df"
+   },
+   {
+    "attribute-ids": {},
+    "type-id": "8dc10cef-3116-4b3d-8e3e-33ffb84a97df",
+    "source-credit": "",
+    "type": "artists and repertoire",
+    "target-type": "artist",
+    "attributes": [],
+    "target-credit": "",
+    "artist": {
+     "sort-name": "Rappaport, Jonah",
+     "id": "4f43e381-7763-48d6-9901-5d1807bdeade",
+     "country": null,
+     "name": "Jonah Rappaport",
+     "disambiguation": "",
+     "type-id": null,
+     "type": null
+    },
+    "attribute-values": {},
+    "begin": null,
+    "direction": "backward",
+    "end": null,
+    "ended": false
+   },
+   {
+    "end": null,
+    "ended": false,
+    "direction": "backward",
+    "attribute-values": {},
+    "begin": null,
+    "target-credit": "",
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Jaycen Joshua",
+     "country": "US",
+     "id": "ead18ab2-410b-4778-960d-f417f3bb2a40",
+     "sort-name": "Joshua, Jaycen"
+    },
+    "target-type": "artist",
+    "attributes": [],
+    "type": "mix",
+    "source-credit": "",
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "attribute-ids": {}
+   },
+   {
+    "ended": false,
+    "end": null,
+    "direction": "backward",
+    "begin": null,
+    "attribute-values": {},
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "country": null,
+     "id": "427e6a1b-c195-4619-80d6-43d2122e9e98",
+     "sort-name": "White, Stuart",
+     "disambiguation": "",
+     "name": "Stuart White"
+    },
+    "target-credit": "",
+    "target-type": "artist",
+    "attributes": [],
+    "type": "mix",
+    "source-credit": "",
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "attribute-ids": {}
+   },
+   {
+    "target-type": "artist",
+    "attributes": [
+     "lead vocals"
+    ],
+    "attribute-values": {},
+    "begin": null,
+    "artist": {
+     "disambiguation": "",
+     "name": "Beyoncé",
+     "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+     "country": "US",
+     "sort-name": "Beyoncé",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "target-credit": "",
+    "direction": "backward",
+    "end": null,
+    "ended": false,
+    "attribute-ids": {
+     "lead vocals": "8e2a3255-87c2-4809-a174-98cb3704f1a5"
+    },
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "attribute-credits": {},
+    "type": "producer",
+    "source-credit": ""
+   },
+   {
+    "end": null,
+    "ended": false,
+    "direction": "backward",
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "id": "a03cff29-6e2d-4745-b9d7-4272ec927a00",
+     "country": null,
+     "sort-name": "J. White Did It",
+     "disambiguation": "American record producer, songwriter, and DJ",
+     "name": "J. White Did It"
+    },
+    "target-credit": "",
+    "attribute-values": {},
+    "begin": null,
+    "target-type": "artist",
+    "attributes": [],
+    "source-credit": "",
+    "type": "producer",
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "attribute-ids": {}
+   },
+   {
+    "target-type": "artist",
+    "attributes": [],
+    "target-credit": "",
+    "artist": {
+     "sort-name": "Hernández, Eddie “eMIX”",
+     "country": "US",
+     "id": "5d7a86c2-eeca-4333-a07e-7908a1e4f980",
+     "name": "Eddie “eMIX” Hernández",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person"
+    },
+    "begin": null,
+    "attribute-values": {},
+    "direction": "backward",
+    "ended": false,
+    "end": null,
+    "attribute-ids": {},
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "source-credit": "",
+    "type": "recording"
+   },
+   {
+    "type": "recording",
+    "source-credit": "",
+    "attribute-ids": {},
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "direction": "backward",
+    "end": null,
+    "ended": false,
+    "target-type": "artist",
+    "attributes": [],
+    "attribute-values": {},
+    "begin": null,
+    "target-credit": "",
+    "artist": {
+     "name": "Shawn “Source” Jarrett",
+     "disambiguation": "",
+     "sort-name": "Jarrett, Shawn “Source”",
+     "country": "US",
+     "id": "07c464c8-bec7-4c39-8fea-c19c9595edc8",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    }
+   },
+   {
+    "direction": "backward",
+    "ended": false,
+    "end": null,
+    "target-type": "artist",
+    "attributes": [],
+    "begin": null,
+    "attribute-values": {},
+    "artist": {
+     "sort-name": "White, Stuart",
+     "country": null,
+     "id": "427e6a1b-c195-4619-80d6-43d2122e9e98",
+     "name": "Stuart White",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person"
+    },
+    "target-credit": "",
+    "type": "recording",
+    "source-credit": "",
+    "attribute-ids": {},
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926"
+   },
+   {
+    "target-type": "artist",
+    "attributes": [
+     "guest",
+     "lead vocals"
+    ],
+    "artist": {
+     "disambiguation": "",
+     "name": "Beyoncé",
+     "country": "US",
+     "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+     "sort-name": "Beyoncé",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "target-credit": "",
+    "attribute-values": {},
+    "begin": null,
+    "direction": "backward",
+    "ended": false,
+    "end": null,
+    "attribute-ids": {
+     "lead vocals": "8e2a3255-87c2-4809-a174-98cb3704f1a5",
+     "guest": "b3045913-62ac-433e-9211-ac683cdf6b5c"
+    },
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-credits": {},
+    "source-credit": "",
+    "type": "vocal"
+   },
+   {
+    "source-credit": "",
+    "type": "vocal",
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-credits": {},
+    "attribute-ids": {
+     "lead vocals": "8e2a3255-87c2-4809-a174-98cb3704f1a5"
+    },
+    "end": null,
+    "ended": false,
+    "direction": "backward",
+    "target-credit": "",
+    "artist": {
+     "name": "Megan Thee Stallion",
+     "disambiguation": "",
+     "sort-name": "Megan Thee Stallion",
+     "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+     "country": "US",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "begin": null,
+    "attribute-values": {},
+    "attributes": [
+     "lead vocals"
+    ],
+    "target-type": "artist"
+   },
+   {
+    "target-type": "url",
+    "attributes": [],
+    "target-credit": "",
+    "attribute-values": {},
+    "begin": null,
+    "direction": "forward",
+    "end": null,
+    "ended": false,
+    "attribute-ids": {},
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "url": {
+     "resource": "https://open.spotify.com/track/5v4GgrXPMghOnBBLmveLac",
+     "id": "c5fb0fcd-92eb-494c-aa37-81b9537336c6"
+    },
+    "source-credit": "",
+    "type": "free streaming"
+   },
+   {
+    "source-credit": "",
+    "type": "free streaming",
+    "url": {
+     "id": "b16d8804-e33d-4a94-86d4-13227b2bfce6",
+     "resource": "https://www.deezer.com/track/946333752"
+    },
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "attribute-ids": {},
+    "end": null,
+    "ended": false,
+    "direction": "forward",
+    "target-credit": "",
+    "attribute-values": {},
+    "begin": null,
+    "target-type": "url",
+    "attributes": []
+   },
+   {
+    "attributes": [],
+    "target-type": "url",
+    "attribute-values": {},
+    "begin": null,
+    "target-credit": "",
+    "direction": "forward",
+    "ended": false,
+    "end": null,
+    "attribute-ids": {},
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "url": {
+     "resource": "https://tidal.com/track/139494756",
+     "id": "342ec9b1-2204-4bda-8f44-17f271d7cee9"
+    },
+    "type": "streaming",
+    "source-credit": ""
+   },
+   {
+    "source-credit": "",
+    "type": "performance",
+    "work": {
+     "type": "Song",
+     "title": "Savage Remix",
+     "relations": [
+      {
+       "work": {
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "iswcs": [],
+        "language": null,
+        "id": "b871ae93-0ac2-4a6e-843b-759827b60a80",
+        "attributes": [],
+        "disambiguation": "",
+        "title": "Savage",
+        "type": "Song",
+        "languages": []
+       },
+       "attribute-ids": {},
+       "type-id": "7440b539-19ab-4243-8c03-4f5942ca2218",
+       "type": "other version",
+       "source-credit": "",
+       "target-type": "work",
+       "attributes": [],
+       "attribute-values": {},
+       "begin": null,
+       "target-credit": "",
+       "direction": "backward",
+       "ended": false,
+       "end": null
+      }
+     ],
+     "languages": [
+      "eng"
+     ],
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "disambiguation": "",
+     "attributes": [],
+     "id": "ef697af9-66a2-4d92-afe9-28e3b8353388",
+     "iswcs": [],
+     "language": "eng"
+    },
+    "attribute-ids": {},
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "direction": "forward",
+    "end": null,
+    "ended": false,
+    "target-type": "work",
+    "attributes": [],
+    "target-credit": "",
+    "attribute-values": {},
+    "begin": null
+   }
+  ],
+  "artist-credit": [
+   {
+    "joinphrase": " feat. ",
+    "name": "Megan Thee Stallion",
+    "artist": {
+     "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "aliases": [
+      {
+       "type": "Search hint",
+       "locale": null,
+       "end": null,
+       "ended": false,
+       "name": "H-town Hottie",
+       "sort-name": "H-town Hottie",
+       "begin": null,
+       "primary": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e"
+      },
+      {
+       "begin": null,
+       "primary": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "Hot Girl Meg",
+       "sort-name": "Hot Girl Meg",
+       "type": "Artist name",
+       "locale": null,
+       "ended": false,
+       "end": null
+      },
+      {
+       "begin": null,
+       "primary": null,
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "name": "Megan Jovon Ruth Pete",
+       "sort-name": "Pete, Megan Jovon Ruth",
+       "type": "Legal name",
+       "locale": null,
+       "ended": false,
+       "end": null
+      },
+      {
+       "name": "Megan Pete",
+       "sort-name": "Megan Pete",
+       "type": "Artist name",
+       "locale": null,
+       "end": null,
+       "ended": false,
+       "begin": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": null
+      },
+      {
+       "primary": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "begin": null,
+       "end": null,
+       "ended": false,
+       "locale": null,
+       "type": "Artist name",
+       "sort-name": "Megan Thee Stallion",
+       "name": "Megan Thee Stallion"
+      },
+      {
+       "type": "Artist name",
+       "locale": null,
+       "ended": false,
+       "end": null,
+       "name": "Thee Stallion",
+       "sort-name": "Thee Stallion",
+       "begin": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": null
+      },
+      {
+       "locale": null,
+       "type": "Artist name",
+       "ended": false,
+       "end": null,
+       "name": "Tina Snow",
+       "sort-name": "Snow, Tina",
+       "begin": null,
+       "primary": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+      },
+      {
+       "name": "Меган Ті Сталліон",
+       "sort-name": "Меган Ті Сталліон",
+       "locale": "uk",
+       "type": "Artist name",
+       "ended": false,
+       "end": null,
+       "begin": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": false
+      },
+      {
+       "ended": false,
+       "end": null,
+       "locale": "ja",
+       "type": "Artist name",
+       "sort-name": "メーガン・ザ・スタリオン",
+       "name": "メーガン・ザ・スタリオン",
+       "primary": false,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "begin": null
+      }
+     ],
+     "sort-name": "Megan Thee Stallion",
+     "country": "US",
+     "name": "Megan Thee Stallion",
+     "type": "Person"
+    }
+   },
+   {
+    "artist": {
+     "disambiguation": "",
+     "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "aliases": [
+      {
+       "end": null,
+       "ended": false,
+       "type": "Search hint",
+       "locale": null,
+       "sort-name": "B1C",
+       "name": "B1C",
+       "primary": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "begin": null
+      },
+      {
+       "begin": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "primary": null,
+       "type": "Search hint",
+       "locale": null,
+       "end": null,
+       "ended": false,
+       "name": "Beyonce",
+       "sort-name": "Beyonce"
+      },
+      {
+       "begin": null,
+       "primary": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "type": "Search hint",
+       "locale": null,
+       "end": null,
+       "ended": false,
+       "name": "Beyonce'",
+       "sort-name": "Beyonce'"
+      },
+      {
+       "sort-name": "Beyoncé",
+       "name": "Beyoncé",
+       "end": null,
+       "ended": false,
+       "type": null,
+       "locale": "zh_Hans_CN",
+       "primary": true,
+       "type-id": null,
+       "begin": null
+      },
+      {
+       "ended": true,
+       "end": "2008-04-03",
+       "locale": "en",
+       "type": "Legal name",
+       "sort-name": "Knowles, Beyoncé Giselle",
+       "name": "Beyoncé Giselle Knowles",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "primary": false,
+       "begin": "1981-09-04"
+      },
+      {
+       "name": "Beyoncé Giselle Knowles-Carter",
+       "sort-name": "Knowles-Carter, Beyoncé Giselle",
+       "locale": "en",
+       "type": "Legal name",
+       "ended": false,
+       "end": null,
+       "begin": "2008-04-04",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "primary": false
+      },
+      {
+       "type": "Artist name",
+       "locale": "en",
+       "end": null,
+       "ended": false,
+       "name": "Beyoncé Knowles",
+       "sort-name": "Knowles, Beyoncé",
+       "begin": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": false
+      },
+      {
+       "sort-name": "Knowles-Carter, Beyoncé",
+       "name": "Beyoncé Knowles-Carter",
+       "end": null,
+       "ended": false,
+       "type": "Artist name",
+       "locale": "en",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": false,
+       "begin": null
+      },
+      {
+       "primary": null,
+       "type-id": null,
+       "begin": null,
+       "sort-name": "Queen Bey",
+       "name": "Queen Bey",
+       "ended": false,
+       "end": null,
+       "locale": null,
+       "type": null
+      },
+      {
+       "primary": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "begin": null,
+       "sort-name": "Sasha",
+       "name": "Sasha",
+       "ended": false,
+       "end": null,
+       "locale": null,
+       "type": "Search hint"
+      },
+      {
+       "ended": false,
+       "end": null,
+       "type": "Artist name",
+       "locale": "en",
+       "sort-name": "Fierce, Sasha",
+       "name": "Sasha Fierce",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": false,
+       "begin": null
+      },
+      {
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": true,
+       "begin": null,
+       "sort-name": "ビヨンセ",
+       "name": "ビヨンセ",
+       "end": null,
+       "ended": false,
+       "type": "Artist name",
+       "locale": "ja"
+      },
+      {
+       "begin": null,
+       "primary": true,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "碧昂絲",
+       "sort-name": "碧昂絲",
+       "type": "Artist name",
+       "locale": "zh_Hant_TW",
+       "end": null,
+       "ended": false
+      }
+     ],
+     "name": "Beyoncé",
+     "country": "US",
+     "sort-name": "Beyoncé",
+     "type": "Person"
+    },
+    "name": "Beyoncé",
+    "joinphrase": ""
+   }
+  ],
+  "video": false,
+  "aliases": [],
+  "isrcs": [
+   "QMCE32000145"
+  ],
+  "disambiguation": "explicit",
+  "id": "397fe429-7c1b-4c5f-9a89-108ea5426d46",
+  "first-release-date": "2020-04-29"
+ }
+}

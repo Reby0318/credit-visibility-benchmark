@@ -1,0 +1,1044 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/143f1c88-f47f-4f37-b25d-614c74269dea?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "aliases": [
+   {
+    "ended": false,
+    "sort-name": "Drivers License",
+    "type": null,
+    "end": null,
+    "primary": null,
+    "name": "Drivers License",
+    "type-id": null,
+    "locale": null,
+    "begin": null
+   }
+  ],
+  "disambiguation": "explicit",
+  "id": "143f1c88-f47f-4f37-b25d-614c74269dea",
+  "artist-credit": [
+   {
+    "joinphrase": "",
+    "name": "Olivia Rodrigo",
+    "artist": {
+     "aliases": [
+      {
+       "primary": null,
+       "end": null,
+       "type": "Legal name",
+       "sort-name": "Rodrigo, Olivia Isabel",
+       "ended": false,
+       "begin": null,
+       "locale": null,
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "name": "Olivia Isabel Rodrigo"
+      },
+      {
+       "begin": null,
+       "locale": "cs",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "Olivia Rodrigová",
+       "end": null,
+       "primary": true,
+       "type": "Artist name",
+       "sort-name": "Rodrigová, Olivia",
+       "ended": false
+      },
+      {
+       "ended": false,
+       "sort-name": "Rodriqo, Oliviya",
+       "primary": true,
+       "end": null,
+       "type": "Artist name",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "Oliviya Rodriqo",
+       "locale": "az",
+       "begin": null
+      },
+      {
+       "name": "Olīvija Rodrigo",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "locale": "lv",
+       "begin": null,
+       "ended": false,
+       "sort-name": "Rodrigo, Olīvija",
+       "type": "Artist name",
+       "end": null,
+       "primary": true
+      },
+      {
+       "begin": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "Ολίβια Ροντρίγκο",
+       "locale": "el",
+       "sort-name": "Ολίβια Ροντρίγκο",
+       "end": null,
+       "primary": true,
+       "type": "Artist name",
+       "ended": false
+      },
+      {
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "Алівія Радрыга",
+       "locale": "be",
+       "begin": null,
+       "ended": false,
+       "sort-name": "Алівія Радрыга",
+       "primary": true,
+       "end": null,
+       "type": "Artist name"
+      },
+      {
+       "locale": "bg",
+       "name": "Оливия Родриго",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "begin": null,
+       "ended": false,
+       "type": "Artist name",
+       "primary": true,
+       "end": null,
+       "sort-name": "Оливия Родриго"
+      },
+      {
+       "name": "Оливия Родриго",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "locale": "ru",
+       "begin": null,
+       "ended": false,
+       "sort-name": "Оливия Родриго",
+       "type": "Artist name",
+       "end": null,
+       "primary": true
+      },
+      {
+       "locale": "mk",
+       "name": "Оливија Родриго",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "begin": null,
+       "ended": false,
+       "type": "Artist name",
+       "primary": true,
+       "end": null,
+       "sort-name": "Оливија Родриго"
+      },
+      {
+       "ended": false,
+       "sort-name": "Оливија Родриго",
+       "primary": true,
+       "end": null,
+       "type": "Artist name",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "Оливија Родриго",
+       "locale": "sr",
+       "begin": null
+      },
+      {
+       "type": "Artist name",
+       "end": null,
+       "primary": true,
+       "sort-name": "Олівія Родріґо",
+       "ended": false,
+       "begin": null,
+       "locale": "uk",
+       "name": "Олівія Родріґо",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+      },
+      {
+       "name": "Օլիվիա Ռոդրիգո",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "locale": "hy",
+       "begin": null,
+       "ended": false,
+       "sort-name": "Օլիվիա Ռոդրիգո",
+       "type": "Artist name",
+       "end": null,
+       "primary": true
+      },
+      {
+       "locale": "he",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "אוליביה רודריגו",
+       "begin": null,
+       "ended": false,
+       "primary": true,
+       "end": null,
+       "type": "Artist name",
+       "sort-name": "אוליביה רודריגו"
+      },
+      {
+       "ended": false,
+       "sort-name": "أوليفيا رودريغو",
+       "end": null,
+       "primary": true,
+       "type": "Artist name",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "أوليفيا رودريغو",
+       "locale": "ar",
+       "begin": null
+      },
+      {
+       "begin": null,
+       "locale": "ku",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "ئۆلیڤیا ڕادریگۆ",
+       "primary": true,
+       "end": null,
+       "type": "Artist name",
+       "sort-name": "ئۆلیڤیا ڕادریگۆ",
+       "ended": false
+      },
+      {
+       "ended": false,
+       "sort-name": "اوليفيا رودريجو",
+       "primary": true,
+       "end": null,
+       "type": "Artist name",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "اوليفيا رودريجو",
+       "locale": "ar_EG",
+       "begin": null
+      },
+      {
+       "name": "اولیویا رودریگو",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "locale": "fa",
+       "begin": null,
+       "ended": false,
+       "sort-name": "اولیویا رودریگو",
+       "type": "Artist name",
+       "primary": true,
+       "end": null
+      },
+      {
+       "begin": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "اولیویا روڈریگو",
+       "locale": "pa_Arab",
+       "sort-name": "اولیویا روڈریگو",
+       "primary": true,
+       "end": null,
+       "type": "Artist name",
+       "ended": false
+      },
+      {
+       "type": "Artist name",
+       "end": null,
+       "primary": true,
+       "sort-name": "اولیویا روڈریگو",
+       "ended": false,
+       "begin": null,
+       "locale": "skr",
+       "name": "اولیویا روڈریگو",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+      },
+      {
+       "begin": null,
+       "locale": "ur",
+       "name": "اولیویا روڈریگو",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "type": "Artist name",
+       "primary": true,
+       "end": null,
+       "sort-name": "اولیویا روڈریگو",
+       "ended": false
+      },
+      {
+       "type": "Artist name",
+       "end": null,
+       "primary": true,
+       "sort-name": "ओलिभिया रोड्रिगो",
+       "ended": false,
+       "begin": null,
+       "locale": "ne",
+       "name": "ओलिभिया रोड्रिगो",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+      },
+      {
+       "begin": null,
+       "name": "ਓਲੀਵੀਆ ਰੌਡਰੀਗੋ",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "locale": "pa_Guru",
+       "sort-name": "ਓਲੀਵੀਆ ਰੌਡਰੀਗੋ",
+       "type": "Artist name",
+       "primary": true,
+       "end": null,
+       "ended": false
+      },
+      {
+       "locale": "th",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "โอลิเวีย โรดริโก",
+       "begin": null,
+       "ended": false,
+       "primary": true,
+       "end": null,
+       "type": "Artist name",
+       "sort-name": "โอลิเวีย โรดริโก"
+      },
+      {
+       "begin": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "ოლივია როდრიგო",
+       "locale": "ka",
+       "sort-name": "ოლივია როდრიგო",
+       "end": null,
+       "primary": true,
+       "type": "Artist name",
+       "ended": false
+      },
+      {
+       "sort-name": "オリヴィア・ロドリゴ",
+       "type": "Artist name",
+       "end": null,
+       "primary": true,
+       "ended": false,
+       "begin": null,
+       "name": "オリヴィア・ロドリゴ",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "locale": "ja"
+      },
+      {
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "奥利维亚·罗德里戈",
+       "locale": "zh",
+       "begin": null,
+       "ended": false,
+       "sort-name": "奥利维亚·罗德里戈",
+       "primary": true,
+       "end": null,
+       "type": "Artist name"
+      },
+      {
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "奧莉維亞·羅德里戈",
+       "locale": "zh_Hant",
+       "begin": null,
+       "ended": false,
+       "sort-name": "奧莉維亞·羅德里戈",
+       "end": null,
+       "primary": true,
+       "type": "Artist name"
+      },
+      {
+       "ended": false,
+       "primary": true,
+       "end": null,
+       "type": "Artist name",
+       "sort-name": "올리비아 로드리고",
+       "locale": "ko",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "올리비아 로드리고",
+       "begin": null
+      }
+     ],
+     "disambiguation": "US singer‐songwriter",
+     "name": "Olivia Rodrigo",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0",
+     "country": "US",
+     "type": "Person",
+     "sort-name": "Rodrigo, Olivia"
+    }
+   }
+  ],
+  "first-release-date": "2021-01-08",
+  "video": false,
+  "isrcs": [
+   "USUG12004749"
+  ],
+  "title": "drivers license",
+  "length": 242000,
+  "relations": [
+   {
+    "attribute-credits": {},
+    "ended": false,
+    "artist": {
+     "id": "bfe021d2-e761-44ad-8c77-33708ee681d9",
+     "disambiguation": "songwriter and instrumentalist",
+     "name": "Daniel Nigro",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Nigro, Daniel",
+     "country": "US"
+    },
+    "source-credit": "",
+    "attribute-ids": {
+     "percussion": "8e9abdf1-0afc-4544-b201-c6fa768d01f4"
+    },
+    "target-credit": "",
+    "attribute-values": {},
+    "target-type": "artist",
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attributes": [
+     "percussion"
+    ],
+    "type": "instrument",
+    "direction": "backward",
+    "end": null,
+    "begin": null
+   },
+   {
+    "target-type": "artist",
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attribute-credits": {},
+    "ended": false,
+    "artist": {
+     "disambiguation": "songwriter and instrumentalist",
+     "name": "Daniel Nigro",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "bfe021d2-e761-44ad-8c77-33708ee681d9",
+     "country": "US",
+     "type": "Person",
+     "sort-name": "Nigro, Daniel"
+    },
+    "attribute-ids": {
+     "drums (drum set)": "12092505-6ee1-46af-a15a-b5b468b6b155"
+    },
+    "source-credit": "",
+    "attribute-values": {},
+    "target-credit": "",
+    "begin": null,
+    "attributes": [
+     "drums (drum set)"
+    ],
+    "end": null,
+    "direction": "backward",
+    "type": "instrument"
+   },
+   {
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "target-type": "artist",
+    "attribute-values": {},
+    "target-credit": "",
+    "attribute-ids": {
+     "synthesizer": "4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    "source-credit": "",
+    "attribute-credits": {},
+    "ended": false,
+    "artist": {
+     "sort-name": "Nigro, Daniel",
+     "type": "Person",
+     "country": "US",
+     "id": "bfe021d2-e761-44ad-8c77-33708ee681d9",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Daniel Nigro",
+     "disambiguation": "songwriter and instrumentalist"
+    },
+    "begin": null,
+    "end": null,
+    "direction": "backward",
+    "type": "instrument",
+    "attributes": [
+     "synthesizer"
+    ]
+   },
+   {
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "target-type": "artist",
+    "target-credit": "",
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {
+     "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+    },
+    "attribute-credits": {},
+    "ended": false,
+    "artist": {
+     "disambiguation": "songwriter and instrumentalist",
+     "name": "Daniel Nigro",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "bfe021d2-e761-44ad-8c77-33708ee681d9",
+     "country": "US",
+     "type": "Person",
+     "sort-name": "Nigro, Daniel"
+    },
+    "begin": null,
+    "type": "instrument",
+    "direction": "backward",
+    "end": null,
+    "attributes": [
+     "piano"
+    ]
+   },
+   {
+    "begin": null,
+    "attributes": [
+     "bass guitar"
+    ],
+    "type": "instrument",
+    "direction": "backward",
+    "end": null,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "target-type": "artist",
+    "ended": false,
+    "artist": {
+     "name": "Daniel Nigro",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "songwriter and instrumentalist",
+     "id": "bfe021d2-e761-44ad-8c77-33708ee681d9",
+     "country": "US",
+     "sort-name": "Nigro, Daniel",
+     "type": "Person"
+    },
+    "attribute-credits": {},
+    "target-credit": "",
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {
+     "bass guitar": "17f9f065-2312-4a24-8309-6f6dd63e2e33"
+    }
+   },
+   {
+    "begin": null,
+    "end": null,
+    "direction": "backward",
+    "type": "mix",
+    "attributes": [],
+    "target-type": "artist",
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "target-credit": "",
+    "artist": {
+     "type": "Person",
+     "sort-name": "McCarthy, Mitch",
+     "country": null,
+     "id": "753f1290-adc9-4739-99f5-9fef3a088f14",
+     "disambiguation": "mixer",
+     "name": "Mitch McCarthy",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "ended": false
+   },
+   {
+    "begin": "2021",
+    "attributes": [],
+    "type": "phonographic copyright",
+    "direction": "backward",
+    "end": "2021",
+    "target-type": "artist",
+    "type-id": "7fd5fbc0-fbf4-4d04-be23-417d50a4dc30",
+    "ended": true,
+    "artist": {
+     "disambiguation": "US singer‐songwriter",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Olivia Rodrigo",
+     "id": "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0",
+     "country": "US",
+     "type": "Person",
+     "sort-name": "Rodrigo, Olivia"
+    },
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-credit": "",
+    "attribute-values": {}
+   },
+   {
+    "begin": null,
+    "attributes": [],
+    "direction": "backward",
+    "end": null,
+    "type": "producer",
+    "target-type": "artist",
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "ended": false,
+    "artist": {
+     "disambiguation": "songwriter and instrumentalist",
+     "name": "Daniel Nigro",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "bfe021d2-e761-44ad-8c77-33708ee681d9",
+     "country": "US",
+     "type": "Person",
+     "sort-name": "Nigro, Daniel"
+    },
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "target-credit": ""
+   },
+   {
+    "begin": null,
+    "type": "programming",
+    "direction": "backward",
+    "end": null,
+    "attributes": [
+     "drum machine"
+    ],
+    "target-type": "artist",
+    "type-id": "36c50022-44e0-488d-994b-33f11d20301e",
+    "source-credit": "",
+    "attribute-ids": {
+     "drum machine": "ce0eed13-58d8-4744-8ad0-b7d6182a2d0f"
+    },
+    "target-credit": "",
+    "attribute-values": {},
+    "artist": {
+     "type": "Person",
+     "sort-name": "Nigro, Daniel",
+     "country": "US",
+     "id": "bfe021d2-e761-44ad-8c77-33708ee681d9",
+     "disambiguation": "songwriter and instrumentalist",
+     "name": "Daniel Nigro",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "ended": false,
+    "attribute-credits": {}
+   },
+   {
+    "target-type": "artist",
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-credit": "",
+    "attribute-values": {},
+    "artist": {
+     "disambiguation": "songwriter and instrumentalist",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Daniel Nigro",
+     "id": "bfe021d2-e761-44ad-8c77-33708ee681d9",
+     "country": "US",
+     "type": "Person",
+     "sort-name": "Nigro, Daniel"
+    },
+    "ended": false,
+    "begin": null,
+    "type": "recording",
+    "end": null,
+    "direction": "backward",
+    "attributes": []
+   },
+   {
+    "begin": null,
+    "attributes": [
+     "assistant"
+    ],
+    "end": null,
+    "direction": "backward",
+    "type": "recording",
+    "target-type": "artist",
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Dan Viafore",
+     "disambiguation": "",
+     "id": "e6e49237-c318-4c47-8508-af20db272fef",
+     "country": "US",
+     "sort-name": "Viafore, Dan",
+     "type": "Person"
+    },
+    "ended": false,
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "source-credit": "",
+    "attribute-values": {},
+    "target-credit": ""
+   },
+   {
+    "target-type": "artist",
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "source-credit": "",
+    "attribute-ids": {
+     "background vocals": "75052401-7340-4e5b-a71d-ea024a128849"
+    },
+    "target-credit": "",
+    "attribute-values": {},
+    "artist": {
+     "sort-name": "Nigro, Daniel",
+     "type": "Person",
+     "country": "US",
+     "id": "bfe021d2-e761-44ad-8c77-33708ee681d9",
+     "name": "Daniel Nigro",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "songwriter and instrumentalist"
+    },
+    "ended": false,
+    "attribute-credits": {},
+    "begin": null,
+    "type": "vocal",
+    "end": null,
+    "direction": "backward",
+    "attributes": [
+     "background vocals"
+    ]
+   },
+   {
+    "type": "vocal",
+    "end": null,
+    "direction": "backward",
+    "attributes": [],
+    "begin": null,
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-credit": "",
+    "attribute-values": {},
+    "ended": false,
+    "artist": {
+     "sort-name": "Rodrigo, Olivia",
+     "type": "Person",
+     "country": "US",
+     "id": "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Olivia Rodrigo",
+     "disambiguation": "US singer‐songwriter"
+    },
+    "target-type": "artist",
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa"
+   },
+   {
+    "end": null,
+    "direction": "forward",
+    "type": "free streaming",
+    "attributes": [],
+    "begin": null,
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "target-credit": "",
+    "url": {
+     "id": "cc28afa6-6fdf-4af1-b450-ba51a4355a98",
+     "resource": "https://music.youtube.com/watch?v=l0txe6yk8Kc"
+    },
+    "ended": false,
+    "target-type": "url",
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c"
+   },
+   {
+    "target-type": "url",
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-credit": "",
+    "attribute-values": {},
+    "ended": false,
+    "url": {
+     "resource": "https://open.spotify.com/track/5wANPM4fQCJwkGd4rN57mH",
+     "id": "1db73f02-7bcf-445c-ae3e-43a63a11be36"
+    },
+    "begin": null,
+    "type": "free streaming",
+    "end": null,
+    "direction": "forward",
+    "attributes": []
+   },
+   {
+    "target-type": "url",
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "ended": false,
+    "url": {
+     "resource": "https://open.spotify.com/track/7JjvawRgT9c8bTlSJPhabt",
+     "id": "d2716a7b-2ef6-43d8-971b-b1efcc8ab2b0"
+    },
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-credit": "",
+    "attribute-values": {},
+    "begin": null,
+    "attributes": [],
+    "type": "free streaming",
+    "direction": "forward",
+    "end": null
+   },
+   {
+    "attributes": [],
+    "type": "free streaming",
+    "end": null,
+    "direction": "forward",
+    "begin": null,
+    "ended": false,
+    "url": {
+     "id": "3a8abc86-78a7-450c-af22-0c7f7da5c52a",
+     "resource": "https://www.deezer.com/track/1378342592"
+    },
+    "target-credit": "",
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {},
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "target-type": "url"
+   },
+   {
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "target-credit": "",
+    "url": {
+     "resource": "https://music.apple.com/gb/song/1866426349",
+     "id": "8df69f04-105d-4eb8-a319-f0f67411f1f3"
+    },
+    "ended": false,
+    "target-type": "url",
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "direction": "forward",
+    "end": null,
+    "type": "purchase for download",
+    "attributes": [],
+    "begin": null
+   },
+   {
+    "url": {
+     "id": "a7bcb417-e206-4018-962b-182fa71da7e4",
+     "resource": "https://music.apple.com/us/song/1560735424"
+    },
+    "ended": false,
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "target-credit": "",
+    "target-type": "url",
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "attributes": [],
+    "direction": "forward",
+    "end": null,
+    "type": "purchase for download",
+    "begin": null
+   },
+   {
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "target-type": "url",
+    "attribute-values": {},
+    "target-credit": "",
+    "attribute-ids": {},
+    "source-credit": "",
+    "url": {
+     "resource": "https://music.apple.com/gb/song/1866426349",
+     "id": "8df69f04-105d-4eb8-a319-f0f67411f1f3"
+    },
+    "ended": false,
+    "begin": null,
+    "end": null,
+    "direction": "forward",
+    "type": "streaming",
+    "attributes": []
+   },
+   {
+    "type": "streaming",
+    "end": null,
+    "direction": "forward",
+    "attributes": [],
+    "begin": null,
+    "target-credit": "",
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {},
+    "ended": false,
+    "url": {
+     "id": "a7bcb417-e206-4018-962b-182fa71da7e4",
+     "resource": "https://music.apple.com/us/song/1560735424"
+    },
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "target-type": "url"
+   },
+   {
+    "attributes": [],
+    "direction": "forward",
+    "end": null,
+    "type": "streaming",
+    "begin": null,
+    "url": {
+     "resource": "https://tidal.com/track/184786871",
+     "id": "51ad0d99-53bd-4f0d-8fd6-1d1f8ab99194"
+    },
+    "ended": false,
+    "attribute-values": {},
+    "target-credit": "",
+    "attribute-ids": {},
+    "source-credit": "",
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "target-type": "url"
+   },
+   {
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "target-type": "url",
+    "url": {
+     "id": "85bdca99-a77f-45bd-a3c5-d7d0e197af97",
+     "resource": "https://tidal.com/track/486949862"
+    },
+    "ended": false,
+    "attribute-values": {},
+    "target-credit": "",
+    "attribute-ids": {},
+    "source-credit": "",
+    "begin": null,
+    "attributes": [],
+    "direction": "forward",
+    "end": null,
+    "type": "streaming"
+   },
+   {
+    "attributes": [],
+    "type": "performance",
+    "end": null,
+    "direction": "forward",
+    "begin": null,
+    "work": {
+     "id": "ebc51e4e-ba7d-47ec-8368-546b4dc91dbc",
+     "languages": [
+      "eng"
+     ],
+     "language": "eng",
+     "iswcs": [
+      "T-303.182.354-4"
+     ],
+     "disambiguation": "",
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "type": "Song",
+     "title": "drivers license",
+     "relations": [
+      {
+       "target-type": "artist",
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "source-credit": "",
+       "attribute-ids": {},
+       "target-credit": "Daniel Leonard Nigro",
+       "attribute-values": {},
+       "artist": {
+        "id": "bfe021d2-e761-44ad-8c77-33708ee681d9",
+        "name": "Daniel Nigro",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "songwriter and instrumentalist",
+        "sort-name": "Nigro, Daniel",
+        "type": "Person",
+        "country": "US"
+       },
+       "ended": false,
+       "begin": null,
+       "type": "writer",
+       "direction": "backward",
+       "end": null,
+       "attributes": []
+      },
+      {
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "target-type": "artist",
+       "artist": {
+        "id": "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0",
+        "disambiguation": "US singer‐songwriter",
+        "name": "Olivia Rodrigo",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "sort-name": "Rodrigo, Olivia",
+        "country": "US"
+       },
+       "ended": false,
+       "target-credit": "",
+       "attribute-values": {},
+       "source-credit": "",
+       "attribute-ids": {},
+       "begin": null,
+       "attributes": [],
+       "type": "writer",
+       "direction": "backward",
+       "end": null
+      },
+      {
+       "target-type": "url",
+       "type-id": "b80dff64-9560-445a-b824-c8b432d77a52",
+       "ended": false,
+       "url": {
+        "id": "5323bb22-2286-4e35-9d39-816ed3ac3536",
+        "resource": "https://secondhandsongs.com/work/249938"
+       },
+       "source-credit": "",
+       "attribute-ids": {},
+       "target-credit": "",
+       "attribute-values": {},
+       "begin": null,
+       "attributes": [],
+       "type": "secondhandsongs",
+       "end": null,
+       "direction": "backward"
+      },
+      {
+       "attribute-ids": {},
+       "source-credit": "",
+       "attribute-values": {},
+       "target-credit": "",
+       "url": {
+        "resource": "https://www.wikidata.org/wiki/Q104774451",
+        "id": "021d7991-e23d-42a0-9294-4aa470f8481f"
+       },
+       "ended": false,
+       "target-type": "url",
+       "type-id": "587fdd8f-080e-46a9-97af-6425ebbcb3a2",
+       "direction": "backward",
+       "end": null,
+       "type": "wikidata",
+       "attributes": [],
+       "begin": null
+      },
+      {
+       "work": {
+        "attributes": [],
+        "title": "Loyal Viewer",
+        "type": "Song",
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "disambiguation": "",
+        "iswcs": [],
+        "language": null,
+        "id": "9df5e9aa-b9f5-454c-92ed-a796cfb5d3cb",
+        "languages": []
+       },
+       "begin": null,
+       "type": "other version",
+       "direction": "forward",
+       "end": null,
+       "attributes": [
+        "parody"
+       ],
+       "type-id": "7440b539-19ab-4243-8c03-4f5942ca2218",
+       "target-type": "work",
+       "target-credit": "",
+       "attribute-values": {},
+       "source-credit": "",
+       "attribute-ids": {
+        "parody": "d73de9d3-934b-419c-8c83-2e48a5773b14"
+       },
+       "ended": false
+      },
+      {
+       "type-id": "7440b539-19ab-4243-8c03-4f5942ca2218",
+       "target-type": "work",
+       "ended": false,
+       "target-credit": "",
+       "attribute-values": {},
+       "source-credit": "",
+       "attribute-ids": {
+        "translated": "ed11fcb1-5a18-4e1d-b12c-633ed19c8ee1"
+       },
+       "work": {
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "iswcs": [],
+        "disambiguation": "Spanish version, Kevin & Karla",
+        "language": null,
+        "id": "b102620f-0b0a-4ae2-8252-c85e972656bd",
+        "languages": [],
+        "attributes": [],
+        "title": "Driver License",
+        "type": "Song"
+       },
+       "begin": null,
+       "attributes": [
+        "translated"
+       ],
+       "type": "other version",
+       "direction": "forward",
+       "end": null
+      }
+     ],
+     "attributes": []
+    },
+    "ended": false,
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-credit": "",
+    "attribute-values": {},
+    "target-type": "work",
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0"
+   }
+  ]
+ }
+}

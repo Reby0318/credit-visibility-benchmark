@@ -1,0 +1,5262 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=1ab009f2-d713-4f85-b4a3-c383c344e24a&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "release-count": 18,
+  "releases": [
+   {
+    "release-events": [
+     {
+      "date": "2019-11-17",
+      "area": {
+       "name": "[Worldwide]",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "sort-name": "[Worldwide]"
+      }
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true
+    },
+    "title": "Watermelon Sugar",
+    "barcode": "886448132844",
+    "asin": null,
+    "packaging": "None",
+    "date": "2019-11-17",
+    "relations": [
+     {
+      "type": "free streaming",
+      "attribute-ids": {},
+      "url": {
+       "id": "d3bb085b-a9bc-40c5-a7d1-608b3abb76ef",
+       "resource": "https://open.spotify.com/album/659e2eKbsMH0vYCs5qgFmy"
+      },
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "attribute-values": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     }
+    ],
+    "release-group": {
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "title": "Watermelon Sugar",
+     "id": "df371262-5776-4e48-8b41-400425963815",
+     "primary-type": "Single",
+     "secondary-type-ids": [],
+     "first-release-date": "2019-11-16",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "name": "Harry Styles",
+       "joinphrase": "",
+       "artist": {
+        "sort-name": "Styles, Harry",
+        "country": "GB",
+        "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+        "type": "Person",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Harry Styles"
+       }
+      }
+     ],
+     "disambiguation": ""
+    },
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "type": "Imprint",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "name": "Columbia"
+      }
+     }
+    ],
+    "id": "01fb6758-1fac-4f35-a978-39ff256191db",
+    "quality": "normal",
+    "disambiguation": "",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "country": "XW",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "name": "Harry Styles",
+      "artist": {
+       "country": "GB",
+       "sort-name": "Styles, Harry",
+       "type": "Person",
+       "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Harry Styles"
+      },
+      "joinphrase": ""
+     }
+    ]
+   },
+   {
+    "label-info": [
+     {
+      "label": {
+       "sort-name": "Legacy",
+       "label-code": 2361,
+       "id": "45ffe1d8-92da-4750-9a4a-f42861f46e2c",
+       "type": "Reissue Production",
+       "disambiguation": "reissue division of Sony Music Entertainment",
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c",
+       "name": "Legacy"
+      },
+      "catalog-number": null
+     }
+    ],
+    "id": "393109cf-5ef7-4781-844c-ea3bbb0a08bd",
+    "quality": "normal",
+    "release-group": {
+     "primary-type": "Album",
+     "id": "10b89412-f61a-4dac-80b7-c46f2f9f6848",
+     "title": "Hot Summer Party Mix",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2023-04-14",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "secondary-types": [
+      "Compilation"
+     ],
+     "artist-credit": [
+      {
+       "name": "Summer Hits",
+       "artist": {
+        "sort-name": "Various Artists",
+        "country": null,
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "type": "Other",
+        "disambiguation": "add compilations to this artist",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "name": "Various Artists"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "disambiguation": ""
+    },
+    "country": null,
+    "status": "Official",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type": "Other",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "country": null,
+       "sort-name": "Various Artists",
+       "name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "disambiguation": "add compilations to this artist"
+      },
+      "name": "Summer Hits"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "disambiguation": "",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "title": "Hot Summer Party Mix",
+    "cover-art-archive": {
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "back": false,
+     "count": 1
+    },
+    "barcode": "196871002769",
+    "release-events": [
+     {
+      "area": null,
+      "date": "2023-04-14"
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "relations": [
+     {
+      "attributes": [],
+      "url": {
+       "id": "9d7f7cb5-51ed-46ba-9ff3-a4d205f2324c",
+       "resource": "https://open.spotify.com/album/5FqSRkuSXJ01hmYtMxOUMC"
+      },
+      "type": "free streaming",
+      "attribute-ids": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null
+     }
+    ],
+    "asin": null,
+    "date": "2023-04-14",
+    "packaging": "None"
+   },
+   {
+    "date": "2019-12-06",
+    "packaging": "None",
+    "asin": null,
+    "relations": [
+     {
+      "url": {
+       "id": "c85de62c-a98e-4425-a488-6100d1c029b5",
+       "resource": "https://open.spotify.com/album/5SL9nXZYZZl68bHwaM8uLa"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "attribute-ids": {},
+      "direction": "forward",
+      "target-type": "url",
+      "source-credit": "",
+      "target-credit": "",
+      "ended": true,
+      "begin": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "end": null
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "release-events": [
+     {
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-06"
+     }
+    ],
+    "barcode": "886448166979",
+    "title": "Adore You",
+    "cover-art-archive": {
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "back": false,
+     "count": 1
+    },
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "disambiguation": "",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "name": "Harry Styles",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "type": "Person",
+       "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+       "country": "GB",
+       "sort-name": "Styles, Harry"
+      },
+      "name": "Harry Styles"
+     }
+    ],
+    "country": "XW",
+    "status": "Official",
+    "release-group": {
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "name": "Harry Styles",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+        "type": "Person",
+        "sort-name": "Styles, Harry",
+        "country": "GB"
+       },
+       "name": "Harry Styles"
+      }
+     ],
+     "disambiguation": "",
+     "id": "67603251-ca6e-46dd-9d1c-7668121e3e2a",
+     "primary-type": "Single",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "title": "Adore You",
+     "first-release-date": "2019-12-06",
+     "secondary-type-ids": []
+    },
+    "quality": "normal",
+    "id": "5664277a-69c0-4730-87cc-005021cfeb3a",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "type": "Imprint",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "name": "Columbia"
+      }
+     }
+    ]
+   },
+   {
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "release-events": [
+     {
+      "date": "2019-12-13",
+      "area": {
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "sort-name": "Europe",
+       "name": "Europe",
+       "disambiguation": "",
+       "type-id": null
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "United States",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type": null,
+       "sort-name": "United States"
+      }
+     }
+    ],
+    "barcode": "194397051414",
+    "cover-art-archive": {
+     "front": true,
+     "darkened": false,
+     "count": 15,
+     "back": true,
+     "artwork": true
+    },
+    "title": "Fine Line",
+    "packaging": "Gatefold Cover",
+    "date": "2019-12-13",
+    "asin": null,
+    "relations": [
+     {
+      "type": "discogs",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "id": "de743331-fadf-43ef-bfd7-9367c29a12be",
+       "resource": "https://www.discogs.com/release/14510978"
+      },
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-values": {},
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url"
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-values": {},
+      "type": "discogs",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "resource": "https://www.discogs.com/release/14552957",
+       "id": "09d521df-203a-4f5a-8e2f-bd1bcb9e57c3"
+      }
+     }
+    ],
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "country": "GB",
+        "sort-name": "Styles, Harry",
+        "type": "Person",
+        "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Harry Styles"
+       },
+       "name": "Harry Styles"
+      }
+     ],
+     "first-release-date": "2019-12-13",
+     "secondary-type-ids": [],
+     "id": "b9990da8-7953-4e64-aea5-065ca9cd3cb7",
+     "primary-type": "Album",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Fine Line"
+    },
+    "quality": "normal",
+    "id": "5c8a772d-fb0a-46ab-a5d8-6317546b727a",
+    "label-info": [
+     {
+      "label": {
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "type": "Imprint",
+       "label-code": 162,
+       "sort-name": "Columbia",
+       "name": "Columbia",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      },
+      "catalog-number": "19439705141"
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "disambiguation": "",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "name": "Harry Styles",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Harry Styles",
+       "country": "GB",
+       "sort-name": "Styles, Harry",
+       "type": "Person",
+       "id": "7eb1ce54-a355-41f9-8d68-e018b096d427"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "status": "Official",
+    "country": "XE"
+   },
+   {
+    "cover-art-archive": {
+     "artwork": true,
+     "back": false,
+     "count": 1,
+     "darkened": false,
+     "front": true
+    },
+    "title": "Fine Line",
+    "barcode": "886448022213",
+    "release-events": [
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Afghanistan",
+       "id": "aa95182f-df0a-3ad6-8bfb-4b63482cd276",
+       "iso-3166-1-codes": [
+        "AF"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Afghanistan"
+      }
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Albania",
+       "sort-name": "Albania",
+       "id": "1c69b790-b46b-3e92-b6b4-93b4364badbc",
+       "iso-3166-1-codes": [
+        "AL"
+       ],
+       "type": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "name": "Algeria",
+       "type-id": null,
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "DZ"
+       ],
+       "type": null,
+       "id": "28242750-534a-326b-8ed6-1b03dfb88cd0",
+       "sort-name": "Algeria"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "AD"
+       ],
+       "id": "e01da61e-99a8-3c76-a27d-774c3f4982f0",
+       "sort-name": "Andorra",
+       "name": "Andorra",
+       "type-id": null,
+       "disambiguation": ""
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "sort-name": "Angola",
+       "type": null,
+       "iso-3166-1-codes": [
+        "AO"
+       ],
+       "id": "2afd5d6a-5fee-3836-8783-44d0ec9ac115",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Angola"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "sort-name": "Anguilla",
+       "iso-3166-1-codes": [
+        "AI"
+       ],
+       "type": null,
+       "id": "eed9e8bb-b48f-30af-95f5-f178762ee515",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Anguilla"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "id": "2a8cc14f-8d47-389b-b54d-e94312b23d27",
+       "type": null,
+       "iso-3166-1-codes": [
+        "AG"
+       ],
+       "sort-name": "Antigua and Barbuda",
+       "name": "Antigua and Barbuda",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Argentina",
+       "sort-name": "Argentina",
+       "id": "0df04709-c7d8-3b55-a6ea-f3e5069a947b",
+       "type": null,
+       "iso-3166-1-codes": [
+        "AR"
+       ]
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "sort-name": "Armenia",
+       "type": null,
+       "iso-3166-1-codes": [
+        "AM"
+       ],
+       "id": "6474fa20-e0d6-3ef2-95ce-a6f73408cd5e",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Armenia"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "AU"
+       ],
+       "type": null,
+       "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+       "sort-name": "Australia",
+       "name": "Australia",
+       "type-id": null,
+       "disambiguation": ""
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "name": "Austria",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "AT"
+       ],
+       "id": "caac77d1-a5c8-3e6e-8e27-90b44dcc1446",
+       "sort-name": "Austria"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Azerbaijan",
+       "sort-name": "Azerbaijan",
+       "type": null,
+       "iso-3166-1-codes": [
+        "AZ"
+       ],
+       "id": "b211ad01-2f7d-32e9-80ed-cfd6c9eb6845"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Bahamas",
+       "type": null,
+       "iso-3166-1-codes": [
+        "BS"
+       ],
+       "id": "f8b33963-7364-33be-8c6c-5ab2e1075ae1",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Bahamas"
+      }
+     },
+     {
+      "area": {
+       "id": "65f4f7a6-d3c1-3a6b-a726-85e147d555b7",
+       "iso-3166-1-codes": [
+        "BH"
+       ],
+       "type": null,
+       "sort-name": "Bahrain",
+       "name": "Bahrain",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Bangladesh",
+       "type-id": null,
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "BD"
+       ],
+       "type": null,
+       "id": "20395c3e-610c-34fd-9995-6b6f299121f2",
+       "sort-name": "Bangladesh"
+      }
+     },
+     {
+      "area": {
+       "sort-name": "Barbados",
+       "iso-3166-1-codes": [
+        "BB"
+       ],
+       "type": null,
+       "id": "e5d8d205-81d3-3cd3-8956-d5aaa0c0173f",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Barbados"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Belarus",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "660e3c48-b301-3c8c-9708-0f71d5d094d6",
+       "type": null,
+       "iso-3166-1-codes": [
+        "BY"
+       ],
+       "sort-name": "Belarus"
+      }
+     },
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Belgium",
+       "sort-name": "Belgium",
+       "type": null,
+       "iso-3166-1-codes": [
+        "BE"
+       ],
+       "id": "5b8a5ee5-0bb3-34cf-9a75-c27c44e341fc"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "sort-name": "Belize",
+       "type": null,
+       "iso-3166-1-codes": [
+        "BZ"
+       ],
+       "id": "6bf45af6-f1bf-357c-91b5-9593a9c32cb0",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Belize"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Benin",
+       "sort-name": "Benin",
+       "type": null,
+       "iso-3166-1-codes": [
+        "BJ"
+       ],
+       "id": "1f72ee74-2d3f-3a40-846b-e3d780b73dd2"
+      }
+     },
+     {
+      "area": {
+       "id": "df3bbd94-6a4c-3fc3-bb6e-cd701623db8a",
+       "iso-3166-1-codes": [
+        "BM"
+       ],
+       "type": null,
+       "sort-name": "Bermuda",
+       "name": "Bermuda",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "id": "2cbd5484-647d-3752-8acd-933ced4f9a24",
+       "iso-3166-1-codes": [
+        "BT"
+       ],
+       "type": null,
+       "sort-name": "Bhutan",
+       "name": "Bhutan",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Bolivia",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "BO"
+       ],
+       "id": "a5aed4a3-8ce1-3ab3-bfee-b008cff6b857",
+       "sort-name": "Bolivia"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Bosnia and Herzegovina",
+       "sort-name": "Bosnia and Herzegovina",
+       "id": "f2b64f81-6d36-35b3-94b9-5ba53d693914",
+       "iso-3166-1-codes": [
+        "BA"
+       ],
+       "type": null
+      }
+     },
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "BW"
+       ],
+       "type": null,
+       "id": "e5e11b08-d26d-341c-af28-69d3c26607f7",
+       "sort-name": "Botswana",
+       "name": "Botswana",
+       "type-id": null,
+       "disambiguation": ""
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+       "iso-3166-1-codes": [
+        "BR"
+       ],
+       "type": null,
+       "sort-name": "Brazil",
+       "name": "Brazil",
+       "disambiguation": "",
+       "type-id": null
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "British Virgin Islands",
+       "sort-name": "British Virgin Islands",
+       "id": "8562c2e5-eabb-3fad-96f2-f536a93a2957",
+       "iso-3166-1-codes": [
+        "VG"
+       ],
+       "type": null
+      }
+     },
+     {
+      "area": {
+       "id": "5d1fe672-9c9a-3d58-a221-4b23e9274709",
+       "iso-3166-1-codes": [
+        "BN"
+       ],
+       "type": null,
+       "sort-name": "Brunei",
+       "name": "Brunei",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Bulgaria",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "BG"
+       ],
+       "id": "114c14ad-9776-34e9-81b0-6299507f3771",
+       "sort-name": "Bulgaria"
+      }
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Burkina Faso",
+       "sort-name": "Burkina Faso",
+       "id": "5f886d01-5c12-3abb-b8be-d758b282ab05",
+       "iso-3166-1-codes": [
+        "BF"
+       ],
+       "type": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Burundi",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "BI"
+       ],
+       "id": "bd96f09c-c2a8-3996-b52f-291521b688c0",
+       "sort-name": "Burundi"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Cambodia",
+       "type": null,
+       "iso-3166-1-codes": [
+        "KH"
+       ],
+       "id": "ee26e886-87f5-33a2-8e8e-f9591490426d",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Cambodia"
+      }
+     },
+     {
+      "area": {
+       "sort-name": "Cameroon",
+       "type": null,
+       "iso-3166-1-codes": [
+        "CM"
+       ],
+       "id": "bf132644-e3ee-3bfc-9323-7f82824e4945",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Cameroon"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "name": "Canada",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "CA"
+       ],
+       "id": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+       "sort-name": "Canada"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "sort-name": "Cape Verde",
+       "id": "41d328a3-01da-35c2-b26e-69c56d7121d1",
+       "type": null,
+       "iso-3166-1-codes": [
+        "CV"
+       ],
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Cape Verde"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Cayman Islands",
+       "sort-name": "Cayman Islands",
+       "id": "5dd25184-711c-3e6a-b089-572cd095f287",
+       "iso-3166-1-codes": [
+        "KY"
+       ],
+       "type": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Central African Republic",
+       "id": "863f49fc-16d0-3fa8-beae-242fc8ab114b",
+       "iso-3166-1-codes": [
+        "CF"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Central African Republic"
+      }
+     },
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Chad",
+       "sort-name": "Chad",
+       "iso-3166-1-codes": [
+        "TD"
+       ],
+       "type": null,
+       "id": "6ce82d72-8123-3365-ab34-7b20581a34cf"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "id": "82d5f4d6-aed4-3ff5-81d1-5363ac6e97a7",
+       "type": null,
+       "iso-3166-1-codes": [
+        "CL"
+       ],
+       "sort-name": "Chile",
+       "name": "Chile",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "CN"
+       ],
+       "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+       "sort-name": "China",
+       "name": "China",
+       "type-id": null,
+       "disambiguation": ""
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "id": "02b60d8d-7164-339d-868d-22d147d9f74a",
+       "type": null,
+       "iso-3166-1-codes": [
+        "CO"
+       ],
+       "sort-name": "Colombia",
+       "name": "Colombia",
+       "disambiguation": "",
+       "type-id": null
+      }
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Comoros",
+       "sort-name": "Comoros",
+       "id": "f8002d93-3b43-3bb7-84dd-4766ff7e5b3b",
+       "type": null,
+       "iso-3166-1-codes": [
+        "KM"
+       ]
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Congo",
+       "iso-3166-1-codes": [
+        "CG"
+       ],
+       "type": null,
+       "id": "185bc3c4-4c5a-3f69-9384-7c280dfdf072",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Congo"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Costa Rica",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "ba544658-8266-36cb-ac0e-3bdfbf52cb00",
+       "type": null,
+       "iso-3166-1-codes": [
+        "CR"
+       ],
+       "sort-name": "Costa Rica"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Côte d'Ivoire",
+       "type": null,
+       "iso-3166-1-codes": [
+        "CI"
+       ],
+       "id": "e56e3d7a-4b90-3546-8450-49548050924a",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Côte d'Ivoire"
+      }
+     },
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Croatia",
+       "sort-name": "Croatia",
+       "iso-3166-1-codes": [
+        "HR"
+       ],
+       "type": null,
+       "id": "7d30afff-e425-356a-873e-17ae9745b31d"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "id": "53ccc8be-1551-3e28-965b-7f95465f2093",
+       "type": null,
+       "iso-3166-1-codes": [
+        "CW"
+       ],
+       "sort-name": "Curaçao",
+       "iso-3166-2-codes": [
+        "NL-CW"
+       ],
+       "name": "Curaçao",
+       "disambiguation": "",
+       "type-id": null
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Cyprus",
+       "sort-name": "Cyprus",
+       "id": "a75b525f-8c01-31f6-975e-4a32a2b001d5",
+       "type": null,
+       "iso-3166-1-codes": [
+        "CY"
+       ]
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Czechia",
+       "id": "51d34c28-61bf-3d21-849f-7492672a9d44",
+       "iso-3166-1-codes": [
+        "CZ"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Czechia"
+      }
+     },
+     {
+      "area": {
+       "id": "d1733e16-9064-3181-961d-d56f8599969b",
+       "type": null,
+       "iso-3166-1-codes": [
+        "CD"
+       ],
+       "sort-name": "Democratic Republic of the Congo",
+       "name": "Democratic Republic of the Congo",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "name": "Denmark",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "4757b525-2a60-324a-b060-578765d2c993",
+       "iso-3166-1-codes": [
+        "DK"
+       ],
+       "type": null,
+       "sort-name": "Denmark"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "name": "Djibouti",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "aa560de1-9e56-38ab-8d20-6133be7f3f2a",
+       "type": null,
+       "iso-3166-1-codes": [
+        "DJ"
+       ],
+       "sort-name": "Djibouti"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Dominica",
+       "sort-name": "Dominica",
+       "iso-3166-1-codes": [
+        "DM"
+       ],
+       "type": null,
+       "id": "9898ec17-2174-3a61-9e3b-3f51b3ee4de1"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "id": "696cb3e0-5084-30ab-9916-65ece70adbf6",
+       "type": null,
+       "iso-3166-1-codes": [
+        "DO"
+       ],
+       "sort-name": "Dominican Republic",
+       "name": "Dominican Republic",
+       "disambiguation": "",
+       "type-id": null
+      }
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Ecuador",
+       "sort-name": "Ecuador",
+       "id": "967abc0e-f680-3cde-95d0-0b79b977d410",
+       "type": null,
+       "iso-3166-1-codes": [
+        "EC"
+       ]
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Egypt",
+       "sort-name": "Egypt",
+       "type": null,
+       "iso-3166-1-codes": [
+        "EG"
+       ],
+       "id": "8e0551f2-95c2-3cc0-a0a9-f2d344f10667"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "id": "f2fa4bfb-97aa-3db4-8d49-cc64969ce1a7",
+       "type": null,
+       "iso-3166-1-codes": [
+        "SV"
+       ],
+       "sort-name": "El Salvador",
+       "name": "El Salvador",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "sort-name": "Equatorial Guinea",
+       "id": "218e28fc-7e19-3700-b4d5-5d9199a59418",
+       "type": null,
+       "iso-3166-1-codes": [
+        "GQ"
+       ],
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Equatorial Guinea"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "id": "2005d841-29df-3445-8b5c-c981de756bd3",
+       "iso-3166-1-codes": [
+        "ER"
+       ],
+       "type": null,
+       "sort-name": "Eritrea",
+       "name": "Eritrea",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Estonia",
+       "type": null,
+       "iso-3166-1-codes": [
+        "EE"
+       ],
+       "id": "e1c1215f-dcc0-35b4-b840-d2ca2151593b",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Estonia"
+      }
+     },
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Eswatini",
+       "sort-name": "Eswatini",
+       "iso-3166-1-codes": [
+        "SZ"
+       ],
+       "type": null,
+       "id": "564741c6-943e-313b-86fa-9819d595281b"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Ethiopia",
+       "id": "96699ab4-4bbf-332e-b037-b0119821f792",
+       "iso-3166-1-codes": [
+        "ET"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Ethiopia"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "iso-3166-1-codes": [
+        "FM"
+       ],
+       "type": null,
+       "id": "aabae773-4997-37ba-950a-394c06847631",
+       "sort-name": "Federated States of Micronesia",
+       "name": "Federated States of Micronesia",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Fiji",
+       "sort-name": "Fiji",
+       "type": null,
+       "iso-3166-1-codes": [
+        "FJ"
+       ],
+       "id": "031eba2b-79b5-3314-a14b-288407ad42ab"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Finland",
+       "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+       "type": null,
+       "iso-3166-1-codes": [
+        "FI"
+       ],
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Finland"
+      }
+     },
+     {
+      "area": {
+       "sort-name": "France",
+       "id": "08310658-51eb-3801-80de-5a0739207115",
+       "type": null,
+       "iso-3166-1-codes": [
+        "FR"
+       ],
+       "disambiguation": "",
+       "type-id": null,
+       "name": "France"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Gabon",
+       "iso-3166-1-codes": [
+        "GA"
+       ],
+       "type": null,
+       "id": "d14441fe-3bce-34b5-aed5-dfbe987329c9",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Gabon"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Gambia",
+       "sort-name": "Gambia",
+       "iso-3166-1-codes": [
+        "GM"
+       ],
+       "type": null,
+       "id": "52641fae-20e3-3698-9fa9-1849f2c79ab8"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Georgia",
+       "iso-3166-1-codes": [
+        "GE"
+       ],
+       "type": null,
+       "id": "7e081aa0-817b-3ae0-9fe2-4bb4e3b3cc95",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Georgia"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Germany",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "DE"
+       ],
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+       "sort-name": "Germany"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Ghana",
+       "id": "cf48f4b4-28f0-39ab-9104-650324a1d1c8",
+       "type": null,
+       "iso-3166-1-codes": [
+        "GH"
+       ],
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Ghana"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Greece",
+       "type-id": null,
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "GR"
+       ],
+       "type": null,
+       "id": "803db0ca-b6ed-3bbc-aeb8-f89efd0a2168",
+       "sort-name": "Greece"
+      }
+     },
+     {
+      "area": {
+       "name": "Grenada",
+       "type-id": null,
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "GD"
+       ],
+       "type": null,
+       "id": "217e2eb3-0a3a-3b59-9eaa-a7465c1417ff",
+       "sort-name": "Grenada"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Guatemala",
+       "sort-name": "Guatemala",
+       "id": "01448ddc-6ee3-3fa4-b136-507d984e31ee",
+       "type": null,
+       "iso-3166-1-codes": [
+        "GT"
+       ]
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "id": "a58af0f8-b238-3da2-a57b-4aa0ff4ab574",
+       "iso-3166-1-codes": [
+        "GN"
+       ],
+       "type": null,
+       "sort-name": "Guinea",
+       "name": "Guinea",
+       "disambiguation": "",
+       "type-id": null
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Guinea-Bissau",
+       "type-id": null,
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "GW"
+       ],
+       "type": null,
+       "id": "4f01a1af-02ca-3b28-a64f-f38c36c08879",
+       "sort-name": "Guinea-Bissau"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Guyana",
+       "type": null,
+       "iso-3166-1-codes": [
+        "GY"
+       ],
+       "id": "c4a33ce9-580e-3d57-9c32-f75daf2f75ef",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Guyana"
+      }
+     },
+     {
+      "area": {
+       "name": "Haiti",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "cf25d306-7da5-3878-a2b1-a0370f847308",
+       "iso-3166-1-codes": [
+        "HT"
+       ],
+       "type": null,
+       "sort-name": "Haiti"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "name": "Honduras",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "0c3ea915-4e49-34fc-b702-debb216fd7fa",
+       "iso-3166-1-codes": [
+        "HN"
+       ],
+       "type": null,
+       "sort-name": "Honduras"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Hong Kong",
+       "sort-name": "Hong Kong",
+       "iso-3166-2-codes": [
+        "CN-91"
+       ],
+       "id": "0373cdff-eac8-3fbc-92dc-36a607da06d1",
+       "type": null,
+       "iso-3166-1-codes": [
+        "HK"
+       ]
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "id": "312bc5bb-7e43-3e63-81c6-b4d712b37b2c",
+       "iso-3166-1-codes": [
+        "HU"
+       ],
+       "type": null,
+       "sort-name": "Hungary",
+       "name": "Hungary",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Iceland",
+       "iso-3166-1-codes": [
+        "IS"
+       ],
+       "type": null,
+       "id": "48802a32-075a-3805-a183-277c66047693",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Iceland"
+      }
+     },
+     {
+      "area": {
+       "id": "d31a9a15-537f-3669-ad53-25753ddd2772",
+       "type": null,
+       "iso-3166-1-codes": [
+        "IN"
+       ],
+       "sort-name": "India",
+       "name": "India",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Indonesia",
+       "sort-name": "Indonesia",
+       "type": null,
+       "iso-3166-1-codes": [
+        "ID"
+       ],
+       "id": "d3a68bd0-7419-3f99-a5bd-204d6e057089"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Iraq",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "b0525ccb-15e9-3c56-81fa-471db3b31cfa",
+       "iso-3166-1-codes": [
+        "IQ"
+       ],
+       "type": null,
+       "sort-name": "Iraq"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Ireland",
+       "sort-name": "Ireland",
+       "iso-3166-1-codes": [
+        "IE"
+       ],
+       "type": null,
+       "id": "390b05d4-11ec-3bce-a343-703a366b34a5"
+      }
+     },
+     {
+      "area": {
+       "name": "Israel",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "03691455-bb46-37e3-91d2-cb064a35ffcc",
+       "iso-3166-1-codes": [
+        "IL"
+       ],
+       "type": null,
+       "sort-name": "Israel"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "name": "Italy",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "IT"
+       ],
+       "id": "c6500277-9a3d-349b-bf30-41afdbf42add",
+       "sort-name": "Italy"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "name": "Jamaica",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "2dd47a64-91d5-3b13-bc94-80043ed063d7",
+       "type": null,
+       "iso-3166-1-codes": [
+        "JM"
+       ],
+       "sort-name": "Jamaica"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "JP"
+       ],
+       "type": null,
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+       "sort-name": "Japan",
+       "name": "Japan",
+       "type-id": null,
+       "disambiguation": ""
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "iso-3166-1-codes": [
+        "JO"
+       ],
+       "type": null,
+       "id": "2e40127e-0b8a-3a01-bfbc-58c7fcdba532",
+       "sort-name": "Jordan",
+       "name": "Jordan",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Kazakhstan",
+       "sort-name": "Kazakhstan",
+       "id": "92d52542-3363-351c-a8b6-d991e0bccb8f",
+       "type": null,
+       "iso-3166-1-codes": [
+        "KZ"
+       ]
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Kenya",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "023da4a0-acee-3fb1-b91e-5de74ccf787b",
+       "type": null,
+       "iso-3166-1-codes": [
+        "KE"
+       ],
+       "sort-name": "Kenya"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Kiribati",
+       "type": null,
+       "iso-3166-1-codes": [
+        "KI"
+       ],
+       "id": "2b425457-0a4f-3282-9d2f-0a0e0f7db2e5",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Kiribati"
+      }
+     },
+     {
+      "area": {
+       "iso-3166-2-codes": [
+        "RS-KM"
+       ],
+       "sort-name": "Kosovo",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XK"
+       ],
+       "id": "7b6ae6b7-6f4f-43df-aab8-0c72531ea8ae",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Kosovo"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "sort-name": "Kuwait",
+       "id": "f03f2625-dc7d-38b2-a058-4e9ca0e10424",
+       "iso-3166-1-codes": [
+        "KW"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Kuwait"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Kyrgyzstan",
+       "type-id": null,
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "KG"
+       ],
+       "type": null,
+       "id": "188b4a6b-a4d8-3864-ba46-8446c7b658b4",
+       "sort-name": "Kyrgyzstan"
+      }
+     },
+     {
+      "area": {
+       "sort-name": "Laos",
+       "id": "c81cb1f4-0858-3f28-9082-c06e2ce24bea",
+       "iso-3166-1-codes": [
+        "LA"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Laos"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Latvia",
+       "sort-name": "Latvia",
+       "iso-3166-1-codes": [
+        "LV"
+       ],
+       "type": null,
+       "id": "66eb3e73-d69e-3581-9a23-a73b4c64c8dd"
+      }
+     },
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Lebanon",
+       "sort-name": "Lebanon",
+       "iso-3166-1-codes": [
+        "LB"
+       ],
+       "type": null,
+       "id": "8138206e-5786-3f86-a53b-19a7303e7419"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Lesotho",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "LS"
+       ],
+       "id": "c5011696-e744-3946-a2c1-e3fe7e6dde37",
+       "sort-name": "Lesotho"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Liberia",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "d66e68e6-6410-3d34-a8aa-9242045ed593",
+       "type": null,
+       "iso-3166-1-codes": [
+        "LR"
+       ],
+       "sort-name": "Liberia"
+      }
+     },
+     {
+      "area": {
+       "id": "1509aaae-8271-30cb-89c1-d8660cf73975",
+       "iso-3166-1-codes": [
+        "LY"
+       ],
+       "type": null,
+       "sort-name": "Libya",
+       "name": "Libya",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "LI"
+       ],
+       "id": "d2007481-eefe-37c0-be71-2256dfe148cb",
+       "sort-name": "Liechtenstein",
+       "name": "Liechtenstein",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "area": {
+       "id": "0785dc14-96af-3dc4-bde4-dcdfc2e2d0d6",
+       "iso-3166-1-codes": [
+        "LT"
+       ],
+       "type": null,
+       "sort-name": "Lithuania",
+       "name": "Lithuania",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Luxembourg",
+       "sort-name": "Luxembourg",
+       "id": "563d21b7-4a8e-35e2-83a7-7804baefbfa7",
+       "type": null,
+       "iso-3166-1-codes": [
+        "LU"
+       ]
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Macao",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "ed4e8ad9-2b33-3133-b105-28bb719d6ce8",
+       "type": null,
+       "iso-3166-1-codes": [
+        "MO"
+       ],
+       "sort-name": "Macao",
+       "iso-3166-2-codes": [
+        "CN-92"
+       ]
+      }
+     },
+     {
+      "area": {
+       "sort-name": "Madagascar",
+       "iso-3166-1-codes": [
+        "MG"
+       ],
+       "type": null,
+       "id": "f3a30678-3d23-3f42-8056-d32ebe58c66d",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Madagascar"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Malawi",
+       "sort-name": "Malawi",
+       "id": "b4d3ff41-ead2-300f-9c11-f73f8ad39678",
+       "type": null,
+       "iso-3166-1-codes": [
+        "MW"
+       ]
+      }
+     },
+     {
+      "area": {
+       "id": "305d19c7-c040-349c-8d5f-6ac75d2d2a09",
+       "type": null,
+       "iso-3166-1-codes": [
+        "MY"
+       ],
+       "sort-name": "Malaysia",
+       "name": "Malaysia",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "sort-name": "Maldives",
+       "id": "a195ee41-7f39-3a60-83ca-4a6f91cd4d2e",
+       "iso-3166-1-codes": [
+        "MV"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Maldives"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "sort-name": "Mali",
+       "id": "c35e6d5e-9011-32e5-a23f-9e7639b7350c",
+       "iso-3166-1-codes": [
+        "ML"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Mali"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "name": "Malta",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "050c94f7-1413-3a34-bb90-4a94f3bb2084",
+       "type": null,
+       "iso-3166-1-codes": [
+        "MT"
+       ],
+       "sort-name": "Malta"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Marshall Islands",
+       "sort-name": "Marshall Islands",
+       "type": null,
+       "iso-3166-1-codes": [
+        "MH"
+       ],
+       "id": "bf8c2e6f-2401-3a52-aad2-7e8baa8b447e"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Mauritania",
+       "sort-name": "Mauritania",
+       "iso-3166-1-codes": [
+        "MR"
+       ],
+       "type": null,
+       "id": "657e69c5-cda0-3592-9d39-85b55610bc40"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Mauritius",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "MU"
+       ],
+       "id": "bb019165-42ef-3470-bcb8-36d1b45e4bc1",
+       "sort-name": "Mauritius"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Mexico",
+       "sort-name": "Mexico",
+       "id": "3e08b2cd-69f3-317c-b1e4-e71be581839e",
+       "type": null,
+       "iso-3166-1-codes": [
+        "MX"
+       ]
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Moldova",
+       "id": "560ddb6d-4304-3938-8407-c96605226fad",
+       "type": null,
+       "iso-3166-1-codes": [
+        "MD"
+       ],
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Moldova"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "id": "6f26d528-4467-3ecb-b105-10daf3466b40",
+       "type": null,
+       "iso-3166-1-codes": [
+        "MC"
+       ],
+       "sort-name": "Monaco",
+       "name": "Monaco",
+       "disambiguation": "",
+       "type-id": null
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Mongolia",
+       "sort-name": "Mongolia",
+       "id": "84360c54-1763-3146-ae38-a439c72fd4ea",
+       "type": null,
+       "iso-3166-1-codes": [
+        "MN"
+       ]
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Montenegro",
+       "sort-name": "Montenegro",
+       "id": "6f8faf25-44cb-313b-9162-77145cdc192d",
+       "iso-3166-1-codes": [
+        "ME"
+       ],
+       "type": null
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Montserrat",
+       "type": null,
+       "iso-3166-1-codes": [
+        "MS"
+       ],
+       "id": "290ea438-1cb6-35e1-9755-6ab123214293",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Montserrat"
+      }
+     },
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Morocco",
+       "sort-name": "Morocco",
+       "iso-3166-1-codes": [
+        "MA"
+       ],
+       "type": null,
+       "id": "b84d8617-249a-3a06-849d-fc5c25e2249b"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "sort-name": "Mozambique",
+       "id": "325ce9a0-d58f-3564-b24e-647b33098767",
+       "type": null,
+       "iso-3166-1-codes": [
+        "MZ"
+       ],
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Mozambique"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "name": "Myanmar",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "fb1fb575-39ee-34d8-a744-6a880700fd73",
+       "iso-3166-1-codes": [
+        "MM"
+       ],
+       "type": null,
+       "sort-name": "Myanmar"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "NA"
+       ],
+       "type": null,
+       "id": "cd4fadac-d701-3401-8516-420de2cb4e5c",
+       "sort-name": "Namibia",
+       "name": "Namibia",
+       "type-id": null,
+       "disambiguation": ""
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Nauru",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "7784f515-5886-3831-9b33-a7f665795d7f",
+       "iso-3166-1-codes": [
+        "NR"
+       ],
+       "type": null,
+       "sort-name": "Nauru"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "id": "8815c87e-cf3f-362c-a5c6-05ce853a4c79",
+       "type": null,
+       "iso-3166-1-codes": [
+        "NP"
+       ],
+       "sort-name": "Nepal",
+       "name": "Nepal",
+       "disambiguation": "",
+       "type-id": null
+      }
+     },
+     {
+      "area": {
+       "name": "Netherlands",
+       "type-id": null,
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "NL"
+       ],
+       "type": null,
+       "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7",
+       "sort-name": "Netherlands"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "sort-name": "New Zealand",
+       "iso-3166-1-codes": [
+        "NZ"
+       ],
+       "type": null,
+       "id": "8524c7d9-f472-3890-a458-f28d5081d9c4",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "New Zealand"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "name": "Nicaragua",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "NI"
+       ],
+       "id": "d2b87acd-06ce-3c71-b3ff-a35d914bbabe",
+       "sort-name": "Nicaragua"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "NE"
+       ],
+       "id": "f27e792b-ddd2-3a70-bdd4-41fb11534b57",
+       "sort-name": "Niger",
+       "name": "Niger",
+       "type-id": null,
+       "disambiguation": ""
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Nigeria",
+       "sort-name": "Nigeria",
+       "id": "1e23d84b-202e-3fc8-8c49-debc71e9eb16",
+       "iso-3166-1-codes": [
+        "NG"
+       ],
+       "type": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "name": "North Macedonia",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "fa75cdb9-cbc4-35de-8bf4-a21e7b811484",
+       "type": null,
+       "iso-3166-1-codes": [
+        "MK"
+       ],
+       "sort-name": "North Macedonia"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "sort-name": "Norway",
+       "type": null,
+       "iso-3166-1-codes": [
+        "NO"
+       ],
+       "id": "6743d351-6f37-3049-9724-5041161fff4d",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Norway"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Oman",
+       "id": "7ccdff29-2e00-3e50-9520-b9ea1e918bc2",
+       "type": null,
+       "iso-3166-1-codes": [
+        "OM"
+       ],
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Oman"
+      }
+     },
+     {
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "PK"
+       ],
+       "id": "7c87112d-504d-31f1-8147-11ff45fc3bfd",
+       "sort-name": "Pakistan",
+       "name": "Pakistan",
+       "type-id": null,
+       "disambiguation": ""
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Palau",
+       "sort-name": "Palau",
+       "iso-3166-1-codes": [
+        "PW"
+       ],
+       "type": null,
+       "id": "9d800529-1ef8-39bb-9e42-1fa74f2eac97"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Palestine",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "7d24dd34-a00f-37a1-8307-f2ef1dd3dbcd",
+       "type": null,
+       "iso-3166-1-codes": [
+        "PS"
+       ],
+       "sort-name": "Palestine"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Panama",
+       "sort-name": "Panama",
+       "id": "6f85633b-dff4-3fb4-babd-fb89b3628041",
+       "type": null,
+       "iso-3166-1-codes": [
+        "PA"
+       ]
+      }
+     },
+     {
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "PG"
+       ],
+       "id": "2366f623-b236-3073-bbfe-c26d6d6f195f",
+       "sort-name": "Papua New Guinea",
+       "name": "Papua New Guinea",
+       "type-id": null,
+       "disambiguation": ""
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Paraguay",
+       "iso-3166-1-codes": [
+        "PY"
+       ],
+       "type": null,
+       "id": "0a750c98-a7a5-3d55-bd52-f6e9011b1537",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Paraguay"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "iso-3166-1-codes": [
+        "PE"
+       ],
+       "type": null,
+       "id": "719f6082-95c7-3dd5-9503-e143010a6cc1",
+       "sort-name": "Peru",
+       "name": "Peru",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "PH"
+       ],
+       "id": "786532a5-2e36-315a-bdf2-221dc1b64b72",
+       "sort-name": "Philippines",
+       "name": "Philippines",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "area": {
+       "name": "Pitcairn",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "PN"
+       ],
+       "id": "27b5df20-d817-3126-b3a0-1be6a75f7496",
+       "sort-name": "Pitcairn"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Poland",
+       "iso-3166-1-codes": [
+        "PL"
+       ],
+       "type": null,
+       "id": "dd7f80c8-f017-3d01-8608-2a8c9c32b954",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Poland"
+      }
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Portugal",
+       "sort-name": "Portugal",
+       "id": "781b0c54-3d54-362d-a941-8a617def4992",
+       "type": null,
+       "iso-3166-1-codes": [
+        "PT"
+       ]
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "QA"
+       ],
+       "id": "348dcc25-7bb6-3f75-8739-97eabc84a330",
+       "sort-name": "Qatar",
+       "name": "Qatar",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "area": {
+       "name": "Romania",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "61ed84b8-5a10-30a7-8376-ccd51801d6d1",
+       "type": null,
+       "iso-3166-1-codes": [
+        "RO"
+       ],
+       "sort-name": "Romania"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Russia",
+       "sort-name": "Russia",
+       "iso-3166-1-codes": [
+        "RU"
+       ],
+       "type": null,
+       "id": "1f1fc3a4-9500-39b8-9f10-f0a465557eef"
+      }
+     },
+     {
+      "area": {
+       "name": "Rwanda",
+       "type-id": null,
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "RW"
+       ],
+       "type": null,
+       "id": "5921efcf-344c-3e55-829d-34fca714fcde",
+       "sort-name": "Rwanda"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "sort-name": "Saint Kitts and Nevis",
+       "id": "b1439904-121a-38fb-8708-0573cb42e2ef",
+       "type": null,
+       "iso-3166-1-codes": [
+        "KN"
+       ],
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Saint Kitts and Nevis"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Saint Lucia",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "LC"
+       ],
+       "id": "178709ab-9e22-39ae-a93c-55e66a8183c2",
+       "sort-name": "Saint Lucia"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Saint Vincent and The Grenadines",
+       "id": "7f9f87ec-3c1e-300d-9bb8-fa93f0754e6b",
+       "iso-3166-1-codes": [
+        "VC"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Saint Vincent and The Grenadines"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Samoa",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "2cc3ea35-b05a-3ec0-a5a2-88e8a482854a",
+       "iso-3166-1-codes": [
+        "WS"
+       ],
+       "type": null,
+       "sort-name": "Samoa"
+      }
+     },
+     {
+      "area": {
+       "name": "San Marino",
+       "type-id": null,
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "SM"
+       ],
+       "type": null,
+       "id": "d4dd44b6-fa46-30f5-b331-ce9e88d06242",
+       "sort-name": "San Marino"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "ST"
+       ],
+       "type": null,
+       "id": "dcb0e217-84cb-3772-b98f-a7a7a1dbe185",
+       "sort-name": "Sao Tome and Principe",
+       "name": "Sao Tome and Principe",
+       "type-id": null,
+       "disambiguation": ""
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "name": "Saudi Arabia",
+       "type-id": null,
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "SA"
+       ],
+       "type": null,
+       "id": "9705be0d-51fb-3990-8726-ec9f56c66ba0",
+       "sort-name": "Saudi Arabia"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "id": "122bb81f-191e-3798-8be2-4b54ffd7ffa4",
+       "iso-3166-1-codes": [
+        "SN"
+       ],
+       "type": null,
+       "sort-name": "Senegal",
+       "name": "Senegal",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "RS"
+       ],
+       "id": "424c1b50-57f8-34af-ab97-313e2ad40058",
+       "sort-name": "Serbia",
+       "name": "Serbia",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Seychelles",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "SC"
+       ],
+       "id": "be43ea01-053a-3b23-b03d-2df8317a57ff",
+       "sort-name": "Seychelles"
+      }
+     },
+     {
+      "area": {
+       "name": "Sierra Leone",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "SL"
+       ],
+       "id": "2b547f54-a97c-3481-9625-7ad9a670b1e6",
+       "sort-name": "Sierra Leone"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Singapore",
+       "sort-name": "Singapore",
+       "type": null,
+       "iso-3166-1-codes": [
+        "SG"
+       ],
+       "id": "aa344640-fd57-3960-afb4-84d0d3b69d3d"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Slovakia",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "eb52ca74-dd11-37a1-a3fa-154430bf2df2",
+       "iso-3166-1-codes": [
+        "SK"
+       ],
+       "type": null,
+       "sort-name": "Slovakia"
+      }
+     },
+     {
+      "area": {
+       "sort-name": "Slovenia",
+       "iso-3166-1-codes": [
+        "SI"
+       ],
+       "type": null,
+       "id": "5b0b6225-584c-3942-b69d-5efceb9989af",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Slovenia"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "SB"
+       ],
+       "id": "7fe4001e-eda5-3b5b-bbd8-0f773e76d09c",
+       "sort-name": "Solomon Islands",
+       "name": "Solomon Islands",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Somalia",
+       "sort-name": "Somalia",
+       "iso-3166-1-codes": [
+        "SO"
+       ],
+       "type": null,
+       "id": "d58b9eb1-c88d-3529-bb4c-b66c96b18c45"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "sort-name": "South Africa",
+       "id": "50cc7852-862e-30ae-aa82-385fe7135b7f",
+       "iso-3166-1-codes": [
+        "ZA"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "type-id": null,
+       "name": "South Africa"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "South Korea",
+       "sort-name": "South Korea",
+       "type": null,
+       "iso-3166-1-codes": [
+        "KR"
+       ],
+       "id": "b9f7d640-46e8-313e-b158-ded6d18593b3"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Spain",
+       "type": null,
+       "iso-3166-1-codes": [
+        "ES"
+       ],
+       "id": "471c46a7-afc5-31c4-923c-d0444f5053a4",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Spain"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "LK"
+       ],
+       "id": "6e2d562d-a754-3036-8484-7ac576606e27",
+       "sort-name": "Sri Lanka",
+       "name": "Sri Lanka",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Suriname",
+       "sort-name": "Suriname",
+       "id": "9d1049fb-7b2d-3862-a26d-3cc58c8c7b5b",
+       "type": null,
+       "iso-3166-1-codes": [
+        "SR"
+       ]
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "iso-3166-1-codes": [
+        "SE"
+       ],
+       "type": null,
+       "id": "23d10872-f5ae-3f0c-bf55-332788a16ecb",
+       "sort-name": "Sweden",
+       "name": "Sweden",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "area": {
+       "sort-name": "Switzerland",
+       "id": "1333ff06-8e3d-3c8e-9f3a-13a2a38b41df",
+       "iso-3166-1-codes": [
+        "CH"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Switzerland"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "iso-3166-1-codes": [
+        "TW"
+       ],
+       "type": null,
+       "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+       "iso-3166-2-codes": [
+        "CN-71"
+       ],
+       "sort-name": "Taiwan",
+       "name": "Taiwan",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "area": {
+       "name": "Tajikistan",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "TJ"
+       ],
+       "id": "8259e91f-10fa-3c38-92fb-8e6822c279d5",
+       "sort-name": "Tajikistan"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "id": "c2676abd-2ac7-351a-94a9-a802b3434737",
+       "type": null,
+       "iso-3166-1-codes": [
+        "TZ"
+       ],
+       "sort-name": "Tanzania",
+       "name": "Tanzania",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Thailand",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "TH"
+       ],
+       "id": "ce209e56-cda5-358e-96db-830e3405b675",
+       "sort-name": "Thailand"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Timor-Leste",
+       "id": "738aed7d-cc30-3a90-af20-21477ba1e8cc",
+       "type": null,
+       "iso-3166-1-codes": [
+        "TL"
+       ],
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Timor-Leste"
+      }
+     },
+     {
+      "area": {
+       "name": "Togo",
+       "type-id": null,
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "TG"
+       ],
+       "type": null,
+       "id": "9a4a20b1-eff0-364a-a157-dc709b07eadc",
+       "sort-name": "Togo"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "id": "a2b8e506-3570-3a56-826e-939049c59428",
+       "type": null,
+       "iso-3166-1-codes": [
+        "TO"
+       ],
+       "sort-name": "Tonga",
+       "name": "Tonga",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Trinidad and Tobago",
+       "id": "6c290168-f3b9-3adb-9889-b856feb2c26c",
+       "iso-3166-1-codes": [
+        "TT"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Trinidad and Tobago"
+      }
+     },
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Tunisia",
+       "sort-name": "Tunisia",
+       "type": null,
+       "iso-3166-1-codes": [
+        "TN"
+       ],
+       "id": "58955071-67c1-3491-8dec-48d28f824bda"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Türkiye",
+       "sort-name": "Türkiye",
+       "id": "d3be28b4-41f7-3752-8a05-ed45e1d1e492",
+       "iso-3166-1-codes": [
+        "TR"
+       ],
+       "type": null
+      }
+     },
+     {
+      "area": {
+       "sort-name": "Turkmenistan",
+       "id": "98e38a45-b90e-3575-943e-23e26ce3a69f",
+       "iso-3166-1-codes": [
+        "TM"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Turkmenistan"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Turks and Caicos Islands",
+       "iso-3166-1-codes": [
+        "TC"
+       ],
+       "type": null,
+       "id": "a2d01b31-5184-382e-aab5-63b5944195b7",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Turks and Caicos Islands"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "TV"
+       ],
+       "id": "529117db-25de-3d09-9722-b54937a17590",
+       "sort-name": "Tuvalu",
+       "name": "Tuvalu",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Uganda",
+       "sort-name": "Uganda",
+       "type": null,
+       "iso-3166-1-codes": [
+        "UG"
+       ],
+       "id": "1ac655f1-12d1-351a-a2b2-8404167e0e0b"
+      }
+     },
+     {
+      "area": {
+       "id": "904768d0-61ca-3c40-93ac-93adc36fef4b",
+       "iso-3166-1-codes": [
+        "UA"
+       ],
+       "type": null,
+       "sort-name": "Ukraine",
+       "name": "Ukraine",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "id": "fe40c648-ba74-3e17-b768-58181d5ee563",
+       "iso-3166-1-codes": [
+        "AE"
+       ],
+       "type": null,
+       "sort-name": "United Arab Emirates",
+       "name": "United Arab Emirates",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "sort-name": "United Kingdom",
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "type": null,
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "United Kingdom"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "name": "United States",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "sort-name": "United States"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Uruguay",
+       "type": null,
+       "iso-3166-1-codes": [
+        "UY"
+       ],
+       "id": "ea88d395-87c9-3c47-b49a-114cad41fd39",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Uruguay"
+      }
+     },
+     {
+      "area": {
+       "sort-name": "Uzbekistan",
+       "id": "95c0c3ee-ed52-31c4-83e6-19ced497e6d0",
+       "type": null,
+       "iso-3166-1-codes": [
+        "UZ"
+       ],
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Uzbekistan"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "sort-name": "Vanuatu",
+       "type": null,
+       "iso-3166-1-codes": [
+        "VU"
+       ],
+       "id": "c2021af8-7645-3f38-aa1b-ada0a13d4faf",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Vanuatu"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "VE"
+       ],
+       "id": "2ac90d6b-04fa-3006-8a91-89da01032365",
+       "sort-name": "Venezuela",
+       "name": "Venezuela",
+       "type-id": null,
+       "disambiguation": ""
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Vietnam",
+       "sort-name": "Vietnam",
+       "id": "0158e991-c3c6-374a-9b9d-024bbaff6980",
+       "type": null,
+       "iso-3166-1-codes": [
+        "VN"
+       ]
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "sort-name": "Yemen",
+       "iso-3166-1-codes": [
+        "YE"
+       ],
+       "type": null,
+       "id": "e8e9ecdc-19d3-360b-8f1a-9c80e6c12830",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Yemen"
+      }
+     },
+     {
+      "area": {
+       "sort-name": "Zambia",
+       "id": "d662dd74-1fc1-3e36-b427-bbbe29684618",
+       "type": null,
+       "iso-3166-1-codes": [
+        "ZM"
+       ],
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Zambia"
+      },
+      "date": "2019-12-13"
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Zimbabwe",
+       "type-id": null,
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "ZW"
+       ],
+       "type": null,
+       "id": "691e8ad6-2cc8-3678-8495-1ac96bbede55",
+       "sort-name": "Zimbabwe"
+      }
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "relations": [
+     {
+      "url": {
+       "id": "c5568174-8f87-40c6-affa-df6074bbdf6e",
+       "resource": "https://open.spotify.com/album/7xV2TzoaVc0ycW7fwBwAml"
+      },
+      "attributes": [],
+      "attribute-ids": {},
+      "type": "free streaming",
+      "target-type": "url",
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "end": null
+     },
+     {
+      "direction": "forward",
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "begin": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "end": null,
+      "attributes": [],
+      "url": {
+       "id": "f089961f-a40e-4a8b-8841-e3b60b4add66",
+       "resource": "https://www.deezer.com/album/122664252"
+      },
+      "type": "free streaming",
+      "attribute-ids": {}
+     },
+     {
+      "target-type": "url",
+      "direction": "forward",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "attributes": [],
+      "url": {
+       "id": "6e81bdfe-78f1-43ff-9c35-a5cda32dc84a",
+       "resource": "https://music.apple.com/de/album/1485802965"
+      },
+      "type": "purchase for download",
+      "attribute-ids": {}
+     },
+     {
+      "target-type": "url",
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "end": null,
+      "attributes": [],
+      "url": {
+       "id": "d660dd37-3d29-4e4f-b273-634046f165a2",
+       "resource": "https://www.hdtracks.com/#/album/5e1ef2e14a7f4f59fdfa661c"
+      },
+      "attribute-ids": {},
+      "type": "purchase for download"
+     },
+     {
+      "attributes": [],
+      "url": {
+       "id": "3c5e9c67-e3b1-4b82-9d2b-895b733594de",
+       "resource": "https://www.qobuz.com/us-en/album/fine-line-harry-styles/l95rxaid5vttc"
+      },
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false
+     },
+     {
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "attribute-values": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-ids": {},
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "id": "6e81bdfe-78f1-43ff-9c35-a5cda32dc84a",
+       "resource": "https://music.apple.com/de/album/1485802965"
+      }
+     },
+     {
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "type": "streaming",
+      "url": {
+       "id": "7fa4ecdb-c258-4b5f-9e6f-ed1aff27d778",
+       "resource": "https://tidal.com/album/125310817"
+      },
+      "attributes": []
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "type": "streaming",
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://www.qobuz.com/us-en/album/fine-line-harry-styles/l95rxaid5vttc",
+       "id": "3c5e9c67-e3b1-4b82-9d2b-895b733594de"
+      },
+      "attributes": []
+     }
+    ],
+    "asin": null,
+    "packaging": "None",
+    "date": "2019-12-13",
+    "label-info": [
+     {
+      "catalog-number": "G010004164859R",
+      "label": {
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "type": "Imprint",
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "name": "Columbia",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      }
+     }
+    ],
+    "quality": "normal",
+    "id": "61210065-4118-43f9-866f-4038cfae5df4",
+    "release-group": {
+     "first-release-date": "2019-12-13",
+     "secondary-type-ids": [],
+     "primary-type": "Album",
+     "id": "b9990da8-7953-4e64-aea5-065ca9cd3cb7",
+     "title": "Fine Line",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "disambiguation": "",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "name": "Harry Styles",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "type": "Person",
+        "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+        "country": "GB",
+        "sort-name": "Styles, Harry"
+       },
+       "name": "Harry Styles"
+      }
+     ]
+    },
+    "status": "Official",
+    "country": "AF",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "name": "Harry Styles",
+      "joinphrase": "",
+      "artist": {
+       "name": "Harry Styles",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+       "type": "Person",
+       "sort-name": "Styles, Harry",
+       "country": "GB"
+      }
+     }
+    ],
+    "disambiguation": "",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    }
+   },
+   {
+    "relations": [],
+    "date": "2019-12-13",
+    "packaging": "Digipak",
+    "asin": null,
+    "barcode": "0194397051223",
+    "title": "Fine Line",
+    "cover-art-archive": {
+     "front": true,
+     "darkened": false,
+     "back": true,
+     "count": 11,
+     "artwork": true
+    },
+    "packaging-id": "8f931351-d2e2-310f-afc6-37b89ddba246",
+    "release-events": [
+     {
+      "area": {
+       "name": "Australia",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+       "iso-3166-1-codes": [
+        "AU"
+       ],
+       "type": null,
+       "sort-name": "Australia"
+      },
+      "date": "2019-12-13"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+       "type": "Person",
+       "sort-name": "Styles, Harry",
+       "country": "GB",
+       "name": "Harry Styles",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": "",
+      "name": "Harry Styles"
+     }
+    ],
+    "country": "AU",
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "disambiguation": "",
+    "id": "6ba429db-6b41-470c-b33e-25909b97850f",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "name": "Columbia",
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "type": "Imprint",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e"
+      },
+      "catalog-number": "194397051223"
+     },
+     {
+      "label": {
+       "sort-name": "Erskine Records Limited",
+       "label-code": null,
+       "id": "2b0502a0-76c0-41ff-9ef1-3ab71eb4a184",
+       "type": "Holding",
+       "disambiguation": "",
+       "type-id": "43f31a62-97e4-36f6-9752-453c131b71ed",
+       "name": "Erskine Records Limited"
+      },
+      "catalog-number": "194397051223"
+     },
+     {
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment",
+       "name": "Sony Music",
+       "sort-name": "Sony Music",
+       "label-code": 10746,
+       "type": "Imprint",
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af"
+      },
+      "catalog-number": "194397051223"
+     }
+    ],
+    "release-group": {
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "name": "Harry Styles",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "type": "Person",
+        "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+        "country": "GB",
+        "sort-name": "Styles, Harry"
+       },
+       "name": "Harry Styles"
+      }
+     ],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Fine Line",
+     "id": "b9990da8-7953-4e64-aea5-065ca9cd3cb7",
+     "primary-type": "Album",
+     "secondary-type-ids": [],
+     "first-release-date": "2019-12-13"
+    }
+   },
+   {
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Various Artists",
+       "country": null,
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "type": "Other",
+       "disambiguation": "add compilations to this artist",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "name": "Various Artists"
+      },
+      "joinphrase": "",
+      "name": "Various Artists"
+     }
+    ],
+    "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
+    "country": null,
+    "status": "Withdrawn",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "disambiguation": "",
+    "quality": "normal",
+    "id": "7c245e48-b05a-49d1-b839-94b1239a1289",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "label-code": 48653,
+       "sort-name": "Now! Music",
+       "type": "Imprint",
+       "id": "b31a4320-580c-4c4a-bb2f-6b89f031215b",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "",
+       "name": "Now! Music"
+      }
+     }
+    ],
+    "release-group": {
+     "first-release-date": "2020-07-24",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type": "Album",
+     "id": "d2803cb0-5837-4adb-bb8a-d46fc1ce0164",
+     "title": "Now That’s What I Call Music! 106",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "disambiguation": "UK",
+     "artist-credit": [
+      {
+       "artist": {
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "type": "Other",
+        "sort-name": "Various Artists",
+        "country": null
+       },
+       "joinphrase": "",
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-types": [
+      "Compilation"
+     ]
+    },
+    "relations": [
+     {
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url",
+      "type": "free streaming",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "id": "95ada132-6766-4449-a892-5b955ebc6851",
+       "resource": "https://open.spotify.com/album/5jfRAkoB5Lgia9GxZ6Lzzx"
+      }
+     }
+    ],
+    "date": "2020-07-24",
+    "packaging": "None",
+    "asin": null,
+    "barcode": "886448573333",
+    "title": "NOW That's What I Call Music! 106",
+    "cover-art-archive": {
+     "count": 1,
+     "back": false,
+     "front": true,
+     "darkened": false,
+     "artwork": true
+    },
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "release-events": [
+     {
+      "area": null,
+      "date": "2020-07-24"
+     }
+    ]
+   },
+   {
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "United States",
+       "sort-name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ]
+      },
+      "date": "2020-12"
+     }
+    ],
+    "barcode": "194397993271",
+    "title": "Watermelon Sugar",
+    "cover-art-archive": {
+     "front": true,
+     "darkened": false,
+     "back": true,
+     "count": 4,
+     "artwork": true
+    },
+    "date": "2020-12",
+    "packaging": "Cardboard/Paper Sleeve",
+    "asin": null,
+    "relations": [
+     {
+      "attribute-values": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "attributes": [],
+      "url": {
+       "id": "a2cc2f45-94bf-4c5a-a5f0-44b0261d8fcf",
+       "resource": "https://www.discogs.com/release/16508955"
+      },
+      "attribute-ids": {},
+      "type": "discogs"
+     }
+    ],
+    "release-group": {
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+        "type": "Person",
+        "sort-name": "Styles, Harry",
+        "country": "GB",
+        "name": "Harry Styles",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "name": "Harry Styles"
+      }
+     ],
+     "secondary-types": [],
+     "disambiguation": "",
+     "id": "df371262-5776-4e48-8b41-400425963815",
+     "primary-type": "Single",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "title": "Watermelon Sugar",
+     "first-release-date": "2019-11-16",
+     "secondary-type-ids": []
+    },
+    "quality": "normal",
+    "id": "803eb995-2b7b-4a35-8d11-db2c9ff54989",
+    "label-info": [
+     {
+      "catalog-number": "19439799327",
+      "label": {
+       "name": "Columbia",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "type": "Imprint",
+       "label-code": 162,
+       "sort-name": "Columbia"
+      }
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Person",
+       "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+       "country": "GB",
+       "sort-name": "Styles, Harry",
+       "name": "Harry Styles",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": ""
+      },
+      "joinphrase": "",
+      "name": "Harry Styles"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "US",
+    "status": "Official"
+   },
+   {
+    "release-group": {
+     "first-release-date": "2019-12-13",
+     "secondary-type-ids": [],
+     "id": "b9990da8-7953-4e64-aea5-065ca9cd3cb7",
+     "primary-type": "Album",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Fine Line",
+     "disambiguation": "",
+     "artist-credit": [
+      {
+       "name": "Harry Styles",
+       "joinphrase": "",
+       "artist": {
+        "country": "GB",
+        "sort-name": "Styles, Harry",
+        "type": "Person",
+        "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Harry Styles"
+       }
+      }
+     ],
+     "secondary-types": []
+    },
+    "quality": "normal",
+    "id": "8b0cdc0f-7dc7-46b3-a02a-dd207da37700",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "name": "Columbia",
+       "label-code": 162,
+       "sort-name": "Columbia",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "type": "Imprint"
+      },
+      "catalog-number": "19439723694"
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "disambiguation": "clear shell",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "name": "Harry Styles",
+      "joinphrase": "",
+      "artist": {
+       "name": "Harry Styles",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "type": "Person",
+       "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+       "country": "GB",
+       "sort-name": "Styles, Harry"
+      }
+     }
+    ],
+    "status": "Official",
+    "country": "XE",
+    "packaging-id": "c70b737a-0114-39a9-88f7-82843e54f906",
+    "release-events": [
+     {
+      "date": "2019-12-13",
+      "area": {
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "type": null,
+       "sort-name": "Europe",
+       "name": "Europe",
+       "disambiguation": "",
+       "type-id": null
+      }
+     }
+    ],
+    "barcode": "194397236941",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true
+    },
+    "title": "Fine Line",
+    "packaging": "Cassette Case",
+    "date": "2019-12-13",
+    "asin": null,
+    "relations": [
+     {
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "type": "discogs",
+      "url": {
+       "id": "0952d9c4-bca5-4eff-b304-b26fa0b067f6",
+       "resource": "https://www.discogs.com/release/14548291"
+      },
+      "attributes": []
+     }
+    ]
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "United States",
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "United States"
+      },
+      "date": "2024"
+     }
+    ],
+    "packaging-id": null,
+    "title": "Fine Line",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": false,
+     "back": false,
+     "count": 0,
+     "artwork": false
+    },
+    "barcode": "194397051414",
+    "asin": null,
+    "date": "2024",
+    "packaging": null,
+    "relations": [
+     {
+      "attribute-ids": {},
+      "type": "discogs",
+      "attributes": [],
+      "url": {
+       "resource": "https://www.discogs.com/release/30543307",
+       "id": "fd00fc25-d0d1-4abc-92fc-e1bd992296aa"
+      },
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-values": {}
+     }
+    ],
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Person",
+        "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+        "country": "GB",
+        "sort-name": "Styles, Harry",
+        "name": "Harry Styles",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": ""
+       },
+       "joinphrase": "",
+       "name": "Harry Styles"
+      }
+     ],
+     "first-release-date": "2019-12-13",
+     "secondary-type-ids": [],
+     "primary-type": "Album",
+     "id": "b9990da8-7953-4e64-aea5-065ca9cd3cb7",
+     "title": "Fine Line",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "label-info": [],
+    "id": "8f4e30b5-678a-4ce6-8cb7-55b95117e04e",
+    "quality": "normal",
+    "disambiguation": "",
+    "text-representation": {
+     "script": null,
+     "language": "eng"
+    },
+    "country": "US",
+    "status": "Official",
+    "artist-credit": [
+     {
+      "name": "Harry Styles",
+      "joinphrase": "",
+      "artist": {
+       "country": "GB",
+       "sort-name": "Styles, Harry",
+       "type": "Person",
+       "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Harry Styles"
+      }
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   },
+   {
+    "label-info": [
+     {
+      "catalog-number": "CDNOW106",
+      "label": {
+       "label-code": null,
+       "sort-name": "Universal Music on Demand",
+       "id": "3dd064d1-0dd8-4a34-b3b5-4858f767ed47",
+       "type": "Imprint",
+       "disambiguation": "",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "name": "Universal Music on Demand"
+      }
+     },
+     {
+      "label": {
+       "name": "Sony Music",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment",
+       "type": "Imprint",
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af",
+       "label-code": 10746,
+       "sort-name": "Sony Music"
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "id": "a150346f-6a26-4221-8508-3720574e4c23",
+    "release-group": {
+     "first-release-date": "2020-07-24",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "id": "d2803cb0-5837-4adb-bb8a-d46fc1ce0164",
+     "primary-type": "Album",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Now That’s What I Call Music! 106",
+     "disambiguation": "UK",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "artist-credit": [
+      {
+       "artist": {
+        "name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "disambiguation": "add compilations to this artist",
+        "type": "Other",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "country": null,
+        "sort-name": "Various Artists"
+       },
+       "joinphrase": "",
+       "name": "Various Artists"
+      }
+     ]
+    },
+    "country": "GB",
+    "status": "Official",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "type": "Other",
+       "sort-name": "Various Artists",
+       "country": null
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "disambiguation": "",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "title": "Now That’s What I Call Music! 106",
+    "cover-art-archive": {
+     "artwork": true,
+     "back": true,
+     "count": 5,
+     "darkened": false,
+     "front": true
+    },
+    "barcode": "194397929126",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "United Kingdom",
+       "sort-name": "United Kingdom",
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "type": null,
+       "iso-3166-1-codes": [
+        "GB"
+       ]
+      },
+      "date": "2020-07-24"
+     }
+    ],
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "relations": [
+     {
+      "attributes": [],
+      "url": {
+       "id": "0785cc28-1648-4b90-9a49-16ce4559b053",
+       "resource": "https://www.discogs.com/release/15684042"
+      },
+      "attribute-ids": {},
+      "type": "discogs",
+      "attribute-values": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": ""
+     }
+    ],
+    "asin": null,
+    "date": "2020-07-24",
+    "packaging": "Jewel Case"
+   },
+   {
+    "packaging": "Cassette Case",
+    "date": "2019-12-13",
+    "asin": null,
+    "relations": [
+     {
+      "attribute-values": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "attributes": [],
+      "url": {
+       "id": "3c615005-1bec-4366-b9af-c8d9808fc4d0",
+       "resource": "https://www.discogs.com/release/14548325"
+      },
+      "attribute-ids": {},
+      "type": "discogs"
+     }
+    ],
+    "packaging-id": "c70b737a-0114-39a9-88f7-82843e54f906",
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "Europe",
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "type": null,
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Europe"
+      },
+      "date": "2019-12-13"
+     }
+    ],
+    "barcode": "194397236842",
+    "cover-art-archive": {
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "count": 1,
+     "back": false
+    },
+    "title": "Fine Line",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "disambiguation": "white shell",
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "Harry Styles",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+       "type": "Person",
+       "sort-name": "Styles, Harry",
+       "country": "GB"
+      },
+      "joinphrase": "",
+      "name": "Harry Styles"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "country": "XE",
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "name": "Harry Styles",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "type": "Person",
+        "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+        "country": "GB",
+        "sort-name": "Styles, Harry"
+       },
+       "name": "Harry Styles"
+      }
+     ],
+     "secondary-type-ids": [],
+     "first-release-date": "2019-12-13",
+     "title": "Fine Line",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "primary-type": "Album",
+     "id": "b9990da8-7953-4e64-aea5-065ca9cd3cb7"
+    },
+    "id": "bd113b25-e69b-4383-9a68-e7e7ce2bca55",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "name": "Columbia",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "type": "Imprint",
+       "label-code": 162,
+       "sort-name": "Columbia"
+      },
+      "catalog-number": "19439723684"
+     }
+    ]
+   },
+   {
+    "status": "Official",
+    "country": null,
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Harry Styles",
+       "sort-name": "Styles, Harry",
+       "country": "GB",
+       "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+       "type": "Person"
+      },
+      "name": "Harry Styles"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "disambiguation": "",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "name": "Columbia",
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "type": "Imprint"
+      },
+      "catalog-number": "G0100041839043"
+     }
+    ],
+    "id": "c07b6169-2ed7-41d2-aa2f-0afad9ae16d0",
+    "quality": "normal",
+    "release-group": {
+     "first-release-date": "2019-11-16",
+     "secondary-type-ids": [],
+     "primary-type": "Single",
+     "id": "df371262-5776-4e48-8b41-400425963815",
+     "title": "Watermelon Sugar",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "disambiguation": "",
+     "artist-credit": [
+      {
+       "name": "Harry Styles",
+       "joinphrase": "",
+       "artist": {
+        "name": "Harry Styles",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+        "type": "Person",
+        "sort-name": "Styles, Harry",
+        "country": "GB"
+       }
+      }
+     ],
+     "secondary-types": []
+    },
+    "relations": [
+     {
+      "type": "free streaming",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "id": "398fc381-e2d1-465c-aa56-521241e6ec45",
+       "resource": "https://www.deezer.com/album/119400582"
+      },
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "attribute-values": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "type": "streaming",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "resource": "https://tidal.com/album/122739764",
+       "id": "0276ed17-1411-4408-b971-592bc8000318"
+      },
+      "end": null,
+      "attribute-values": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "begin": null,
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "direction": "forward",
+      "target-type": "url"
+     }
+    ],
+    "asin": null,
+    "packaging": "None",
+    "date": "2019-11-17",
+    "cover-art-archive": {
+     "count": 0,
+     "back": false,
+     "front": false,
+     "darkened": false,
+     "artwork": false
+    },
+    "title": "Watermelon Sugar",
+    "barcode": "886448135142",
+    "release-events": [
+     {
+      "date": "2019-11-17",
+      "area": null
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b"
+   },
+   {
+    "disambiguation": "",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "country": "XE",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Harry Styles",
+       "country": "GB",
+       "sort-name": "Styles, Harry",
+       "type": "Person",
+       "id": "7eb1ce54-a355-41f9-8d68-e018b096d427"
+      },
+      "name": "Harry Styles"
+     }
+    ],
+    "release-group": {
+     "first-release-date": "2019-12-13",
+     "secondary-type-ids": [],
+     "primary-type": "Album",
+     "id": "b9990da8-7953-4e64-aea5-065ca9cd3cb7",
+     "title": "Fine Line",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "disambiguation": "",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "name": "Harry Styles",
+       "artist": {
+        "type": "Person",
+        "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+        "country": "GB",
+        "sort-name": "Styles, Harry",
+        "name": "Harry Styles",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": ""
+       },
+       "joinphrase": ""
+      }
+     ]
+    },
+    "label-info": [
+     {
+      "label": {
+       "name": "Columbia",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "type": "Imprint",
+       "sort-name": "Columbia",
+       "label-code": 162
+      },
+      "catalog-number": "19439705122"
+     }
+    ],
+    "id": "c6a3c8a1-1c6e-4fef-a3f4-6b24eb064c19",
+    "quality": "normal",
+    "asin": null,
+    "packaging": "Digipak",
+    "date": "2019-12-13",
+    "relations": [
+     {
+      "direction": "backward",
+      "target-type": "artist",
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "type-id": "cf43b79e-3299-4b0c-9244-59ea06337107",
+      "attribute-values": {},
+      "end": null,
+      "attributes": [],
+      "type": "graphic design",
+      "attribute-ids": {},
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Bradley Pinkerton",
+       "country": null,
+       "sort-name": "Pinkerton, Bradley",
+       "type": "Person",
+       "id": "e6fed543-5e04-4689-b180-4972ecfa182e"
+      }
+     },
+     {
+      "end": null,
+      "type-id": "1a900189-53ba-442a-9406-49c43ddecb3f",
+      "attribute-values": {},
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "direction": "backward",
+      "target-type": "artist",
+      "artist": {
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Lawrence Engel",
+       "sort-name": "Engel, Lawrence",
+       "country": null,
+       "id": "3a7595ec-fac5-4bb9-8903-03c2c3425391",
+       "type": "Person"
+      },
+      "attribute-ids": {},
+      "type": "legal representation",
+      "attributes": []
+     },
+     {
+      "artist": {
+       "name": "Randy Merrill",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "mastering engineer",
+       "type": "Person",
+       "id": "1c1dec9f-9358-4086-b97a-21436a98c665",
+       "country": "US",
+       "sort-name": "Merrill, Randy"
+      },
+      "type": "mastering",
+      "attribute-ids": {},
+      "attributes": [],
+      "end": null,
+      "attribute-values": {},
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "direction": "backward",
+      "target-type": "artist"
+     },
+     {
+      "attribute-values": {
+       "task": "management"
+      },
+      "type-id": "0b63af5e-85b2-4891-8234-bddab251399d",
+      "end": null,
+      "target-type": "artist",
+      "direction": "backward",
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Jeffrey Azoff",
+       "country": null,
+       "sort-name": "Azoff, Jeffrey",
+       "type": "Person",
+       "id": "c4464bcd-ec87-4a36-9151-e861be9bc6ba"
+      },
+      "attributes": [
+       "task"
+      ],
+      "type": "misc",
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      }
+     },
+     {
+      "type": "misc",
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "attributes": [
+       "task"
+      ],
+      "artist": {
+       "name": "Tommy Bruce",
+       "disambiguation": "manager",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "f2a05562-2554-4ac7-ba19-5ccaceb33869",
+       "type": "Person",
+       "sort-name": "Bruce, Tommy",
+       "country": null
+      },
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "direction": "backward",
+      "target-type": "artist",
+      "end": null,
+      "type-id": "0b63af5e-85b2-4891-8234-bddab251399d",
+      "attribute-values": {
+       "task": "management"
+      }
+     },
+     {
+      "end": null,
+      "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf",
+      "attribute-values": {
+       "task": "specialty packaging photography"
+      },
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "direction": "backward",
+      "target-type": "artist",
+      "artist": {
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Hélène Pambrun",
+       "sort-name": "Pambrun, Hélène",
+       "country": null,
+       "id": "7638693d-f8d4-4bd5-ab5e-2baee5753d3a",
+       "type": "Person"
+      },
+      "type": "photography",
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "attributes": [
+       "task"
+      ]
+     },
+     {
+      "end": null,
+      "attribute-values": {},
+      "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf",
+      "begin": null,
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "direction": "backward",
+      "target-type": "artist",
+      "artist": {
+       "type": "Person",
+       "id": "5ead7450-42b7-4a47-a481-3d56fb7cfb29",
+       "country": "GB",
+       "sort-name": "Walker, Tim",
+       "name": "Tim Walker",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "photographer"
+      },
+      "attribute-ids": {},
+      "type": "photography",
+      "attributes": []
+     },
+     {
+      "url": {
+       "resource": "https://www.amazon.de/gp/product/B07ZWBPM15",
+       "id": "b35d6b8a-1872-4084-bfcf-7ae682aa251b"
+      },
+      "attributes": [],
+      "type": "amazon asin",
+      "attribute-ids": {},
+      "direction": "forward",
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "begin": null,
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "attribute-values": {},
+      "end": null
+     },
+     {
+      "attributes": [],
+      "url": {
+       "resource": "https://www.discogs.com/release/14510512",
+       "id": "692e2a81-a8bb-4914-9068-f58632829c12"
+      },
+      "type": "discogs",
+      "attribute-ids": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-values": {},
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "begin": null
+     },
+     {
+      "type": "discogs",
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://www.discogs.com/release/14521395",
+       "id": "09d59ac5-d8fb-4879-b999-2adbd236790c"
+      },
+      "attributes": [],
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-values": {},
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward"
+     }
+    ],
+    "release-events": [
+     {
+      "date": "2019-12-13",
+      "area": {
+       "name": "Europe",
+       "type-id": null,
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "type": null,
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "sort-name": "Europe"
+      }
+     },
+     {
+      "date": "2019-12-13",
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "United States",
+       "sort-name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ]
+      }
+     }
+    ],
+    "packaging-id": "8f931351-d2e2-310f-afc6-37b89ddba246",
+    "cover-art-archive": {
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "count": 10,
+     "back": true
+    },
+    "title": "Fine Line",
+    "barcode": "194397051223"
+   },
+   {
+    "relations": [
+     {
+      "end": null,
+      "attribute-values": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "begin": null,
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-ids": {},
+      "type": "discogs",
+      "url": {
+       "resource": "https://www.discogs.com/release/15796338",
+       "id": "0a1cc758-7861-4818-9a89-2b4d3391b35b"
+      },
+      "attributes": []
+     }
+    ],
+    "packaging": "Digipak",
+    "date": "2019-12-13",
+    "asin": null,
+    "barcode": "194397051223",
+    "cover-art-archive": {
+     "front": false,
+     "darkened": false,
+     "count": 0,
+     "back": false,
+     "artwork": false
+    },
+    "title": "Fine Line",
+    "packaging-id": "8f931351-d2e2-310f-afc6-37b89ddba246",
+    "release-events": [
+     {
+      "date": "2019-12-13",
+      "area": {
+       "iso-3166-1-codes": [
+        "CA"
+       ],
+       "type": null,
+       "id": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+       "sort-name": "Canada",
+       "name": "Canada",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Harry Styles",
+      "joinphrase": "",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Harry Styles",
+       "country": "GB",
+       "sort-name": "Styles, Harry",
+       "type": "Person",
+       "id": "7eb1ce54-a355-41f9-8d68-e018b096d427"
+      }
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "country": "CA",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "disambiguation": "",
+    "id": "c7f9f23c-1d1f-47b3-961b-cac4ce44af05",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": "19439705122",
+      "label": {
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "type": "Imprint",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "name": "Columbia"
+      }
+     }
+    ],
+    "release-group": {
+     "artist-credit": [
+      {
+       "name": "Harry Styles",
+       "artist": {
+        "name": "Harry Styles",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+        "type": "Person",
+        "sort-name": "Styles, Harry",
+        "country": "GB"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-types": [],
+     "disambiguation": "",
+     "id": "b9990da8-7953-4e64-aea5-065ca9cd3cb7",
+     "primary-type": "Album",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Fine Line",
+     "first-release-date": "2019-12-13",
+     "secondary-type-ids": []
+    }
+   },
+   {
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "artist": {
+       "country": "GB",
+       "sort-name": "Styles, Harry",
+       "type": "Person",
+       "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Harry Styles"
+      },
+      "joinphrase": "",
+      "name": "Harry Styles"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "country": null,
+    "release-group": {
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "name": "Harry Styles",
+       "artist": {
+        "name": "Harry Styles",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "type": "Person",
+        "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+        "country": "GB",
+        "sort-name": "Styles, Harry"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "disambiguation": "",
+     "id": "df371262-5776-4e48-8b41-400425963815",
+     "primary-type": "Single",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "title": "Watermelon Sugar",
+     "first-release-date": "2019-11-16",
+     "secondary-type-ids": []
+    },
+    "id": "d48954a6-a68b-4ace-b420-548e9b433303",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "type": "Imprint",
+       "label-code": 162,
+       "sort-name": "Columbia",
+       "name": "Columbia",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      },
+      "catalog-number": null
+     }
+    ],
+    "packaging": "None",
+    "date": "2019-11-16",
+    "asin": null,
+    "relations": [
+     {
+      "target-type": "url",
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "end": null,
+      "url": {
+       "id": "c4dc902c-2433-4996-bd3e-f917d538ed7d",
+       "resource": "https://tidal.com/album/142292316"
+      },
+      "attributes": [],
+      "type": "streaming",
+      "attribute-ids": {}
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "release-events": [
+     {
+      "date": "2019-11-16",
+      "area": null
+     }
+    ],
+    "barcode": "886448460633",
+    "cover-art-archive": {
+     "front": false,
+     "darkened": false,
+     "back": false,
+     "count": 0,
+     "artwork": false
+    },
+    "title": "Watermelon Sugar"
+   },
+   {
+    "asin": null,
+    "date": "2019-12-13",
+    "packaging": "Digipak",
+    "relations": [
+     {
+      "url": {
+       "id": "3995eb88-cb90-4cfc-92bc-35e251c44c2d",
+       "resource": "https://www.discogs.com/release/14527736"
+      },
+      "attributes": [],
+      "attribute-ids": {},
+      "type": "discogs",
+      "target-type": "url",
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-values": {},
+      "end": null
+     }
+    ],
+    "release-events": [
+     {
+      "area": {
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "sort-name": "Europe",
+       "name": "Europe",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2019-12-13"
+     }
+    ],
+    "packaging-id": "8f931351-d2e2-310f-afc6-37b89ddba246",
+    "title": "Fine Line",
+    "cover-art-archive": {
+     "artwork": true,
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "count": 1
+    },
+    "barcode": "194397051322",
+    "disambiguation": "",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "country": "XE",
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "name": "Harry Styles",
+      "joinphrase": "",
+      "artist": {
+       "country": "GB",
+       "sort-name": "Styles, Harry",
+       "type": "Person",
+       "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Harry Styles"
+      }
+     }
+    ],
+    "release-group": {
+     "first-release-date": "2019-12-13",
+     "secondary-type-ids": [],
+     "primary-type": "Album",
+     "id": "b9990da8-7953-4e64-aea5-065ca9cd3cb7",
+     "title": "Fine Line",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "disambiguation": "",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "name": "Harry Styles",
+       "joinphrase": "",
+       "artist": {
+        "country": "GB",
+        "sort-name": "Styles, Harry",
+        "type": "Person",
+        "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Harry Styles"
+       }
+      }
+     ]
+    },
+    "label-info": [
+     {
+      "label": {
+       "name": "Columbia",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type": "Imprint",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "label-code": 162,
+       "sort-name": "Columbia"
+      },
+      "catalog-number": "19439705132"
+     }
+    ],
+    "quality": "normal",
+    "id": "dabd720e-6942-4d39-a055-806011e23572"
+   },
+   {
+    "barcode": "194397232943",
+    "cover-art-archive": {
+     "artwork": true,
+     "count": 1,
+     "back": false,
+     "front": true,
+     "darkened": false
+    },
+    "title": "Fine Line",
+    "packaging-id": "c70b737a-0114-39a9-88f7-82843e54f906",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Europe",
+       "sort-name": "Europe",
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XE"
+       ]
+      },
+      "date": "2019-12-13"
+     }
+    ],
+    "relations": [
+     {
+      "target-type": "url",
+      "direction": "forward",
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "begin": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-values": {},
+      "end": null,
+      "url": {
+       "id": "9f71e227-873c-44ec-bba8-f47241339184",
+       "resource": "https://www.discogs.com/release/14980123"
+      },
+      "attributes": [],
+      "attribute-ids": {},
+      "type": "discogs"
+     }
+    ],
+    "packaging": "Cassette Case",
+    "date": "2019-12-13",
+    "asin": null,
+    "id": "e9bd99b0-dd51-4f45-bfaa-f75908bfe4f4",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "name": "Columbia",
+       "label-code": 162,
+       "sort-name": "Columbia",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "type": "Imprint"
+      },
+      "catalog-number": "19439723294"
+     }
+    ],
+    "release-group": {
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "name": "Harry Styles",
+       "artist": {
+        "country": "GB",
+        "sort-name": "Styles, Harry",
+        "type": "Person",
+        "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Harry Styles"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "disambiguation": "",
+     "title": "Fine Line",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "primary-type": "Album",
+     "id": "b9990da8-7953-4e64-aea5-065ca9cd3cb7",
+     "secondary-type-ids": [],
+     "first-release-date": "2019-12-13"
+    },
+    "artist-credit": [
+     {
+      "name": "Harry Styles",
+      "joinphrase": "",
+      "artist": {
+       "name": "Harry Styles",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "type": "Person",
+       "id": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+       "country": "GB",
+       "sort-name": "Styles, Harry"
+      }
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "country": "XE",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "disambiguation": "black shell"
+   }
+  ],
+  "release-offset": 0
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/5743a28c-b5ae-4b68-b1e7-7ba876e5a18b?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "aliases": [],
+  "isrcs": [],
+  "disambiguation": "",
+  "id": "5743a28c-b5ae-4b68-b1e7-7ba876e5a18b",
+  "length": 115680,
+  "first-release-date": "2023-09-08",
+  "title": "Tight",
+  "artist-credit": [
+   {
+    "joinphrase": "",
+    "artist": {
+     "id": "bf9bd7ab-57f1-426e-bf4f-2da6103b9c17",
+     "name": "Samara Joy",
+     "aliases": [
+      {
+       "name": "Samara Joy McLendon",
+       "ended": false,
+       "locale": "en_US",
+       "sort-name": "McLendon, Samara Joy",
+       "end": null,
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "primary": false,
+       "type": "Legal name",
+       "begin": "1998"
+      }
+     ],
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Joy, Samara",
+     "country": "US",
+     "type": "Person"
+    },
+    "name": "Samara Joy"
+   }
+  ],
+  "video": false,
+  "relations": [
+   {
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "end": null,
+    "target-credit": "",
+    "ended": false,
+    "type": "performance",
+    "attributes": [
+     "cover"
+    ],
+    "begin": null,
+    "direction": "forward",
+    "work": {
+     "disambiguation": "",
+     "id": "244cd246-6dcf-443b-a35f-06fff96463d5",
+     "title": "Tight",
+     "language": "eng",
+     "iswcs": [],
+     "type": "Song",
+     "attributes": [],
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "languages": [
+      "eng"
+     ],
+     "relations": [
+      {
+       "begin": null,
+       "type": "composer",
+       "attributes": [],
+       "direction": "backward",
+       "attribute-values": {},
+       "target-type": "artist",
+       "source-credit": "",
+       "attribute-ids": {},
+       "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+       "end": null,
+       "artist": {
+        "sort-name": "Carter, Betty",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US",
+        "type": "Person",
+        "name": "Betty Carter",
+        "id": "ce407e9f-de68-4c8e-b966-43a1b3356191",
+        "disambiguation": ""
+       },
+       "target-credit": "",
+       "ended": false
+      },
+      {
+       "attributes": [],
+       "type": "lyricist",
+       "begin": null,
+       "direction": "backward",
+       "attribute-values": {},
+       "attribute-ids": {},
+       "source-credit": "",
+       "target-type": "artist",
+       "artist": {
+        "id": "ce407e9f-de68-4c8e-b966-43a1b3356191",
+        "name": "Betty Carter",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Carter, Betty",
+        "type": "Person",
+        "country": "US"
+       },
+       "end": null,
+       "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+       "target-credit": "",
+       "ended": false
+      }
+     ]
+    },
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {
+     "cover": "1e8536bd-6eda-3822-8e78-1c0f4d3d2113"
+    },
+    "target-type": "work"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1399 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=aadeced3-ae64-4ef7-afce-2d72cfddfd80&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-27",
+ "reply": {
+  "release-count": 7,
+  "release-offset": 0,
+  "releases": [
+   {
+    "id": "11211977-bed4-405a-abef-30110dc73a9c",
+    "asin": null,
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "release-group": {
+     "id": "08110ae5-16bc-4baf-900c-9ce04c9a9e40",
+     "secondary-types": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "name": "Justice",
+       "joinphrase": "",
+       "artist": {
+        "name": "Justice",
+        "id": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+        "disambiguation": "French electro house, Gaspard Augé & Xavier de Rosnay",
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "country": "FR",
+        "sort-name": "Justice"
+       }
+      }
+     ],
+     "primary-type": "Album",
+     "secondary-type-ids": [],
+     "first-release-date": "2024-04-26",
+     "title": "Hyperdrama",
+     "disambiguation": ""
+    },
+    "packaging": "None",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "type-id": null,
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "sort-name": "[Worldwide]"
+      },
+      "date": "2024-04-26"
+     }
+    ],
+    "barcode": "5056556138020",
+    "artist-credit": [
+     {
+      "name": "Justice",
+      "joinphrase": "",
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "country": "FR",
+       "sort-name": "Justice",
+       "id": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+       "name": "Justice",
+       "disambiguation": "French electro house, Gaspard Augé & Xavier de Rosnay"
+      }
+     }
+    ],
+    "cover-art-archive": {
+     "count": 3,
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "artwork": true
+    },
+    "title": "Hyperdrama",
+    "date": "2024-04-26",
+    "label-info": [
+     {
+      "label": {
+       "name": "Genesis",
+       "id": "4a63c9df-c91d-4d3c-ad4f-36c4a94e1728",
+       "disambiguation": "for French duo Justice",
+       "type": "Holding",
+       "type-id": "43f31a62-97e4-36f6-9752-453c131b71ed",
+       "sort-name": "Genesis",
+       "label-code": null
+      },
+      "catalog-number": null
+     }
+    ],
+    "disambiguation": "digital booklet",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "relations": [
+     {
+      "direction": "backward",
+      "target-type": "artist",
+      "attribute-values": {},
+      "artist": {
+       "country": null,
+       "sort-name": "Jumin, Thomas",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "French graphic designer and art director",
+       "name": "Thomas Jumin",
+       "id": "8f781e5b-b8b9-4c7b-a307-0f97c5fbeba4"
+      },
+      "attribute-ids": {},
+      "begin": null,
+      "end": null,
+      "source-credit": "",
+      "target-credit": "Thomas Jumin",
+      "type-id": "5acef56d-e676-4b4d-a581-db5d36afd213",
+      "ended": false,
+      "type": "artwork",
+      "attributes": []
+     },
+     {
+      "target-type": "artist",
+      "direction": "backward",
+      "artist": {
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Quintard, Damien",
+       "country": null,
+       "name": "Damien Quintard",
+       "id": "c2d33ace-fc72-494e-a2f1-fffce7f586bb",
+       "disambiguation": ""
+      },
+      "attribute-ids": {},
+      "attribute-values": {},
+      "target-credit": "Damien Quintard",
+      "source-credit": "",
+      "attributes": [],
+      "type": "mastering",
+      "ended": false,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "begin": null,
+      "end": null
+     },
+     {
+      "direction": "backward",
+      "target-type": "artist",
+      "attribute-values": {
+       "task": "back cover"
+      },
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "artist": {
+       "disambiguation": "",
+       "id": "6218fdf8-ed05-4bd7-b6b8-f55ef199ed40",
+       "name": "André Chemetoff",
+       "sort-name": "Chemetoff, André",
+       "country": null,
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person"
+      },
+      "begin": null,
+      "end": null,
+      "source-credit": "",
+      "target-credit": "André Chemetoff",
+      "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf",
+      "ended": false,
+      "type": "photography",
+      "attributes": [
+       "task"
+      ]
+     },
+     {
+      "type": "photography",
+      "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf",
+      "ended": false,
+      "attributes": [
+       "task"
+      ],
+      "target-credit": "Julia & Vincent",
+      "source-credit": "",
+      "end": null,
+      "begin": null,
+      "attribute-values": {
+       "task": "gatefold and inner sleeves"
+      },
+      "artist": {
+       "sort-name": "Julia & Vincent",
+       "country": null,
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "disambiguation": "",
+       "id": "8a959839-e137-494a-a02d-4afca46f79ce",
+       "name": "Julia & Vincent"
+      },
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "target-type": "artist",
+      "direction": "backward"
+     },
+     {
+      "url": {
+       "id": "98278590-d6d4-4448-bd33-da52dc64dfb7",
+       "resource": "https://www.qobuz.com/album/hyperdrama-justice/tcxigb6yzbx7a"
+      },
+      "attribute-ids": {},
+      "attribute-values": {},
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for download",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-credit": "",
+      "source-credit": ""
+     },
+     {
+      "attributes": [],
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "type": "purchase for download",
+      "source-credit": "",
+      "target-credit": "",
+      "end": null,
+      "begin": null,
+      "attribute-ids": {},
+      "attribute-values": {},
+      "direction": "forward",
+      "target-type": "url",
+      "url": {
+       "resource": "https://www.qobuz.com/ca-en/album/hyperdrama-justice/tcxigb6yzbx7a",
+       "id": "5fa7694e-7df1-4711-9381-977dfbd2c09c"
+      }
+     },
+     {
+      "source-credit": "",
+      "target-credit": "",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "type": "streaming",
+      "attributes": [],
+      "begin": null,
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "url": {
+       "id": "d67ad443-7a52-4531-ad40-509c92676ee9",
+       "resource": "https://open.qobuz.com/album/tcxigb6yzbx7a"
+      }
+     },
+     {
+      "end": null,
+      "begin": null,
+      "attributes": [],
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "type": "streaming",
+      "source-credit": "",
+      "target-credit": "",
+      "url": {
+       "id": "c563ddbb-40fd-4f7b-99b3-4f39afa56ec5",
+       "resource": "https://play.qobuz.com/album/tcxigb6yzbx7a"
+      },
+      "attribute-ids": {},
+      "attribute-values": {},
+      "direction": "forward",
+      "target-type": "url"
+     }
+    ],
+    "country": "XW",
+    "quality": "normal"
+   },
+   {
+    "release-events": [
+     {
+      "date": "2024-04-26",
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "sort-name": "[Worldwide]",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "disambiguation": "",
+       "name": "[Worldwide]"
+      }
+     }
+    ],
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "primary-type": "Album",
+     "first-release-date": "2024-04-26",
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-types": [],
+     "id": "08110ae5-16bc-4baf-900c-9ce04c9a9e40",
+     "artist-credit": [
+      {
+       "artist": {
+        "name": "Justice",
+        "id": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+        "disambiguation": "French electro house, Gaspard Augé & Xavier de Rosnay",
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "sort-name": "Justice",
+        "country": "FR"
+       },
+       "name": "Justice",
+       "joinphrase": ""
+      }
+     ],
+     "title": "Hyperdrama",
+     "disambiguation": ""
+    },
+    "packaging": null,
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "id": "1b881eea-abc9-4489-8b26-7d9376a9f4f3",
+    "asin": null,
+    "quality": "normal",
+    "country": "XW",
+    "date": "2024-04-26",
+    "label-info": [
+     {
+      "label": {
+       "type": "Holding",
+       "type-id": "43f31a62-97e4-36f6-9752-453c131b71ed",
+       "sort-name": "Genesis",
+       "label-code": null,
+       "name": "Genesis",
+       "id": "4a63c9df-c91d-4d3c-ad4f-36c4a94e1728",
+       "disambiguation": "for French duo Justice"
+      },
+      "catalog-number": "[none]"
+     },
+     {
+      "catalog-number": "[none]",
+      "label": {
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "label-code": null,
+       "sort-name": "Virgin Music",
+       "name": "Virgin Music",
+       "id": "7689c51f-e09e-4e85-80d0-b95a9e23d216",
+       "disambiguation": "a J-Pop division of Universal Music Japan, 2014–present. Do not use for VMLAS/VMG or for American/European music!"
+      }
+     }
+    ],
+    "disambiguation": "",
+    "relations": [
+     {
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "id": "086dde86-971b-43cb-bf56-36a06fcd3f51",
+       "resource": "https://www.discogs.com/release/30502900"
+      },
+      "source-credit": "",
+      "target-credit": "",
+      "attributes": [],
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "ended": false,
+      "type": "discogs",
+      "begin": null,
+      "end": null
+     }
+    ],
+    "packaging-id": null,
+    "title": "Hyperdrama",
+    "barcode": "5056556133704",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Justice",
+      "artist": {
+       "disambiguation": "French electro house, Gaspard Augé & Xavier de Rosnay",
+       "name": "Justice",
+       "id": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+       "country": "FR",
+       "sort-name": "Justice",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+      }
+     }
+    ],
+    "cover-art-archive": {
+     "count": 0,
+     "front": false,
+     "darkened": false,
+     "artwork": false,
+     "back": false
+    }
+   },
+   {
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "id": "dbc7bd3d-d415-4d68-acfc-c092fc7af7bb",
+     "secondary-types": [
+      "Remix"
+     ],
+     "primary-type-id": "6d0c5bf6-7a33-3420-a519-44fc63eedebf",
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "sort-name": "Justice",
+        "country": "FR",
+        "name": "Justice",
+        "id": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+        "disambiguation": "French electro house, Gaspard Augé & Xavier de Rosnay"
+       },
+       "joinphrase": " & ",
+       "name": "Justice"
+      },
+      {
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "AU",
+        "sort-name": "Tame Impala",
+        "name": "Tame Impala",
+        "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+        "disambiguation": ""
+       },
+       "name": "Tame Impala",
+       "joinphrase": ""
+      }
+     ],
+     "primary-type": "EP",
+     "secondary-type-ids": [
+      "0c60f497-ff81-3818-befd-abfc84a4858b"
+     ],
+     "first-release-date": "2024-09-27",
+     "title": "Neverender (Remixes)",
+     "disambiguation": ""
+    },
+    "packaging": "None",
+    "release-events": [
+     {
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "sort-name": "[Worldwide]"
+      },
+      "date": "2024-09-27"
+     }
+    ],
+    "status": "Official",
+    "id": "4062849a-fe70-4b80-9a00-229e75bf1b07",
+    "asin": null,
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "date": "2024-09-27",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "for French duo Justice",
+       "id": "4a63c9df-c91d-4d3c-ad4f-36c4a94e1728",
+       "name": "Genesis",
+       "label-code": null,
+       "sort-name": "Genesis",
+       "type-id": "43f31a62-97e4-36f6-9752-453c131b71ed",
+       "type": "Holding"
+      }
+     }
+    ],
+    "disambiguation": "",
+    "relations": [
+     {
+      "begin": null,
+      "end": null,
+      "source-credit": "",
+      "target-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "type": "free streaming",
+      "attributes": [],
+      "url": {
+       "id": "7bab561d-120c-4823-b57f-df6513586607",
+       "resource": "https://open.spotify.com/album/166m4twTzvOpUzPD2SUbwL"
+      },
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-values": {},
+      "attribute-ids": {}
+     },
+     {
+      "attributes": [],
+      "type": "free streaming",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-credit": "",
+      "source-credit": "",
+      "end": null,
+      "begin": null,
+      "attribute-ids": {},
+      "attribute-values": {},
+      "target-type": "url",
+      "direction": "forward",
+      "url": {
+       "id": "e58b730f-770d-4bc9-a58b-dcc8dcba2c51",
+       "resource": "https://www.deezer.com/album/641764871"
+      }
+     },
+     {
+      "target-credit": "",
+      "source-credit": "",
+      "type": "purchase for download",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "attributes": [],
+      "begin": null,
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://etjusticepourtous.bandcamp.com/album/neverender-remixes",
+       "id": "a40ad37a-d578-4586-aafd-9713b26f0fe3"
+      }
+     },
+     {
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "id": "28f1d054-9491-488c-9e17-0dc14627510f",
+       "resource": "https://music.apple.com/fj/album/1767812502"
+      },
+      "target-credit": "",
+      "source-credit": "",
+      "attributes": [],
+      "type": "purchase for download",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "begin": null,
+      "end": null
+     },
+     {
+      "begin": null,
+      "end": null,
+      "source-credit": "",
+      "target-credit": "",
+      "attributes": [],
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "type": "streaming",
+      "url": {
+       "id": "28f1d054-9491-488c-9e17-0dc14627510f",
+       "resource": "https://music.apple.com/fj/album/1767812502"
+      },
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "attribute-values": {}
+     },
+     {
+      "url": {
+       "id": "5f1b1c93-1dc9-4904-86cf-c013e144f540",
+       "resource": "https://tidal.com/album/386664001"
+      },
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "begin": null,
+      "end": null,
+      "source-credit": "",
+      "target-credit": "",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "type": "streaming",
+      "attributes": []
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "title": "Neverender (Remixes)",
+    "quality": "normal",
+    "country": "XW",
+    "barcode": "5056556146193",
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "country": "FR",
+       "sort-name": "Justice",
+       "name": "Justice",
+       "id": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+       "disambiguation": "French electro house, Gaspard Augé & Xavier de Rosnay"
+      },
+      "name": "Justice",
+      "joinphrase": " & "
+     },
+     {
+      "artist": {
+       "sort-name": "Tame Impala",
+       "country": "AU",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Tame Impala",
+       "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d"
+      },
+      "name": "Tame Impala",
+      "joinphrase": ""
+     }
+    ],
+    "cover-art-archive": {
+     "count": 1,
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "artwork": true
+    }
+   },
+   {
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "artwork": true,
+     "count": 1
+    },
+    "barcode": "5056556135845",
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Justice",
+       "country": "FR",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "disambiguation": "French electro house, Gaspard Augé & Xavier de Rosnay",
+       "id": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+       "name": "Justice"
+      },
+      "name": "Justice",
+      "joinphrase": ""
+     }
+    ],
+    "country": "XW",
+    "quality": "normal",
+    "relations": [
+     {
+      "attribute-ids": {},
+      "attribute-values": {},
+      "target-type": "url",
+      "direction": "forward",
+      "url": {
+       "resource": "https://open.spotify.com/album/6ooBxhsOVedpX4zPTCyL86",
+       "id": "d54826c0-1fe6-4d14-9a93-c986dc2c7bcf"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-credit": "",
+      "source-credit": "",
+      "end": null,
+      "begin": null
+     },
+     {
+      "url": {
+       "resource": "https://www.deezer.com/album/526138472",
+       "id": "9a44c595-c502-4aa4-bf6c-0e2d12fb9682"
+      },
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "begin": null,
+      "end": null,
+      "source-credit": "",
+      "target-credit": "",
+      "attributes": [],
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "type": "free streaming"
+     },
+     {
+      "url": {
+       "resource": "https://etjusticepourtous.bandcamp.com/album/hyperdrama",
+       "id": "cfc6c084-fbdb-4394-9dfe-85710a7d8aaf"
+      },
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "begin": null,
+      "end": null,
+      "source-credit": "",
+      "target-credit": "",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "type": "purchase for download",
+      "attributes": []
+     },
+     {
+      "end": null,
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for download",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-credit": "",
+      "source-credit": "",
+      "url": {
+       "resource": "https://mora.jp/package/43000006/05056556135845/",
+       "id": "3fade9d8-802a-4838-b316-96e609b1fdbd"
+      },
+      "attribute-ids": {},
+      "attribute-values": {},
+      "target-type": "url",
+      "direction": "forward"
+     },
+     {
+      "url": {
+       "resource": "https://mora.jp/package/43000006/05056556135845_L/",
+       "id": "e1350bc6-b0e3-438b-8320-262bd15cbabc"
+      },
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "begin": null,
+      "end": null,
+      "target-credit": "",
+      "source-credit": "",
+      "type": "purchase for download",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attributes": []
+     },
+     {
+      "begin": null,
+      "end": null,
+      "source-credit": "",
+      "target-credit": "",
+      "attributes": [],
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "type": "purchase for download",
+      "url": {
+       "resource": "https://music.apple.com/fr/album/1724935208",
+       "id": "bb5e7245-d932-4d7f-b354-e4bcc393b572"
+      },
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "attribute-values": {}
+     },
+     {
+      "target-credit": "",
+      "source-credit": "",
+      "attributes": [],
+      "type": "streaming",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "begin": null,
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "id": "bb5e7245-d932-4d7f-b354-e4bcc393b572",
+       "resource": "https://music.apple.com/fr/album/1724935208"
+      }
+     },
+     {
+      "target-credit": "",
+      "source-credit": "",
+      "attributes": [],
+      "type": "streaming",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "begin": null,
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://tidal.com/album/359489762",
+       "id": "987d3fcc-c872-4239-b32d-921120cf9005"
+      }
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "label-info": [
+     {
+      "label": {
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production",
+       "label-code": 33186,
+       "sort-name": "Because Music",
+       "id": "23450486-837c-46a6-8b3f-b22429a0dfe1",
+       "name": "Because Music",
+       "disambiguation": "French label"
+      },
+      "catalog-number": "FR8EU2300040"
+     },
+     {
+      "catalog-number": "FR8EU2300040",
+      "label": {
+       "label-code": null,
+       "sort-name": "Ed Banger Records",
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678",
+       "type": "Production",
+       "disambiguation": "",
+       "id": "9cdc4159-ec50-47f0-a7a2-e107618d5246",
+       "name": "Ed Banger Records"
+      }
+     }
+    ],
+    "disambiguation": "",
+    "date": "2024-04-26",
+    "title": "Hyperdrama",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "asin": null,
+    "id": "66869aec-e354-4ade-99fb-d7d746d73bf8",
+    "release-events": [
+     {
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type": null
+      },
+      "date": "2024-04-26"
+     }
+    ],
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging": "None",
+    "release-group": {
+     "disambiguation": "",
+     "title": "Hyperdrama",
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "sort-name": "Justice",
+        "country": "FR",
+        "name": "Justice",
+        "id": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+        "disambiguation": "French electro house, Gaspard Augé & Xavier de Rosnay"
+       },
+       "joinphrase": "",
+       "name": "Justice"
+      }
+     ],
+     "secondary-types": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "id": "08110ae5-16bc-4baf-900c-9ce04c9a9e40",
+     "first-release-date": "2024-04-26",
+     "secondary-type-ids": [],
+     "primary-type": "Album"
+    }
+   },
+   {
+    "country": "XW",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "label-code": null,
+       "sort-name": "Genesis",
+       "type-id": "43f31a62-97e4-36f6-9752-453c131b71ed",
+       "type": "Holding",
+       "disambiguation": "for French duo Justice",
+       "id": "4a63c9df-c91d-4d3c-ad4f-36c4a94e1728",
+       "name": "Genesis"
+      }
+     }
+    ],
+    "disambiguation": "",
+    "date": "2024-04-25",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "relations": [
+     {
+      "end": null,
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-credit": "",
+      "source-credit": "",
+      "url": {
+       "resource": "https://open.spotify.com/album/6UGnOHEJZT6AkVXrtgcP0u",
+       "id": "80a54aa9-25bc-45d0-8de4-9da4844a922d"
+      },
+      "attribute-ids": {},
+      "attribute-values": {},
+      "target-type": "url",
+      "direction": "forward"
+     }
+    ],
+    "title": "Neverender",
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "country": "FR",
+       "sort-name": "Justice",
+       "name": "Justice",
+       "id": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+       "disambiguation": "French electro house, Gaspard Augé & Xavier de Rosnay"
+      },
+      "joinphrase": " & ",
+      "name": "Justice"
+     },
+     {
+      "name": "Tame Impala",
+      "joinphrase": "",
+      "artist": {
+       "sort-name": "Tame Impala",
+       "country": "AU",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "disambiguation": "",
+       "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+       "name": "Tame Impala"
+      }
+     }
+    ],
+    "barcode": "5056556135876",
+    "cover-art-archive": {
+     "artwork": true,
+     "back": false,
+     "darkened": false,
+     "front": true,
+     "count": 1
+    },
+    "release-events": [
+     {
+      "date": "2024-04-25",
+      "area": {
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type": null,
+       "type-id": null,
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f"
+      }
+     }
+    ],
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging": "None",
+    "release-group": {
+     "primary-type": "Single",
+     "secondary-type-ids": [],
+     "first-release-date": "2024-04-25",
+     "id": "0e10a460-97cc-4f77-8e17-61b366297504",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "name": "Justice",
+       "joinphrase": " & ",
+       "artist": {
+        "name": "Justice",
+        "id": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+        "disambiguation": "French electro house, Gaspard Augé & Xavier de Rosnay",
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "country": "FR",
+        "sort-name": "Justice"
+       }
+      },
+      {
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Tame Impala",
+        "country": "AU",
+        "name": "Tame Impala",
+        "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+        "disambiguation": ""
+       },
+       "joinphrase": "",
+       "name": "Tame Impala"
+      }
+     ],
+     "title": "Neverender",
+     "disambiguation": ""
+    },
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "id": "731631dc-1669-427f-8ec9-c9975234c16d",
+    "asin": null
+   },
+   {
+    "cover-art-archive": {
+     "back": true,
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "count": 8
+    },
+    "barcode": "4988031630655",
+    "artist-credit": [
+     {
+      "name": "Justice",
+      "joinphrase": "",
+      "artist": {
+       "country": "FR",
+       "sort-name": "Justice",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "disambiguation": "French electro house, Gaspard Augé & Xavier de Rosnay",
+       "id": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+       "name": "Justice"
+      }
+     }
+    ],
+    "title": "Hyperdrama",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "relations": [
+     {
+      "target-credit": "",
+      "source-credit": "",
+      "attributes": [],
+      "type": "discogs",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "ended": false,
+      "begin": null,
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://www.discogs.com/release/30507778",
+       "id": "49952337-ec86-4319-b48c-5cb459d32566"
+      }
+     }
+    ],
+    "label-info": [
+     {
+      "label": {
+       "sort-name": "Genesis",
+       "label-code": null,
+       "type": "Holding",
+       "type-id": "43f31a62-97e4-36f6-9752-453c131b71ed",
+       "disambiguation": "for French duo Justice",
+       "name": "Genesis",
+       "id": "4a63c9df-c91d-4d3c-ad4f-36c4a94e1728"
+      },
+      "catalog-number": "[none]"
+     },
+     {
+      "label": {
+       "sort-name": "Virgin Music",
+       "label-code": null,
+       "type-id": null,
+       "type": null,
+       "disambiguation": "publisher and label, only for releases with Virgin MUSIC logo",
+       "id": "0e66d6c9-6a53-4196-aee5-a70bea00e0cd",
+       "name": "Virgin Music"
+      },
+      "catalog-number": "[none]"
+     },
+     {
+      "catalog-number": "UICB-1025",
+      "label": {
+       "sort-name": "USM JAPAN",
+       "label-code": null,
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678",
+       "type": "Production",
+       "disambiguation": "Universal Music Japan label; read the annotation before using!",
+       "id": "501f1fff-0079-47b2-9290-8fbfe4c51388",
+       "name": "USM JAPAN"
+      }
+     }
+    ],
+    "date": "2024-04-26",
+    "disambiguation": "hidden bonus track",
+    "country": "JP",
+    "quality": "normal",
+    "asin": null,
+    "id": "9769861c-0e0a-484b-94f8-f8deca73f2a8",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "release-group": {
+     "title": "Hyperdrama",
+     "disambiguation": "",
+     "primary-type": "Album",
+     "first-release-date": "2024-04-26",
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-types": [],
+     "id": "08110ae5-16bc-4baf-900c-9ce04c9a9e40",
+     "artist-credit": [
+      {
+       "name": "Justice",
+       "joinphrase": "",
+       "artist": {
+        "country": "FR",
+        "sort-name": "Justice",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "type": "Group",
+        "disambiguation": "French electro house, Gaspard Augé & Xavier de Rosnay",
+        "id": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+        "name": "Justice"
+       }
+      }
+     ]
+    },
+    "packaging": "Gatefold Cover",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+       "disambiguation": "",
+       "name": "Japan",
+       "sort-name": "Japan",
+       "type-id": null,
+       "type": null,
+       "iso-3166-1-codes": [
+        "JP"
+       ]
+      },
+      "date": "2024-04-26"
+     }
+    ]
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "sort-name": "[Worldwide]",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type": null,
+       "type-id": null,
+       "disambiguation": "",
+       "name": "[Worldwide]"
+      },
+      "date": "2024-04-26"
+     },
+     {
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "type": null,
+       "sort-name": "Europe",
+       "name": "Europe",
+       "disambiguation": "",
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a"
+      },
+      "date": "2024-04-26"
+     },
+     {
+      "area": {
+       "name": "United States",
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type": null,
+       "type-id": null,
+       "sort-name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98"
+      },
+      "date": "2024-04-26"
+     }
+    ],
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "disambiguation": "",
+     "title": "Hyperdrama",
+     "first-release-date": "2024-04-26",
+     "secondary-type-ids": [],
+     "primary-type": "Album",
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "French electro house, Gaspard Augé & Xavier de Rosnay",
+        "name": "Justice",
+        "id": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+        "country": "FR",
+        "sort-name": "Justice",
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+       },
+       "name": "Justice",
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-types": [],
+     "id": "08110ae5-16bc-4baf-900c-9ce04c9a9e40"
+    },
+    "packaging": "Gatefold Cover",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "id": "9791d0d9-99b1-4967-a33f-c07564d3e7b2",
+    "asin": "B0CRWMKX49",
+    "quality": "normal",
+    "country": "XW",
+    "label-info": [
+     {
+      "catalog-number": "BEC5613372",
+      "label": {
+       "label-code": 33186,
+       "sort-name": "Because Music",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production",
+       "disambiguation": "French label",
+       "id": "23450486-837c-46a6-8b3f-b22429a0dfe1",
+       "name": "Because Music"
+      }
+     },
+     {
+      "label": {
+       "disambiguation": "",
+       "name": "Ed Banger Records",
+       "id": "9cdc4159-ec50-47f0-a7a2-e107618d5246",
+       "sort-name": "Ed Banger Records",
+       "label-code": null,
+       "type": "Production",
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678"
+      },
+      "catalog-number": "EDLP2024-1"
+     },
+     {
+      "label": {
+       "sort-name": "Genesis",
+       "label-code": null,
+       "type-id": "43f31a62-97e4-36f6-9752-453c131b71ed",
+       "type": "Holding",
+       "disambiguation": "for French duo Justice",
+       "id": "4a63c9df-c91d-4d3c-ad4f-36c4a94e1728",
+       "name": "Genesis"
+      },
+      "catalog-number": null
+     }
+    ],
+    "disambiguation": "",
+    "date": "2024-04-26",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "relations": [
+     {
+      "end": null,
+      "begin": null,
+      "ended": false,
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "type": "amazon asin",
+      "attributes": [],
+      "source-credit": "",
+      "target-credit": "",
+      "url": {
+       "id": "1224bc1f-3be1-42a7-a3ba-1e15135bc493",
+       "resource": "https://www.amazon.com/gp/product/B0CRWMKX49"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "direction": "forward",
+      "target-type": "url"
+     },
+     {
+      "url": {
+       "resource": "https://www.discogs.com/release/30508849",
+       "id": "cc3d3011-f37f-4e40-aca7-29922d8bd7b5"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "begin": null,
+      "type": "discogs",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "ended": false,
+      "attributes": [],
+      "target-credit": "",
+      "source-credit": ""
+     },
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "target-type": "url",
+      "direction": "forward",
+      "url": {
+       "id": "d2f96190-a2ae-4e4b-8650-e1217854808f",
+       "resource": "https://rateyourmusic.com/release/album/justice/hyperdrama-1/"
+      },
+      "type": "other databases",
+      "type-id": "c74dee45-3c85-41e9-a804-92ab1c654446",
+      "ended": false,
+      "attributes": [],
+      "target-credit": "",
+      "source-credit": "",
+      "end": null,
+      "begin": null
+     },
+     {
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "id": "7a88e2bc-2927-4d41-bbf8-a8fa92ff294c",
+       "resource": "https://www.barnesandnoble.com/w/1144714628?ean=5056556133728"
+      },
+      "source-credit": "",
+      "target-credit": "",
+      "attributes": [],
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "ended": false,
+      "type": "purchase for mail-order",
+      "begin": null,
+      "end": null
+     }
+    ],
+    "title": "Hyperdrama",
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "French electro house, Gaspard Augé & Xavier de Rosnay",
+       "name": "Justice",
+       "id": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+       "sort-name": "Justice",
+       "country": "FR",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+      },
+      "joinphrase": "",
+      "name": "Justice"
+     }
+    ],
+    "barcode": "5056556133728",
+    "cover-art-archive": {
+     "front": true,
+     "darkened": false,
+     "back": false,
+     "artwork": true,
+     "count": 1
+    }
+   }
+  ]
+ }
+}

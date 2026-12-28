@@ -1,0 +1,1095 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/f68c991f-530b-467c-b417-f87143abaa7e?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-27",
+ "reply": {
+  "id": "f68c991f-530b-467c-b417-f87143abaa7e",
+  "aliases": [],
+  "title": "Rumble",
+  "first-release-date": "2022-01-18",
+  "video": false,
+  "artist-credit": [
+   {
+    "name": "Skrillex",
+    "joinphrase": ", ",
+    "artist": {
+     "country": "US",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Skrillex",
+     "sort-name": "Skrillex",
+     "type": "Person",
+     "aliases": [
+      {
+       "type-id": null,
+       "name": "Skillrex",
+       "primary": null,
+       "end": null,
+       "locale": null,
+       "sort-name": "Skillrex",
+       "ended": false,
+       "begin": null,
+       "type": null
+      },
+      {
+       "primary": false,
+       "name": "Skrillex",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null,
+       "locale": "en",
+       "begin": null,
+       "type": "Artist name",
+       "sort-name": "Skrillex",
+       "ended": false
+      },
+      {
+       "name": "Sonny",
+       "primary": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "end": null,
+       "locale": null,
+       "begin": null,
+       "type": "Search hint",
+       "sort-name": "Sonny",
+       "ended": false
+      },
+      {
+       "locale": null,
+       "begin": null,
+       "type": "Legal name",
+       "sort-name": "Moore, Sonny John",
+       "ended": false,
+       "primary": null,
+       "name": "Sonny John Moore",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "end": null
+      },
+      {
+       "locale": null,
+       "sort-name": "Moore, Sonny",
+       "ended": false,
+       "begin": null,
+       "type": null,
+       "type-id": null,
+       "name": "Sonny Moore",
+       "primary": null,
+       "end": null
+      },
+      {
+       "name": "Twipz",
+       "primary": null,
+       "type-id": null,
+       "end": null,
+       "locale": null,
+       "begin": null,
+       "type": null,
+       "sort-name": "Twipz",
+       "ended": false
+      },
+      {
+       "name": "Σκρίλλεξ",
+       "primary": false,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null,
+       "locale": "el",
+       "type": "Artist name",
+       "begin": null,
+       "ended": false,
+       "sort-name": "Σκρίλλεξ"
+      },
+      {
+       "end": null,
+       "primary": false,
+       "name": "スクリレックス",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "begin": null,
+       "type": "Artist name",
+       "sort-name": "スクリレックス",
+       "ended": false,
+       "locale": "ja"
+      }
+     ],
+     "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b"
+    }
+   },
+   {
+    "name": "Fred again..",
+    "joinphrase": " & ",
+    "artist": {
+     "country": "GB",
+     "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Fred again..",
+     "sort-name": "Fred again..",
+     "aliases": [
+      {
+       "locale": null,
+       "type": "Artist name",
+       "begin": null,
+       "ended": false,
+       "sort-name": "Fred",
+       "primary": null,
+       "name": "Fred",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null
+      },
+      {
+       "locale": null,
+       "begin": null,
+       "type": "Artist name",
+       "sort-name": "Gibson, Fred",
+       "ended": false,
+       "primary": null,
+       "name": "Fred Gibson",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null
+      },
+      {
+       "type": "Legal name",
+       "begin": null,
+       "ended": false,
+       "sort-name": "Gibson, Frederick John Philip",
+       "locale": null,
+       "end": null,
+       "primary": null,
+       "name": "Frederick John Philip Gibson",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf"
+      }
+     ],
+     "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+     "type": "Person"
+    }
+   },
+   {
+    "name": "Flowdan",
+    "joinphrase": "",
+    "artist": {
+     "country": "GB",
+     "name": "Flowdan",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "58998667-6dba-4436-a94c-b3ca20cd4234",
+     "aliases": [
+      {
+       "ended": false,
+       "sort-name": "Flow Dan",
+       "type": "Search hint",
+       "begin": null,
+       "locale": null,
+       "end": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "name": "Flow Dan",
+       "primary": null
+      },
+      {
+       "name": "Flowdan",
+       "primary": true,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null,
+       "locale": "en",
+       "type": "Artist name",
+       "begin": null,
+       "ended": false,
+       "sort-name": "Flowdan"
+      },
+      {
+       "sort-name": "M Veira",
+       "ended": false,
+       "begin": null,
+       "type": "Artist name",
+       "locale": null,
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": null,
+       "name": "M Veira"
+      },
+      {
+       "begin": null,
+       "type": "Artist name",
+       "sort-name": "M Viera",
+       "ended": false,
+       "locale": null,
+       "end": null,
+       "primary": null,
+       "name": "M Viera",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+      },
+      {
+       "locale": null,
+       "type": "Artist name",
+       "begin": null,
+       "ended": false,
+       "sort-name": "M. Veira",
+       "name": "M. Veira",
+       "primary": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null
+      },
+      {
+       "name": "M. Viera",
+       "primary": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null,
+       "locale": null,
+       "begin": null,
+       "type": "Artist name",
+       "sort-name": "M. Viera",
+       "ended": false
+      },
+      {
+       "locale": null,
+       "begin": null,
+       "type": "Artist name",
+       "sort-name": "M. Vierra",
+       "ended": false,
+       "primary": null,
+       "name": "M. Vierra",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null
+      },
+      {
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": null,
+       "name": "M.Veira",
+       "sort-name": "M.Veira",
+       "ended": false,
+       "begin": null,
+       "type": "Artist name",
+       "locale": null
+      },
+      {
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": null,
+       "name": "M.Viera",
+       "ended": false,
+       "sort-name": "M.Viera",
+       "type": "Artist name",
+       "begin": null,
+       "locale": null
+      },
+      {
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "name": "Marc Veira",
+       "primary": false,
+       "end": null,
+       "locale": "en",
+       "ended": false,
+       "sort-name": "Veira, Marc",
+       "type": "Legal name",
+       "begin": null
+      },
+      {
+       "type": "Artist name",
+       "begin": null,
+       "ended": false,
+       "sort-name": "Mark Veira",
+       "locale": null,
+       "end": null,
+       "name": "Mark Veira",
+       "primary": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+      }
+     ],
+     "type": "Person",
+     "sort-name": "Flowdan"
+    }
+   }
+  ],
+  "relations": [
+   {
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "artist": {
+     "type": "Person",
+     "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+     "country": "GB",
+     "sort-name": "Fred again..",
+     "name": "Fred again..",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ"
+    },
+    "attributes": [],
+    "type": "instrument",
+    "attribute-ids": {}
+   },
+   {
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "begin": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attribute-values": {},
+    "type": "instrument",
+    "attribute-ids": {},
+    "attributes": [],
+    "artist": {
+     "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+     "type": "Person",
+     "sort-name": "Skrillex",
+     "country": "US",
+     "name": "Skrillex",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    }
+   },
+   {
+    "artist": {
+     "type": "Person",
+     "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+     "country": "US",
+     "sort-name": "Skrillex",
+     "name": "Skrillex",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": ""
+    },
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "mix",
+    "attribute-values": {},
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false
+   },
+   {
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "attribute-values": {},
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "begin": null,
+    "artist": {
+     "name": "Fred again..",
+     "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+     "type": "Person",
+     "sort-name": "Fred again..",
+     "country": "GB"
+    },
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "producer"
+   },
+   {
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "attribute-values": {},
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "begin": null,
+    "artist": {
+     "sort-name": "Skrillex",
+     "country": "US",
+     "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+     "type": "Person",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Skrillex"
+    },
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "producer"
+   },
+   {
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "target-type": "artist",
+    "direction": "backward",
+    "end": null,
+    "attribute-values": {},
+    "type-id": "36c50022-44e0-488d-994b-33f11d20301e",
+    "type": "programming",
+    "attribute-ids": {},
+    "attributes": [],
+    "artist": {
+     "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+     "type": "Person",
+     "sort-name": "Fred again..",
+     "country": "GB",
+     "name": "Fred again..",
+     "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    }
+   },
+   {
+    "attribute-values": {},
+    "type-id": "36c50022-44e0-488d-994b-33f11d20301e",
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "artist": {
+     "sort-name": "Skrillex",
+     "country": "US",
+     "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+     "type": "Person",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Skrillex"
+    },
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "programming"
+   },
+   {
+    "direction": "backward",
+    "target-type": "artist",
+    "begin": null,
+    "target-credit": "Fred Gibson",
+    "ended": false,
+    "source-credit": "",
+    "attribute-values": {},
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "end": null,
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "recording",
+    "artist": {
+     "name": "Fred again..",
+     "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+     "type": "Person",
+     "sort-name": "Fred again..",
+     "country": "GB"
+    }
+   },
+   {
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "recording",
+    "artist": {
+     "type": "Person",
+     "id": "e555f45f-bee9-4200-b02e-b76a806d3674",
+     "country": null,
+     "sort-name": "Gold, Drew",
+     "name": "Drew Gold",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": ""
+    },
+    "target-type": "artist",
+    "direction": "backward",
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "attribute-values": {},
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "end": null
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "begin": null,
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "attribute-values": {},
+    "end": null,
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "recording",
+    "artist": {
+     "sort-name": "Skrillex",
+     "country": "US",
+     "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+     "type": "Person",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Skrillex"
+    }
+   },
+   {
+    "artist": {
+     "country": "US",
+     "sort-name": "BEAM",
+     "type": "Person",
+     "id": "247e81d2-a299-4fdb-8180-268545368b0c",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "rapper Tyshane Thompson",
+     "name": "BEAM"
+    },
+    "attributes": [],
+    "type": "vocal",
+    "attribute-ids": {},
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-values": {},
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "begin": null
+   },
+   {
+    "direction": "backward",
+    "target-type": "artist",
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "begin": null,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-values": {},
+    "end": null,
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "vocal",
+    "artist": {
+     "id": "de7efde3-b5db-456a-903a-df145c8b3fbd",
+     "type": "Person",
+     "sort-name": "Duhé, Elley",
+     "country": "US",
+     "name": "Elley Duhé",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    }
+   },
+   {
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "begin": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "end": null,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "type": "vocal",
+    "attributes": [],
+    "artist": {
+     "name": "Flowdan",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "58998667-6dba-4436-a94c-b3ca20cd4234",
+     "type": "Person",
+     "sort-name": "Flowdan",
+     "country": "GB"
+    }
+   },
+   {
+    "attribute-ids": {},
+    "type": "free streaming",
+    "attributes": [],
+    "url": {
+     "id": "d5473cc8-2081-4cd1-a44e-0b618639943f",
+     "resource": "https://audiomack.com/skrillex/song/rumble"
+    },
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "target-type": "url",
+    "direction": "forward",
+    "end": null,
+    "attribute-values": {},
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c"
+   },
+   {
+    "url": {
+     "resource": "https://music.youtube.com/watch?v=fFU3VEimqe0",
+     "id": "7dd75fb8-dcfd-4d21-9387-5a52e3bdc089"
+    },
+    "attributes": [],
+    "type": "free streaming",
+    "attribute-ids": {},
+    "direction": "forward",
+    "target-type": "url",
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "begin": null,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "attribute-values": {},
+    "end": null
+   },
+   {
+    "url": {
+     "resource": "https://open.spotify.com/track/4adcBRu6omRjtTmxVJngTV",
+     "id": "b22f67d0-648d-441a-a833-53020b306a7d"
+    },
+    "attributes": [],
+    "type": "free streaming",
+    "attribute-ids": {},
+    "target-type": "url",
+    "direction": "forward",
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "begin": null,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "attribute-values": {},
+    "end": null
+   },
+   {
+    "end": null,
+    "attribute-values": {},
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "forward",
+    "target-type": "url",
+    "type": "free streaming",
+    "attribute-ids": {},
+    "attributes": [],
+    "url": {
+     "resource": "https://open.spotify.com/track/4mtlri5SttpzQIZRQa2aNc",
+     "id": "0c25fbd2-ab24-4f9d-b591-189785ffb026"
+    }
+   },
+   {
+    "attribute-ids": {},
+    "type": "free streaming",
+    "attributes": [],
+    "url": {
+     "resource": "https://open.spotify.com/track/74fmYjFwt9CqEFAh8ybeBD",
+     "id": "bb9573a6-3e98-4062-a8c1-ace9aac364e3"
+    },
+    "end": null,
+    "attribute-values": {},
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "target-type": "url",
+    "direction": "forward"
+   },
+   {
+    "url": {
+     "id": "b590c109-c191-4b13-8f11-0d97cdf20ae0",
+     "resource": "https://open.spotify.com/track/7rGRS7ikh0GK1n5KHkQPZb"
+    },
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "free streaming",
+    "direction": "forward",
+    "target-type": "url",
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "begin": null,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "attribute-values": {},
+    "end": null
+   },
+   {
+    "attribute-ids": {},
+    "type": "free streaming",
+    "attributes": [],
+    "url": {
+     "id": "e07652e3-ff8e-4099-9c61-dec246edd975",
+     "resource": "https://soundcloud.com/skrillex/skrillex-fred-again-flowdan-rumble"
+    },
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "begin": null,
+    "target-type": "url",
+    "direction": "forward",
+    "end": null,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "attribute-values": {}
+   },
+   {
+    "direction": "forward",
+    "target-type": "url",
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "begin": null,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "attribute-values": {},
+    "end": null,
+    "attributes": [],
+    "url": {
+     "resource": "https://www.deezer.com/track/2150143847",
+     "id": "8130f0fc-5245-477c-bd3e-76c402b9e08b"
+    },
+    "attribute-ids": {},
+    "type": "free streaming"
+   },
+   {
+    "type": "free streaming",
+    "attribute-ids": {},
+    "attributes": [],
+    "url": {
+     "id": "dd9d11ec-4c64-4898-9b24-87626162d433",
+     "resource": "https://www.deezer.com/track/3472370621"
+    },
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "begin": null,
+    "direction": "forward",
+    "target-type": "url",
+    "end": null,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "attribute-values": {}
+   },
+   {
+    "end": null,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "attribute-values": {},
+    "target-credit": "",
+    "ended": true,
+    "source-credit": "",
+    "begin": null,
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-ids": {},
+    "type": "free streaming",
+    "attributes": [],
+    "url": {
+     "resource": "https://www.deezer.com/track/3825907431",
+     "id": "cb65ecf7-cc6d-4098-8851-93dd2ac28ca3"
+    }
+   },
+   {
+    "end": null,
+    "attribute-values": {},
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-ids": {},
+    "type": "purchase for download",
+    "url": {
+     "resource": "https://open.qobuz.com/track/347958510",
+     "id": "2d152145-b7b8-4d7b-8faf-59cdb3479102"
+    },
+    "attributes": []
+   },
+   {
+    "attributes": [],
+    "url": {
+     "id": "3980f9a7-65b9-4bcd-99b9-b0865268a569",
+     "resource": "https://www.beatport.com/track/rumble/17426102"
+    },
+    "attribute-ids": {},
+    "type": "purchase for download",
+    "attribute-values": {},
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "end": null,
+    "direction": "forward",
+    "target-type": "url",
+    "begin": null,
+    "target-credit": "",
+    "ended": false,
+    "source-credit": ""
+   },
+   {
+    "attributes": [],
+    "url": {
+     "id": "39bc6da6-3da1-4fc9-ba8f-abe692dfd217",
+     "resource": "https://music.amazon.com/tracks/B0BVTMM266"
+    },
+    "attribute-ids": {},
+    "type": "streaming",
+    "attribute-values": {},
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "end": null,
+    "target-type": "url",
+    "direction": "forward",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false
+   },
+   {
+    "attribute-ids": {},
+    "type": "streaming",
+    "attributes": [],
+    "url": {
+     "resource": "https://music.apple.com/nz/song/1672155007",
+     "id": "5fc2c239-6479-4e28-a2fc-adf919aa0c84"
+    },
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "target-type": "url",
+    "direction": "forward",
+    "end": null,
+    "attribute-values": {},
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122"
+   },
+   {
+    "direction": "forward",
+    "target-type": "url",
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "begin": null,
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "attribute-values": {},
+    "end": null,
+    "attributes": [],
+    "url": {
+     "id": "2d152145-b7b8-4d7b-8faf-59cdb3479102",
+     "resource": "https://open.qobuz.com/track/347958510"
+    },
+    "type": "streaming",
+    "attribute-ids": {}
+   },
+   {
+    "begin": null,
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "direction": "forward",
+    "target-type": "url",
+    "end": null,
+    "attribute-values": {},
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "attribute-ids": {},
+    "type": "streaming",
+    "url": {
+     "id": "d5b3ae74-44cb-422e-87f8-1afde062c5c2",
+     "resource": "https://tidal.com/track/276778739"
+    },
+    "attributes": []
+   },
+   {
+    "direction": "forward",
+    "target-type": "url",
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "begin": null,
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "attribute-values": {},
+    "end": null,
+    "url": {
+     "resource": "https://tidal.com/track/449599726",
+     "id": "0a53f62c-62ab-4e75-8dda-c67e5363f899"
+    },
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "streaming"
+   },
+   {
+    "attribute-ids": {},
+    "type": "streaming",
+    "attributes": [],
+    "url": {
+     "id": "bcdacad6-8f29-46f9-8034-b11426b31477",
+     "resource": "https://tidal.com/track/496206090"
+    },
+    "end": null,
+    "attribute-values": {},
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "begin": null,
+    "ended": true,
+    "target-credit": "",
+    "source-credit": "",
+    "target-type": "url",
+    "direction": "forward"
+   },
+   {
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "begin": null,
+    "direction": "forward",
+    "target-type": "work",
+    "end": null,
+    "work": {
+     "attributes": [],
+     "iswcs": [],
+     "id": "c467d863-e633-4d66-9d41-7af55cbba79b",
+     "type": null,
+     "languages": [],
+     "title": "Rumble",
+     "disambiguation": "",
+     "language": null,
+     "type-id": null,
+     "relations": [
+      {
+       "end": null,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attribute-values": {},
+       "source-credit": "",
+       "target-credit": "",
+       "ended": false,
+       "begin": null,
+       "target-type": "artist",
+       "direction": "backward",
+       "artist": {
+        "type-id": null,
+        "disambiguation": "",
+        "name": "Jordan Douglas",
+        "country": null,
+        "sort-name": "Douglas, Jordan",
+        "type": null,
+        "id": "e3effba9-581c-4765-a507-2b4c25ea9ab7"
+       },
+       "type": "writer",
+       "attribute-ids": {},
+       "attributes": []
+      },
+      {
+       "type": "writer",
+       "attribute-ids": {},
+       "attributes": [],
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Elley Duhé",
+        "country": "US",
+        "sort-name": "Duhé, Elley",
+        "type": "Person",
+        "id": "de7efde3-b5db-456a-903a-df145c8b3fbd"
+       },
+       "begin": null,
+       "source-credit": "",
+       "target-credit": "Elley Frances Duhé",
+       "ended": false,
+       "direction": "backward",
+       "target-type": "artist",
+       "end": null,
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68"
+      },
+      {
+       "ended": false,
+       "target-credit": "Marc Veira",
+       "source-credit": "",
+       "begin": null,
+       "target-type": "artist",
+       "direction": "backward",
+       "end": null,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attribute-values": {},
+       "type": "writer",
+       "attribute-ids": {},
+       "attributes": [],
+       "artist": {
+        "name": "Flowdan",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "58998667-6dba-4436-a94c-b3ca20cd4234",
+        "type": "Person",
+        "sort-name": "Flowdan",
+        "country": "GB"
+       }
+      },
+      {
+       "begin": null,
+       "target-credit": "Fred Gibson",
+       "source-credit": "",
+       "ended": false,
+       "direction": "backward",
+       "target-type": "artist",
+       "end": null,
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attribute-ids": {},
+       "type": "writer",
+       "attributes": [],
+       "artist": {
+        "sort-name": "Fred again..",
+        "country": "GB",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+        "type": "Person",
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Fred again.."
+       }
+      },
+      {
+       "direction": "backward",
+       "target-type": "artist",
+       "begin": null,
+       "ended": false,
+       "target-credit": "",
+       "source-credit": "",
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "attributes": [],
+       "attribute-ids": {},
+       "type": "writer",
+       "artist": {
+        "type": "Person",
+        "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+        "country": "US",
+        "sort-name": "Skrillex",
+        "name": "Skrillex",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": ""
+       }
+      },
+      {
+       "end": null,
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "begin": null,
+       "ended": false,
+       "target-credit": "",
+       "source-credit": "",
+       "direction": "backward",
+       "target-type": "artist",
+       "artist": {
+        "id": "8c23ff22-4a38-42fb-b1dc-1fbdfe2a1a5c",
+        "type": null,
+        "sort-name": "Thomas, Tyshane",
+        "country": null,
+        "name": "Tyshane Thomas",
+        "disambiguation": "",
+        "type-id": null
+       },
+       "type": "writer",
+       "attribute-ids": {},
+       "attributes": []
+      }
+     ]
+    },
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "type": "performance",
+    "attributes": []
+   }
+  ],
+  "length": 146571,
+  "disambiguation": "",
+  "isrcs": [
+   "USAT22221613"
+  ]
+ }
+}

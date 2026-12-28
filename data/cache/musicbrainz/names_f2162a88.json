@@ -1,0 +1,3555 @@
+{
+ "url": "https://musicbrainz.org/ws/2/artist?query=arid%3A%284dd70558-9e1f-48e4-81c4-2fffa19e56ed+OR+4ddaa2ee-5abb-4e0a-a342-4e762b76ad51+OR+4dee5280-e4dc-4e6f-88b6-b93e371aba20+OR+4e5017d4-874d-48ee-84f0-d535d17a010f+OR+4ec9883f-f359-4b41-bcf9-4d92e97f2f20+OR+4f43e381-7763-48d6-9901-5d1807bdeade+OR+4fcd0d51-b324-4840-b1cd-ee4b5b8e735a+OR+518a4ae0-34ca-437c-99bd-faa33d2d2884+OR+519dd32e-8f30-4380-8826-7aa99169e1bb+OR+51c22690-ed11-4a41-9a96-35a38845f067+OR+52a6be71-904a-42d4-a81b-ff62f8fe8da8+OR+52aa82ad-75dd-4d69-8f57-da7c0fabce3d+OR+52ad9817-8533-440d-871d-d9293a951249+OR+53a6f681-2e9f-416a-a8bc-d5e4ee8d7403+OR+5419adf9-a417-41ae-beff-20162f7c7f68+OR+543b6a51-3802-4fd7-811d-e5bd76daffed+OR+547893bd-96ed-4bc2-ab2d-7e3c0f81f431+OR+54c1f74e-2cd7-481d-9d31-7808fc2dbf05+OR+551d0bb3-984d-4c9d-b9fb-1fe5d5e94ec7+OR+555b3174-1ae3-448d-81ff-e33775e9e586+OR+557b0c60-295a-4f8f-9138-ab2257025f77+OR+55ab5c69-14b0-4b9f-a157-ae8dccf974c4+OR+562d2e83-7983-45e8-ad71-93e476a894b0+OR+56ab5201-2470-41a7-8a81-5be5876e1502+OR+576509d5-d441-40aa-a617-e4f76cb43faf+OR+58998667-6dba-4436-a94c-b3ca20cd4234+OR+59218d99-4212-4a7c-8d3c-326cc4d54bff+OR+5a2071aa-0787-49fb-931c-fa85ba86e681+OR+5a6131f9-f8db-4722-b4d7-6a0c7183c590+OR+5b74945d-262a-439f-822a-8e576bc896f6+OR+5c12b265-5e59-44e0-b657-5cf4169f7316+OR+5d7a86c2-eeca-4333-a07e-7908a1e4f980+OR+5ead7450-42b7-4a47-a481-3d56fb7cfb29+OR+5eb6c211-8b21-4e7e-a0f0-4472724a4bbd+OR+5f51199d-a719-4767-b89b-814c9320ffe6+OR+5f6ab597-f57a-40da-be9e-adad48708203+OR+6035000d-b53b-4b01-b5a0-a7572c34e806+OR+604937ce-01de-4ad0-ac96-4ab6539a438f+OR+60ddd776-8b0e-4a73-af6f-d94d5b81d34d+OR+60f665a6-19f7-4b41-b128-07465e36dc5c+OR+61ad9d62-0f0a-4278-b650-9fb309338caf+OR+6218fdf8-ed05-4bd7-b6b8-f55ef199ed40+OR+6270f9b9-7558-4517-8811-19c8d4a6a52a+OR+63aa26c3-d59b-4da4-84ac-716b54f1ef4d+OR+63d1c844-d886-47f3-942c-9325fe8a3341+OR+650e7db6-b795-4eb5-a702-5ea2fc46c848+OR+65748f30-a329-4867-8132-b7e9575a63e2+OR+65b31de6-0017-4176-9910-89bf827848c0+OR+66a4b9d2-d5a6-40b8-93d5-0bdd1dbb4b43+OR+682cb2b6-a202-468b-b1df-ac28b40fd5be%29&limit=100&fmt=json",
+ "fetched": "2026-12-27",
+ "reply": {
+  "created": "2026-12-27T18:32:15.900Z",
+  "count": 50,
+  "offset": 0,
+  "artists": [
+   {
+    "id": "519dd32e-8f30-4380-8826-7aa99169e1bb",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 100,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Дмитрий Дмитриевич Шостакович",
+    "sort-name": "Shostakovich, Dmitri Dmitrievich",
+    "gender": "male",
+    "country": "RU",
+    "area": {
+     "id": "1f1fc3a4-9500-39b8-9f10-f0a465557eef",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "Russia",
+     "sort-name": "Russia",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "808e1ef8-5390-4300-a615-c4df977cc349",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Sankt-Peterburg",
+     "sort-name": "Sankt-Peterburg",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "end-area": {
+     "id": "f310740c-ad62-48c0-839b-e86581b9f464",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Moscow",
+     "sort-name": "Moscow",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "composer",
+    "ipis": [
+     "00086317658"
+    ],
+    "isnis": [
+     "0000000121430446"
+    ],
+    "life-span": {
+     "begin": "1906-09-25",
+     "end": "1975-08-09",
+     "ended": true
+    },
+    "aliases": [
+     {
+      "sort-name": "ショスタコービチ",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ショスタコービチ",
+      "locale": "ja",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Shostakovich, Dmitriy Dmitrievich",
+      "name": "Dmitriy Dmitrievich Shostakovich",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Sjostakovitj, Dmitrij Dmitrijevitj",
+      "name": "Dmitrij Dmitrijevitj Sjostakovitj",
+      "locale": "sv",
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Sjostakovitj, Dmitrij",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Dmitrij Sjostakovitj",
+      "locale": "sv",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dimitri Chostakovitch",
+      "name": "Dimitri Chostakovitch",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Schostakowitsch",
+      "name": "Schostakowitsch",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "DSCH",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "DSCH",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dimitri Dimitriyevich Shostakovich",
+      "name": "Dimitri Dimitriyevich Shostakovich",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dmitri Shostakovitch",
+      "name": "Dmitri Shostakovitch",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dmitrij Schostakowitsch",
+      "name": "Dmitrij Schostakowitsch",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Shostakovich, Dmitry",
+      "name": "Shostakovich, Dmitry",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dimitri Schostakowitsch",
+      "name": "Dimitri Schostakowitsch",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "D. Shostakovich",
+      "name": "D. Shostakovich",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dmitry Shostakovich",
+      "name": "Dmitry Shostakovich",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Shostakovitch",
+      "name": "Shostakovitch",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Sjostakovitsj, Dmitri Dmitrijevitsj",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Dmitri Dmitrijevitsj Sjostakovitsj",
+      "locale": "nl",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dmitri Chostakovitch",
+      "name": "Dmitri Chostakovitch",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dimitri Shostakovitsh",
+      "name": "Dimitri Shostakovitsh",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dimitri Shostakovitch",
+      "name": "Dimitri Shostakovitch",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dmitri Šostakovitš",
+      "name": "Dmitri Šostakovitš",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dmitri Shostackovich",
+      "name": "Dmitri Shostackovich",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Шостакович, Дмитрий Дмитриевич",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Дмитрий Дмитриевич Шостакович",
+      "locale": "ru",
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Shotakovich",
+      "name": "Shotakovich",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Shostakovich, Dmitri Dmitriyevich",
+      "name": "Dmitri Dmitriyevich Shostakovich",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Chostakovitch, Dimitri",
+      "name": "Dimitri Chostakovitch",
+      "locale": "fr",
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Sjostakokovitj",
+      "name": "Sjostakokovitj",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dmitri Sjostakovitj",
+      "name": "Dmitri Sjostakovitj",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Schostakovich",
+      "name": "Schostakovich",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "D Shostakovich",
+      "name": "D Shostakovich",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dmitri Sostakovits",
+      "name": "Dmitri Sostakovits",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dimitri Chostakovich",
+      "name": "Dimitri Chostakovich",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "드미트리 쇼스타코비치",
+      "name": "드미트리 쇼스타코비치",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ショスタコーヴィチ",
+      "name": "ショスタコーヴィチ",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Chostakovitch, Dmitri Dmitrievitch",
+      "name": "Dmitri Dmitrievitch Chostakovitch",
+      "locale": "fr",
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dimitri Schostakovsch",
+      "name": "Dimitri Schostakovsch",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dmitri Dmitrievitch Chostakovitch",
+      "name": "Dmitri Dmitrievitch Chostakovitch",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Шостакович, Дмитрий",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Дмитрий Шостакович",
+      "locale": "ru",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dmitrij Dmitrievič Šostakovič",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Dmitrij Dmitrievič Šostakovič",
+      "locale": "it",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Shostakovich, Dmitri",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Dmitri Shostakovich",
+      "locale": "en",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Chostakovitch, Dmitri",
+      "name": "Dmitri Chostakovitch",
+      "locale": "fr",
+      "type": null,
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Schostakowitsch, Dmitri Dmitrijewitsch",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Dmitri Dmitrijewitsch Schostakowitsch",
+      "locale": "de",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Šostakovitš, Dmitri",
+      "name": "Dmitri Šostakovitš",
+      "locale": "et",
+      "type": null,
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dimitri Shostakovich",
+      "name": "Dimitri Shostakovich",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "D. Schostakowitsch",
+      "name": "D. Schostakowitsch",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Shastakovich",
+      "name": "Shastakovich",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Shostakovich",
+      "name": "Shostakovich",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Sjostakovitsj, Dmitri",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Dmitri Sjostakovitsj",
+      "locale": "nl",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ショスタコービッチ",
+      "name": "ショスタコービッチ",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Chostakovitch",
+      "name": "Chostakovitch",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Šostakovičs, D.",
+      "name": "D. Šostakovičs",
+      "locale": "lv",
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "650e7db6-b795-4eb5-a702-5ea2fc46c848",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 93,
+    "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+    "name": "Lady Gaga",
+    "sort-name": "Lady Gaga",
+    "gender": "female",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "7e4475a3-56a0-4a79-9e0d-c19881e14631",
+     "type": "District",
+     "type-id": "84039871-5e47-38ca-a66a-45e512c8290f",
+     "name": "Upper East Side",
+     "sort-name": "Upper East Side",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "ipis": [
+     "00519338344",
+     "00519338442",
+     "00519338540"
+    ],
+    "isnis": [
+     "0000000120254559"
+    ],
+    "life-span": {
+     "begin": "1986-03-28",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "嘎嘎小姐",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "嘎嘎小姐",
+      "locale": "zh_Hant",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Леді Гага",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Леді Гага",
+      "locale": "uk",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Lēdija Gāga",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Lēdija Gāga",
+      "locale": "lv",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "史蒂芬妮·乔安妮·安吉丽娜·杰尔马诺塔",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "史蒂芬妮·乔安妮·安吉丽娜·杰尔马诺塔",
+      "locale": "zh",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "女神卡卡",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "女神卡卡",
+      "locale": "zh",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ליידי גאגא",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ליידי גאגא",
+      "locale": "yi",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "لیڈی گاگا",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "لیڈی گاگا",
+      "locale": "ur",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Сте́фані Джоа́н Анджеліна Джермано́тта",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Сте́фані Джоа́н Анджеліна Джермано́тта",
+      "locale": "uk",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Леді Гага",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Леді Гага",
+      "locale": "uk",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "لېيدى گاگا",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "لېيدى گاگا",
+      "locale": "ug",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Леди Гага",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Леди Гага",
+      "locale": "tyv",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Леди Гага",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Леди Гага",
+      "locale": "tt",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "สเตฟานี โจแอนน์ แอนเจลินา เจอร์มาน็อตตา",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "สเตฟานี โจแอนน์ แอนเจลินา เจอร์มาน็อตตา",
+      "locale": "th",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "เลดีกากา",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "เลดีกากา",
+      "locale": "th",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Лейди Гага",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Лейди Гага",
+      "locale": "tg",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "లేడీ గాగా",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "లేడీ గాగా",
+      "locale": "te",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "லேடி காகா",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "லேடி காகா",
+      "locale": "ta",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Стефани Џоан Анџелина Џерманота",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Стефани Џоан Анџелина Џерманота",
+      "locale": "sr",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Лејди Гага",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Лејди Гага",
+      "locale": "sr",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Џо Калдероне",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Џо Калдероне",
+      "locale": "sr",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "لیڈی گاگا",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "لیڈی گاگا",
+      "locale": "skr",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ලේඩි ගාගා",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ලේඩි ගාගා",
+      "locale": "si",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ᱞᱮᱰᱤ ᱜᱟᱜᱟ",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ᱞᱮᱰᱤ ᱜᱟᱜᱟ",
+      "locale": "sat",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Леди Гага",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Леди Гага",
+      "locale": "sah",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Джо Кальдероне",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Джо Кальдероне",
+      "locale": "ru",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Сте́фани Джоа́нн Анджели́на Джермано́тта",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Сте́фани Джоа́нн Анджели́на Джермано́тта",
+      "locale": "ru",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Леди Гага",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Леди Гага",
+      "locale": "ru",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ਸਟੇਫ਼ਨੀ ਜੋਐਨ ਏਂਜੇਲੀਨਾ ਜਰਮਨੋਟਾ",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ਸਟੇਫ਼ਨੀ ਜੋਐਨ ਏਂਜੇਲੀਨਾ ਜਰਮਨੋਟਾ",
+      "locale": "pa",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ਲੇਡੀ ਗਾਗਾ",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ਲੇਡੀ ਗਾਗਾ",
+      "locale": "pa",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ଲେଡି ଗାଗା",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ଲେଡି ଗାଗା",
+      "locale": "or",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "लेडी गागा",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "लेडी गागा",
+      "locale": "ne",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "स्टेफनी जोएन एन्जेलिना जर्मनोट्टा",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "स्टेफनी जोएन एन्जेलिना जर्मनोट्टा",
+      "locale": "ne",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "လေဒီဂါဂါ",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "လေဒီဂါဂါ",
+      "locale": "my",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "स्टेफनी जोआन अँजेलिना जर्मानोटा",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "स्टेफनी जोआन अँजेलिना जर्मानोटा",
+      "locale": "mr",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "लेडी गागा",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "लेडी गागा",
+      "locale": "mr",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Стефани Жоанн Анжелина Жерманотта",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Стефани Жоанн Анжелина Жерманотта",
+      "locale": "mn",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Лэди Гага",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Лэди Гага",
+      "locale": "mn",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ലേഡി ഗാഗ",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ലേഡി ഗാഗ",
+      "locale": "ml",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Лејди Гага",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Лејди Гага",
+      "locale": "mk",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "लेडी गागा",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "लेडी गागा",
+      "locale": "mai",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ເລດີ້ ກາກ້າ",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ເລດີ້ ກາກ້າ",
+      "locale": "lo",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Леди Гага",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Леди Гага",
+      "locale": "ky",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "لیڈی گاگا",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "لیڈی گاگا",
+      "locale": "ks",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "스테퍼니 조앤 앤젤리나 제르마노타",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "스테퍼니 조앤 앤젤리나 제르마노타",
+      "locale": "ko",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "레이디 가가",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "레이디 가가",
+      "locale": "ko",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ಲೇಡಿ ಗಾಗಾ",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ಲೇಡಿ ಗಾಗಾ",
+      "locale": "kn",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ឡេឌី ហ្គាហ្គា",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ឡេឌី ហ្គាហ្គា",
+      "locale": "km",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ლედი გაგა",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ლედი გაგა",
+      "locale": "ka",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ステファニー・ジョアン・アンジェリーナ・ジャーマノッタ",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ステファニー・ジョアン・アンジェリーナ・ジャーマノッタ",
+      "locale": "ja",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Լէյտի Կակա",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Լէյտի Կակա",
+      "locale": "hy",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Լեդի Գագա",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Լեդի Գագա",
+      "locale": "hy",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "लेडी गागा",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "लेडी गागा",
+      "locale": "hi",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "סטפני ג'ואן אנג'לינה ג'רמנוטה",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "סטפני ג'ואן אנג'לינה ג'רמנוטה",
+      "locale": "he",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ליידי גאגא",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ליידי גאגא",
+      "locale": "he",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Germanotta, Stefani Joanne Angelina",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Stefani Joanne Angelina Germanotta",
+      "locale": "it",
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Germanotta, S.",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "S. Germanotta",
+      "locale": "it",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Germanotta, Stefani",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Stefani Germanotta",
+      "locale": "it",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Calderone, Jo",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Jo Calderone",
+      "locale": "it",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "લેડી ગાગા",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "લેડી ગાગા",
+      "locale": "gu",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "جوآن استفانی جرمانوتا",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "جوآن استفانی جرمانوتا",
+      "locale": "fa",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "لیدی گاگا",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "لیدی گاگا",
+      "locale": "fa",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Στέφανι Τζοάν Αντζελίνα Τζερμανότα",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Στέφανι Τζοάν Αντζελίνα Τζερμανότα",
+      "locale": "el",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Λέιντι Γκάγκα",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Λέιντι Γκάγκα",
+      "locale": "el",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Леди Гага",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Леди Гага",
+      "locale": "cv",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "لەیدی گاگا",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "لەیدی گاگا",
+      "locale": "ku",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Леди Гага",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Леди Гага",
+      "locale": "ce",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Lejdi Gaga",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Лејди Гага",
+      "locale": "bs_Cyrl",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Lejdi Gaga",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Lejdi Gaga",
+      "locale": "bs_Latn",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Ledi Qaqa",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Ledi Qaqa",
+      "locale": "az_Latn",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Ledi Qaqa",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "لیدی قاقا",
+      "locale": "az_Arab",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "লেডি গাগা",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "লেডি গাগা",
+      "locale": "bn",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "लेडी गागा",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "लेडी गागा",
+      "locale": "bho",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Лейди Гага",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Лейди Гага",
+      "locale": "bg",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Стэфані Джаан Анджэліна Джэрманота",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Стэфані Джаан Анджэліна Джэрманота",
+      "locale": "be",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Лэдзі Гага",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Лэдзі Гага",
+      "locale": "be",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Леди Гага",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Леди Гага",
+      "locale": "ba",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "লেডী গাগা",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "লেডী গাগা",
+      "locale": "as",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ليدى جاجا",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ليدى جاجا",
+      "locale": "ar_EG",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ليدي ڭاڭا",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ليدي ڭاڭا",
+      "locale": "ar_MA",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ستيفاني جيرمانوتا",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ستيفاني جيرمانوتا",
+      "locale": "ar",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ليدي غاغا",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ليدي غاغا",
+      "locale": "ar",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "ስቲፋኒ ጆአኒ አንጀሊና ጀርማኖታ",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ስቲፋኒ ጆአኒ አንጀሊና ጀርማኖታ",
+      "locale": "am",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "በሌዲ ጋጋ",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "በሌዲ ጋጋ",
+      "locale": "am",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Germanota, Stefanija Džoana Andželina",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Stefanija Džoana Andželina Germanota",
+      "locale": "lt",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Lady Ga Ga",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "Lady Ga Ga",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "レディー・ガガ",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "レディー・ガガ",
+      "locale": "ja",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "5f6ab597-f57a-40da-be9e-adad48708203",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 85,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Dr. Dre",
+    "sort-name": "Dre, Dr.",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "be9261e4-c8d1-49e6-acb2-3096c47ad4f8",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Compton",
+     "sort-name": "Compton",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "Andre Young, rap producer",
+    "ipis": [
+     "00128443577",
+     "00128479253"
+    ],
+    "isnis": [
+     "0000000078392105",
+     "0000000368468526"
+    ],
+    "life-span": {
+     "begin": "1965-02-18",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Dre, Dr.",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Dr. Dre",
+      "locale": "en",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Andre Young",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "Andre Young",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "A. Young",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "A. Young",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Andre R. Young",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "Andre R. Young",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dr.Dre",
+      "name": "Dr.Dre",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Young, Andre Romell",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Andre Romell Young",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dr Dre",
+      "name": "Dr Dre",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dre..",
+      "name": "Dre..",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dr .Dre",
+      "name": "Dr .Dre",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Doctor Dre",
+      "name": "Doctor Dre",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Dr. Dré",
+      "name": "Dr. Dré",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 80,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Tame Impala",
+    "sort-name": "Tame Impala",
+    "gender": "male",
+    "country": "AU",
+    "area": {
+     "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "Australia",
+     "sort-name": "Australia",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "3f179da4-83c6-4a28-a627-e46b4a8ff1ed",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Sydney",
+     "sort-name": "Sydney",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "isnis": [
+     "0000000107600568"
+    ],
+    "life-span": {
+     "begin": "1986-01-20",
+     "ended": null
+    }
+   },
+   {
+    "id": "5c12b265-5e59-44e0-b657-5cf4169f7316",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 79,
+    "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+    "name": "Esperanza Spalding",
+    "sort-name": "Spalding, Esperanza",
+    "gender": "female",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "2b748d6e-bc1c-4434-9f7b-ecd6332bc557",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Portland",
+     "sort-name": "Portland",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "ipis": [
+     "00475933711"
+    ],
+    "isnis": [
+     "0000000078497185"
+    ],
+    "life-span": {
+     "begin": "1984-10-18",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Nejando, Irma",
+      "name": "Irma Nejando",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Spalding, Esperanza",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Esperanza Spalding",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Spalding, Esperanza Emily",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Esperanza Emily Spalding",
+      "locale": "en",
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Esparanza Spaulding",
+      "name": "Esparanza Spaulding",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "66a4b9d2-d5a6-40b8-93d5-0bdd1dbb4b43",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 77,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "The‐Dream",
+    "sort-name": "The‐Dream",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "f291c3b7-25a0-49e7-ac60-92d693f3d2b4",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Rockingham",
+     "sort-name": "Rockingham",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "US singer, songwriter & RnB producer Terius Youngdell Nash",
+    "ipis": [
+     "00424091289",
+     "01157074068"
+    ],
+    "isnis": [
+     "0000000385969066"
+    ],
+    "life-span": {
+     "begin": "1977-09-20",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "GesteeIde-Diamant, Terius \"The-Dream\"",
+      "name": "Terius \"The-Dream\" GesteeIde-Diamant",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "The Dream",
+      "name": "The Dream",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Nash, Terius Youngdell",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Terius Youngdell Nash",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "6035000d-b53b-4b01-b5a0-a7572c34e806",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 77,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Christian McBride",
+    "sort-name": "McBride, Christian",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "0eeb01c2-6e31-46ad-96b8-319749f731d2",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Philadelphia",
+     "sort-name": "Philadelphia",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "American jazz bassist",
+    "isnis": [
+     "0000000114765651"
+    ],
+    "life-span": {
+     "begin": "1972-05-31",
+     "ended": null
+    }
+   },
+   {
+    "id": "60ddd776-8b0e-4a73-af6f-d94d5b81d34d",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "John Watts",
+    "sort-name": "Watts, John",
+    "gender": "male",
+    "country": "GB",
+    "area": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United Kingdom",
+     "sort-name": "United Kingdom",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "cbf607bd-8758-4278-a061-5400c5f8fa79",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Frimley",
+     "sort-name": "Frimley",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "isnis": [
+     "0000000055386423"
+    ],
+    "life-span": {
+     "begin": "1954-12-27",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "John Malcom Watts",
+      "name": "John Malcom Watts",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "John Watts",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Watts",
+      "locale": "en",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": "2000",
+      "end-date": "2000"
+     },
+     {
+      "sort-name": "John Watts",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "J. M. Watts",
+      "locale": "en",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": "1997",
+      "end-date": "1998"
+     },
+     {
+      "sort-name": "J.M. Watts",
+      "name": "J.M. Watts",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "4ec9883f-f359-4b41-bcf9-4d92e97f2f20",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 74,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Joker",
+    "sort-name": "Joker",
+    "gender": "male",
+    "country": "GB",
+    "area": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United Kingdom",
+     "sort-name": "United Kingdom",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "grime/dubstep producer",
+    "ipis": [
+     "00606188743"
+    ],
+    "isnis": [
+     "0000000360167075"
+    ],
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "McLean, Liam",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Liam McLean",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "5a6131f9-f8db-4722-b4d7-6a0c7183c590",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 74,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "benny blanco",
+    "sort-name": "Blanco, Benny",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "3d282ab1-c807-4298-b48d-c64654649f53",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Reston",
+     "sort-name": "Reston",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "producer Benjamin Levin",
+    "ipis": [
+     "00503442298",
+     "00503442592",
+     "00578571894"
+    ],
+    "isnis": [
+     "0000000407832459"
+    ],
+    "life-span": {
+     "begin": "1988-03-08",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "B. Levin",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "B. Levin",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Levin, Benjamin Joseph",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Benjamin Joseph Levin",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Levin, Benjamin",
+      "name": "Benjamin Levin",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "58998667-6dba-4436-a94c-b3ca20cd4234",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 73,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Flowdan",
+    "sort-name": "Flowdan",
+    "gender": "male",
+    "country": "GB",
+    "area": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United Kingdom",
+     "sort-name": "United Kingdom",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "ipis": [
+     "00634615844"
+    ],
+    "isnis": [
+     "0000000372357511"
+    ],
+    "life-span": {
+     "begin": "1980-03-17",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "M. Viera",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "M. Viera",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "M Viera",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "M Viera",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "M. Vierra",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "M. Vierra",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "M. Veira",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "M. Veira",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "M Veira",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "M Veira",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "M.Viera",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "M.Viera",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "M.Veira",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "M.Veira",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Mark Veira",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Mark Veira",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Veira, Marc",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Marc Veira",
+      "locale": "en",
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Flow Dan",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "Flow Dan",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Flowdan",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Flowdan",
+      "locale": "en",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "551d0bb3-984d-4c9d-b9fb-1fe5d5e94ec7",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 71,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Cardo",
+    "sort-name": "Cardo",
+    "gender": "male",
+    "area": {
+     "id": "b580cb54-fe65-4494-8772-4076fef9d205",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Robbins",
+     "sort-name": "Robbins",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "fc1aee9a-f1a8-45dc-8820-af6b5d7f7450",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Denver",
+     "sort-name": "Denver",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "producer",
+    "ipis": [
+     "00746704329",
+     "01126836065"
+    ],
+    "isnis": [
+     "0000000467132462"
+    ],
+    "life-span": {
+     "begin": "1984-09-24",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Ronald LaTour",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "Ronald LaTour",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Cardo Got Wings",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "Cardo Got Wings",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Cardogotwings",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "Cardogotwings",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "LaTour, Ronald Nathan Jr.",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Ronald Nathan LaTour Jr.",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "5a2071aa-0787-49fb-931c-fa85ba86e681",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 69,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Mike WiLL Made‐It",
+    "sort-name": "Mike WiLL Made‐It",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "11bc1dca-f66d-4dd1-b424-965cf91d4f30",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Marietta",
+     "sort-name": "Marietta",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "ipis": [
+     "00500945086"
+    ],
+    "isnis": [
+     "0000000462890475"
+    ],
+    "life-span": {
+     "begin": "1989-03-23",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Williams, Michael Len",
+      "name": "Michael Len Williams",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Williams, Michael Len, II",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Michael Len Williams II",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Mike WiLL",
+      "name": "Mike WiLL",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Williams, Michael, II",
+      "name": "Michael Williams II",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "4dd70558-9e1f-48e4-81c4-2fffa19e56ed",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 67,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Leo Genovese",
+    "sort-name": "Genovese, Leo",
+    "gender": "male",
+    "country": "AR",
+    "area": {
+     "id": "0df04709-c7d8-3b55-a6ea-f3e5069a947b",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "Argentina",
+     "sort-name": "Argentina",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "74ebbea9-f48f-4d0e-b543-18ea6121eece",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Venado Tuerto",
+     "sort-name": "Venado Tuerto",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "Argentine jazz pianist, keyboardist, and composer",
+    "life-span": {
+     "begin": "1979",
+     "ended": null
+    }
+   },
+   {
+    "id": "518a4ae0-34ca-437c-99bd-faa33d2d2884",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 65,
+    "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+    "name": "Celestine",
+    "sort-name": "Celestine",
+    "gender": "female",
+    "area": {
+     "id": "40d758a4-b7c2-40f3-b439-5efbd2a3b038",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Bristol",
+     "sort-name": "Bristol",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "40d758a4-b7c2-40f3-b439-5efbd2a3b038",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Bristol",
+     "sort-name": "Bristol",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "Bristol, UK; female vocalist Celestine Walcott-Gordon",
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Walcott-Gordon, Celestine",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Celestine Walcott-Gordon",
+      "locale": "en",
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Celestine",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Celestine",
+      "locale": "en",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "65b31de6-0017-4176-9910-89bf827848c0",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 64,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Arthur “T‐Boy” Ross",
+    "sort-name": "Ross, Arthur",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "b03ff310-d8e2-45cf-9455-769f76641eb2",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Detroit",
+     "sort-name": "Detroit",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "end-area": {
+     "id": "e9139b0a-8b7f-4605-bf8f-c276ff0062d0",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Oak Park",
+     "sort-name": "Oak Park",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "ipis": [
+     "00059616747"
+    ],
+    "life-span": {
+     "begin": "1949-02-28",
+     "end": "1996-05-30",
+     "ended": true
+    }
+   },
+   {
+    "id": "52aa82ad-75dd-4d69-8f57-da7c0fabce3d",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 64,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Wayne Hernandez",
+    "sort-name": "Hernandez, Wayne",
+    "gender": "male",
+    "country": "GB",
+    "area": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United Kingdom",
+     "sort-name": "United Kingdom",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "UK vocalist",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "59218d99-4212-4a7c-8d3c-326cc4d54bff",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 64,
+    "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+    "name": "Cécile Lartigau",
+    "sort-name": "Lartigau, Cécile",
+    "gender": "female",
+    "disambiguation": "ondes Martenot player",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "5419adf9-a417-41ae-beff-20162f7c7f68",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 64,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Luca Pretolesi",
+    "sort-name": "Pretolesi, Luca",
+    "gender": "male",
+    "country": "IT",
+    "area": {
+     "id": "c6500277-9a3d-349b-bf30-41afdbf42add",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "Italy",
+     "sort-name": "Italy",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Pretolesi, Luca",
+      "name": "Luca P.",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "576509d5-d441-40aa-a617-e4f76cb43faf",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 64,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Steve Jones",
+    "sort-name": "Jones, Steve",
+    "gender": "male",
+    "country": "GB",
+    "area": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United Kingdom",
+     "sort-name": "United Kingdom",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "UK producer Steve Dub",
+    "ipis": [
+     "00254867042"
+    ],
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "S.M. Jones",
+      "name": "S.M. Jones",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "MSG Steve Jones",
+      "name": "MSG Steve Jones",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Stephen Jones",
+      "name": "Stephen Jones",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Jones, Steven Thomas",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Steven Thomas Jones",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "682cb2b6-a202-468b-b1df-ac28b40fd5be",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 63,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Michael Render",
+    "sort-name": "Render, Michael",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "26e0e534-19ea-4645-bfb3-1aa4e83a4046",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Atlanta",
+     "sort-name": "Atlanta",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "ipis": [
+     "00406124302"
+    ],
+    "isnis": [
+     "0000000368373017"
+    ],
+    "life-span": {
+     "begin": "1975-04-20",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "R. Michael",
+      "name": "R. Michael",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Render, Michael Santigo",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Michael Santigo Render",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "53a6f681-2e9f-416a-a8bc-d5e4ee8d7403",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 63,
+    "name": "Norman Wong",
+    "sort-name": "Wong, Norman",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "4ddaa2ee-5abb-4e0a-a342-4e762b76ad51",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 63,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Agape Jerry",
+    "sort-name": "Jerry, Agape",
+    "gender": "male",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "5ead7450-42b7-4a47-a481-3d56fb7cfb29",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 63,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Tim Walker",
+    "sort-name": "Walker, Tim",
+    "gender": "male",
+    "country": "GB",
+    "area": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United Kingdom",
+     "sort-name": "United Kingdom",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "9d5dd675-3cf4-4296-9e39-67865ebee758",
+     "type": "Subdivision",
+     "type-id": "fd3d44c5-80a1-3842-9745-2c4972d35afa",
+     "name": "England",
+     "sort-name": "England",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "photographer",
+    "isnis": [
+     "0000000053033990"
+    ],
+    "life-span": {
+     "begin": "1970",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Walker, Timothy",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Timothy Walker",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "6270f9b9-7558-4517-8811-19c8d4a6a52a",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 63,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "IRKO",
+    "sort-name": "IRKO",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Sera, Maurizio",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Maurizio Sera",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "4fcd0d51-b324-4840-b1cd-ee4b5b8e735a",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 63,
+    "name": "Serafin Aguilar",
+    "sort-name": "Aguilar, Serafin",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "604937ce-01de-4ad0-ac96-4ab6539a438f",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 63,
+    "name": "Lindsay Warner",
+    "sort-name": "Warner, Lindsay",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "61ad9d62-0f0a-4278-b650-9fb309338caf",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 63,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Michael Freeman",
+    "sort-name": "Freeman, Michael",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "US engineer, works with Mark Stent",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "6218fdf8-ed05-4bd7-b6b8-f55ef199ed40",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 63,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "André Chemetoff",
+    "sort-name": "Chemetoff, André",
+    "gender": "male",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "4f43e381-7763-48d6-9901-5d1807bdeade",
+    "score": 63,
+    "name": "Jonah Rappaport",
+    "sort-name": "Rappaport, Jonah",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "5eb6c211-8b21-4e7e-a0f0-4472724a4bbd",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 63,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Damien Smith",
+    "sort-name": "Smith, Damien",
+    "gender": "male",
+    "disambiguation": "Parkwood Entertainment",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "555b3174-1ae3-448d-81ff-e33775e9e586",
+    "score": 63,
+    "name": "Roberto Reyes",
+    "sort-name": "Reyes, Roberto",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "54c1f74e-2cd7-481d-9d31-7808fc2dbf05",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 63,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Manny Marroquin",
+    "sort-name": "Marroquin, Manny",
+    "gender": "male",
+    "area": {
+     "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Los Angeles",
+     "sort-name": "Los Angeles",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "2af06f5b-d524-44e5-a7fc-05a81d342485",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Guatemala City",
+     "sort-name": "Guatemala City",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "isnis": [
+     "000000040715861X"
+    ],
+    "life-span": {
+     "begin": "1971-09-21",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Manny Marraquin",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "Manny Marraquin",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Manny Marrequin",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "Manny Marrequin",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "562d2e83-7983-45e8-ad71-93e476a894b0",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 63,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Dirk Sobotka",
+    "sort-name": "Sobotka, Dirk",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "557b0c60-295a-4f8f-9138-ab2257025f77",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 63,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Tom Coyne",
+    "sort-name": "Coyne, Tom",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "8122f7d2-5219-41b1-a644-43da518532fb",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Elizabeth",
+     "sort-name": "Elizabeth",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "end-area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "mastering engineer",
+    "isnis": [
+     "0000000082145713"
+    ],
+    "life-span": {
+     "begin": "1954-12-10",
+     "end": "2017-04-12",
+     "ended": true
+    },
+    "aliases": [
+     {
+      "sort-name": "Coyne, Thomas J.",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Thomas J. Coyne",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "63d1c844-d886-47f3-942c-9325fe8a3341",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 63,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Matt Colton",
+    "sort-name": "Colton, Matt",
+    "gender": "male",
+    "country": "GB",
+    "area": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United Kingdom",
+     "sort-name": "United Kingdom",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "UK mastering engineer",
+    "life-span": {
+     "begin": "1975-03-30",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Matt Cotton",
+      "name": "Matt Cotton",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "5f51199d-a719-4767-b89b-814c9320ffe6",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 63,
+    "name": "Christiane Frobenius",
+    "sort-name": "Frobenius, Christiane",
+    "disambiguation": "liner notes translator",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "56ab5201-2470-41a7-8a81-5be5876e1502",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 63,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Joe LaPorta",
+    "sort-name": "LaPorta, Joe",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "NYC mastering engineer & drum’n’bass producer",
+    "life-span": {
+     "begin": "1980-01-19",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Joe La Porta",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "Joe La Porta",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Joe Laporta",
+      "name": "Joe Laporta",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "JL",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "JL",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "5b74945d-262a-439f-822a-8e576bc896f6",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 63,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Vincent Taurelle",
+    "sort-name": "Taurelle, Vincent",
+    "gender": "male",
+    "country": "FR",
+    "area": {
+     "id": "08310658-51eb-3801-80de-5a0739207115",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "France",
+     "sort-name": "France",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "ipis": [
+     "00154189561"
+    ],
+    "isnis": [
+     "0000000407830787"
+    ],
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "♀ Bull",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "♀ Bull",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "52ad9817-8533-440d-871d-d9293a951249",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 63,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Rickey Washington",
+    "sort-name": "Washington, Rickey",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "American funk singer, songwriter, saxophonist and flute player",
+    "isnis": [
+     "0000000510685573"
+    ],
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "51c22690-ed11-4a41-9a96-35a38845f067",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 62,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Joe Rubel",
+    "sort-name": "Rubel, Joe",
+    "gender": "male",
+    "disambiguation": "songwriter and producer",
+    "ipis": [
+     "00740793822"
+    ],
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Rubel, Joseph Alan",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Joseph Alan Rubel",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "52a6be71-904a-42d4-a81b-ff62f8fe8da8",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 62,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Andrew Taggart",
+    "sort-name": "Taggart, Andrew",
+    "gender": "male",
+    "begin-area": {
+     "id": "71e43d18-c6f2-4c6f-8026-5f85af905bcd",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Portland",
+     "sort-name": "Portland",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "ipis": [
+     "00732106090"
+    ],
+    "life-span": {
+     "begin": "1989-12-31",
+     "ended": null
+    }
+   },
+   {
+    "id": "60f665a6-19f7-4b41-b128-07465e36dc5c",
+    "type": "Other",
+    "type-id": "ac897045-5043-3294-969b-187360e45d86",
+    "score": 62,
+    "gender-id": "8cf3c8c8-4af9-4b53-bad4-e43c0450ba04",
+    "name": "WLP Ltd",
+    "sort-name": "WLP Ltd",
+    "gender": "not applicable",
+    "area": {
+     "id": "f03d09b3-39dc-4083-afd6-159e3f0d462f",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "London",
+     "sort-name": "London",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "WLP London Ltd",
+      "name": "WLP London Ltd",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "White Label Productions",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "White Label Productions",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "65748f30-a329-4867-8132-b7e9575a63e2",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 62,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Nathan Dantzler",
+    "sort-name": "Dantzler, Nathan",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "mastering engineer",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "55ab5c69-14b0-4b9f-a157-ae8dccf974c4",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 62,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Rami Dawod",
+    "sort-name": "Dawod, Rami",
+    "gender": "male",
+    "ipis": [
+     "00609642440"
+    ],
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "4dee5280-e4dc-4e6f-88b6-b93e371aba20",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 62,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Johnny Kosich",
+    "sort-name": "Kosich, Johnny",
+    "gender": "male",
+    "begin-area": {
+     "id": "ac84aab3-62db-4e26-9651-93d3f66cf982",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Stockton",
+     "sort-name": "Stockton",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "ipis": [
+     "00363699123"
+    ],
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "5d7a86c2-eeca-4333-a07e-7908a1e4f980",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 62,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Eddie “eMIX” Hernández",
+    "sort-name": "Hernández, Eddie “eMIX”",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Eddie Hernández",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Eddie Hernández",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "eMix",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "eMix",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Eduardo Hernández",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Eduardo Hernández",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "547893bd-96ed-4bc2-ab2d-7e3c0f81f431",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 62,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Yung Exclusive",
+    "sort-name": "Yung Exclusive",
+    "gender": "male",
+    "disambiguation": "producer",
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Young Exclusive",
+      "name": "Young Exclusive",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Jackson, Daveon",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Daveon Jackson",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "4e5017d4-874d-48ee-84f0-d535d17a010f",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 62,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "DJ Dahi",
+    "sort-name": "Dahi, DJ",
+    "gender": "male",
+    "area": {
+     "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Los Angeles",
+     "sort-name": "Los Angeles",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "ipis": [
+     "00539536130"
+    ],
+    "isnis": [
+     "0000000462857966"
+    ],
+    "life-span": {
+     "begin": "1983-03-10",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Dahi Dacoury Natche",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Dacoury Dahi Natche",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "DJ Dahi",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "DJ Dahi",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Natche, Dacoury",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Dacoury Natche",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "543b6a51-3802-4fd7-811d-e5bd76daffed",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 62,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Scott Harris",
+    "sort-name": "Harris, Scott",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "American songwriter",
+    "ipis": [
+     "00498718195",
+     "00498718489",
+     "00739013548"
+    ],
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Friedman, Scott Harris",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Scott Harris Friedman",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Friedman, Scott",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Scott Friedman",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   }
+  ]
+ }
+}

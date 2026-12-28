@@ -1,0 +1,765 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/90cb5c47-78e7-45f7-96a5-81b52989a0a2?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "artist-credit": [
+   {
+    "artist": {
+     "name": "Ye",
+     "sort-name": "Ye",
+     "country": "US",
+     "type": "Person",
+     "disambiguation": "formerly Kanye West",
+     "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "aliases": [
+      {
+       "type-id": null,
+       "primary": null,
+       "begin": null,
+       "end": null,
+       "ended": false,
+       "locale": null,
+       "type": null,
+       "sort-name": "Donda",
+       "name": "Donda"
+      },
+      {
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "primary": null,
+       "begin": null,
+       "sort-name": "K. West",
+       "name": "K. West",
+       "end": null,
+       "ended": false,
+       "type": "Search hint",
+       "locale": null
+      },
+      {
+       "ended": false,
+       "end": null,
+       "locale": null,
+       "type": "Search hint",
+       "sort-name": "KanYeWest",
+       "name": "KanYeWest",
+       "primary": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "begin": null
+      },
+      {
+       "locale": null,
+       "type": "Artist name",
+       "ended": false,
+       "end": null,
+       "name": "Kanye",
+       "sort-name": "Kanye",
+       "begin": null,
+       "primary": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+      },
+      {
+       "end": "2021-10-18",
+       "ended": true,
+       "locale": "en",
+       "type": "Legal name",
+       "sort-name": "West, Kanye Omari",
+       "name": "Kanye Omari West",
+       "primary": false,
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "begin": "1977-06-08"
+      },
+      {
+       "begin": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": false,
+       "type": "Artist name",
+       "locale": "en",
+       "end": "2024",
+       "ended": true,
+       "name": "Kanye West",
+       "sort-name": "West, Kanye"
+      },
+      {
+       "begin": null,
+       "primary": true,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "Kanye West",
+       "sort-name": "West, Kanye",
+       "type": "Artist name",
+       "locale": "zh",
+       "end": null,
+       "ended": false
+      },
+      {
+       "ended": false,
+       "end": null,
+       "locale": null,
+       "type": "Search hint",
+       "sort-name": "Kayne West",
+       "name": "Kayne West",
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "primary": null,
+       "begin": null
+      },
+      {
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": true,
+       "begin": null,
+       "sort-name": "Ye",
+       "name": "Ye",
+       "ended": false,
+       "end": null,
+       "type": "Artist name",
+       "locale": "en"
+      },
+      {
+       "primary": null,
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "begin": "2021-10-18",
+       "sort-name": "Ye",
+       "name": "Ye",
+       "ended": false,
+       "end": null,
+       "locale": null,
+       "type": "Legal name"
+      },
+      {
+       "sort-name": "Yeezy",
+       "name": "Yeezy",
+       "end": null,
+       "ended": false,
+       "type": "Artist name",
+       "locale": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": null,
+       "begin": null
+      },
+      {
+       "begin": null,
+       "primary": true,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "locale": "ja",
+       "type": "Artist name",
+       "ended": false,
+       "end": null,
+       "name": "カニエ・ウェスト",
+       "sort-name": "カニエ・ウェスト"
+      }
+     ]
+    },
+    "joinphrase": "",
+    "name": "Kanye West"
+   }
+  ],
+  "relations": [
+   {
+    "attributes": [],
+    "target-type": "artist",
+    "artist": {
+     "country": "US",
+     "id": "6270f9b9-7558-4517-8811-19c8d4a6a52a",
+     "sort-name": "IRKO",
+     "disambiguation": "",
+     "name": "IRKO",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person"
+    },
+    "target-credit": "Irko",
+    "attribute-values": {},
+    "begin": null,
+    "direction": "backward",
+    "end": null,
+    "ended": false,
+    "attribute-ids": {},
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "source-credit": "",
+    "type": "mix"
+   },
+   {
+    "type": "producer",
+    "source-credit": "",
+    "attribute-ids": {},
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "direction": "backward",
+    "ended": false,
+    "end": null,
+    "target-type": "artist",
+    "attributes": [],
+    "attribute-values": {},
+    "begin": null,
+    "artist": {
+     "sort-name": "88‐Keys",
+     "country": "US",
+     "id": "f9dbc073-21a9-4ad2-b19d-891e9a01dc1c",
+     "name": "88‐Keys",
+     "disambiguation": "US producer/rapper Charles M. Njapa",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person"
+    },
+    "target-credit": "88‐Keys"
+   },
+   {
+    "direction": "backward",
+    "ended": false,
+    "end": null,
+    "target-type": "artist",
+    "attributes": [],
+    "begin": null,
+    "attribute-values": {},
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "US “dirty south” hip‐hop producer & mix engineer",
+     "name": "Mike Dean",
+     "country": "US",
+     "id": "73e36439-1e9a-4925-bf2c-1d7f7885fbb0",
+     "sort-name": "Dean, Mike"
+    },
+    "target-credit": "MIKE DEAN",
+    "type": "producer",
+    "source-credit": "",
+    "attribute-ids": {},
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0"
+   },
+   {
+    "ended": false,
+    "end": null,
+    "direction": "backward",
+    "begin": null,
+    "attribute-values": {},
+    "target-credit": "",
+    "artist": {
+     "sort-name": "Dem Jointz",
+     "country": "US",
+     "id": "b228cdc8-0f48-47b5-b812-62fdc416bad3",
+     "name": "Dem Jointz",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person"
+    },
+    "attributes": [],
+    "target-type": "artist",
+    "type": "producer",
+    "source-credit": "",
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "attribute-ids": {}
+   },
+   {
+    "end": null,
+    "ended": false,
+    "direction": "backward",
+    "begin": null,
+    "attribute-values": {},
+    "target-credit": "",
+    "artist": {
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "name": "Ojivolta",
+     "disambiguation": "",
+     "sort-name": "Ojivolta",
+     "country": null,
+     "id": "6cdc92fe-8277-48b1-906c-6113091b53b4"
+    },
+    "attributes": [],
+    "target-type": "artist",
+    "type": "producer",
+    "source-credit": "",
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "attribute-ids": {}
+   },
+   {
+    "attribute-ids": {},
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "source-credit": "",
+    "type": "producer",
+    "target-type": "artist",
+    "attributes": [],
+    "target-credit": "",
+    "artist": {
+     "name": "Sean Solymar",
+     "disambiguation": "",
+     "sort-name": "Solymar, Sean",
+     "id": "d18f0fca-52ba-4306-aa4b-30db275b01a5",
+     "country": null,
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "attribute-values": {},
+    "begin": null,
+    "direction": "backward",
+    "end": null,
+    "ended": false
+   },
+   {
+    "direction": "backward",
+    "ended": false,
+    "end": null,
+    "target-type": "artist",
+    "attributes": [],
+    "begin": null,
+    "attribute-values": {},
+    "target-credit": "Kanye West",
+    "artist": {
+     "sort-name": "Ye",
+     "country": "US",
+     "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+     "name": "Ye",
+     "disambiguation": "formerly Kanye West",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person"
+    },
+    "type": "producer",
+    "source-credit": "",
+    "attribute-ids": {},
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0"
+   },
+   {
+    "end": null,
+    "ended": false,
+    "direction": "backward",
+    "target-credit": "",
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Josh Berg",
+     "disambiguation": "",
+     "sort-name": "Berg, Josh",
+     "country": "US",
+     "id": "05aae32d-c247-4b73-a358-9afe5e6ac6e0"
+    },
+    "attribute-values": {},
+    "begin": null,
+    "target-type": "artist",
+    "attributes": [],
+    "source-credit": "",
+    "type": "recording",
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "attribute-ids": {}
+   },
+   {
+    "type": "recording",
+    "source-credit": "",
+    "attribute-ids": {},
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "direction": "backward",
+    "ended": false,
+    "end": null,
+    "attributes": [],
+    "target-type": "artist",
+    "attribute-values": {},
+    "begin": null,
+    "target-credit": "",
+    "artist": {
+     "name": "Young Guru",
+     "disambiguation": "American audio engineer and producer",
+     "sort-name": "Guru, Young",
+     "id": "3929f986-c207-4818-948b-a57c801d2322",
+     "country": "US",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    }
+   },
+   {
+    "target-credit": "Alejandro Rodriguez‐Dawsøn",
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "engineer based in Los Angeles",
+     "name": "Alejandro Rodríguez",
+     "country": "US",
+     "id": "867e8315-d2b6-4625-85ad-908e596677a8",
+     "sort-name": "Rodríguez, Alejandro"
+    },
+    "begin": null,
+    "attribute-values": {},
+    "attributes": [],
+    "target-type": "artist",
+    "end": null,
+    "ended": false,
+    "direction": "backward",
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "attribute-ids": {},
+    "source-credit": "",
+    "type": "recording"
+   },
+   {
+    "ended": false,
+    "end": null,
+    "direction": "backward",
+    "attribute-values": {},
+    "begin": null,
+    "target-credit": "",
+    "artist": {
+     "disambiguation": "audio engineer",
+     "name": "Mikalai Skrobat",
+     "country": "US",
+     "id": "351d4a0d-ec6d-4cc2-a0a8-249499ad77f2",
+     "sort-name": "Skrobat, Mikalai",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "target-type": "artist",
+    "attributes": [],
+    "type": "recording",
+    "source-credit": "",
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "attribute-ids": {}
+   },
+   {
+    "ended": false,
+    "end": null,
+    "direction": "backward",
+    "begin": null,
+    "attribute-values": {},
+    "target-credit": "",
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Dem Jointz",
+     "id": "b228cdc8-0f48-47b5-b812-62fdc416bad3",
+     "country": "US",
+     "name": "Dem Jointz",
+     "disambiguation": ""
+    },
+    "attributes": [
+     "additional"
+    ],
+    "target-type": "artist",
+    "type": "vocal",
+    "source-credit": "",
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-ids": {
+     "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+    }
+   },
+   {
+    "attribute-ids": {
+     "guest": "b3045913-62ac-433e-9211-ac683cdf6b5c"
+    },
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "source-credit": "",
+    "type": "vocal",
+    "attributes": [
+     "guest"
+    ],
+    "target-type": "artist",
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "JAŸ-Z",
+     "disambiguation": "US rapper",
+     "sort-name": "Jay-Z",
+     "id": "f82bcf78-5b69-4622-a5ef-73800768d9ac",
+     "country": "US"
+    },
+    "target-credit": "",
+    "attribute-values": {},
+    "begin": null,
+    "direction": "backward",
+    "ended": false,
+    "end": null
+   },
+   {
+    "ended": false,
+    "end": null,
+    "direction": "backward",
+    "begin": null,
+    "attribute-values": {},
+    "target-credit": "",
+    "artist": {
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "disambiguation": "gospel group led by Ye",
+     "name": "Sunday Service Choir",
+     "country": "US",
+     "id": "6c37f6ee-172a-454a-ad74-4005535a260e",
+     "sort-name": "Sunday Service Choir"
+    },
+    "target-type": "artist",
+    "attributes": [
+     "additional",
+     "choir vocals"
+    ],
+    "type": "vocal",
+    "source-credit": "",
+    "attribute-credits": {},
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b",
+     "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+    }
+   },
+   {
+    "attribute-ids": {},
+    "work": {
+     "iswcs": [],
+     "language": "eng",
+     "id": "b91bfe7c-92dd-4036-88ac-461cd2563ba4",
+     "attributes": [],
+     "disambiguation": "",
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "languages": [
+      "eng"
+     ],
+     "relations": [
+      {
+       "type": "writer",
+       "source-credit": "",
+       "attribute-ids": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "direction": "backward",
+       "end": null,
+       "ended": false,
+       "target-type": "artist",
+       "attributes": [],
+       "attribute-values": {},
+       "begin": null,
+       "target-credit": "Charles Njapa",
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "US producer/rapper Charles M. Njapa",
+        "name": "88‐Keys",
+        "country": "US",
+        "id": "f9dbc073-21a9-4ad2-b19d-891e9a01dc1c",
+        "sort-name": "88‐Keys"
+       }
+      },
+      {
+       "source-credit": "",
+       "type": "writer",
+       "attribute-ids": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "direction": "backward",
+       "ended": false,
+       "end": null,
+       "target-type": "artist",
+       "attributes": [],
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "US",
+        "id": "4d347472-05cd-469f-8b03-864b344d007a",
+        "sort-name": "Cubina, Raul",
+        "disambiguation": "Producer and songwriter, member of Ojivolta",
+        "name": "Raul Cubina"
+       },
+       "target-credit": "",
+       "attribute-values": {},
+       "begin": null
+      },
+      {
+       "target-type": "artist",
+       "attributes": [],
+       "begin": null,
+       "attribute-values": {},
+       "target-credit": "Michael Dean",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "id": "73e36439-1e9a-4925-bf2c-1d7f7885fbb0",
+        "country": "US",
+        "sort-name": "Dean, Mike",
+        "disambiguation": "US “dirty south” hip‐hop producer & mix engineer",
+        "name": "Mike Dean"
+       },
+       "direction": "backward",
+       "ended": false,
+       "end": null,
+       "attribute-ids": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "type": "writer",
+       "source-credit": ""
+      },
+      {
+       "type": "writer",
+       "source-credit": "",
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attribute-ids": {},
+       "end": null,
+       "ended": false,
+       "direction": "backward",
+       "attribute-values": {},
+       "begin": null,
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Dem Jointz",
+        "id": "b228cdc8-0f48-47b5-b812-62fdc416bad3",
+        "country": "US",
+        "sort-name": "Dem Jointz"
+       },
+       "target-credit": "Dwayne Abernathy Jr.",
+       "target-type": "artist",
+       "attributes": []
+      },
+      {
+       "ended": false,
+       "end": null,
+       "direction": "backward",
+       "begin": null,
+       "attribute-values": {},
+       "target-credit": "Shawn Carter",
+       "artist": {
+        "name": "JAŸ-Z",
+        "disambiguation": "US rapper",
+        "sort-name": "Jay-Z",
+        "country": "US",
+        "id": "f82bcf78-5b69-4622-a5ef-73800768d9ac",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "target-type": "artist",
+       "attributes": [],
+       "type": "writer",
+       "source-credit": "",
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attribute-ids": {}
+      },
+      {
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attribute-ids": {},
+       "type": "writer",
+       "source-credit": "",
+       "begin": null,
+       "attribute-values": {},
+       "artist": {
+        "name": "Marilyn Manson",
+        "disambiguation": "the person",
+        "sort-name": "Manson, Marilyn",
+        "country": "US",
+        "id": "80cadd99-f560-41e3-babd-16292bbd248a",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "target-credit": "Brian Warner",
+       "attributes": [],
+       "target-type": "artist",
+       "ended": false,
+       "end": null,
+       "direction": "backward"
+      },
+      {
+       "type": "writer",
+       "source-credit": "",
+       "attribute-ids": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "direction": "backward",
+       "end": null,
+       "ended": false,
+       "target-type": "artist",
+       "attributes": [],
+       "attribute-values": {},
+       "begin": null,
+       "artist": {
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "type": "Group",
+        "country": null,
+        "id": "6cdc92fe-8277-48b1-906c-6113091b53b4",
+        "sort-name": "Ojivolta",
+        "disambiguation": "",
+        "name": "Ojivolta"
+       },
+       "target-credit": "Mark Williams"
+      },
+      {
+       "source-credit": "",
+       "type": "writer",
+       "attribute-ids": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "direction": "backward",
+       "ended": false,
+       "end": null,
+       "attributes": [],
+       "target-type": "artist",
+       "target-credit": "",
+       "artist": {
+        "name": "Sean Solymar",
+        "disambiguation": "",
+        "sort-name": "Solymar, Sean",
+        "id": "d18f0fca-52ba-4306-aa4b-30db275b01a5",
+        "country": null,
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "begin": null,
+       "attribute-values": {}
+      },
+      {
+       "source-credit": "",
+       "type": "writer",
+       "attribute-ids": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "direction": "backward",
+       "ended": false,
+       "end": null,
+       "target-type": "artist",
+       "attributes": [],
+       "target-credit": "Kanye West",
+       "artist": {
+        "name": "Ye",
+        "disambiguation": "formerly Kanye West",
+        "sort-name": "Ye",
+        "country": "US",
+        "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "begin": null,
+       "attribute-values": {}
+      },
+      {
+       "begin": null,
+       "attribute-values": {},
+       "target-credit": "",
+       "attributes": [],
+       "target-type": "work",
+       "end": null,
+       "ended": false,
+       "direction": "forward",
+       "type-id": "4d0d6491-3c41-42c6-883f-d6c7e825b052",
+       "attribute-ids": {},
+       "work": {
+        "title": "Jail, Pt. 2",
+        "type": "Song",
+        "languages": [],
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "language": null,
+        "iswcs": [],
+        "id": "027bee18-9352-465f-a9e9-a640e8be32b2",
+        "attributes": [],
+        "disambiguation": ""
+       },
+       "type": "revision of",
+       "source-credit": ""
+      }
+     ],
+     "title": "Jail",
+     "type": "Song"
+    },
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "type": "performance",
+    "source-credit": "",
+    "target-type": "work",
+    "attributes": [],
+    "attribute-values": {},
+    "begin": null,
+    "target-credit": "",
+    "direction": "forward",
+    "end": null,
+    "ended": false
+   }
+  ],
+  "title": "Jail",
+  "length": 297000,
+  "id": "90cb5c47-78e7-45f7-96a5-81b52989a0a2",
+  "first-release-date": "2021-08-29",
+  "disambiguation": "",
+  "isrcs": [
+   "USUM72116263"
+  ],
+  "aliases": [],
+  "video": false
+ }
+}

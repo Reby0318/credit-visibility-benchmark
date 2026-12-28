@@ -1,0 +1,129 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=78b0366d-61a0-409a-8686-fcedfdc40e71&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "release-count": 1,
+  "release-offset": 0,
+  "releases": [
+   {
+    "text-representation": {
+     "script": null,
+     "language": null
+    },
+    "status": null,
+    "release-events": [
+     {
+      "date": "2021",
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type-id": null,
+       "name": "United States",
+       "sort-name": "United States"
+      }
+     }
+    ],
+    "release-group": {
+     "secondary-types": [
+      "Live"
+     ],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "89e239e9-d39b-43a0-8e18-6fa1eb551069",
+     "title": "Live",
+     "first-release-date": "2018",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "sort-name": "Corea, Chick, Akoustic Band",
+        "type": "Group",
+        "country": null,
+        "id": "81fe165e-2cfe-4c52-9bf0-1853647bf489",
+        "name": "Chick Corea Akoustic Band",
+        "disambiguation": ""
+       },
+       "name": "Chick Corea Akoustic Band",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ]
+    },
+    "title": "Live",
+    "status-id": null,
+    "asin": null,
+    "barcode": "888072172258",
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "artwork": true,
+     "count": 1,
+     "darkened": false
+    },
+    "disambiguation": "",
+    "packaging": null,
+    "packaging-id": null,
+    "id": "c2cda29d-d9e4-43f4-8850-a2c406d01233",
+    "country": "US",
+    "label-info": [
+     {
+      "catalog-number": "CJA00291",
+      "label": {
+       "sort-name": "Concord Jazz",
+       "name": "Concord Jazz",
+       "label-code": 4643,
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "8ec4f16d-a43f-4e80-b3b0-935dbdbb598a",
+       "type": "Original Production",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "quality": "normal",
+    "date": "2021",
+    "relations": [
+     {
+      "url": {
+       "resource": "https://www.discogs.com/release/20168482",
+       "id": "80126558-b237-4285-a926-7c7140997474"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "discogs",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "ended": false,
+      "target-credit": ""
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Group",
+       "country": null,
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "sort-name": "Corea, Chick, Akoustic Band",
+       "disambiguation": "",
+       "id": "81fe165e-2cfe-4c52-9bf0-1853647bf489",
+       "name": "Chick Corea Akoustic Band"
+      },
+      "name": "Chick Corea Akoustic Band",
+      "joinphrase": ""
+     }
+    ]
+   }
+  ]
+ }
+}

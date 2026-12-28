@@ -1,0 +1,834 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/22c44f60-8e7d-4177-a9ce-caf42a7ed3f1?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-27",
+ "reply": {
+  "artist-credit": [
+   {
+    "artist": {
+     "sort-name": "Silk City",
+     "id": "151cf172-bc15-4f77-b80e-d56fc0f6cfb9",
+     "aliases": [],
+     "type": "Group",
+     "country": "GB",
+     "disambiguation": "Diplo and Mark Ronson",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "name": "Silk City"
+    },
+    "joinphrase": " & ",
+    "name": "Silk City"
+   },
+   {
+    "joinphrase": "",
+    "artist": {
+     "country": "GB",
+     "name": "Dua Lipa",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "aliases": [
+      {
+       "locale": "sq",
+       "begin": null,
+       "type": "Legal name",
+       "sort-name": "Lipa, Dua",
+       "ended": false,
+       "primary": false,
+       "name": "Dua Lipa",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "end": null
+      },
+      {
+       "locale": null,
+       "type": "Search hint",
+       "begin": null,
+       "ended": false,
+       "sort-name": "Dula Peep",
+       "primary": null,
+       "name": "Dula Peep",
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "end": null
+      },
+      {
+       "end": null,
+       "primary": false,
+       "name": "デュア・リパ",
+       "type-id": null,
+       "type": null,
+       "begin": null,
+       "ended": false,
+       "sort-name": "Dua Lipa",
+       "locale": "ja"
+      },
+      {
+       "end": null,
+       "primary": true,
+       "name": "두아 리파",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "begin": null,
+       "type": "Artist name",
+       "sort-name": "Dua Lipa",
+       "ended": false,
+       "locale": "ko"
+      },
+      {
+       "end": null,
+       "name": "두아리파",
+       "primary": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "type": "Search hint",
+       "begin": null,
+       "ended": false,
+       "sort-name": "두아리파",
+       "locale": null
+      }
+     ],
+     "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+     "type": "Person",
+     "sort-name": "Lipa, Dua"
+    },
+    "name": "Dua Lipa"
+   }
+  ],
+  "relations": [
+   {
+    "direction": "backward",
+    "target-type": "artist",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-values": {},
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "end": null,
+    "attributes": [
+     "assistant"
+    ],
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "type": "engineer",
+    "artist": {
+     "sort-name": "Jackson, Hunter",
+     "country": null,
+     "id": "284944b7-fb94-4ab6-8ed3-c8ee1383d987",
+     "type": "Person",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Hunter Jackson"
+    }
+   },
+   {
+    "attributes": [
+     "assistant"
+    ],
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "type": "engineer",
+    "artist": {
+     "name": "Will Quinnell",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "8a565a06-7bfe-4e49-80a3-fc17cd5ad74c",
+     "type": "Person",
+     "sort-name": "Quinnell, Will",
+     "country": "US"
+    },
+    "direction": "backward",
+    "target-type": "artist",
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "begin": null,
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "attribute-values": {},
+    "end": null
+   },
+   {
+    "artist": {
+     "id": "e30acb2c-cb87-4fdb-aa77-bcc658b79e6e",
+     "type": "Person",
+     "sort-name": "Gudwin, Josh",
+     "country": "US",
+     "name": "Josh Gudwin",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "type": "mix",
+    "attribute-ids": {},
+    "attributes": [],
+    "end": null,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "attribute-values": {},
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "begin": null,
+    "target-type": "artist",
+    "direction": "backward"
+   },
+   {
+    "end": null,
+    "type-id": "628a9658-f54c-4142-b0c0-95f031b544da",
+    "attribute-values": {},
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "begin": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "artist": {
+     "name": "Diplo",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "DJ and music producer",
+     "type": "Person",
+     "id": "a56bd8f9-8ef8-4d63-89a4-794ed1360dd2",
+     "country": "US",
+     "sort-name": "Diplo"
+    },
+    "attribute-ids": {},
+    "type": "performer",
+    "attributes": []
+   },
+   {
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "begin": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "end": null,
+    "type-id": "628a9658-f54c-4142-b0c0-95f031b544da",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "type": "performer",
+    "attributes": [],
+    "artist": {
+     "type": "Person",
+     "id": "c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+     "country": "GB",
+     "sort-name": "Ronson, Mark",
+     "name": "Mark Ronson",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "British DJ and producer"
+    }
+   },
+   {
+    "begin": null,
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "attribute-values": {},
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "attribute-ids": {},
+    "type": "producer",
+    "attributes": [],
+    "artist": {
+     "sort-name": "Jarami",
+     "country": "SE",
+     "id": "a2ba01ec-a8b8-4ba8-a2b0-e6b3de975281",
+     "type": "Group",
+     "disambiguation": "",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "name": "Jarami"
+    }
+   },
+   {
+    "type": "producer",
+    "attribute-ids": {},
+    "attributes": [],
+    "artist": {
+     "type": "Person",
+     "id": "348d9656-7db6-4efc-92c9-69615bd580d8",
+     "country": "DE",
+     "sort-name": "Jr Blender",
+     "name": "Jr Blender",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "alias for Philip Meckseper"
+    },
+    "begin": null,
+    "ended": false,
+    "target-credit": "Jr. Blender",
+    "source-credit": "",
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "attribute-values": {},
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0"
+   },
+   {
+    "end": null,
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "attribute-values": {},
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "begin": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "artist": {
+     "id": "286021ca-b6eb-42eb-80b9-502f14e16ce6",
+     "type": "Person",
+     "sort-name": "Metric, Alex",
+     "country": "GB",
+     "name": "Alex Metric",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "attribute-ids": {},
+    "type": "producer",
+    "attributes": []
+   },
+   {
+    "type": "producer",
+    "attribute-ids": {},
+    "attributes": [],
+    "artist": {
+     "sort-name": "Picard Brothers",
+     "country": "FR",
+     "id": "47a2cc37-adbf-4e62-8532-23b6aa1698db",
+     "type": "Group",
+     "disambiguation": "",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "name": "Picard Brothers"
+    },
+    "begin": null,
+    "target-credit": "The Picard Brothers",
+    "source-credit": "",
+    "ended": false,
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "attribute-values": {},
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0"
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "begin": null,
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "attribute-values": {},
+    "end": null,
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "producer",
+    "artist": {
+     "disambiguation": "English electronic DJ/musician Henry Smithson",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Riton",
+     "sort-name": "Riton",
+     "country": "GB",
+     "id": "9b085502-2c93-446f-ab1b-858e281471ff",
+     "type": "Person"
+    }
+   },
+   {
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "attribute-values": {},
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "begin": null,
+    "artist": {
+     "sort-name": "Silk City",
+     "country": "GB",
+     "id": "151cf172-bc15-4f77-b80e-d56fc0f6cfb9",
+     "type": "Group",
+     "disambiguation": "Diplo and Mark Ronson",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "name": "Silk City"
+    },
+    "attributes": [],
+    "type": "producer",
+    "attribute-ids": {}
+   },
+   {
+    "attributes": [
+     "lead vocals"
+    ],
+    "attribute-credits": {},
+    "type": "vocal",
+    "attribute-ids": {
+     "lead vocals": "8e2a3255-87c2-4809-a174-98cb3704f1a5"
+    },
+    "artist": {
+     "name": "Dua Lipa",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+     "type": "Person",
+     "sort-name": "Lipa, Dua",
+     "country": "GB"
+    },
+    "target-type": "artist",
+    "direction": "backward",
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "attribute-values": {},
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "end": null
+   },
+   {
+    "attributes": [],
+    "url": {
+     "resource": "https://open.spotify.com/track/2pRQRG07s3q8amlmjOwPcg",
+     "id": "f4d1df54-b45d-4049-ad89-ca7387e02adb"
+    },
+    "type": "free streaming",
+    "attribute-ids": {},
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "attribute-values": {},
+    "end": null,
+    "direction": "forward",
+    "target-type": "url",
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "begin": null
+   },
+   {
+    "direction": "forward",
+    "target-type": "url",
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "attribute-values": {},
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "end": null,
+    "attributes": [],
+    "url": {
+     "resource": "https://www.deezer.com/track/568846242",
+     "id": "b39bdfac-1c5d-49cc-8186-05e9327cfbc4"
+    },
+    "attribute-ids": {},
+    "type": "free streaming"
+   },
+   {
+    "direction": "forward",
+    "target-type": "url",
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "begin": null,
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "attribute-values": {},
+    "end": null,
+    "attributes": [],
+    "url": {
+     "resource": "https://music.apple.com/gb/song/1434849695",
+     "id": "7d3ed749-218b-4e37-8d30-b93494e39198"
+    },
+    "type": "purchase for download",
+    "attribute-ids": {}
+   },
+   {
+    "target-type": "url",
+    "direction": "forward",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "attribute-values": {},
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "end": null,
+    "url": {
+     "resource": "https://open.qobuz.com/track/53172822",
+     "id": "706957a3-5d10-4253-82aa-e7728fdc7753"
+    },
+    "attributes": [],
+    "type": "purchase for download",
+    "attribute-ids": {}
+   },
+   {
+    "attributes": [],
+    "url": {
+     "id": "ec647f42-fe9f-4689-9b35-65c605522662",
+     "resource": "https://www.beatport.com/track/electricity/21005446"
+    },
+    "attribute-ids": {},
+    "type": "purchase for download",
+    "attribute-values": {},
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "end": null,
+    "direction": "forward",
+    "target-type": "url",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": ""
+   },
+   {
+    "type": "streaming",
+    "attribute-ids": {},
+    "url": {
+     "resource": "https://open.qobuz.com/track/53172822",
+     "id": "706957a3-5d10-4253-82aa-e7728fdc7753"
+    },
+    "attributes": [],
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "direction": "forward",
+    "target-type": "url",
+    "end": null,
+    "attribute-values": {},
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122"
+   },
+   {
+    "attribute-ids": {},
+    "type": "streaming",
+    "url": {
+     "id": "5c9521f8-e59b-41f8-8b2e-2d874cb5599e",
+     "resource": "https://soundcloud.com/diplo/silk-city-dua-lipa-electricity"
+    },
+    "attributes": [],
+    "end": null,
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "attribute-values": {},
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "begin": null,
+    "direction": "forward",
+    "target-type": "url"
+   },
+   {
+    "attribute-values": {},
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "end": null,
+    "target-type": "url",
+    "direction": "forward",
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "url": {
+     "id": "1eb669c5-a803-454c-8b76-ddd34caff450",
+     "resource": "https://tidal.com/track/96348645"
+    },
+    "attributes": [],
+    "type": "streaming",
+    "attribute-ids": {}
+   },
+   {
+    "attribute-values": {},
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "work": {
+     "relations": [
+      {
+       "artist": {
+        "sort-name": "Dawod, Rami",
+        "country": null,
+        "id": "55ab5c69-14b0-4b9f-a157-ae8dccf974c4",
+        "type": "Person",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Rami Dawod"
+       },
+       "attributes": [],
+       "type": "writer",
+       "attribute-ids": {},
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "target-type": "artist",
+       "direction": "backward",
+       "begin": null,
+       "target-credit": "",
+       "ended": false,
+       "source-credit": ""
+      },
+      {
+       "type": "writer",
+       "attribute-ids": {},
+       "attributes": [],
+       "artist": {
+        "type": "Person",
+        "id": "aec279b2-b9cc-488c-b892-f2271605fa11",
+        "country": "US",
+        "sort-name": "Gordon, Diana",
+        "name": "Diana Gordon",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "fka Wynter Gordon"
+       },
+       "source-credit": "",
+       "target-credit": "",
+       "ended": false,
+       "begin": null,
+       "target-type": "artist",
+       "direction": "backward",
+       "end": null,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attribute-values": {}
+      },
+      {
+       "end": null,
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "begin": null,
+       "target-credit": "Philip Meckseper",
+       "source-credit": "",
+       "ended": false,
+       "target-type": "artist",
+       "direction": "backward",
+       "artist": {
+        "disambiguation": "alias for Philip Meckseper",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Jr Blender",
+        "sort-name": "Jr Blender",
+        "country": "DE",
+        "id": "348d9656-7db6-4efc-92c9-69615bd580d8",
+        "type": "Person"
+       },
+       "type": "writer",
+       "attribute-ids": {},
+       "attributes": []
+      },
+      {
+       "end": null,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attribute-values": {},
+       "ended": false,
+       "target-credit": "",
+       "source-credit": "",
+       "begin": null,
+       "target-type": "artist",
+       "direction": "backward",
+       "artist": {
+        "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+        "type": "Person",
+        "sort-name": "Lipa, Dua",
+        "country": "GB",
+        "name": "Dua Lipa",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "attribute-ids": {},
+       "type": "writer",
+       "attributes": []
+      },
+      {
+       "target-type": "artist",
+       "direction": "backward",
+       "begin": null,
+       "target-credit": "",
+       "ended": false,
+       "source-credit": "",
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "attributes": [],
+       "type": "writer",
+       "attribute-ids": {},
+       "artist": {
+        "type": "Person",
+        "id": "a2baa0d4-8592-48fb-8cf5-4212056a1a4b",
+        "country": "SE",
+        "sort-name": "Olofsson, Jacob",
+        "name": "Jacob Olofsson",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": ""
+       }
+      },
+      {
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "direction": "backward",
+       "target-type": "artist",
+       "begin": null,
+       "source-credit": "",
+       "target-credit": "",
+       "ended": false,
+       "artist": {
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Clément Picard",
+        "sort-name": "Picard, Clément",
+        "country": "FR",
+        "id": "b17e0544-8b6f-45a2-adfc-0cf7c2183152",
+        "type": "Person"
+       },
+       "attributes": [],
+       "type": "writer",
+       "attribute-ids": {}
+      },
+      {
+       "type": "writer",
+       "attribute-ids": {},
+       "attributes": [],
+       "artist": {
+        "id": "122b5381-cf8f-46fa-8455-dd11cb98dc1a",
+        "type": "Person",
+        "sort-name": "Picard, Maxime",
+        "country": "FR",
+        "name": "Maxime Picard",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "begin": null,
+       "ended": false,
+       "target-credit": "",
+       "source-credit": "",
+       "target-type": "artist",
+       "direction": "backward",
+       "end": null,
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68"
+      },
+      {
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "direction": "backward",
+       "target-type": "artist",
+       "begin": null,
+       "source-credit": "",
+       "target-credit": "",
+       "ended": false,
+       "artist": {
+        "id": "b46efb1e-ecd9-4044-9820-14c64c2d657e",
+        "type": "Person",
+        "sort-name": "Romy",
+        "country": "GB",
+        "name": "Romy",
+        "disambiguation": "Romy Madley Croft, of The xx",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "attributes": [],
+       "attribute-ids": {},
+       "type": "writer"
+      },
+      {
+       "target-credit": "",
+       "source-credit": "",
+       "ended": false,
+       "begin": null,
+       "direction": "backward",
+       "target-type": "artist",
+       "end": null,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attribute-values": {},
+       "type": "writer",
+       "attribute-ids": {},
+       "attributes": [],
+       "artist": {
+        "name": "Mark Ronson",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "British DJ and producer",
+        "type": "Person",
+        "id": "c3c82bdc-d9e7-4836-9746-c24ead47ca19",
+        "country": "GB",
+        "sort-name": "Ronson, Mark"
+       }
+      },
+      {
+       "direction": "backward",
+       "target-type": "artist",
+       "begin": null,
+       "target-credit": "Thomas Wesley Pentz",
+       "ended": false,
+       "source-credit": "",
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "attributes": [],
+       "attribute-ids": {},
+       "type": "writer",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "aka Diplo",
+        "name": "Thomas Wesley",
+        "country": "US",
+        "sort-name": "Thomas Wesley",
+        "type": "Person",
+        "id": "a254127c-575d-4df1-a883-12b5a0748b16"
+       }
+      },
+      {
+       "source-credit": "",
+       "target-credit": "",
+       "ended": false,
+       "begin": null,
+       "target-type": "url",
+       "direction": "backward",
+       "end": null,
+       "type-id": "b80dff64-9560-445a-b824-c8b432d77a52",
+       "attribute-values": {},
+       "attribute-ids": {},
+       "type": "secondhandsongs",
+       "url": {
+        "id": "fccf05d3-e3e0-4438-b427-69ca584e3df6",
+        "resource": "https://secondhandsongs.com/work/204458"
+       },
+       "attributes": []
+      },
+      {
+       "url": {
+        "id": "861245f6-b492-4492-973e-ee61ba3f32e6",
+        "resource": "https://www.wikidata.org/wiki/Q56570915"
+       },
+       "attributes": [],
+       "type": "wikidata",
+       "attribute-ids": {},
+       "type-id": "587fdd8f-080e-46a9-97af-6425ebbcb3a2",
+       "attribute-values": {},
+       "end": null,
+       "target-type": "url",
+       "direction": "backward",
+       "target-credit": "",
+       "ended": false,
+       "source-credit": "",
+       "begin": null
+      }
+     ],
+     "language": "eng",
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "disambiguation": "",
+     "type": "Song",
+     "iswcs": [
+      "T-925.946.789-5"
+     ],
+     "id": "67fc1cec-8cc1-41c6-8b50-434927f77c14",
+     "title": "Electricity",
+     "languages": [
+      "eng"
+     ],
+     "attributes": []
+    },
+    "end": null,
+    "direction": "forward",
+    "target-type": "work",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "attributes": [],
+    "type": "performance",
+    "attribute-ids": {}
+   }
+  ],
+  "isrcs": [
+   "USQX91802285"
+  ],
+  "length": 238000,
+  "disambiguation": "single version",
+  "aliases": [],
+  "id": "22c44f60-8e7d-4177-a9ce-caf42a7ed3f1",
+  "title": "Electricity",
+  "first-release-date": "2018-09-06",
+  "video": false
+ }
+}

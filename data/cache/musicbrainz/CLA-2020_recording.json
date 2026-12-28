@@ -1,0 +1,171 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/06a5bfd1-9378-470b-8f2b-c0dc5a5facea?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "length": 1997266,
+  "disambiguation": "",
+  "relations": [],
+  "title": "Sustain",
+  "video": false,
+  "first-release-date": "2019-08-30",
+  "aliases": [],
+  "artist-credit": [
+   {
+    "artist": {
+     "disambiguation": "American composer",
+     "name": "Andrew Norman",
+     "id": "3a6addf8-931f-41c9-9c7a-dff2e2a8a246",
+     "aliases": [],
+     "country": "US",
+     "sort-name": "Norman, Andrew",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "name": "Andrew Norman",
+    "joinphrase": ", "
+   },
+   {
+    "artist": {
+     "aliases": [
+      {
+       "end": null,
+       "begin": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "ended": false,
+       "type": "Search hint",
+       "sort-name": "LA Phil",
+       "name": "LA Phil",
+       "locale": null,
+       "primary": null
+      },
+      {
+       "begin": null,
+       "end": null,
+       "name": "LA Philharmonic",
+       "primary": null,
+       "locale": null,
+       "type": "Search hint",
+       "ended": false,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "sort-name": "LA Philharmonic"
+      },
+      {
+       "begin": null,
+       "end": null,
+       "name": "LA Philharmonic Orchestra",
+       "locale": null,
+       "primary": null,
+       "ended": false,
+       "type-id": null,
+       "type": null,
+       "sort-name": "LA Philharmonic Orchestra"
+      },
+      {
+       "sort-name": "LAP",
+       "ended": false,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "type": "Search hint",
+       "locale": null,
+       "primary": null,
+       "name": "LAP",
+       "end": null,
+       "begin": null
+      },
+      {
+       "begin": null,
+       "end": null,
+       "primary": null,
+       "locale": null,
+       "name": "Los Angeles Philharmonic Orchestra",
+       "sort-name": "Los Angeles Philharmonic Orchestra",
+       "type": null,
+       "ended": false,
+       "type-id": null
+      },
+      {
+       "end": null,
+       "begin": null,
+       "sort-name": "Philharmonic Orchestra of Los Angeles, The",
+       "type": null,
+       "type-id": null,
+       "ended": false,
+       "primary": null,
+       "locale": null,
+       "name": "The Philharmonic Orchestra of Los Angeles"
+      },
+      {
+       "sort-name": "ロサンゼルス・フィルハーモニック",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "ended": false,
+       "type": "Artist name",
+       "locale": "ja",
+       "primary": true,
+       "name": "ロサンゼルス・フィルハーモニック",
+       "end": null,
+       "begin": null
+      }
+     ],
+     "sort-name": "Los Angeles Philharmonic",
+     "country": "US",
+     "type": "Orchestra",
+     "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+     "disambiguation": "",
+     "name": "Los Angeles Philharmonic",
+     "id": "98e4313e-dfb0-4084-805c-3e42ef9301d0"
+    },
+    "joinphrase": " & ",
+    "name": "Los Angeles Philharmonic"
+   },
+   {
+    "artist": {
+     "country": "VE",
+     "sort-name": "Dudamel, Gustavo",
+     "aliases": [
+      {
+       "begin": null,
+       "end": null,
+       "primary": null,
+       "locale": null,
+       "name": "Dudamel",
+       "sort-name": "Dudamel",
+       "type": "Artist name",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "ended": false
+      },
+      {
+       "end": null,
+       "begin": null,
+       "ended": false,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "type": "Artist name",
+       "sort-name": "グスターボ・ドゥダメル",
+       "name": "グスターボ・ドゥダメル",
+       "locale": "ja",
+       "primary": true
+      },
+      {
+       "sort-name": "ドゥダメル",
+       "type": "Artist name",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "ended": false,
+       "primary": false,
+       "locale": "ja",
+       "name": "ドゥダメル",
+       "end": null,
+       "begin": null
+      }
+     ],
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "disambiguation": "conductor and violinist",
+     "id": "4c8702d6-86f9-4ef0-a9ee-08042481c542",
+     "name": "Gustavo Dudamel"
+    },
+    "joinphrase": "",
+    "name": "Gustavo Dudamel"
+   }
+  ],
+  "id": "06a5bfd1-9378-470b-8f2b-c0dc5a5facea",
+  "isrcs": []
+ }
+}

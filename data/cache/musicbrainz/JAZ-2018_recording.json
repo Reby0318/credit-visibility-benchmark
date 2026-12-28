@@ -1,0 +1,88 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/bf145fbc-ce7d-4adf-b456-b39cbff33653?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "relations": [
+   {
+    "end": null,
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "work": {
+     "type-id": null,
+     "language": "zxx",
+     "disambiguation": "",
+     "relations": [
+      {
+       "direction": "backward",
+       "target-type": "artist",
+       "target-credit": "",
+       "ended": false,
+       "source-credit": "",
+       "begin": null,
+       "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+       "attribute-values": {},
+       "end": null,
+       "attributes": [],
+       "type": "composer",
+       "attribute-ids": {},
+       "artist": {
+        "disambiguation": "guitarist",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "John McLaughlin",
+        "sort-name": "McLaughlin, John",
+        "country": "US",
+        "id": "fcbc2086-5863-4659-b03d-44be704697d2",
+        "type": "Person"
+       }
+      }
+     ],
+     "attributes": [],
+     "type": null,
+     "id": "5b4b13f5-fd53-4c99-9b9a-0227dda78d0a",
+     "iswcs": [],
+     "title": "Miles Beyond",
+     "languages": [
+      "zxx"
+     ]
+    },
+    "attribute-values": {},
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "begin": null,
+    "target-type": "work",
+    "direction": "forward",
+    "type": "performance",
+    "attribute-ids": {
+     "live": "70007db6-a8bc-46d7-a770-80e6a0bb551a"
+    },
+    "attributes": [
+     "live"
+    ]
+   }
+  ],
+  "artist-credit": [
+   {
+    "artist": {
+     "sort-name": "McLaughlin, John and The 4th Dimension",
+     "aliases": [],
+     "id": "f0ba8aac-bd00-455e-8a9a-bdca6da99a96",
+     "type": "Group",
+     "country": null,
+     "disambiguation": "",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "name": "John McLaughlin and the 4th Dimension"
+    },
+    "joinphrase": "",
+    "name": "John McLaughlin and the 4th Dimension"
+   }
+  ],
+  "length": 454760,
+  "disambiguation": "live, 2017-03: Ronnie Scott's, London, UK",
+  "isrcs": [],
+  "aliases": [],
+  "id": "bf145fbc-ce7d-4adf-b456-b39cbff33653",
+  "title": "Miles Beyond",
+  "first-release-date": "2017",
+  "video": false
+ }
+}

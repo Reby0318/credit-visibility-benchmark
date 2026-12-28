@@ -1,0 +1,187 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=7bc840ea-575d-4e03-843a-02f2813f3a8c&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "releases": [
+   {
+    "quality": "normal",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "release-group": {
+     "title": "Rocks",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2019-02-22",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "name": "Randy Brecker",
+       "artist": {
+        "country": "US",
+        "sort-name": "Brecker, Randy",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Randy Brecker",
+        "disambiguation": "",
+        "id": "4244b5b1-9528-4f20-94cf-f2134e09b068"
+       },
+       "joinphrase": " & "
+      },
+      {
+       "joinphrase": "",
+       "name": "NDR Bigband",
+       "artist": {
+        "type": "Group",
+        "sort-name": "NDR Bigband",
+        "country": "DE",
+        "id": "7aa055bc-cd8e-4381-b40f-29ec8d70774e",
+        "disambiguation": "",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "name": "NDR Bigband"
+       }
+      }
+     ],
+     "id": "7551f52d-bf90-4850-8fd4-f232af4008a6",
+     "primary-type": "Album",
+     "secondary-types": [],
+     "disambiguation": ""
+    },
+    "relations": [
+     {
+      "attribute-values": {},
+      "target-credit": "",
+      "attribute-ids": {},
+      "source-credit": "",
+      "url": {
+       "id": "ab84d3af-c9ba-4d5d-9f3e-4bb165e42c5c",
+       "resource": "https://www.amazon.com/gp/product/B07KLCRXYY"
+      },
+      "ended": false,
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "type": "amazon asin",
+      "attributes": [],
+      "begin": null
+     },
+     {
+      "target-type": "url",
+      "type-id": "823656dd-0309-4247-b282-b92d287d59c5",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "target-credit": "",
+      "url": {
+       "resource": "https://randybrecker.com/recordings/rocks/",
+       "id": "dee1afec-3e3c-4895-96e8-6983275bce78"
+      },
+      "ended": false,
+      "begin": null,
+      "direction": "forward",
+      "end": null,
+      "type": "discography entry",
+      "attributes": []
+     },
+     {
+      "begin": null,
+      "type": "discogs",
+      "direction": "forward",
+      "end": null,
+      "attributes": [],
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "target-type": "url",
+      "target-credit": "",
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "ended": false,
+      "url": {
+       "resource": "https://www.discogs.com/release/13447875",
+       "id": "fb83b6ba-6c96-4080-9e4a-07a27ddc95e9"
+      }
+     }
+    ],
+    "barcode": "4049774770579",
+    "packaging": "Digipak",
+    "id": "5b2d6b00-2450-4ddb-af8b-e124013a92f3",
+    "artist-credit": [
+     {
+      "joinphrase": " & ",
+      "artist": {
+       "id": "4244b5b1-9528-4f20-94cf-f2134e09b068",
+       "disambiguation": "",
+       "name": "Randy Brecker",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "sort-name": "Brecker, Randy",
+       "country": "US"
+      },
+      "name": "Randy Brecker"
+     },
+     {
+      "name": "NDR Bigband",
+      "artist": {
+       "sort-name": "NDR Bigband",
+       "type": "Group",
+       "country": "DE",
+       "id": "7aa055bc-cd8e-4381-b40f-29ec8d70774e",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "NDR Bigband",
+       "disambiguation": ""
+      },
+      "joinphrase": ""
+     }
+    ],
+    "cover-art-archive": {
+     "back": true,
+     "front": true,
+     "count": 8,
+     "darkened": false,
+     "artwork": true
+    },
+    "status": "Official",
+    "country": "XE",
+    "title": "Rocks",
+    "label-info": [
+     {
+      "label": {
+       "type": "Original Production",
+       "label-code": 8597,
+       "sort-name": "Jazzline",
+       "disambiguation": "",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Jazzline",
+       "id": "c7de5725-0998-48ff-b114-e9b16fe95932"
+      },
+      "catalog-number": "N77057"
+     }
+    ],
+    "packaging-id": "8f931351-d2e2-310f-afc6-37b89ddba246",
+    "disambiguation": "",
+    "date": "2019-02-22",
+    "asin": "B07KLCRXYY",
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "sort-name": "Europe",
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Europe"
+      },
+      "date": "2019-02-22"
+     }
+    ]
+   }
+  ],
+  "release-offset": 0,
+  "release-count": 1
+ }
+}

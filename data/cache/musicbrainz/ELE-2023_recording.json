@@ -1,0 +1,1689 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/378f8d61-8d50-45be-85e6-d442b9941ea5?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-27",
+ "reply": {
+  "length": 278000,
+  "title": "BREAK MY SOUL",
+  "disambiguation": "",
+  "relations": [
+   {
+    "target-credit": "",
+    "source-credit": "",
+    "attributes": [],
+    "type": "conductor",
+    "type-id": "234670ce-5f22-4fd0-921b-ef1662695c5d",
+    "ended": false,
+    "begin": null,
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "artist": {
+     "id": "9a962b90-74cd-473a-8557-c35a57073e2f",
+     "name": "Jason White",
+     "disambiguation": "producer, arranger, singer from Los Angles",
+     "type-id": null,
+     "type": null,
+     "sort-name": "White, Jason",
+     "country": null
+    },
+    "attribute-ids": {},
+    "attribute-values": {}
+   },
+   {
+    "direction": "backward",
+    "target-type": "artist",
+    "attribute-values": {},
+    "artist": {
+     "name": "Matheus Braz",
+     "id": "42a45da6-5ef4-417e-8b46-31ea8235b079",
+     "disambiguation": "",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": null,
+     "sort-name": "Braz, Matheus"
+    },
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "begin": null,
+    "end": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "type": "engineer",
+    "attributes": [
+     "assistant"
+    ]
+   },
+   {
+    "end": null,
+    "begin": null,
+    "attributes": [],
+    "ended": false,
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "type": "engineer",
+    "source-credit": "",
+    "target-credit": "John Cranfield",
+    "artist": {
+     "country": "GB",
+     "sort-name": "Cranfield, John Silas",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "disambiguation": "engineer",
+     "id": "8b61c55d-720b-4b6c-ba95-0d9573ba3420",
+     "name": "John Silas Cranfield"
+    },
+    "attribute-ids": {},
+    "attribute-values": {},
+    "direction": "backward",
+    "target-type": "artist"
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "attribute-values": {},
+    "artist": {
+     "country": "US",
+     "sort-name": "Roberts, Andrea",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "recording engineer",
+     "name": "Andrea Roberts",
+     "id": "94906f71-9e1c-42d0-bada-50cf42671d0b"
+    },
+    "attribute-ids": {},
+    "begin": null,
+    "end": null,
+    "target-credit": "",
+    "source-credit": "",
+    "type": "engineer",
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "ended": false,
+    "attributes": []
+   },
+   {
+    "attribute-values": {},
+    "artist": {
+     "country": null,
+     "sort-name": "White, Stuart",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "disambiguation": "",
+     "id": "427e6a1b-c195-4619-80d6-43d2122e9e98",
+     "name": "Stuart White"
+    },
+    "attribute-ids": {},
+    "direction": "backward",
+    "target-type": "artist",
+    "ended": false,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "type": "mix",
+    "attributes": [],
+    "source-credit": "",
+    "target-credit": "",
+    "end": null,
+    "begin": null
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "artist": {
+     "name": "Beyoncé",
+     "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+     "disambiguation": "",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "US",
+     "sort-name": "Beyoncé"
+    },
+    "begin": null,
+    "end": null,
+    "target-credit": "",
+    "source-credit": "",
+    "type": "producer",
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "ended": false,
+    "attributes": []
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "artist": {
+     "disambiguation": "",
+     "name": "Beyoncé",
+     "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+     "sort-name": "Beyoncé",
+     "country": "US",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "attribute-ids": {
+     "lead vocals": "8e2a3255-87c2-4809-a174-98cb3704f1a5"
+    },
+    "attribute-values": {},
+    "target-credit": "",
+    "attribute-credits": {},
+    "source-credit": "",
+    "attributes": [
+     "lead vocals"
+    ],
+    "type": "producer",
+    "ended": false,
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "begin": null,
+    "end": null
+   },
+   {
+    "begin": null,
+    "end": null,
+    "source-credit": "",
+    "target-credit": "",
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "ended": false,
+    "type": "producer",
+    "attributes": [
+     "co"
+    ],
+    "direction": "backward",
+    "target-type": "artist",
+    "attribute-values": {},
+    "artist": {
+     "disambiguation": "",
+     "id": "804cb75d-f186-4673-93d8-d1b25b1d5ec8",
+     "name": "Jens Christian Isaken",
+     "country": null,
+     "sort-name": "Isaken, Jens Christian",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person"
+    },
+    "attribute-ids": {
+     "co": "ac6f6b4c-a4ec-4483-a04e-9f425a914573"
+    }
+   },
+   {
+    "attribute-values": {},
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "country": "US",
+     "sort-name": "Stewart, Christopher",
+     "id": "6f693bc7-2f9d-437a-808f-ec7c796fcff4",
+     "name": "Christopher Stewart",
+     "disambiguation": "producer, C. “Tricky” Stewart"
+    },
+    "attribute-ids": {},
+    "target-type": "artist",
+    "direction": "backward",
+    "end": null,
+    "begin": null,
+    "type": "producer",
+    "ended": false,
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "attributes": [],
+    "target-credit": "C. “Tricky” Stewart",
+    "source-credit": ""
+   },
+   {
+    "attribute-ids": {},
+    "artist": {
+     "sort-name": "The‐Dream",
+     "country": "US",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "US singer, songwriter & RnB producer Terius Youngdell Nash",
+     "name": "The‐Dream",
+     "id": "66a4b9d2-d5a6-40b8-93d5-0bdd1dbb4b43"
+    },
+    "attribute-values": {},
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "begin": null,
+    "attributes": [],
+    "ended": false,
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "type": "producer",
+    "source-credit": "",
+    "target-credit": "Terius “The‐Dream” Gesteelde‐Diamant"
+   },
+   {
+    "target-credit": "",
+    "source-credit": "",
+    "type": "recording",
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "ended": false,
+    "attributes": [],
+    "begin": null,
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "attribute-values": {},
+    "artist": {
+     "id": "c7d7cfa3-6f40-4561-a832-fd95361e6568",
+     "name": "Brandon Harding",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "country": null,
+     "sort-name": "Harding, Brandon"
+    },
+    "attribute-ids": {}
+   },
+   {
+    "attribute-values": {},
+    "artist": {
+     "name": "Chris McLaughlin",
+     "id": "017500e1-e963-4f29-a180-730eea05bb16",
+     "disambiguation": "of 1867 Recording Studio",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "McLaughlin, Chris",
+     "country": null
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    },
+    "target-type": "artist",
+    "direction": "backward",
+    "end": null,
+    "begin": null,
+    "type": "recording",
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "ended": false,
+    "attributes": [
+     "choir vocals"
+    ],
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-credits": {}
+   },
+   {
+    "begin": null,
+    "end": null,
+    "source-credit": "",
+    "attribute-credits": {
+     "lead vocals": "Beyoncé vocals"
+    },
+    "target-credit": "",
+    "ended": false,
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "type": "recording",
+    "attributes": [
+     "lead vocals"
+    ],
+    "direction": "backward",
+    "target-type": "artist",
+    "attribute-values": {},
+    "artist": {
+     "sort-name": "White, Stuart",
+     "country": null,
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "disambiguation": "",
+     "id": "427e6a1b-c195-4619-80d6-43d2122e9e98",
+     "name": "Stuart White"
+    },
+    "attribute-ids": {
+     "lead vocals": "8e2a3255-87c2-4809-a174-98cb3704f1a5"
+    }
+   },
+   {
+    "attribute-values": {},
+    "attribute-ids": {
+     "lead vocals": "8e2a3255-87c2-4809-a174-98cb3704f1a5"
+    },
+    "artist": {
+     "country": "US",
+     "sort-name": "Beyoncé",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "disambiguation": "",
+     "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+     "name": "Beyoncé"
+    },
+    "target-type": "artist",
+    "direction": "backward",
+    "type": "vocal",
+    "ended": false,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attributes": [
+     "lead vocals"
+    ],
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-credits": {},
+    "end": null,
+    "begin": null
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "artist": {
+     "id": "14637c9a-4156-4990-862d-02113db0bc07",
+     "name": "Big Freedia",
+     "disambiguation": "US | bounce",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Big Freedia",
+     "country": "US"
+    },
+    "attribute-ids": {
+     "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+    },
+    "attribute-values": {},
+    "begin": null,
+    "end": null,
+    "target-credit": "",
+    "source-credit": "",
+    "attributes": [
+     "additional"
+    ],
+    "type": "vocal",
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "ended": false
+   },
+   {
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-credits": {},
+    "attributes": [
+     "choir vocals"
+    ],
+    "type": "vocal",
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "ended": false,
+    "begin": null,
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "artist": {
+     "name": "Erik Brooks",
+     "id": "88717957-744b-4e49-be29-8054951f3613",
+     "disambiguation": "",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": null,
+     "sort-name": "Brooks, Erik"
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    },
+    "attribute-values": {}
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "artist": {
+     "country": null,
+     "sort-name": "Bryant, Herman",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "disambiguation": "",
+     "id": "a937fc20-e542-4cac-b004-a7279c162417",
+     "name": "Herman Bryant"
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    },
+    "attribute-values": {},
+    "begin": null,
+    "end": null,
+    "target-credit": "",
+    "attribute-credits": {},
+    "source-credit": "",
+    "attributes": [
+     "choir vocals"
+    ],
+    "type": "vocal",
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "ended": false
+   },
+   {
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-credits": {},
+    "attributes": [
+     "choir vocals"
+    ],
+    "type": "vocal",
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "ended": false,
+    "begin": null,
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "artist": {
+     "disambiguation": "",
+     "name": "Porcha Clay",
+     "id": "da59ecd8-4de4-4a22-a400-6aee682cfc4c",
+     "sort-name": "Clay, Porcha",
+     "country": null,
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    },
+    "attribute-values": {}
+   },
+   {
+    "attribute-values": {},
+    "artist": {
+     "sort-name": "Coleman, Jonathan",
+     "country": "GB",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "disambiguation": "aka \"Wide Boy Youth\"",
+     "id": "794c2689-ebf7-4d9e-9b76-347210873981",
+     "name": "Jonathan Coleman"
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    },
+    "target-type": "artist",
+    "direction": "backward",
+    "end": null,
+    "begin": null,
+    "type": "vocal",
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "ended": false,
+    "attributes": [
+     "choir vocals"
+    ],
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-credits": {}
+   },
+   {
+    "attribute-values": {},
+    "artist": {
+     "sort-name": "Curry, Caleb",
+     "country": null,
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "disambiguation": "",
+     "id": "f3cb8d71-8d6a-4ed2-86a3-7532a875bfce",
+     "name": "Caleb Curry"
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    },
+    "target-type": "artist",
+    "direction": "backward",
+    "type": "vocal",
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "ended": false,
+    "attributes": [
+     "choir vocals"
+    ],
+    "target-credit": "",
+    "attribute-credits": {},
+    "source-credit": "",
+    "end": null,
+    "begin": null
+   },
+   {
+    "attribute-values": {},
+    "artist": {
+     "id": "c7755478-ff50-404a-9970-54ed1ee7d5a6",
+     "name": "Deanna Dixon",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Dixon, Deanna",
+     "country": null
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    },
+    "target-type": "artist",
+    "direction": "backward",
+    "end": null,
+    "begin": null,
+    "type": "vocal",
+    "ended": false,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attributes": [
+     "choir vocals"
+    ],
+    "target-credit": "",
+    "attribute-credits": {},
+    "source-credit": ""
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "attribute-values": {},
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    },
+    "artist": {
+     "id": "9a42b629-d83c-4df2-a4d7-f3988ca64b7e",
+     "name": "Alexandria Griffin",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "country": null,
+     "sort-name": "Griffin, Alexandria"
+    },
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-credits": {},
+    "type": "vocal",
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "ended": false,
+    "attributes": [
+     "choir vocals"
+    ],
+    "begin": null,
+    "end": null
+   },
+   {
+    "direction": "backward",
+    "target-type": "artist",
+    "attribute-values": {},
+    "artist": {
+     "disambiguation": "",
+     "id": "d047bdd9-8a95-490a-8779-a0a41840bad0",
+     "name": "Naarai Jacobs",
+     "country": null,
+     "sort-name": "Jacobs, Naarai",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person"
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    },
+    "source-credit": "",
+    "attribute-credits": {},
+    "target-credit": "",
+    "ended": false,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "type": "vocal",
+    "attributes": [
+     "choir vocals"
+    ],
+    "begin": null,
+    "end": null
+   },
+   {
+    "direction": "backward",
+    "target-type": "artist",
+    "attribute-values": {},
+    "artist": {
+     "disambiguation": "US soul/gospel vocalist",
+     "id": "b2205cc1-f1ce-4eac-a26c-c76abf84c794",
+     "name": "Kim Johnson",
+     "country": "US",
+     "sort-name": "Johnson, Kim",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person"
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    },
+    "source-credit": "",
+    "attribute-credits": {},
+    "target-credit": "",
+    "ended": false,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "type": "vocal",
+    "attributes": [
+     "choir vocals"
+    ],
+    "begin": null,
+    "end": null
+   },
+   {
+    "direction": "backward",
+    "target-type": "artist",
+    "artist": {
+     "sort-name": "Lowe, Kristen",
+     "country": null,
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "disambiguation": "",
+     "id": "a578fd06-ff56-439f-91a0-5b075e86fdc9",
+     "name": "Kristen Lowe"
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    },
+    "attribute-values": {},
+    "begin": null,
+    "end": null,
+    "attribute-credits": {},
+    "source-credit": "",
+    "target-credit": "",
+    "attributes": [
+     "choir vocals"
+    ],
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "ended": false,
+    "type": "vocal"
+   },
+   {
+    "attribute-values": {},
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "McEastland, Anthony Jawan",
+     "country": "US",
+     "name": "Anthony Jawan McEastland",
+     "id": "401f9483-1242-4b05-b5d1-e53465c557e5",
+     "disambiguation": ""
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    },
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "begin": null,
+    "ended": false,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "type": "vocal",
+    "attributes": [
+     "choir vocals"
+    ],
+    "source-credit": "",
+    "attribute-credits": {},
+    "target-credit": "Anthony McEastland"
+   },
+   {
+    "end": null,
+    "begin": null,
+    "type": "vocal",
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "ended": false,
+    "attributes": [
+     "choir vocals"
+    ],
+    "target-credit": "",
+    "attribute-credits": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "artist": {
+     "sort-name": "McLaughlin, Chris",
+     "country": null,
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "disambiguation": "of 1867 Recording Studio",
+     "id": "017500e1-e963-4f29-a180-730eea05bb16",
+     "name": "Chris McLaughlin"
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    },
+    "target-type": "artist",
+    "direction": "backward"
+   },
+   {
+    "source-credit": "",
+    "attribute-credits": {},
+    "target-credit": "",
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "ended": false,
+    "type": "vocal",
+    "attributes": [
+     "choir vocals"
+    ],
+    "begin": null,
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "attribute-values": {},
+    "artist": {
+     "sort-name": "Miller, Chelsea",
+     "country": null,
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Chelsea Miller",
+     "id": "9cb800ac-8b6a-4ade-a619-0b5856b1cc97"
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    }
+   },
+   {
+    "artist": {
+     "country": "US",
+     "sort-name": "Moore, Jamal",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Jamal Moore",
+     "id": "05eec25f-1b3a-4263-b678-5b7e8e7cccd9"
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    },
+    "attribute-values": {},
+    "target-type": "artist",
+    "direction": "backward",
+    "attributes": [
+     "choir vocals"
+    ],
+    "type": "vocal",
+    "ended": false,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-credits": {},
+    "end": null,
+    "begin": null
+   },
+   {
+    "attribute-values": {},
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": null,
+     "sort-name": "Patton, Jasmine",
+     "name": "Jasmine Patton",
+     "id": "f0de4a6b-4319-42d3-ab78-a409bcc40210",
+     "disambiguation": ""
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    },
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "begin": null,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "ended": false,
+    "type": "vocal",
+    "attributes": [
+     "choir vocals"
+    ],
+    "source-credit": "",
+    "attribute-credits": {},
+    "target-credit": ""
+   },
+   {
+    "artist": {
+     "sort-name": "Pollard, Javonté",
+     "country": null,
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Javonté Pollard",
+     "id": "8176f9c5-f282-4ee0-9ccb-59ce384c0d66"
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    },
+    "attribute-values": {},
+    "target-type": "artist",
+    "direction": "backward",
+    "attributes": [
+     "choir vocals"
+    ],
+    "type": "vocal",
+    "ended": false,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "target-credit": "Javonté Pollard",
+    "source-credit": "",
+    "attribute-credits": {},
+    "end": null,
+    "begin": null
+   },
+   {
+    "begin": null,
+    "end": null,
+    "target-credit": "",
+    "attribute-credits": {},
+    "source-credit": "",
+    "type": "vocal",
+    "ended": false,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attributes": [
+     "choir vocals"
+    ],
+    "target-type": "artist",
+    "direction": "backward",
+    "attribute-values": {},
+    "artist": {
+     "id": "1bfc2027-6abb-4419-a177-a086c6377cba",
+     "name": "Jorel Quinn",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Quinn, Jorel",
+     "country": null
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    }
+   },
+   {
+    "end": null,
+    "begin": null,
+    "type": "vocal",
+    "ended": false,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attributes": [
+     "choir vocals"
+    ],
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-credits": {},
+    "attribute-values": {},
+    "artist": {
+     "sort-name": "Rian, Fallynn",
+     "country": null,
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "disambiguation": "",
+     "id": "783cc7fc-0d6c-457f-84cd-018507937a0b",
+     "name": "Fallynn Rian"
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    },
+    "target-type": "artist",
+    "direction": "backward"
+   },
+   {
+    "begin": null,
+    "end": null,
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-credits": {},
+    "type": "vocal",
+    "ended": false,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attributes": [
+     "choir vocals"
+    ],
+    "target-type": "artist",
+    "direction": "backward",
+    "attribute-values": {},
+    "artist": {
+     "id": "27c6d222-5adb-4ba3-b973-fbf7fb5159bd",
+     "name": "The Samples",
+     "disambiguation": "choir",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "type": "Group",
+     "country": "US",
+     "sort-name": "Samples, The"
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    }
+   },
+   {
+    "begin": null,
+    "end": null,
+    "target-credit": "",
+    "attribute-credits": {},
+    "source-credit": "",
+    "type": "vocal",
+    "ended": false,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attributes": [
+     "choir vocals"
+    ],
+    "target-type": "artist",
+    "direction": "backward",
+    "attribute-values": {},
+    "artist": {
+     "sort-name": "Washington, Ashley",
+     "country": null,
+     "type": null,
+     "type-id": null,
+     "disambiguation": "US gospel artist, featured on a Jonathan McReynold's album",
+     "name": "Ashley Washington",
+     "id": "a884cf64-2faf-4bdf-83a7-f61c5bd46a97"
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    }
+   },
+   {
+    "attribute-values": {},
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": null,
+     "sort-name": "Williams, Ashly",
+     "name": "Ashly Williams",
+     "id": "bbe3607b-9445-4a9e-8d72-34c55640aa6c",
+     "disambiguation": ""
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    },
+    "target-type": "artist",
+    "direction": "backward",
+    "type": "vocal",
+    "ended": false,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attributes": [
+     "choir vocals"
+    ],
+    "target-credit": "",
+    "attribute-credits": {},
+    "source-credit": "",
+    "end": null,
+    "begin": null
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Withers, Danielle",
+     "country": null,
+     "name": "Danielle Withers",
+     "id": "74b230d5-cb19-4b1f-b4d3-734ddb8af013",
+     "disambiguation": ""
+    },
+    "attribute-ids": {
+     "choir vocals": "43427f08-837b-46b8-bc77-483453af6a7b"
+    },
+    "attribute-values": {},
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-credits": {},
+    "attributes": [
+     "choir vocals"
+    ],
+    "type": "vocal",
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "ended": false,
+    "begin": null,
+    "end": null
+   },
+   {
+    "attribute-values": {},
+    "artist": {
+     "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+     "name": "Beyoncé",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Beyoncé",
+     "country": "US"
+    },
+    "attribute-ids": {},
+    "target-type": "artist",
+    "direction": "backward",
+    "end": null,
+    "begin": null,
+    "type": "vocal arranger",
+    "ended": false,
+    "type-id": "8a2799e8-a7e2-41ce-a7da-b5f520687216",
+    "attributes": [],
+    "target-credit": "",
+    "source-credit": ""
+   },
+   {
+    "direction": "backward",
+    "target-type": "artist",
+    "attribute-values": {},
+    "artist": {
+     "disambiguation": "",
+     "id": "af27dcd8-6e12-4bff-aea9-8b0d4de67a5b",
+     "name": "Nikki Grier",
+     "sort-name": "Grier, Nikki",
+     "country": "US",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person"
+    },
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "type-id": "8a2799e8-a7e2-41ce-a7da-b5f520687216",
+    "type": "vocal arranger",
+    "attributes": [],
+    "begin": null,
+    "end": null
+   },
+   {
+    "end": null,
+    "begin": null,
+    "attributes": [],
+    "type-id": "8a2799e8-a7e2-41ce-a7da-b5f520687216",
+    "ended": false,
+    "type": "vocal arranger",
+    "source-credit": "",
+    "target-credit": "Jawan McEastland",
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "US",
+     "sort-name": "McEastland, Anthony Jawan",
+     "name": "Anthony Jawan McEastland",
+     "id": "401f9483-1242-4b05-b5d1-e53465c557e5",
+     "disambiguation": ""
+    },
+    "attribute-ids": {},
+    "attribute-values": {},
+    "direction": "backward",
+    "target-type": "artist"
+   },
+   {
+    "begin": null,
+    "end": null,
+    "target-credit": "",
+    "source-credit": "",
+    "type": "free streaming",
+    "ended": false,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "attributes": [],
+    "url": {
+     "id": "902e7702-f8ac-4d5f-873e-3a914f3920cd",
+     "resource": "https://music.youtube.com/watch?v=y6dw-v4BH-Y"
+    },
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-values": {},
+    "attribute-ids": {}
+   },
+   {
+    "url": {
+     "resource": "https://open.spotify.com/track/5pyoxDZ1PX0KxBxiRVxA4U",
+     "id": "0accd9eb-efcb-4f7b-b8cd-be411e245513"
+    },
+    "attribute-ids": {},
+    "attribute-values": {},
+    "target-type": "url",
+    "direction": "forward",
+    "end": null,
+    "begin": null,
+    "attributes": [],
+    "type": "free streaming",
+    "ended": false,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "target-credit": "",
+    "source-credit": ""
+   },
+   {
+    "attributes": [],
+    "ended": false,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "type": "free streaming",
+    "source-credit": "",
+    "target-credit": "",
+    "end": null,
+    "begin": null,
+    "attribute-ids": {},
+    "attribute-values": {},
+    "direction": "forward",
+    "target-type": "url",
+    "url": {
+     "resource": "https://www.deezer.com/track/1842063507",
+     "id": "06f787e3-2aee-471d-b4a5-84925907195d"
+    }
+   },
+   {
+    "end": null,
+    "begin": null,
+    "ended": false,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "type": "free streaming",
+    "attributes": [],
+    "source-credit": "",
+    "target-credit": "",
+    "url": {
+     "resource": "https://www.youtube.com/watch?v=y6dw-v4BH-Y",
+     "id": "584a02b7-0e51-4a9e-b6eb-153e36cf872a"
+    },
+    "attribute-values": {},
+    "attribute-ids": {},
+    "direction": "forward",
+    "target-type": "url"
+   },
+   {
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "url": {
+     "id": "864a9e3a-8989-48c1-bc1b-e181605798b1",
+     "resource": "https://music.apple.com/us/song/1630005854"
+    },
+    "target-credit": "",
+    "source-credit": "",
+    "type": "purchase for download",
+    "ended": false,
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "attributes": [],
+    "begin": null,
+    "end": null
+   },
+   {
+    "url": {
+     "id": "437585a5-cc0a-4cf5-83bc-5c5e25519058",
+     "resource": "https://open.qobuz.com/track/162476879"
+    },
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "begin": null,
+    "end": null,
+    "target-credit": "",
+    "source-credit": "",
+    "type": "purchase for download",
+    "ended": false,
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "attributes": []
+   },
+   {
+    "end": null,
+    "begin": null,
+    "attributes": [],
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "ended": false,
+    "type": "streaming",
+    "source-credit": "",
+    "target-credit": "",
+    "url": {
+     "resource": "https://music.apple.com/us/song/1630005854",
+     "id": "864a9e3a-8989-48c1-bc1b-e181605798b1"
+    },
+    "attribute-ids": {},
+    "attribute-values": {},
+    "direction": "forward",
+    "target-type": "url"
+   },
+   {
+    "direction": "forward",
+    "target-type": "url",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "url": {
+     "id": "437585a5-cc0a-4cf5-83bc-5c5e25519058",
+     "resource": "https://open.qobuz.com/track/162476879"
+    },
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "type": "streaming",
+    "attributes": [],
+    "begin": null,
+    "end": null
+   },
+   {
+    "begin": null,
+    "end": null,
+    "target-credit": "",
+    "source-credit": "",
+    "type": "streaming",
+    "ended": false,
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "attributes": [],
+    "url": {
+     "resource": "https://tidal.com/track/240189302",
+     "id": "13196dc7-09c8-40f1-b92f-67303d81e7b7"
+    },
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-values": {},
+    "attribute-ids": {}
+   },
+   {
+    "attribute-ids": {},
+    "attribute-values": {},
+    "direction": "forward",
+    "target-type": "work",
+    "work": {
+     "title": "BREAK MY SOUL",
+     "relations": [
+      {
+       "attribute-values": {},
+       "artist": {
+        "sort-name": "Beyoncé",
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "disambiguation": "",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "name": "Beyoncé"
+       },
+       "attribute-ids": {},
+       "target-type": "artist",
+       "direction": "backward",
+       "end": null,
+       "begin": null,
+       "type": "writer",
+       "ended": false,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attributes": [],
+       "target-credit": "",
+       "source-credit": ""
+      },
+      {
+       "artist": {
+        "id": "14637c9a-4156-4990-862d-02113db0bc07",
+        "name": "Big Freedia",
+        "disambiguation": "US | bounce",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "US",
+        "sort-name": "Big Freedia"
+       },
+       "attribute-ids": {},
+       "attribute-values": {},
+       "target-type": "artist",
+       "direction": "backward",
+       "attributes": [],
+       "type": "writer",
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "ended": false,
+       "target-credit": "Freddie Ross",
+       "source-credit": "",
+       "end": null,
+       "begin": null
+      },
+      {
+       "target-type": "artist",
+       "direction": "backward",
+       "attribute-values": {},
+       "artist": {
+        "name": "Allen George",
+        "id": "33c573df-4e2a-4e28-a27a-13382af11fe5",
+        "disambiguation": "Songwriter - producer - keyboards player",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "George, Allen",
+        "country": "US"
+       },
+       "attribute-ids": {},
+       "begin": null,
+       "end": null,
+       "target-credit": "George Allen",
+       "source-credit": "",
+       "type": "writer",
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "ended": false,
+       "attributes": []
+      },
+      {
+       "source-credit": "",
+       "target-credit": "S. Carter",
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "ended": false,
+       "type": "writer",
+       "attributes": [],
+       "begin": null,
+       "end": null,
+       "direction": "backward",
+       "target-type": "artist",
+       "attribute-values": {},
+       "attribute-ids": {},
+       "artist": {
+        "name": "JAŸ-Z",
+        "id": "f82bcf78-5b69-4622-a5ef-73800768d9ac",
+        "disambiguation": "US rapper",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Jay-Z",
+        "country": "US"
+       }
+      },
+      {
+       "end": null,
+       "begin": null,
+       "attributes": [],
+       "ended": false,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "type": "writer",
+       "source-credit": "",
+       "target-credit": "Fred Craig McFarlane",
+       "artist": {
+        "country": "US",
+        "sort-name": "McFarlane, Fred",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Fred McFarlane",
+        "id": "4374e50c-f57d-492c-bd70-c11422f7fde6"
+       },
+       "attribute-ids": {},
+       "attribute-values": {},
+       "direction": "backward",
+       "target-type": "artist"
+      },
+      {
+       "source-credit": "",
+       "target-credit": "Adam James Pigott",
+       "attributes": [],
+       "ended": false,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "type": "writer",
+       "begin": null,
+       "end": null,
+       "direction": "backward",
+       "target-type": "artist",
+       "artist": {
+        "name": "Adam Pigott",
+        "id": "0a02707b-88c6-48e4-a495-96d14c34fc81",
+        "disambiguation": "",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Pigott, Adam",
+        "country": "US"
+       },
+       "attribute-ids": {},
+       "attribute-values": {}
+      },
+      {
+       "source-credit": "",
+       "target-credit": "Christopher A. Stewart",
+       "attributes": [],
+       "ended": false,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "type": "writer",
+       "begin": null,
+       "end": null,
+       "direction": "backward",
+       "target-type": "artist",
+       "attribute-ids": {},
+       "artist": {
+        "name": "Christopher Stewart",
+        "id": "6f693bc7-2f9d-437a-808f-ec7c796fcff4",
+        "disambiguation": "producer, C. “Tricky” Stewart",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Stewart, Christopher",
+        "country": "US"
+       },
+       "attribute-values": {}
+      },
+      {
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "ended": false,
+       "type": "writer",
+       "attributes": [],
+       "source-credit": "",
+       "target-credit": "Terius “The‐Dream” Gesteelde‐Diamant",
+       "end": null,
+       "begin": null,
+       "attribute-values": {},
+       "artist": {
+        "id": "66a4b9d2-d5a6-40b8-93d5-0bdd1dbb4b43",
+        "name": "The‐Dream",
+        "disambiguation": "US singer, songwriter & RnB producer Terius Youngdell Nash",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "US",
+        "sort-name": "The‐Dream"
+       },
+       "attribute-ids": {},
+       "direction": "backward",
+       "target-type": "artist"
+      },
+      {
+       "source-credit": "",
+       "target-credit": "",
+       "attributes": [],
+       "ended": false,
+       "type-id": "587fdd8f-080e-46a9-97af-6425ebbcb3a2",
+       "type": "wikidata",
+       "begin": null,
+       "end": null,
+       "direction": "backward",
+       "target-type": "url",
+       "attribute-ids": {},
+       "attribute-values": {},
+       "url": {
+        "resource": "https://www.wikidata.org/wiki/Q112654939",
+        "id": "407fdafe-9963-4f44-88b2-6b912fa541ae"
+       }
+      },
+      {
+       "work": {
+        "id": "0dbd9e4a-d4a2-40cc-846b-9202db4e8f5d",
+        "iswcs": [],
+        "title": "BREAK MY SOUL (THE QUEENS REMIX)",
+        "disambiguation": "",
+        "languages": [],
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "type": "Song",
+        "attributes": [],
+        "language": null
+       },
+       "direction": "forward",
+       "target-type": "work",
+       "attribute-values": {},
+       "attribute-ids": {},
+       "begin": null,
+       "end": null,
+       "source-credit": "",
+       "target-credit": "",
+       "type-id": "51975ed8-bbfa-486b-9f28-5947f4370299",
+       "ended": false,
+       "type": "arrangement",
+       "attributes": []
+      },
+      {
+       "attribute-ids": {},
+       "attribute-values": {},
+       "direction": "forward",
+       "target-type": "work",
+       "work": {
+        "iswcs": [],
+        "id": "ac2db702-0875-37a2-9afb-307a03213a27",
+        "disambiguation": "",
+        "title": "Show Me Love",
+        "attributes": [],
+        "language": null,
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "languages": [],
+        "type": "Song"
+       },
+       "attributes": [],
+       "type-id": "c5decae0-535c-4730-aa5f-ab78eadd98ba",
+       "ended": false,
+       "type": "musical quotation",
+       "source-credit": "",
+       "target-credit": "",
+       "end": null,
+       "begin": null
+      }
+     ],
+     "disambiguation": "",
+     "type": "Song",
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "languages": [
+      "eng"
+     ],
+     "language": "eng",
+     "attributes": [],
+     "id": "199e6fdf-25f1-49e0-8670-db71898ec0e9",
+     "iswcs": [
+      "T-311.268.809-8",
+      "T-311.433.784-3",
+      "T-315.798.288-8"
+     ]
+    },
+    "end": null,
+    "begin": null,
+    "attributes": [],
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "ended": false,
+    "type": "performance",
+    "source-credit": "",
+    "target-credit": ""
+   }
+  ],
+  "video": false,
+  "aliases": [],
+  "first-release-date": "2022-06-20",
+  "id": "378f8d61-8d50-45be-85e6-d442b9941ea5",
+  "isrcs": [
+   "USSM12206234"
+  ],
+  "artist-credit": [
+   {
+    "name": "Beyoncé",
+    "joinphrase": "",
+    "artist": {
+     "sort-name": "Beyoncé",
+     "country": "US",
+     "aliases": [
+      {
+       "end": null,
+       "begin": null,
+       "sort-name": "B1C",
+       "ended": false,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "type": "Search hint",
+       "locale": null,
+       "primary": null,
+       "name": "B1C"
+      },
+      {
+       "begin": null,
+       "end": null,
+       "primary": null,
+       "locale": null,
+       "name": "Beyonce",
+       "sort-name": "Beyonce",
+       "type": "Search hint",
+       "ended": false,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e"
+      },
+      {
+       "sort-name": "Beyonce'",
+       "type": "Search hint",
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "ended": false,
+       "primary": null,
+       "locale": null,
+       "name": "Beyonce'",
+       "end": null,
+       "begin": null
+      },
+      {
+       "end": null,
+       "begin": null,
+       "type-id": null,
+       "ended": false,
+       "type": null,
+       "sort-name": "Beyoncé",
+       "name": "Beyoncé",
+       "locale": "zh_Hans_CN",
+       "primary": true
+      },
+      {
+       "begin": "1981-09-04",
+       "end": "2008-04-03",
+       "primary": false,
+       "locale": "en",
+       "name": "Beyoncé Giselle Knowles",
+       "sort-name": "Knowles, Beyoncé Giselle",
+       "type": "Legal name",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "ended": true
+      },
+      {
+       "primary": false,
+       "locale": "en",
+       "name": "Beyoncé Giselle Knowles-Carter",
+       "sort-name": "Knowles-Carter, Beyoncé Giselle",
+       "type": "Legal name",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "ended": false,
+       "begin": "2008-04-04",
+       "end": null
+      },
+      {
+       "end": null,
+       "begin": null,
+       "sort-name": "Knowles, Beyoncé",
+       "type": "Artist name",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "ended": false,
+       "primary": false,
+       "locale": "en",
+       "name": "Beyoncé Knowles"
+      },
+      {
+       "type": "Artist name",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "ended": false,
+       "sort-name": "Knowles-Carter, Beyoncé",
+       "name": "Beyoncé Knowles-Carter",
+       "primary": false,
+       "locale": "en",
+       "end": null,
+       "begin": null
+      },
+      {
+       "begin": null,
+       "end": null,
+       "name": "Queen Bey",
+       "locale": null,
+       "primary": null,
+       "type-id": null,
+       "ended": false,
+       "type": null,
+       "sort-name": "Queen Bey"
+      },
+      {
+       "end": null,
+       "begin": null,
+       "type": "Search hint",
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "ended": false,
+       "sort-name": "Sasha",
+       "name": "Sasha",
+       "primary": null,
+       "locale": null
+      },
+      {
+       "begin": null,
+       "end": null,
+       "locale": "en",
+       "primary": false,
+       "name": "Sasha Fierce",
+       "sort-name": "Fierce, Sasha",
+       "ended": false,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "type": "Artist name"
+      },
+      {
+       "name": "ビヨンセ",
+       "primary": true,
+       "locale": "ja",
+       "type": "Artist name",
+       "ended": false,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "sort-name": "ビヨンセ",
+       "begin": null,
+       "end": null
+      },
+      {
+       "name": "碧昂絲",
+       "locale": "zh_Hant_TW",
+       "primary": true,
+       "ended": false,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "type": "Artist name",
+       "sort-name": "碧昂絲",
+       "begin": null,
+       "end": null
+      }
+     ],
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "disambiguation": "",
+     "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+     "name": "Beyoncé"
+    }
+   }
+  ]
+ }
+}

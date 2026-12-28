@@ -1,0 +1,545 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/167b0a18-8923-4f64-82dd-30fb57e6216f?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "length": 274192,
+  "id": "167b0a18-8923-4f64-82dd-30fb57e6216f",
+  "isrcs": [
+   "USUG12400910"
+  ],
+  "aliases": [],
+  "disambiguation": "",
+  "relations": [
+   {
+    "begin": "2024",
+    "type": "phonographic copyright",
+    "attributes": [],
+    "direction": "backward",
+    "attribute-values": {},
+    "target-type": "artist",
+    "source-credit": "",
+    "attribute-ids": {},
+    "type-id": "7fd5fbc0-fbf4-4d04-be23-417d50a4dc30",
+    "end": "2024",
+    "artist": {
+     "name": "Kendrick Lamar",
+     "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+     "disambiguation": "",
+     "sort-name": "Lamar, Kendrick",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "US",
+     "type": "Person"
+    },
+    "target-credit": "",
+    "ended": true
+   },
+   {
+    "type": "producer",
+    "attributes": [],
+    "begin": null,
+    "direction": "backward",
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-type": "artist",
+    "artist": {
+     "name": "Sean Momberger",
+     "id": "416c6af3-62b9-4bfe-a340-71338fca33f4",
+     "disambiguation": "producer, composer, keyboardist, drums, programming",
+     "sort-name": "Momberger, Sean",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "US",
+     "type": "Person"
+    },
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "end": null,
+    "target-credit": "",
+    "ended": false
+   },
+   {
+    "type": "producer",
+    "attributes": [],
+    "begin": null,
+    "direction": "backward",
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-type": "artist",
+    "artist": {
+     "name": "Mustard",
+     "id": "0612bcce-e351-40be-b3d7-2bb5e1c23479",
+     "disambiguation": "fka DJ Mustard, US hip‐hop producer",
+     "sort-name": "Mustard",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "US",
+     "type": "Person"
+    },
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "end": null,
+    "target-credit": "",
+    "ended": false
+   },
+   {
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Sounwave",
+     "type": "Person",
+     "country": "US",
+     "id": "9032140b-c6ba-448d-8f05-5ac16e3aa165",
+     "name": "Sounwave",
+     "disambiguation": ""
+    },
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "end": null,
+    "target-credit": "",
+    "ended": false,
+    "type": "producer",
+    "attributes": [],
+    "begin": null,
+    "direction": "backward",
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-type": "artist"
+   },
+   {
+    "target-credit": "",
+    "ended": false,
+    "end": null,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-type": "url",
+    "attributes": [],
+    "type": "free streaming",
+    "begin": null,
+    "direction": "forward",
+    "url": {
+     "resource": "https://open.spotify.com/track/6AI3ezQ4o3HUoP6Dhudph3",
+     "id": "323e05ba-efb5-40e4-a1c1-6ecfb082833f"
+    }
+   },
+   {
+    "target-type": "url",
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "url": {
+     "resource": "https://www.deezer.com/track/2783963122",
+     "id": "d35ce28b-7dae-4e86-bece-16fcd7bc1fae"
+    },
+    "direction": "forward",
+    "begin": null,
+    "attributes": [],
+    "type": "free streaming",
+    "ended": false,
+    "target-credit": "",
+    "end": null,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c"
+   },
+   {
+    "url": {
+     "id": "1fe8e286-4264-4e98-b588-df4a5ec40c3c",
+     "resource": "https://www.offiziellecharts.de/charts/titel-details-2449972"
+    },
+    "direction": "forward",
+    "begin": null,
+    "type": "other databases",
+    "attributes": [],
+    "target-type": "url",
+    "source-credit": "",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "type-id": "bc21877b-e993-42ed-a7ce-9187ec9b638f",
+    "end": null,
+    "ended": false,
+    "target-credit": ""
+   },
+   {
+    "begin": null,
+    "type": "purchase for download",
+    "attributes": [],
+    "url": {
+     "resource": "https://music.apple.com/us/song/1744776167",
+     "id": "c408575b-7f9a-457e-8bee-1b2b0a34fd4e"
+    },
+    "direction": "forward",
+    "attribute-values": {},
+    "target-type": "url",
+    "source-credit": "",
+    "attribute-ids": {},
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "end": null,
+    "target-credit": "",
+    "ended": false
+   },
+   {
+    "attribute-values": {},
+    "target-type": "url",
+    "attribute-ids": {},
+    "source-credit": "",
+    "begin": null,
+    "attributes": [],
+    "type": "purchase for download",
+    "url": {
+     "resource": "https://open.qobuz.com/track/265514887",
+     "id": "5a4344af-d932-4bb5-b00a-a3811a8cfb21"
+    },
+    "direction": "forward",
+    "target-credit": "",
+    "ended": false,
+    "end": null,
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1"
+   },
+   {
+    "url": {
+     "id": "438ab991-48c6-432b-9877-2b3cdb4cd62c",
+     "resource": "https://open.qobuz.com/track/265514889"
+    },
+    "direction": "forward",
+    "begin": null,
+    "type": "purchase for download",
+    "attributes": [],
+    "target-type": "url",
+    "source-credit": "",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "end": null,
+    "ended": false,
+    "target-credit": ""
+   },
+   {
+    "target-credit": "",
+    "ended": false,
+    "end": null,
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "attribute-values": {},
+    "target-type": "url",
+    "attribute-ids": {},
+    "source-credit": "",
+    "begin": null,
+    "attributes": [],
+    "type": "streaming",
+    "url": {
+     "resource": "https://music.apple.com/us/song/1744776167",
+     "id": "c408575b-7f9a-457e-8bee-1b2b0a34fd4e"
+    },
+    "direction": "forward"
+   },
+   {
+    "direction": "forward",
+    "url": {
+     "id": "5a4344af-d932-4bb5-b00a-a3811a8cfb21",
+     "resource": "https://open.qobuz.com/track/265514887"
+    },
+    "type": "streaming",
+    "attributes": [],
+    "begin": null,
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-type": "url",
+    "attribute-values": {},
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "end": null,
+    "ended": false,
+    "target-credit": ""
+   },
+   {
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-type": "url",
+    "attribute-values": {},
+    "direction": "forward",
+    "url": {
+     "resource": "https://open.qobuz.com/track/265514889",
+     "id": "438ab991-48c6-432b-9877-2b3cdb4cd62c"
+    },
+    "type": "streaming",
+    "attributes": [],
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "end": null
+   },
+   {
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-type": "url",
+    "attribute-values": {},
+    "direction": "forward",
+    "url": {
+     "id": "fdc66056-f381-494f-95b4-95e586ca328e",
+     "resource": "https://tidal.com/track/361394619"
+    },
+    "attributes": [],
+    "type": "streaming",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "end": null,
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122"
+   },
+   {
+    "type": "streaming",
+    "attributes": [],
+    "begin": null,
+    "direction": "forward",
+    "url": {
+     "resource": "https://tidal.com/track/361396454",
+     "id": "8d39fbd3-2715-42a4-be1c-9e36301f0786"
+    },
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-type": "url",
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "end": null,
+    "target-credit": "",
+    "ended": false
+   },
+   {
+    "attributes": [],
+    "type": "performance",
+    "begin": null,
+    "direction": "forward",
+    "work": {
+     "language": "eng",
+     "title": "Not Like Us",
+     "iswcs": [
+      "T-325.416.420-6",
+      "T-326.392.823-6",
+      "T-327.353.127-0",
+      "T-328.628.303-8"
+     ],
+     "type": "Song",
+     "attributes": [],
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "languages": [
+      "eng"
+     ],
+     "relations": [
+      {
+       "type": "writer",
+       "attributes": [],
+       "begin": null,
+       "direction": "backward",
+       "attribute-values": {},
+       "source-credit": "",
+       "attribute-ids": {},
+       "target-type": "artist",
+       "artist": {
+        "name": "Kendrick Lamar",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "disambiguation": "",
+        "sort-name": "Lamar, Kendrick",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "US"
+       },
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "target-credit": "Kendrick Duckworth",
+       "ended": false
+      },
+      {
+       "type": "writer",
+       "attributes": [],
+       "begin": null,
+       "direction": "backward",
+       "attribute-values": {},
+       "source-credit": "",
+       "attribute-ids": {},
+       "target-type": "artist",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Mustard",
+        "country": "US",
+        "type": "Person",
+        "id": "0612bcce-e351-40be-b3d7-2bb5e1c23479",
+        "name": "Mustard",
+        "disambiguation": "fka DJ Mustard, US hip‐hop producer"
+       },
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "target-credit": "Dijon McFarlane",
+       "ended": false
+      },
+      {
+       "target-credit": "Mark Spears",
+       "ended": false,
+       "artist": {
+        "type": "Person",
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Sounwave",
+        "disambiguation": "",
+        "id": "9032140b-c6ba-448d-8f05-5ac16e3aa165",
+        "name": "Sounwave"
+       },
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "attribute-values": {},
+       "source-credit": "",
+       "attribute-ids": {},
+       "target-type": "artist",
+       "type": "writer",
+       "attributes": [],
+       "begin": null,
+       "direction": "backward"
+      },
+      {
+       "ended": false,
+       "target-credit": "",
+       "type-id": "587fdd8f-080e-46a9-97af-6425ebbcb3a2",
+       "end": null,
+       "source-credit": "",
+       "attribute-ids": {},
+       "target-type": "url",
+       "attribute-values": {},
+       "direction": "backward",
+       "url": {
+        "id": "5810bd35-4464-4461-8ca9-5e3901b729b0",
+        "resource": "https://www.wikidata.org/wiki/Q125778683"
+       },
+       "type": "wikidata",
+       "attributes": [],
+       "begin": null
+      }
+     ],
+     "disambiguation": "",
+     "id": "abe540c1-73d9-4094-88af-935ecd761f6d"
+    },
+    "attribute-values": {},
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-type": "work",
+    "end": null,
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "target-credit": "",
+    "ended": false
+   }
+  ],
+  "artist-credit": [
+   {
+    "artist": {
+     "disambiguation": "",
+     "aliases": [
+      {
+       "name": "K. Dot",
+       "ended": false,
+       "locale": null,
+       "sort-name": "K. Dot",
+       "end": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "primary": null,
+       "type": "Search hint",
+       "begin": null
+      },
+      {
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "end": null,
+       "sort-name": "K. Duckworth",
+       "begin": null,
+       "type": "Search hint",
+       "primary": null,
+       "locale": null,
+       "ended": false,
+       "name": "K. Duckworth"
+      },
+      {
+       "ended": false,
+       "locale": null,
+       "name": "Kendrick Duckworth",
+       "begin": null,
+       "primary": null,
+       "type": "Search hint",
+       "end": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "sort-name": "Kendrick Duckworth"
+      },
+      {
+       "sort-name": "Duckworth, Kendrick Lamar",
+       "end": null,
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "primary": null,
+       "type": "Legal name",
+       "begin": null,
+       "name": "Kendrick Lamar Duckworth",
+       "ended": false,
+       "locale": null
+      },
+      {
+       "locale": null,
+       "ended": false,
+       "name": "Kendrick Lamar, SZA",
+       "begin": null,
+       "type": null,
+       "primary": null,
+       "type-id": null,
+       "end": null,
+       "sort-name": "Kendrick LAmar & SZA"
+      },
+      {
+       "begin": null,
+       "type": "Artist name",
+       "primary": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null,
+       "sort-name": "K‐Dot",
+       "locale": null,
+       "ended": false,
+       "name": "K‐Dot"
+      },
+      {
+       "sort-name": "OKLAMA",
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "end": null,
+       "type": "Search hint",
+       "primary": null,
+       "begin": null,
+       "name": "OKLAMA",
+       "locale": null,
+       "ended": false
+      },
+      {
+       "locale": "ja",
+       "ended": false,
+       "name": "ケンドリック・ラマー",
+       "begin": null,
+       "type": "Artist name",
+       "primary": true,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null,
+       "sort-name": "ケンドリック・ラマー"
+      },
+      {
+       "begin": null,
+       "primary": true,
+       "type": "Artist name",
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "sort-name": "켄드릭 라마",
+       "ended": false,
+       "locale": "ko",
+       "name": "켄드릭 라마"
+      }
+     ],
+     "name": "Kendrick Lamar",
+     "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+     "country": "US",
+     "type": "Person",
+     "sort-name": "Lamar, Kendrick",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "name": "Kendrick Lamar",
+    "joinphrase": ""
+   }
+  ],
+  "video": false,
+  "title": "Not Like Us",
+  "first-release-date": "2024-05-04"
+ }
+}

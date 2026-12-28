@@ -1,0 +1,742 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/7bc3d832-09fb-4e57-a266-fd8cfa15b6f3?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "relations": [
+   {
+    "type": "engineer",
+    "ended": false,
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "604937ce-01de-4ad0-ac96-4ab6539a438f",
+     "country": null,
+     "sort-name": "Warner, Lindsay",
+     "type": "Person",
+     "disambiguation": "",
+     "name": "Lindsay Warner"
+    },
+    "source-credit": "",
+    "target-type": "artist",
+    "target-credit": "",
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "begin": null,
+    "end": null,
+    "attributes": [],
+    "attribute-values": {},
+    "attribute-ids": {},
+    "direction": "backward"
+   },
+   {
+    "source-credit": "",
+    "target-credit": "Noah Shebib",
+    "target-type": "artist",
+    "type": "instrument",
+    "artist": {
+     "disambiguation": "Noah Shebib",
+     "name": "40",
+     "sort-name": "40",
+     "type": "Person",
+     "country": "CA",
+     "id": "9759df23-f2a5-4887-8926-e62ef15d7e6c",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "ended": false,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "begin": null,
+    "attributes": [
+     "additional",
+     "keyboard"
+    ],
+    "attribute-values": {},
+    "end": null,
+    "direction": "backward",
+    "attribute-credits": {},
+    "attribute-ids": {
+     "keyboard": "95b0c3d2-9606-4ef5-a019-9b7437f3adda",
+     "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+    }
+   },
+   {
+    "direction": "backward",
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "attribute-values": {},
+    "attributes": [
+     "assistant"
+    ],
+    "end": null,
+    "begin": null,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "target-type": "artist",
+    "target-credit": "",
+    "source-credit": "",
+    "artist": {
+     "name": "Harley Arsenault",
+     "disambiguation": "",
+     "type": "Person",
+     "sort-name": "Arsenault, Harley",
+     "country": null,
+     "id": "1dfbe5ca-8926-4236-8586-b6839cfc9652",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "ended": false,
+    "type": "mix"
+   },
+   {
+    "artist": {
+     "disambiguation": "mixing",
+     "name": "Noel Campbell",
+     "sort-name": "Campbell, Noel",
+     "type": "Person",
+     "country": "CA",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "4291e678-8ba1-4b1b-a146-1685ca1dc414"
+    },
+    "ended": false,
+    "type": "mix",
+    "target-type": "artist",
+    "target-credit": "Noel “Gadget” Campbell",
+    "source-credit": "",
+    "begin": null,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "end": null,
+    "attribute-values": {},
+    "attributes": [],
+    "attribute-ids": {},
+    "direction": "backward"
+   },
+   {
+    "begin": null,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "artist": {
+     "country": null,
+     "id": "a1c3c1dc-6c12-490b-b6a4-891941851519",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Greg Moffet",
+     "sort-name": "Moffet, Greg",
+     "type": "Person"
+    },
+    "ended": false,
+    "type": "mix",
+    "target-credit": "",
+    "target-type": "artist",
+    "source-credit": "",
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "direction": "backward",
+    "end": null,
+    "attribute-values": {},
+    "attributes": [
+     "assistant"
+    ]
+   },
+   {
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "direction": "backward",
+    "end": null,
+    "attributes": [
+     "assistant"
+    ],
+    "attribute-values": {},
+    "begin": null,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "type": "mix",
+    "artist": {
+     "name": "Ronald Moonoo",
+     "disambiguation": "",
+     "type": "Person",
+     "sort-name": "Moonoo, Ronald",
+     "country": null,
+     "id": "d8d77f4c-72cf-4c2e-a3da-da64f5d91f46",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "ended": false,
+    "source-credit": "",
+    "target-type": "artist",
+    "target-credit": ""
+   },
+   {
+    "attribute-values": {},
+    "attributes": [
+     "additional"
+    ],
+    "end": null,
+    "direction": "backward",
+    "attribute-ids": {
+     "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+    },
+    "target-type": "artist",
+    "target-credit": "Noah Shebib",
+    "source-credit": "",
+    "artist": {
+     "id": "9759df23-f2a5-4887-8926-e62ef15d7e6c",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "CA",
+     "type": "Person",
+     "sort-name": "40",
+     "name": "40",
+     "disambiguation": "Noah Shebib"
+    },
+    "ended": false,
+    "type": "producer",
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "begin": null
+   },
+   {
+    "end": null,
+    "attributes": [],
+    "attribute-values": {},
+    "attribute-ids": {},
+    "direction": "backward",
+    "type": "producer",
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "99d40e84-b385-4185-a309-7c5d29b9c612",
+     "country": "CA",
+     "type": "Person",
+     "sort-name": "Boi‐1da",
+     "name": "Boi‐1da",
+     "disambiguation": "producer"
+    },
+    "ended": false,
+    "source-credit": "",
+    "target-type": "artist",
+    "target-credit": "",
+    "begin": null,
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0"
+   },
+   {
+    "attributes": [],
+    "attribute-values": {},
+    "end": null,
+    "direction": "backward",
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-type": "artist",
+    "target-credit": "",
+    "type": "producer",
+    "artist": {
+     "id": "551d0bb3-984d-4c9d-b9fb-1fe5d5e94ec7",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "US",
+     "sort-name": "Cardo",
+     "type": "Person",
+     "disambiguation": "producer",
+     "name": "Cardo"
+    },
+    "ended": false,
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "begin": null
+   },
+   {
+    "ended": false,
+    "artist": {
+     "id": "547893bd-96ed-4bc2-ab2d-7e3c0f81f431",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": null,
+     "type": "Person",
+     "sort-name": "Yung Exclusive",
+     "name": "Yung Exclusive",
+     "disambiguation": "producer"
+    },
+    "type": "producer",
+    "target-credit": "",
+    "target-type": "artist",
+    "source-credit": "",
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "begin": null,
+    "end": null,
+    "attribute-values": {},
+    "attributes": [],
+    "attribute-ids": {},
+    "direction": "backward"
+   },
+   {
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "begin": null,
+    "source-credit": "",
+    "target-type": "artist",
+    "target-credit": "Noah Shebib",
+    "type": "recording",
+    "artist": {
+     "disambiguation": "Noah Shebib",
+     "name": "40",
+     "sort-name": "40",
+     "type": "Person",
+     "country": "CA",
+     "id": "9759df23-f2a5-4887-8926-e62ef15d7e6c",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "ended": false,
+    "direction": "backward",
+    "attribute-ids": {},
+    "attributes": [],
+    "attribute-values": {},
+    "end": null
+   },
+   {
+    "attribute-values": {},
+    "attributes": [],
+    "end": null,
+    "direction": "backward",
+    "attribute-ids": {},
+    "target-credit": "",
+    "target-type": "artist",
+    "source-credit": "",
+    "artist": {
+     "country": "CA",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "345d6c22-77c8-4cc7-b03c-c5084e3a8540",
+     "name": "Noel Cadastre",
+     "disambiguation": "",
+     "type": "Person",
+     "sort-name": "Cadastre, Noel"
+    },
+    "ended": false,
+    "type": "recording",
+    "begin": null,
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926"
+   },
+   {
+    "attributes": [
+     "assistant"
+    ],
+    "attribute-values": {},
+    "end": null,
+    "direction": "backward",
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "source-credit": "",
+    "target-credit": "",
+    "target-type": "artist",
+    "type": "recording",
+    "artist": {
+     "name": "Robbie Meza",
+     "disambiguation": "",
+     "type": "Person",
+     "sort-name": "Meza, Robbie",
+     "country": null,
+     "id": "e96e4293-5ca6-4411-a3b0-c77e8a23cac4",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "ended": false,
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "begin": null
+   },
+   {
+    "direction": "backward",
+    "attribute-ids": {},
+    "attributes": [],
+    "attribute-values": {},
+    "end": null,
+    "type-id": "578ee04d-3227-4335-ba2c-11e8ba420e0b",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "target-type": "artist",
+    "type": "video director",
+    "artist": {
+     "country": "CA",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "1c0f562d-7317-487c-8b8e-a27a29f50a8d",
+     "disambiguation": "",
+     "name": "Karena Evans",
+     "sort-name": "Evans, Karena",
+     "type": "Person"
+    },
+    "ended": false
+   },
+   {
+    "source-credit": "",
+    "target-type": "artist",
+    "target-credit": "",
+    "type": "vocal",
+    "artist": {
+     "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "CA",
+     "sort-name": "Drake",
+     "type": "Person",
+     "disambiguation": "Canadian rapper",
+     "name": "Drake"
+    },
+    "ended": false,
+    "begin": null,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attributes": [],
+    "attribute-values": {},
+    "end": null,
+    "direction": "backward",
+    "attribute-ids": {}
+   },
+   {
+    "ended": false,
+    "type": "free streaming",
+    "target-credit": "",
+    "target-type": "url",
+    "source-credit": "",
+    "url": {
+     "resource": "https://open.spotify.com/track/2XW4DbS6NddZxRPm5rMCeY",
+     "id": "658daeb1-b81e-4784-ac99-078b27146235"
+    },
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "begin": null,
+    "end": null,
+    "attribute-values": {},
+    "attributes": [],
+    "attribute-ids": {},
+    "direction": "forward"
+   },
+   {
+    "begin": null,
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "target-credit": "",
+    "target-type": "work",
+    "source-credit": "",
+    "ended": false,
+    "type": "performance",
+    "direction": "forward",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "attributes": [],
+    "work": {
+     "type": null,
+     "title": "God’s Plan",
+     "relations": [
+      {
+       "direction": "backward",
+       "attribute-ids": {},
+       "attribute-values": {},
+       "attributes": [],
+       "end": null,
+       "begin": null,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "target-credit": "Noah Shebib",
+       "target-type": "artist",
+       "source-credit": "",
+       "artist": {
+        "name": "40",
+        "disambiguation": "Noah Shebib",
+        "type": "Person",
+        "sort-name": "40",
+        "country": "CA",
+        "id": "9759df23-f2a5-4887-8926-e62ef15d7e6c",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "ended": false,
+       "type": "writer"
+      },
+      {
+       "attribute-ids": {},
+       "direction": "backward",
+       "end": null,
+       "attributes": [],
+       "attribute-values": {},
+       "begin": null,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "type": "writer",
+       "ended": false,
+       "artist": {
+        "name": "Boi‐1da",
+        "disambiguation": "producer",
+        "type": "Person",
+        "sort-name": "Boi‐1da",
+        "country": "CA",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "99d40e84-b385-4185-a309-7c5d29b9c612"
+       },
+       "source-credit": "",
+       "target-type": "artist",
+       "target-credit": "Matthew Samuels"
+      },
+      {
+       "source-credit": "",
+       "target-credit": "Ron Latour",
+       "target-type": "artist",
+       "type": "writer",
+       "artist": {
+        "id": "551d0bb3-984d-4c9d-b9fb-1fe5d5e94ec7",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US",
+        "sort-name": "Cardo",
+        "type": "Person",
+        "disambiguation": "producer",
+        "name": "Cardo"
+       },
+       "ended": false,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "begin": null,
+       "attributes": [],
+       "attribute-values": {},
+       "end": null,
+       "direction": "backward",
+       "attribute-ids": {}
+      },
+      {
+       "source-credit": "",
+       "target-credit": "Aubrey Drake Graham",
+       "target-type": "artist",
+       "type": "writer",
+       "artist": {
+        "sort-name": "Drake",
+        "type": "Person",
+        "disambiguation": "Canadian rapper",
+        "name": "Drake",
+        "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "CA"
+       },
+       "ended": false,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "begin": null,
+       "attributes": [],
+       "attribute-values": {},
+       "end": null,
+       "direction": "backward",
+       "attribute-ids": {}
+      },
+      {
+       "begin": null,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "source-credit": "",
+       "target-type": "artist",
+       "target-credit": "",
+       "type": "writer",
+       "artist": {
+        "name": "Brock Korsan",
+        "disambiguation": "",
+        "type": "Person",
+        "sort-name": "Korsan, Brock",
+        "country": null,
+        "id": "3a67cda4-4363-4d05-84e5-0d6f22c2f7ac",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "ended": false,
+       "direction": "backward",
+       "attribute-ids": {},
+       "attributes": [],
+       "attribute-values": {},
+       "end": null
+      },
+      {
+       "direction": "backward",
+       "attribute-ids": {},
+       "attributes": [],
+       "attribute-values": {},
+       "end": null,
+       "begin": null,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "source-credit": "",
+       "target-credit": "Daveon Jackson",
+       "target-type": "artist",
+       "type": "writer",
+       "artist": {
+        "country": null,
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "547893bd-96ed-4bc2-ab2d-7e3c0f81f431",
+        "disambiguation": "producer",
+        "name": "Yung Exclusive",
+        "sort-name": "Yung Exclusive",
+        "type": "Person"
+       },
+       "ended": false
+      },
+      {
+       "attributes": [],
+       "attribute-values": {},
+       "end": null,
+       "direction": "backward",
+       "attribute-ids": {},
+       "source-credit": "",
+       "target-type": "url",
+       "target-credit": "",
+       "type": "wikidata",
+       "ended": false,
+       "url": {
+        "resource": "https://www.wikidata.org/wiki/Q47915404",
+        "id": "26702bc1-4419-4cfa-a471-d21539611b43"
+       },
+       "type-id": "587fdd8f-080e-46a9-97af-6425ebbcb3a2",
+       "begin": null
+      },
+      {
+       "begin": null,
+       "type-id": "c8283596-6f1f-42db-be9c-def66d387e78",
+       "source-credit": "",
+       "target-credit": "",
+       "target-type": "work",
+       "type": "lyrical quotation",
+       "ended": false,
+       "direction": "backward",
+       "attribute-ids": {},
+       "attributes": [],
+       "work": {
+        "type-id": null,
+        "id": "b8f6f148-8c47-4372-bb04-a59e31f0b20e",
+        "language": null,
+        "type": null,
+        "title": "lalalatte",
+        "iswcs": [],
+        "languages": [],
+        "disambiguation": "",
+        "attributes": []
+       },
+       "attribute-values": {},
+       "end": null
+      },
+      {
+       "work": {
+        "language": null,
+        "id": "b8f6f148-8c47-4372-bb04-a59e31f0b20e",
+        "type-id": null,
+        "disambiguation": "",
+        "attributes": [],
+        "iswcs": [],
+        "languages": [],
+        "type": null,
+        "title": "lalalatte"
+       },
+       "attributes": [],
+       "attribute-values": {},
+       "end": null,
+       "direction": "backward",
+       "attribute-ids": {},
+       "source-credit": "",
+       "target-type": "work",
+       "target-credit": "",
+       "type": "musical quotation",
+       "ended": false,
+       "type-id": "c5decae0-535c-4730-aa5f-ab78eadd98ba",
+       "begin": null
+      },
+      {
+       "target-credit": "",
+       "target-type": "work",
+       "source-credit": "",
+       "ended": false,
+       "type": "other version",
+       "begin": null,
+       "type-id": "7440b539-19ab-4243-8c03-4f5942ca2218",
+       "attribute-values": {},
+       "attributes": [
+        "parody"
+       ],
+       "work": {
+        "language": null,
+        "id": "f63ad879-7145-4d19-9ac7-eee5ba553dc2",
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "attributes": [],
+        "disambiguation": "",
+        "languages": [],
+        "iswcs": [],
+        "title": "Minecrafts Plan",
+        "type": "Song"
+       },
+       "end": null,
+       "direction": "forward",
+       "attribute-ids": {
+        "parody": "d73de9d3-934b-419c-8c83-2e48a5773b14"
+       }
+      }
+     ],
+     "disambiguation": "",
+     "attributes": [],
+     "iswcs": [],
+     "languages": [],
+     "id": "caa91f0e-f9a3-40b7-a639-91d58475aebc",
+     "type-id": null,
+     "language": null
+    },
+    "end": null
+   }
+  ],
+  "title": "God’s Plan",
+  "isrcs": [
+   "USCM51800004"
+  ],
+  "disambiguation": "explicit",
+  "first-release-date": "2018-01-19",
+  "artist-credit": [
+   {
+    "name": "Drake",
+    "joinphrase": "",
+    "artist": {
+     "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "aliases": [
+      {
+       "type": "Legal name",
+       "primary": null,
+       "sort-name": "Graham, Aubrey Drake",
+       "ended": false,
+       "end": null,
+       "name": "Aubrey Drake Graham",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "begin": null,
+       "locale": null
+      },
+      {
+       "locale": null,
+       "type-id": null,
+       "begin": null,
+       "name": "Aubrey Graham",
+       "end": null,
+       "ended": false,
+       "sort-name": "Aubrey Graham",
+       "primary": null,
+       "type": null
+      },
+      {
+       "sort-name": "C. Papi",
+       "primary": null,
+       "type": "Artist name",
+       "end": null,
+       "ended": false,
+       "name": "C. Papi",
+       "begin": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "locale": null
+      },
+      {
+       "type-id": null,
+       "begin": null,
+       "locale": null,
+       "sort-name": "Champagne Papi",
+       "primary": null,
+       "type": null,
+       "end": null,
+       "ended": false,
+       "name": "Champagne Papi"
+      },
+      {
+       "begin": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "locale": "ja_JP",
+       "ended": false,
+       "end": null,
+       "sort-name": "Drake",
+       "type": "Artist name",
+       "primary": true,
+       "name": "ドレイク"
+      }
+     ],
+     "country": "CA",
+     "sort-name": "Drake",
+     "type": "Person",
+     "disambiguation": "Canadian rapper",
+     "name": "Drake"
+    }
+   }
+  ],
+  "id": "7bc3d832-09fb-4e57-a266-fd8cfa15b6f3",
+  "video": false,
+  "aliases": [],
+  "length": 198960
+ }
+}

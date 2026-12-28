@@ -1,0 +1,177 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=06a5bfd1-9378-470b-8f2b-c0dc5a5facea&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "releases": [
+   {
+    "asin": null,
+    "barcode": "00028948376087",
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": false,
+     "count": 0,
+     "front": false,
+     "back": false
+    },
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [],
+     "primary-type": "Single",
+     "id": "ad61b6e9-effe-4489-82db-72b0f46908f8",
+     "title": "Norman: Sustain",
+     "first-release-date": "2019-08-30",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "name": "Andrew Norman",
+       "artist": {
+        "id": "3a6addf8-931f-41c9-9c7a-dff2e2a8a246",
+        "name": "Andrew Norman",
+        "disambiguation": "American composer",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Norman, Andrew",
+        "type": "Person",
+        "country": "US"
+       },
+       "joinphrase": ", "
+      },
+      {
+       "joinphrase": " & ",
+       "artist": {
+        "disambiguation": "",
+        "id": "98e4313e-dfb0-4084-805c-3e42ef9301d0",
+        "name": "Los Angeles Philharmonic",
+        "country": "US",
+        "type": "Orchestra",
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+        "sort-name": "Los Angeles Philharmonic"
+       },
+       "name": "Los Angeles Philharmonic"
+      },
+      {
+       "joinphrase": "",
+       "artist": {
+        "name": "Gustavo Dudamel",
+        "id": "4c8702d6-86f9-4ef0-a9ee-08042481c542",
+        "disambiguation": "conductor and violinist",
+        "sort-name": "Dudamel, Gustavo",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "VE"
+       },
+       "name": "Gustavo Dudamel"
+      }
+     ],
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9"
+    },
+    "title": "Norman: Sustain",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2019-08-30"
+     }
+    ],
+    "text-representation": {
+     "language": null,
+     "script": "Latn"
+    },
+    "status": "Official",
+    "date": "2019-08-30",
+    "relations": [
+     {
+      "ended": false,
+      "target-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "c30ed8f9-8cd8-4820-8f39-b8d725e15a34",
+       "resource": "https://open.spotify.com/album/0DhnyDuWJH2Yj5cJtHZogU"
+      },
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Andrew Norman",
+      "artist": {
+       "disambiguation": "American composer",
+       "name": "Andrew Norman",
+       "id": "3a6addf8-931f-41c9-9c7a-dff2e2a8a246",
+       "country": "US",
+       "type": "Person",
+       "sort-name": "Norman, Andrew",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": ", "
+     },
+     {
+      "joinphrase": " & ",
+      "artist": {
+       "country": "US",
+       "type": "Orchestra",
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "sort-name": "Los Angeles Philharmonic",
+       "disambiguation": "",
+       "id": "98e4313e-dfb0-4084-805c-3e42ef9301d0",
+       "name": "Los Angeles Philharmonic"
+      },
+      "name": "Los Angeles Philharmonic"
+     },
+     {
+      "name": "Gustavo Dudamel",
+      "artist": {
+       "disambiguation": "conductor and violinist",
+       "id": "4c8702d6-86f9-4ef0-a9ee-08042481c542",
+       "name": "Gustavo Dudamel",
+       "country": "VE",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Dudamel, Gustavo"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "country": "XW",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "5a584032-dcef-41bb-9f8b-19540116fb1c",
+       "name": "Deutsche Grammophon",
+       "sort-name": "Deutsche Grammophon",
+       "label-code": 173
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "307cbc02-38fb-4c50-8c3d-026b28e9994b",
+    "disambiguation": "",
+    "packaging": "None"
+   }
+  ],
+  "release-offset": 0,
+  "release-count": 1
+ }
+}

@@ -1,0 +1,456 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/cc49952d-5138-4168-84ef-1291f027e3fe?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "disambiguation": "",
+  "aliases": [
+   {
+    "ended": false,
+    "type": null,
+    "primary": null,
+    "end": null,
+    "sort-name": "Symphony no. 4 in C minor, op. 43: I. Allegretto poco moderato",
+    "locale": null,
+    "name": "Symphony no. 4 in C minor, op. 43: I. Allegretto poco moderato",
+    "type-id": null,
+    "begin": null
+   }
+  ],
+  "artist-credit": [
+   {
+    "joinphrase": ", ",
+    "artist": {
+     "type": "Orchestra",
+     "sort-name": "Boston Symphony Orchestra",
+     "country": "US",
+     "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+     "disambiguation": "",
+     "aliases": [
+      {
+       "type": "Search hint",
+       "end": null,
+       "primary": null,
+       "sort-name": "BSO",
+       "ended": false,
+       "begin": null,
+       "locale": null,
+       "name": "BSO",
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e"
+      },
+      {
+       "locale": null,
+       "name": "Boston S O",
+       "type-id": null,
+       "begin": null,
+       "ended": false,
+       "type": null,
+       "end": null,
+       "primary": null,
+       "sort-name": "Boston S O"
+      },
+      {
+       "begin": null,
+       "locale": "fr",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "Orchestre Symphonique de Boston",
+       "end": null,
+       "primary": false,
+       "type": "Artist name",
+       "sort-name": "Orchestre Symphonique de Boston",
+       "ended": false
+      },
+      {
+       "locale": "ja",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "ボストン交響楽団",
+       "begin": null,
+       "ended": false,
+       "primary": false,
+       "end": null,
+       "type": "Artist name",
+       "sort-name": "ボストン交響楽団"
+      }
+     ],
+     "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+     "name": "Boston Symphony Orchestra"
+    },
+    "name": "Boston Symphony Orchestra"
+   },
+   {
+    "name": "Andris Nelsons",
+    "artist": {
+     "disambiguation": "conductor",
+     "aliases": [
+      {
+       "ended": false,
+       "end": null,
+       "primary": false,
+       "type": "Artist name",
+       "sort-name": "ネルソンス, アンドリス",
+       "locale": "ja",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "アンドリス・ネルソンス",
+       "begin": null
+      },
+      {
+       "end": null,
+       "primary": false,
+       "type": "Artist name",
+       "sort-name": "ネルソンス",
+       "ended": false,
+       "begin": null,
+       "locale": "ja",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "ネルソンス"
+      }
+     ],
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Andris Nelsons",
+     "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+     "country": "LV",
+     "type": "Person",
+     "sort-name": "Nelsons, Andris"
+    },
+    "joinphrase": ""
+   }
+  ],
+  "id": "cc49952d-5138-4168-84ef-1291f027e3fe",
+  "video": false,
+  "first-release-date": "2018-07-06",
+  "relations": [
+   {
+    "type": "conductor",
+    "direction": "backward",
+    "end": "2018-04",
+    "attributes": [],
+    "begin": "2018-04",
+    "target-credit": "",
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {},
+    "ended": true,
+    "artist": {
+     "country": "LV",
+     "type": "Person",
+     "sort-name": "Nelsons, Andris",
+     "disambiguation": "conductor",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Andris Nelsons",
+     "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874"
+    },
+    "type-id": "234670ce-5f22-4fd0-921b-ef1662695c5d",
+    "target-type": "artist"
+   },
+   {
+    "attributes": [],
+    "direction": "backward",
+    "end": null,
+    "type": "editor",
+    "begin": null,
+    "ended": false,
+    "artist": {
+     "name": "Nick Squire",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "engineer",
+     "id": "a7d9c042-6105-48c1-ae35-1a333c3b50ae",
+     "country": null,
+     "sort-name": "Squire, Nick",
+     "type": "Person"
+    },
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "target-credit": "",
+    "target-type": "artist",
+    "type-id": "40dff87a-e475-4aa6-b615-9935b564d756"
+   },
+   {
+    "type": "editor",
+    "end": null,
+    "direction": "backward",
+    "attributes": [],
+    "begin": null,
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-credit": "",
+    "attribute-values": {},
+    "artist": {
+     "country": null,
+     "type": "Person",
+     "sort-name": "Wolff, Robert",
+     "disambiguation": "engineer",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Robert Wolff",
+     "id": "c496ca8a-f4e9-4a55-80c0-e786cf38de8a"
+    },
+    "ended": false,
+    "target-type": "artist",
+    "type-id": "40dff87a-e475-4aa6-b615-9935b564d756"
+   },
+   {
+    "begin": null,
+    "attributes": [
+     "assistant"
+    ],
+    "type": "engineer",
+    "end": null,
+    "direction": "backward",
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "target-type": "artist",
+    "artist": {
+     "country": null,
+     "type": "Person",
+     "sort-name": "Morin, John",
+     "disambiguation": "engineer",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "John Morin",
+     "id": "2d59d4a0-fc8d-4c7f-a056-a44a8ebcdeda"
+    },
+    "ended": false,
+    "target-credit": "",
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    }
+   },
+   {
+    "artist": {
+     "type": "Person",
+     "sort-name": "Watts, Joel",
+     "country": null,
+     "id": "362a10eb-63d9-4cf6-9abd-564b966f35f6",
+     "disambiguation": "engineer",
+     "name": "Joel Watts",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "ended": false,
+    "target-credit": "",
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "target-type": "artist",
+    "attributes": [
+     "assistant"
+    ],
+    "type": "engineer",
+    "direction": "backward",
+    "end": null,
+    "begin": null
+   },
+   {
+    "type-id": "3b6616c5-88ba-4341-b4ee-81ce1e6d7ebb",
+    "target-type": "artist",
+    "attribute-values": {},
+    "target-credit": "",
+    "attribute-ids": {},
+    "source-credit": "",
+    "ended": true,
+    "artist": {
+     "disambiguation": "",
+     "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+     "name": "Boston Symphony Orchestra",
+     "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+     "country": "US",
+     "type": "Orchestra",
+     "sort-name": "Boston Symphony Orchestra"
+    },
+    "begin": "2018-04",
+    "direction": "backward",
+    "end": "2018-04",
+    "type": "performing orchestra",
+    "attributes": []
+   },
+   {
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-credit": "",
+    "attribute-values": {},
+    "artist": {
+     "id": "1a90880f-5e85-418b-82d2-d4b1db37e544",
+     "disambiguation": "engineer",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Tim Martyn",
+     "type": "Person",
+     "sort-name": "Martyn, Tim",
+     "country": "US"
+    },
+    "ended": false,
+    "target-type": "artist",
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "type": "producer",
+    "end": null,
+    "direction": "backward",
+    "attributes": [],
+    "begin": null
+   },
+   {
+    "ended": false,
+    "artist": {
+     "name": "Shawn Murphy",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "producer/engineer",
+     "id": "20c815ea-96f7-4a0e-853a-f08d0c23b69c",
+     "country": "US",
+     "sort-name": "Murphy, Shawn",
+     "type": "Person"
+    },
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "target-credit": "",
+    "target-type": "artist",
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "attributes": [],
+    "direction": "backward",
+    "end": null,
+    "type": "producer",
+    "begin": null
+   },
+   {
+    "ended": false,
+    "artist": {
+     "type": "Person",
+     "sort-name": "Squire, Nick",
+     "country": null,
+     "id": "a7d9c042-6105-48c1-ae35-1a333c3b50ae",
+     "disambiguation": "engineer",
+     "name": "Nick Squire",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-credit": "",
+    "attribute-values": {},
+    "target-type": "artist",
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "attributes": [],
+    "type": "recording",
+    "direction": "backward",
+    "end": null,
+    "begin": null
+   },
+   {
+    "target-type": "work",
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "source-credit": "",
+    "attribute-ids": {
+     "partial": "d2b63be6-91ec-426a-987a-30b47f8aae2d",
+     "live": "70007db6-a8bc-46d7-a770-80e6a0bb551a"
+    },
+    "target-credit": "",
+    "attribute-values": {},
+    "ended": true,
+    "begin": "2018-04",
+    "work": {
+     "type-id": null,
+     "iswcs": [],
+     "disambiguation": "",
+     "language": "zxx",
+     "id": "41302906-8c33-32ff-8592-898f655e430e",
+     "languages": [
+      "zxx"
+     ],
+     "attributes": [],
+     "relations": [
+      {
+       "begin": "1935-09",
+       "attributes": [],
+       "end": "1936-05",
+       "direction": "backward",
+       "type": "composer",
+       "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+       "target-type": "artist",
+       "ended": true,
+       "artist": {
+        "country": "RU",
+        "type": "Person",
+        "sort-name": "Shostakovich, Dmitri Dmitrievich",
+        "disambiguation": "composer",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Дмитрий Дмитриевич Шостакович",
+        "id": "519dd32e-8f30-4380-8826-7aa99169e1bb"
+       },
+       "attribute-values": {},
+       "target-credit": "",
+       "attribute-ids": {},
+       "source-credit": ""
+      },
+      {
+       "ended": false,
+       "attribute-values": {},
+       "target-credit": "",
+       "attribute-ids": {},
+       "source-credit": "",
+       "type-id": "51975ed8-bbfa-486b-9f28-5947f4370299",
+       "target-type": "work",
+       "attributes": [],
+       "direction": "forward",
+       "end": null,
+       "type": "arrangement",
+       "work": {
+        "languages": [],
+        "id": "020a0186-d9e5-4065-b990-ea21e205db52",
+        "language": null,
+        "type-id": null,
+        "iswcs": [],
+        "disambiguation": "for two pianos",
+        "type": null,
+        "title": "Symphony no. 4 in C minor, op. 43: I. Allegretto poco moderato - Presto",
+        "attributes": []
+       },
+       "begin": null
+      },
+      {
+       "target-credit": "",
+       "attribute-values": {},
+       "source-credit": "",
+       "attribute-ids": {
+        "movement": "1d05bc4b-9884-4c9f-9f69-616f119047f3"
+       },
+       "ended": false,
+       "type-id": "ca8d3642-ce5f-49f8-91f2-125d72524e6a",
+       "target-type": "work",
+       "type": "parts",
+       "direction": "backward",
+       "end": null,
+       "attributes": [
+        "movement"
+       ],
+       "ordering-key": 1,
+       "work": {
+        "type-id": "174314aa-0aa4-30cf-96a6-50b281d8d208",
+        "iswcs": [],
+        "disambiguation": "",
+        "id": "734b1c76-30d0-48de-87cc-82229c6b0e49",
+        "languages": [],
+        "language": null,
+        "attributes": [],
+        "type": "Symphony",
+        "title": "Symphony no. 4 in C minor, op. 43"
+       },
+       "begin": null
+      }
+     ],
+     "title": "Symphony no. 4 in C minor, op. 43: I. Allegretto poco moderato - Presto",
+     "type": null
+    },
+    "type": "performance",
+    "end": "2018-04",
+    "direction": "forward",
+    "attributes": [
+     "live",
+     "partial"
+    ]
+   }
+  ],
+  "length": 896227,
+  "title": "Symphony no. 4 in C minor, op. 43: I. Allegretto poco moderato",
+  "isrcs": [
+   "DEN961800141"
+  ]
+ }
+}

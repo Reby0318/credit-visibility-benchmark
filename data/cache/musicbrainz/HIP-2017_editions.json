@@ -1,0 +1,2123 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=e288e33a-5c40-4b9f-98f6-0062be760e4a&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "release-count": 9,
+  "release-offset": 0,
+  "releases": [
+   {
+    "quality": "normal",
+    "id": "4e150bde-5fb8-4518-98c5-f61f6ae04a1c",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "label-code": null,
+       "sort-name": "Cash Money Records, Inc.",
+       "id": "f3482562-fa49-4743-b409-f840b42de3b5",
+       "type": null,
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Cash Money Records, Inc."
+      }
+     }
+    ],
+    "release-group": {
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "name": "Drake",
+        "disambiguation": "Canadian rapper",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "type": "Person",
+        "sort-name": "Drake",
+        "country": "CA"
+       },
+       "joinphrase": "",
+       "name": "Drake"
+      }
+     ],
+     "disambiguation": "",
+     "primary-type": "Single",
+     "id": "93e7b393-7b75-4a42-9626-01b499fd9523",
+     "title": "Hotline Bling",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "first-release-date": "2015-07-31",
+     "secondary-type-ids": []
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "name": "Drake",
+      "artist": {
+       "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+       "type": "Person",
+       "sort-name": "Drake",
+       "country": "CA",
+       "name": "Drake",
+       "disambiguation": "Canadian rapper",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "status": "Official",
+    "country": "US",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "disambiguation": "",
+    "barcode": "602547534880",
+    "cover-art-archive": {
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "back": false,
+     "count": 1
+    },
+    "title": "Hotline Bling",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "release-events": [
+     {
+      "date": "2015-07-31",
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "sort-name": "United States",
+       "name": "United States",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "relations": [
+     {
+      "attribute-ids": {},
+      "type": "amazon asin",
+      "attributes": [],
+      "url": {
+       "resource": "https://www.amazon.com/gp/product/B0135DAIWS",
+       "id": "00222ca2-c508-47c3-8cdd-0eba94bcf290"
+      },
+      "end": null,
+      "attribute-values": {},
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "target-type": "url",
+      "direction": "forward"
+     },
+     {
+      "end": null,
+      "attribute-values": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "type": "discogs",
+      "attributes": [],
+      "url": {
+       "id": "8776db50-36a9-4c09-8a02-1d90ae723a98",
+       "resource": "https://www.discogs.com/release/7312552"
+      }
+     },
+     {
+      "target-type": "url",
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "end": null,
+      "attributes": [],
+      "url": {
+       "id": "641792d7-13d4-4817-8829-8a622f2687c8",
+       "resource": "https://open.spotify.com/album/2rTxwqA6v4lccbPKD31CQI"
+      },
+      "type": "free streaming",
+      "attribute-ids": {}
+     },
+     {
+      "type": "free streaming",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "id": "4692ca08-4f32-46d9-89a3-bb33f3aacbef",
+       "resource": "https://www.deezer.com/album/10941854"
+      },
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "attribute-values": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "type": "purchase for download",
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://itunes.apple.com/us/album/id1025130620",
+       "id": "5e291475-1630-48c4-82e9-c40326f63559"
+      },
+      "attributes": [],
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward"
+     },
+     {
+      "begin": null,
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "type": "purchase for download",
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://us.7digital.com/artist/drake/release/hotline-bling",
+       "id": "12eabd05-7de3-4126-b9fc-5080a878a468"
+      },
+      "attributes": []
+     }
+    ],
+    "packaging": "None",
+    "date": "2015-07-31",
+    "asin": "B0135DAIWS"
+   },
+   {
+    "release-group": {
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "Canadian rapper",
+        "name": "Drake",
+        "country": "CA",
+        "sort-name": "Drake",
+        "type": "Person",
+        "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f"
+       },
+       "name": "Drake"
+      }
+     ],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "4aaaa715-df17-43b8-987e-04b54ec4a697",
+     "title": "Views",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2016-04-29",
+     "secondary-type-ids": []
+    },
+    "quality": "normal",
+    "id": "5bf8a5ea-966d-4fcd-8ae4-280c1a1a9d3d",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Cash Money Records",
+       "label-code": null,
+       "sort-name": "Cash Money Records",
+       "id": "cb5bbd34-2903-472c-94e9-16af03881423",
+       "type": "Original Production"
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "name": "Universal Records",
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678",
+       "disambiguation": "UMG subsidiary, “RECORDS” must be a part of the logo; read annotation",
+       "type": "Production",
+       "id": "590538e9-b183-4163-ab5a-171fb021ed12",
+       "sort-name": "Universal Records",
+       "label-code": 1846
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "label-code": null,
+       "sort-name": "Young Money Entertainment",
+       "id": "3f26faa5-8a92-46db-8940-86f58d8dd1d2",
+       "type": "Original Production",
+       "disambiguation": "",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Young Money Entertainment"
+      },
+      "catalog-number": null
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "disambiguation": "clean, hi-res",
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "Canadian rapper",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Drake",
+       "sort-name": "Drake",
+       "country": "CA",
+       "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+       "type": "Person"
+      },
+      "joinphrase": "",
+      "name": "Drake"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "XW",
+    "status": "Official",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "release-events": [
+     {
+      "date": "2016-05-06",
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type": null,
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "type-id": null
+      }
+     }
+    ],
+    "barcode": "00602547943545",
+    "title": "Views",
+    "cover-art-archive": {
+     "artwork": true,
+     "darkened": false,
+     "front": true,
+     "count": 1,
+     "back": false
+    },
+    "date": "2016-05-06",
+    "packaging": "None",
+    "asin": null,
+    "relations": [
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "url": {
+       "id": "32984e30-2d6a-46b6-af46-7a433392170c",
+       "resource": "https://www.hdtracks.com/#/album/5df0cb2ab6c97d7c651cfc82"
+      },
+      "attributes": [],
+      "attribute-ids": {},
+      "type": "purchase for download"
+     },
+     {
+      "attributes": [],
+      "url": {
+       "id": "1afb0e41-4b45-4f1e-826b-cf68caf4e46b",
+       "resource": "https://tidal.com/album/77700023"
+      },
+      "attribute-ids": {},
+      "type": "streaming",
+      "target-type": "url",
+      "direction": "forward",
+      "begin": null,
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "attribute-values": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null
+     }
+    ]
+   },
+   {
+    "packaging": "Jewel Case",
+    "date": "2016-07-22",
+    "asin": "B01G8ZXPDE",
+    "relations": [
+     {
+      "type": "amazon asin",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "id": "415d0ee1-6bed-43d2-b32a-3bf58daf91c5",
+       "resource": "https://www.amazon.co.uk/gp/product/B01G8ZXPDE"
+      },
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "attribute-values": {}
+     },
+     {
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-values": {},
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "url": {
+       "resource": "https://www.discogs.com/release/8812030",
+       "id": "7cede10d-be23-4bfc-8ffb-4fa27010b2c7"
+      },
+      "type": "discogs",
+      "attribute-ids": {}
+     }
+    ],
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "release-events": [
+     {
+      "area": {
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "type": null,
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "sort-name": "United Kingdom",
+       "name": "United Kingdom",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2016-07-22"
+     }
+    ],
+    "barcode": "889853230020",
+    "cover-art-archive": {
+     "back": true,
+     "count": 4,
+     "darkened": false,
+     "front": true,
+     "artwork": true
+    },
+    "title": "Now That’s What I Call Music! 94",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "disambiguation": "add compilations to this artist",
+       "name": "Various Artists",
+       "country": null,
+       "sort-name": "Various Artists",
+       "type": "Other",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377"
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "country": "GB",
+    "release-group": {
+     "disambiguation": "UK",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "disambiguation": "add compilations to this artist",
+        "name": "Various Artists",
+        "country": null,
+        "sort-name": "Various Artists",
+        "type": "Other",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "first-release-date": "2016-07-22",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "id": "e571d936-e4a5-4cbe-8693-5ac2b67e16c0",
+     "primary-type": "Album",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Now That’s What I Call Music! 94"
+    },
+    "quality": "normal",
+    "id": "7478c4a0-1003-42a7-b6a6-976e77aff26c",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "name": "Sony Music",
+       "label-code": 10746,
+       "sort-name": "Sony Music",
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af",
+       "type": "Imprint"
+      },
+      "catalog-number": "0889853230020"
+     },
+     {
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "UK, a division of Universal Music Operations Limited",
+       "name": "Universal Music TV",
+       "sort-name": "Universal Music TV",
+       "label-code": 7341,
+       "type": "Imprint",
+       "id": "1b498e6d-1c44-4b11-a479-4131f759fea7"
+      },
+      "catalog-number": "0889853230020"
+     },
+     {
+      "label": {
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "name": "Sony Music",
+       "label-code": 10746,
+       "sort-name": "Sony Music",
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af",
+       "type": "Imprint"
+      },
+      "catalog-number": "CDNOW94"
+     },
+     {
+      "label": {
+       "disambiguation": "UK, a division of Universal Music Operations Limited",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "name": "Universal Music TV",
+       "label-code": 7341,
+       "sort-name": "Universal Music TV",
+       "id": "1b498e6d-1c44-4b11-a479-4131f759fea7",
+       "type": "Imprint"
+      },
+      "catalog-number": "CDNOW94"
+     }
+    ]
+   },
+   {
+    "release-group": {
+     "id": "4aaaa715-df17-43b8-987e-04b54ec4a697",
+     "primary-type": "Album",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Views",
+     "first-release-date": "2016-04-29",
+     "secondary-type-ids": [],
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "type": "Person",
+        "sort-name": "Drake",
+        "country": "CA",
+        "name": "Drake",
+        "disambiguation": "Canadian rapper",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "name": "Drake"
+      }
+     ],
+     "disambiguation": ""
+    },
+    "quality": "normal",
+    "id": "935c51e8-a026-4be9-8cdf-fa3299eb3fce",
+    "label-info": [
+     {
+      "label": {
+       "id": "cb5bbd34-2903-472c-94e9-16af03881423",
+       "type": "Original Production",
+       "sort-name": "Cash Money Records",
+       "label-code": null,
+       "name": "Cash Money Records",
+       "disambiguation": "",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d"
+      },
+      "catalog-number": null
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678",
+       "disambiguation": "UMG subsidiary, “RECORDS” must be a part of the logo; read annotation",
+       "name": "Universal Records",
+       "label-code": 1846,
+       "sort-name": "Universal Records",
+       "type": "Production",
+       "id": "590538e9-b183-4163-ab5a-171fb021ed12"
+      }
+     },
+     {
+      "label": {
+       "id": "3f26faa5-8a92-46db-8940-86f58d8dd1d2",
+       "type": "Original Production",
+       "label-code": null,
+       "sort-name": "Young Money Entertainment",
+       "name": "Young Money Entertainment",
+       "disambiguation": "",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d"
+      },
+      "catalog-number": null
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "disambiguation": "clean",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "sort-name": "Drake",
+       "country": "CA",
+       "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+       "type": "Person",
+       "disambiguation": "Canadian rapper",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Drake"
+      },
+      "name": "Drake"
+     }
+    ],
+    "country": "XW",
+    "status": "Official",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "type-id": null,
+       "disambiguation": ""
+      },
+      "date": "2016-04-29"
+     }
+    ],
+    "barcode": "00602547943507",
+    "title": "Views",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true
+    },
+    "date": "2016-04-29",
+    "packaging": "None",
+    "asin": null,
+    "relations": [
+     {
+      "attribute-ids": {},
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "resource": "https://music.apple.com/us/album/1440842556",
+       "id": "86e45726-ad01-411e-bbec-aa2e8b0f7d2b"
+      },
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "attribute-values": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb"
+     }
+    ]
+   },
+   {
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "disambiguation": "explicit, hi-res",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "name": "Drake",
+      "artist": {
+       "country": "CA",
+       "sort-name": "Drake",
+       "type": "Person",
+       "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "Canadian rapper",
+       "name": "Drake"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "status": "Official",
+    "country": "XW",
+    "release-group": {
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Person",
+        "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "country": "CA",
+        "sort-name": "Drake",
+        "name": "Drake",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "Canadian rapper"
+       },
+       "joinphrase": "",
+       "name": "Drake"
+      }
+     ],
+     "disambiguation": "",
+     "title": "Views",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "primary-type": "Album",
+     "id": "4aaaa715-df17-43b8-987e-04b54ec4a697",
+     "secondary-type-ids": [],
+     "first-release-date": "2016-04-29"
+    },
+    "quality": "normal",
+    "id": "94fcae63-a93e-4a3d-8894-1e0ad3810c6a",
+    "label-info": [
+     {
+      "label": {
+       "sort-name": "Cash Money Records",
+       "label-code": null,
+       "id": "cb5bbd34-2903-472c-94e9-16af03881423",
+       "type": "Original Production",
+       "disambiguation": "",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Cash Money Records"
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "name": "Universal Records",
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678",
+       "disambiguation": "UMG subsidiary, “RECORDS” must be a part of the logo; read annotation",
+       "type": "Production",
+       "id": "590538e9-b183-4163-ab5a-171fb021ed12",
+       "sort-name": "Universal Records",
+       "label-code": 1846
+      },
+      "catalog-number": null
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "",
+       "name": "Young Money Entertainment",
+       "label-code": null,
+       "sort-name": "Young Money Entertainment",
+       "type": "Original Production",
+       "id": "3f26faa5-8a92-46db-8940-86f58d8dd1d2"
+      }
+     }
+    ],
+    "packaging": "None",
+    "date": "2016-05-06",
+    "asin": null,
+    "relations": [
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "begin": null,
+      "attributes": [],
+      "url": {
+       "resource": "https://www.hdtracks.com/#/album/5dfc822185fa3ffce572461e",
+       "id": "f41f0517-9b30-4283-92a8-3fb952d73068"
+      },
+      "type": "purchase for download",
+      "attribute-ids": {}
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "type": "streaming",
+      "url": {
+       "resource": "https://tidal.com/album/77690150",
+       "id": "c7f338c2-eecb-4e0d-8a8a-a61b06790739"
+      },
+      "attributes": []
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "release-events": [
+     {
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2016-05-06"
+     }
+    ],
+    "barcode": "00602547943538",
+    "cover-art-archive": {
+     "front": true,
+     "darkened": false,
+     "back": false,
+     "count": 1,
+     "artwork": true
+    },
+    "title": "Views"
+   },
+   {
+    "packaging": "None",
+    "date": "2016-05-06",
+    "asin": null,
+    "relations": [
+     {
+      "url": {
+       "resource": "https://open.spotify.com/album/40GMAhriYJRO1rsY4YdrZb",
+       "id": "13ec5a31-2e91-4fd3-90b2-4e9766ad4d41"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "attribute-ids": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null
+     },
+     {
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "attribute-values": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "attributes": [],
+      "url": {
+       "resource": "https://www.deezer.com/album/13082992",
+       "id": "1fc201de-f082-4f78-a714-462ee2f6206e"
+      },
+      "attribute-ids": {},
+      "type": "free streaming"
+     },
+     {
+      "url": {
+       "id": "9cd77ef3-8149-4e82-b840-735be1c7608c",
+       "resource": "https://tidal.com/album/60100918"
+      },
+      "attributes": [],
+      "type": "streaming",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "release-events": [
+     {
+      "date": "2016-05-06",
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f"
+      }
+     }
+    ],
+    "barcode": "00602547943514",
+    "cover-art-archive": {
+     "artwork": true,
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "count": 1
+    },
+    "title": "Views",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "disambiguation": "explicit",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "name": "Drake",
+      "artist": {
+       "disambiguation": "Canadian rapper",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Drake",
+       "sort-name": "Drake",
+       "country": "CA",
+       "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+       "type": "Person"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "status": "Official",
+    "country": "XW",
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Views",
+     "id": "4aaaa715-df17-43b8-987e-04b54ec4a697",
+     "primary-type": "Album",
+     "secondary-type-ids": [],
+     "first-release-date": "2016-04-29",
+     "artist-credit": [
+      {
+       "name": "Drake",
+       "artist": {
+        "type": "Person",
+        "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "country": "CA",
+        "sort-name": "Drake",
+        "name": "Drake",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "Canadian rapper"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-types": [],
+     "disambiguation": ""
+    },
+    "quality": "normal",
+    "id": "9d902270-b521-47a4-a07c-df2b8beb99d5",
+    "label-info": [
+     {
+      "label": {
+       "name": "Cash Money Records",
+       "disambiguation": "",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "cb5bbd34-2903-472c-94e9-16af03881423",
+       "type": "Original Production",
+       "sort-name": "Cash Money Records",
+       "label-code": null
+      },
+      "catalog-number": null
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "id": "590538e9-b183-4163-ab5a-171fb021ed12",
+       "type": "Production",
+       "label-code": 1846,
+       "sort-name": "Universal Records",
+       "name": "Universal Records",
+       "disambiguation": "UMG subsidiary, “RECORDS” must be a part of the logo; read annotation",
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678"
+      }
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "",
+       "name": "Young Money Entertainment",
+       "sort-name": "Young Money Entertainment",
+       "label-code": null,
+       "type": "Original Production",
+       "id": "3f26faa5-8a92-46db-8940-86f58d8dd1d2"
+      }
+     }
+    ]
+   },
+   {
+    "status": "Official",
+    "country": "XW",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "name": "Drake",
+      "artist": {
+       "name": "Drake",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "Canadian rapper",
+       "type": "Person",
+       "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+       "country": "CA",
+       "sort-name": "Drake"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "disambiguation": "explicit",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "id": "cb5bbd34-2903-472c-94e9-16af03881423",
+       "type": "Original Production",
+       "sort-name": "Cash Money Records",
+       "label-code": null,
+       "name": "Cash Money Records",
+       "disambiguation": "",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d"
+      }
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "name": "Universal Records",
+       "disambiguation": "UMG subsidiary, “RECORDS” must be a part of the logo; read annotation",
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678",
+       "id": "590538e9-b183-4163-ab5a-171fb021ed12",
+       "type": "Production",
+       "label-code": 1846,
+       "sort-name": "Universal Records"
+      }
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "name": "Young Money Entertainment",
+       "disambiguation": "",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "3f26faa5-8a92-46db-8940-86f58d8dd1d2",
+       "type": "Original Production",
+       "sort-name": "Young Money Entertainment",
+       "label-code": null
+      }
+     }
+    ],
+    "id": "bc2b7291-11f1-4307-8191-df5639f96207",
+    "quality": "normal",
+    "release-group": {
+     "secondary-type-ids": [],
+     "first-release-date": "2016-04-29",
+     "title": "Views",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "primary-type": "Album",
+     "id": "4aaaa715-df17-43b8-987e-04b54ec4a697",
+     "disambiguation": "",
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Person",
+        "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "country": "CA",
+        "sort-name": "Drake",
+        "name": "Drake",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "Canadian rapper"
+       },
+       "joinphrase": "",
+       "name": "Drake"
+      }
+     ],
+     "secondary-types": []
+    },
+    "relations": [
+     {
+      "end": null,
+      "type-id": "f3b80a09-5ebf-4ad2-9c46-3e6bce971d1b",
+      "attribute-values": {},
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "direction": "backward",
+      "target-type": "artist",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Nicky Orenstein",
+       "country": null,
+       "sort-name": "Orenstein, Nicky",
+       "type": "Person",
+       "id": "b2e77412-f816-4dc6-a970-21cf47bc547e"
+      },
+      "type": "art direction",
+      "attribute-ids": {},
+      "attributes": []
+     },
+     {
+      "attributes": [],
+      "attribute-ids": {},
+      "type": "design",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "engineer",
+       "name": "Greg Morrison",
+       "country": "CA",
+       "sort-name": "Morrison, Greg",
+       "type": "Person",
+       "id": "9980149e-7548-4945-ae34-962ea040785f"
+      },
+      "target-type": "artist",
+      "direction": "backward",
+      "source-credit": "",
+      "target-credit": "Gregg Morrison",
+      "ended": false,
+      "begin": null,
+      "type-id": "9c02ea37-7680-4fb5-8555-e330c7aa885b",
+      "attribute-values": {},
+      "end": null
+     },
+     {
+      "artist": {
+       "name": "Les “Bates” Bateman",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "type": "Person",
+       "id": "95311c04-8087-4304-bf3c-cfaf14a82638",
+       "country": "CA",
+       "sort-name": "Bateman, Les “Bates”"
+      },
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "type": "engineer",
+      "attributes": [
+       "task"
+      ],
+      "end": null,
+      "attribute-values": {
+       "task": "DAW Systems Engineering"
+      },
+      "type-id": "87e922ba-872e-418a-9f41-0a63aa3c30cc",
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "target-type": "artist",
+      "direction": "backward"
+     },
+     {
+      "artist": {
+       "name": "Lindsay Warnner",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "type": "Person",
+       "id": "f667be45-0082-415d-8ce8-9f8b7dce0bbe",
+       "country": null,
+       "sort-name": "Warnner, Lindsay"
+      },
+      "attributes": [
+       "task"
+      ],
+      "type": "engineer",
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "type-id": "87e922ba-872e-418a-9f41-0a63aa3c30cc",
+      "attribute-values": {
+       "task": "DAW Systems Engineering"
+      },
+      "end": null,
+      "direction": "backward",
+      "target-type": "artist",
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "begin": null
+     },
+     {
+      "end": null,
+      "type-id": "a6029157-d96b-4dc3-9f73-f99f76423d11",
+      "attribute-values": {},
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "direction": "backward",
+      "target-type": "artist",
+      "artist": {
+       "sort-name": "Pagowski Filip",
+       "country": "PL",
+       "id": "70bdc169-549f-47ff-808d-49bf304a9621",
+       "type": "Person",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Filip Pągowski"
+      },
+      "attribute-ids": {},
+      "type": "illustration",
+      "attributes": []
+     },
+     {
+      "type-id": "1a900189-53ba-442a-9406-49c43ddecb3f",
+      "attribute-values": {},
+      "end": null,
+      "direction": "backward",
+      "target-type": "artist",
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "artist": {
+       "id": "23a93153-51ba-4ddd-a023-b2c4db0e6e55",
+       "type": "Person",
+       "sort-name": "Donini, Lisa",
+       "country": null,
+       "name": "Lisa Donini",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "attributes": [],
+      "type": "legal representation",
+      "attribute-ids": {}
+     },
+     {
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "target-type": "artist",
+      "direction": "backward",
+      "end": null,
+      "type-id": "1a900189-53ba-442a-9406-49c43ddecb3f",
+      "attribute-values": {},
+      "type": "legal representation",
+      "attribute-ids": {},
+      "attributes": [],
+      "artist": {
+       "id": "02bb151d-2e7a-42e0-a424-60deb0a90688",
+       "type": "Person",
+       "sort-name": "Ferretti, Adeline",
+       "country": null,
+       "name": "Adeline Ferretti",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      }
+     },
+     {
+      "end": null,
+      "attribute-values": {},
+      "type-id": "1a900189-53ba-442a-9406-49c43ddecb3f",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "direction": "backward",
+      "target-type": "artist",
+      "artist": {
+       "sort-name": "Mannis‐Gardner, Deborah",
+       "country": null,
+       "id": "4da02258-2552-41b8-b412-9175693bb796",
+       "type": "Person",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Deborah Mannis‐Gardner"
+      },
+      "attribute-ids": {},
+      "type": "legal representation",
+      "attributes": []
+     },
+     {
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "disambiguation": "",
+       "name": "Sedimayr & Associates, P.C.",
+       "country": null,
+       "sort-name": "Sedimayr & Associates, P.C.",
+       "type": "Other",
+       "id": "8ec30c43-71e5-463e-8271-6fb0eb694534"
+      },
+      "attributes": [],
+      "type": "legal representation",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "1a900189-53ba-442a-9406-49c43ddecb3f",
+      "end": null,
+      "target-type": "artist",
+      "direction": "backward",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "direction": "backward",
+      "target-type": "artist",
+      "end": null,
+      "attribute-values": {},
+      "type-id": "1a900189-53ba-442a-9406-49c43ddecb3f",
+      "attribute-ids": {},
+      "type": "legal representation",
+      "attributes": [],
+      "artist": {
+       "name": "Theo Sedlmayr",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "type": "Person",
+       "id": "7600a490-8abe-4f0c-b667-3b923972a113",
+       "country": null,
+       "sort-name": "Sedlmayr, Theo"
+      }
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "target-type": "artist",
+      "direction": "backward",
+      "end": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "type": "mastering",
+      "attributes": [],
+      "artist": {
+       "disambiguation": "mastering",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Chris Athens",
+       "sort-name": "Athens, Chris",
+       "country": "US",
+       "id": "d621980a-19ca-4a0f-bb71-2d9a993ff8fe",
+       "type": "Person"
+      }
+     },
+     {
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "direction": "backward",
+      "target-type": "artist",
+      "end": null,
+      "attribute-values": {},
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "attribute-ids": {
+       "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+      },
+      "type": "mastering",
+      "attributes": [
+       "assistant"
+      ],
+      "artist": {
+       "id": "204a25c2-0489-4201-acb9-872160de65bd",
+       "type": "Person",
+       "sort-name": "Huffman, Dave",
+       "country": null,
+       "name": "Dave Huffman",
+       "disambiguation": "mastering",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      }
+     },
+     {
+      "artist": {
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Luisa Duran",
+       "sort-name": "Duran, Luisa",
+       "country": null,
+       "id": "c56ef5d2-3d15-4b1b-95ab-83d05d3c21e6",
+       "type": "Person"
+      },
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "type": "misc",
+      "attributes": [
+       "task"
+      ],
+      "end": null,
+      "attribute-values": {
+       "task": "Make Up"
+      },
+      "type-id": "0b63af5e-85b2-4891-8234-bddab251399d",
+      "begin": null,
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "direction": "backward",
+      "target-type": "artist"
+     },
+     {
+      "end": null,
+      "type-id": "0b63af5e-85b2-4891-8234-bddab251399d",
+      "attribute-values": {
+       "task": "A&R Coordinator"
+      },
+      "ended": false,
+      "target-credit": "Morgan Lieberthal",
+      "source-credit": "",
+      "begin": null,
+      "target-type": "artist",
+      "direction": "backward",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "Canadian record executive",
+       "name": "Mr. Morgan",
+       "country": "CA",
+       "sort-name": "Morgan, Mr.",
+       "type": "Person",
+       "id": "bb5167b1-76d9-4d37-88a4-846fdc712258"
+      },
+      "type": "misc",
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "attributes": [
+       "task"
+      ]
+     },
+     {
+      "attributes": [
+       "task"
+      ],
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "type": "misc",
+      "artist": {
+       "name": "Adel “Future” Nur",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "f7a15fb6-058a-4dc6-95b0-c86142bf9050",
+       "type": "Person",
+       "sort-name": "Nur, Adel “Future”",
+       "country": null
+      },
+      "direction": "backward",
+      "target-type": "artist",
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "type-id": "0b63af5e-85b2-4891-8234-bddab251399d",
+      "attribute-values": {
+       "task": "A&R Coordinator"
+      },
+      "end": null
+     },
+     {
+      "artist": {
+       "country": null,
+       "sort-name": "Ong, Hazel",
+       "type": "Person",
+       "id": "92afa505-a956-4e3c-a31a-41e3448cd748",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Hazel Ong"
+      },
+      "attributes": [
+       "task"
+      ],
+      "type": "misc",
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "type-id": "0b63af5e-85b2-4891-8234-bddab251399d",
+      "attribute-values": {
+       "task": "Stylist [Wardrobe]"
+      },
+      "end": null,
+      "target-type": "artist",
+      "direction": "backward",
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null
+     },
+     {
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "target-type": "artist",
+      "direction": "backward",
+      "end": null,
+      "attribute-values": {},
+      "type-id": "6cc958c0-533b-4540-a281-058fbb941890",
+      "type": "mix",
+      "attribute-ids": {
+       "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+      },
+      "attributes": [
+       "assistant"
+      ],
+      "artist": {
+       "id": "9759df23-f2a5-4887-8926-e62ef15d7e6c",
+       "type": "Person",
+       "sort-name": "40",
+       "country": "CA",
+       "name": "40",
+       "disambiguation": "Noah Shebib",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      }
+     },
+     {
+      "target-type": "artist",
+      "direction": "backward",
+      "source-credit": "",
+      "target-credit": "Noel \"Gadget\" Campbell",
+      "ended": false,
+      "begin": null,
+      "type-id": "6cc958c0-533b-4540-a281-058fbb941890",
+      "attribute-values": {},
+      "end": null,
+      "attributes": [],
+      "attribute-ids": {},
+      "type": "mix",
+      "artist": {
+       "name": "Noel Campbell",
+       "disambiguation": "mixing",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "4291e678-8ba1-4b1b-a146-1685ca1dc414",
+       "type": "Person",
+       "sort-name": "Campbell, Noel",
+       "country": "CA"
+      }
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "direction": "backward",
+      "target-type": "artist",
+      "end": null,
+      "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "type": "photography",
+      "attributes": [],
+      "artist": {
+       "name": "Caitlin Cronenberg",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "type": "Person",
+       "id": "008f767f-bb08-4737-8eb0-d91a45346e0a",
+       "country": "CA",
+       "sort-name": "Cronenberg, Caitlin"
+      }
+     },
+     {
+      "end": null,
+      "attribute-values": {
+       "task": "Sunset Image Shot By"
+      },
+      "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "direction": "backward",
+      "target-type": "artist",
+      "artist": {
+       "name": "Mackenzie Duncan",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "type": "Person",
+       "id": "42f58637-5eb4-466b-8c5a-c988e66595d4",
+       "country": null,
+       "sort-name": "Duncan, Mackenzie"
+      },
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "type": "photography",
+      "attributes": [
+       "task"
+      ]
+     },
+     {
+      "attribute-ids": {
+       "executive": "e0039285-6667-4f94-80d6-aa6520c6d359"
+      },
+      "type": "producer",
+      "attributes": [
+       "executive"
+      ],
+      "artist": {
+       "type": "Person",
+       "id": "9759df23-f2a5-4887-8926-e62ef15d7e6c",
+       "country": "CA",
+       "sort-name": "40",
+       "name": "40",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "Noah Shebib"
+      },
+      "begin": null,
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "direction": "backward",
+      "target-type": "artist",
+      "end": null,
+      "attribute-values": {},
+      "type-id": "8bf377ba-8d71-4ecc-97f2-7bb2d8a2a75f"
+     },
+     {
+      "type-id": "8bf377ba-8d71-4ecc-97f2-7bb2d8a2a75f",
+      "attribute-values": {
+       "task": "Album Producer"
+      },
+      "end": null,
+      "target-type": "artist",
+      "direction": "backward",
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "Noah Shebib",
+       "name": "40",
+       "country": "CA",
+       "sort-name": "40",
+       "type": "Person",
+       "id": "9759df23-f2a5-4887-8926-e62ef15d7e6c"
+      },
+      "attributes": [
+       "task"
+      ],
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "type": "producer"
+     },
+     {
+      "end": null,
+      "attribute-values": {},
+      "type-id": "8bf377ba-8d71-4ecc-97f2-7bb2d8a2a75f",
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "target-type": "artist",
+      "direction": "backward",
+      "artist": {
+       "name": "Drake",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "Canadian rapper",
+       "type": "Person",
+       "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+       "country": "CA",
+       "sort-name": "Drake"
+      },
+      "type": "producer",
+      "attribute-ids": {
+       "executive": "e0039285-6667-4f94-80d6-aa6520c6d359"
+      },
+      "attributes": [
+       "executive"
+      ]
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "direction": "backward",
+      "target-type": "artist",
+      "end": null,
+      "type-id": "8bf377ba-8d71-4ecc-97f2-7bb2d8a2a75f",
+      "attribute-values": {},
+      "type": "producer",
+      "attribute-ids": {
+       "executive": "e0039285-6667-4f94-80d6-aa6520c6d359"
+      },
+      "attributes": [
+       "executive"
+      ],
+      "artist": {
+       "type": "Person",
+       "id": "01e646bc-eaf3-477f-9298-d2fd10153258",
+       "country": null,
+       "sort-name": "El‐Khatib, Oliver",
+       "name": "Oliver El‐Khatib",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": ""
+      }
+     },
+     {
+      "attributes": [],
+      "url": {
+       "id": "cec92360-9b58-4cd5-aa6e-34434ad669d6",
+       "resource": "https://itunes.apple.com/us/album/id1108737195"
+      },
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "direction": "forward",
+      "target-type": "url",
+      "ended": true,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "end": null
+     },
+     {
+      "attribute-ids": {},
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "id": "52c76ee8-3773-4b1e-80ad-00c09b99a9eb",
+       "resource": "https://music.apple.com/us/album/1440841363"
+      },
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward"
+     }
+    ],
+    "asin": null,
+    "packaging": "None",
+    "date": "2016-04-29",
+    "cover-art-archive": {
+     "back": false,
+     "count": 2,
+     "front": true,
+     "darkened": false,
+     "artwork": true
+    },
+    "title": "Views",
+    "barcode": "00602547943491",
+    "release-events": [
+     {
+      "area": {
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type": null,
+       "sort-name": "[Worldwide]"
+      },
+      "date": "2016-04-29"
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b"
+   },
+   {
+    "release-group": {
+     "disambiguation": "UK",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "add compilations to this artist",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "name": "Various Artists",
+        "sort-name": "Various Artists",
+        "country": null,
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "type": "Other"
+       },
+       "name": "Various Artists"
+      }
+     ],
+     "first-release-date": "2016-07-22",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "id": "e571d936-e4a5-4cbe-8693-5ac2b67e16c0",
+     "primary-type": "Album",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Now That’s What I Call Music! 94"
+    },
+    "id": "e1676048-0c20-4125-add3-be6f9524b73e",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type": null,
+       "id": "f1875ddd-98ed-42be-9d7c-0cfa707b227d",
+       "sort-name": "NOW",
+       "label-code": null,
+       "name": "NOW",
+       "type-id": null,
+       "disambiguation": "bogus label for the UK series; please use the actual record company logos"
+      }
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "disambiguation": "",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "disambiguation": "add compilations to this artist",
+       "name": "Various Artists",
+       "country": null,
+       "sort-name": "Various Artists",
+       "type": "Other",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "status": "Official",
+    "country": "GB",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "release-events": [
+     {
+      "area": {
+       "name": "United Kingdom",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "sort-name": "United Kingdom"
+      },
+      "date": "2016-07-22"
+     }
+    ],
+    "barcode": null,
+    "cover-art-archive": {
+     "artwork": true,
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "count": 1
+    },
+    "title": "Now That’s What I Call Music! 94",
+    "packaging": "None",
+    "date": "2016-07-22",
+    "asin": "B01I503AYE",
+    "relations": [
+     {
+      "target-type": "url",
+      "direction": "forward",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "attribute-values": {},
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "end": null,
+      "url": {
+       "id": "aac8555c-65ab-439e-a390-d33fe0f11d64",
+       "resource": "https://www.amazon.co.uk/gp/product/B01I503AYE"
+      },
+      "attributes": [],
+      "type": "amazon asin",
+      "attribute-ids": {}
+     },
+     {
+      "type": "purchase for download",
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://play.google.com/store/music/album?id=B45ynihofn5g6dmal4vo35rpbuy",
+       "id": "9af5d7f2-a2e2-4014-9261-6f86391b3631"
+      },
+      "attributes": [],
+      "end": "2020-10-12",
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": true,
+      "target-type": "url",
+      "direction": "forward"
+     },
+     {
+      "attributes": [],
+      "url": {
+       "resource": "https://itunes.apple.com/gb/album/id1132266623",
+       "id": "7e17f732-5331-4608-a1f6-8b4fbbc611ca"
+      },
+      "type": "purchase for download",
+      "attribute-ids": {},
+      "direction": "forward",
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "begin": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "end": null
+     }
+    ]
+   },
+   {
+    "quality": "normal",
+    "id": "e7531239-43a6-4e99-bf3a-1485b7aed4f9",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "name": "Cash Money Records",
+       "disambiguation": "",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "cb5bbd34-2903-472c-94e9-16af03881423",
+       "type": "Original Production",
+       "sort-name": "Cash Money Records",
+       "label-code": null
+      }
+     },
+     {
+      "label": {
+       "id": "590538e9-b183-4163-ab5a-171fb021ed12",
+       "type": "Production",
+       "label-code": 1846,
+       "sort-name": "Universal Records",
+       "name": "Universal Records",
+       "disambiguation": "UMG subsidiary, “RECORDS” must be a part of the logo; read annotation",
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678"
+      },
+      "catalog-number": null
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "sort-name": "Young Money Entertainment",
+       "label-code": null,
+       "type": "Original Production",
+       "id": "3f26faa5-8a92-46db-8940-86f58d8dd1d2",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "",
+       "name": "Young Money Entertainment"
+      }
+     }
+    ],
+    "release-group": {
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "type": "Person",
+        "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "country": "CA",
+        "sort-name": "Drake",
+        "name": "Drake",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "Canadian rapper"
+       },
+       "name": "Drake"
+      }
+     ],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "4aaaa715-df17-43b8-987e-04b54ec4a697",
+     "title": "Views",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2016-04-29",
+     "secondary-type-ids": []
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "name": "Drake",
+      "artist": {
+       "sort-name": "Drake",
+       "country": "CA",
+       "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+       "type": "Person",
+       "disambiguation": "Canadian rapper",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Drake"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "status": "Official",
+    "country": "XW",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "disambiguation": "clean",
+    "barcode": "00602547943521",
+    "cover-art-archive": {
+     "back": false,
+     "count": 1,
+     "darkened": false,
+     "front": true,
+     "artwork": true
+    },
+    "title": "Views",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "[Worldwide]",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "[Worldwide]"
+      },
+      "date": "2016-05-16"
+     }
+    ],
+    "relations": [
+     {
+      "type": "free streaming",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "id": "1db5b2a1-b078-4d50-8ed9-cda7e765d157",
+       "resource": "https://open.spotify.com/album/2yIwhsIWGRQzGQdn1czSK0"
+      },
+      "end": null,
+      "attribute-values": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "direction": "forward",
+      "target-type": "url"
+     },
+     {
+      "target-type": "url",
+      "direction": "forward",
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "end": null,
+      "attributes": [],
+      "url": {
+       "resource": "https://www.deezer.com/album/13083004",
+       "id": "002347ea-e681-4db3-a5dd-02e9eccc427c"
+      },
+      "attribute-ids": {},
+      "type": "free streaming"
+     },
+     {
+      "attribute-values": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "url": {
+       "id": "133329c0-302c-486c-b267-86f03e3c341b",
+       "resource": "https://tidal.com/album/60100939"
+      },
+      "attributes": [],
+      "attribute-ids": {},
+      "type": "streaming"
+     }
+    ],
+    "packaging": "None",
+    "date": "2016-05-16",
+    "asin": null
+   }
+  ]
+ }
+}

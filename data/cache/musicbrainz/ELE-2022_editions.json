@@ -1,0 +1,838 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=13a8df61-784a-4863-97b5-4c862e5ad796&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-27",
+ "reply": {
+  "release-count": 6,
+  "release-offset": 0,
+  "releases": [
+   {
+    "artist-credit": [
+     {
+      "name": "RÜFÜS DU SOL",
+      "artist": {
+       "sort-name": "RÜFÜS DU SOL",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "country": "AU",
+       "name": "RÜFÜS DU SOL",
+       "id": "1cfa6ee5-1189-4ade-97db-8f20a6ba5c76",
+       "disambiguation": "Australian band, fka RÜFÜS"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "relations": [
+     {
+      "url": {
+       "id": "79397faa-5ca5-4bbd-956a-5d05221ac9cd",
+       "resource": "https://www.discogs.com/release/20971462"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "discogs",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "ended": false,
+      "target-credit": ""
+     }
+    ],
+    "date": "2021-10-22",
+    "label-info": [
+     {
+      "catalog-number": "9362487538",
+      "label": {
+       "type": "Imprint",
+       "disambiguation": "",
+       "label-code": null,
+       "sort-name": "Rose Avenue Records",
+       "name": "Rose Avenue Records",
+       "id": "09c6f96c-e9f6-409c-9cae-4327c7e43f1a",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      }
+     },
+     {
+      "label": {
+       "type-id": "53ab8dcc-9946-3b62-966e-7634d78e5034",
+       "id": "d50eb1c1-20bd-46b2-a216-a26aac9b7130",
+       "sort-name": "Warner Music Australia",
+       "name": "Warner Music Australia",
+       "label-code": null,
+       "disambiguation": "AU subsidiary of Warner Music International since 1988",
+       "type": "Distributor"
+      },
+      "catalog-number": "9362487538"
+     }
+    ],
+    "quality": "normal",
+    "country": "XW",
+    "id": "395acf44-136a-4bec-959e-d2a32c45d4d1",
+    "packaging-id": null,
+    "packaging": null,
+    "disambiguation": "",
+    "cover-art-archive": {
+     "darkened": false,
+     "count": 3,
+     "artwork": true,
+     "back": true,
+     "front": true
+    },
+    "barcode": null,
+    "asin": null,
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Surrender",
+    "release-group": {
+     "first-release-date": "2021-10-21",
+     "title": "Surrender",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "name": "RÜFÜS DU SOL",
+       "artist": {
+        "type": "Group",
+        "country": "AU",
+        "sort-name": "RÜFÜS DU SOL",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "disambiguation": "Australian band, fka RÜFÜS",
+        "name": "RÜFÜS DU SOL",
+        "id": "1cfa6ee5-1189-4ade-97db-8f20a6ba5c76"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [],
+     "secondary-types": [],
+     "disambiguation": "",
+     "id": "9a87dc80-36e5-4721-b4c4-a00a749cf14b",
+     "primary-type": "Album"
+    },
+    "release-events": [
+     {
+      "date": "2021-10-22",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type-id": null
+      }
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": null,
+     "language": "eng"
+    }
+   },
+   {
+    "country": "XW",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "",
+       "type": null,
+       "id": "af6d6f49-2b4d-40fe-86d4-241906772b59",
+       "type-id": null,
+       "label-code": 322,
+       "name": "Reprise Records",
+       "sort-name": "Reprise Records"
+      }
+     },
+     {
+      "label": {
+       "disambiguation": "",
+       "type": "Imprint",
+       "id": "09c6f96c-e9f6-409c-9cae-4327c7e43f1a",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": null,
+       "name": "Rose Avenue Records",
+       "sort-name": "Rose Avenue Records"
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "date": "2021-07-13",
+    "relations": [
+     {
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://open.spotify.com/album/7pF1j9CKPRpcecJZrzzhmc",
+       "id": "7ab596d0-235f-42d1-a53b-3715d62d24bb"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "a07f4ada-21f2-46fd-8820-90df565ddc66",
+       "resource": "https://www.deezer.com/album/240066822"
+      },
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "fbf474c7-1089-4d00-ab9b-156c41337e1c",
+       "resource": "https://music.apple.com/us/album/1573952131"
+      },
+      "type": "streaming",
+      "attributes": [],
+      "begin": null
+     },
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "id": "12d7e14d-090d-456b-b4d6-4a8e311c26bd",
+       "resource": "https://play.qobuz.com/album/ux80wcyjvtfgb"
+      },
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {}
+     }
+    ],
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "Australian band, fka RÜFÜS",
+       "id": "1cfa6ee5-1189-4ade-97db-8f20a6ba5c76",
+       "name": "RÜFÜS DU SOL",
+       "country": "AU",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "sort-name": "RÜFÜS DU SOL"
+      },
+      "name": "RÜFÜS DU SOL"
+     }
+    ],
+    "disambiguation": "",
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "3d928f36-9560-47cd-8b75-a47c5089d2fa",
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [],
+     "id": "9173742f-2cb7-46fa-8586-6f35c940c565",
+     "primary-type": "Single",
+     "first-release-date": "2021-07-13",
+     "title": "Alive",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "name": "RÜFÜS DU SOL",
+       "artist": {
+        "disambiguation": "Australian band, fka RÜFÜS",
+        "name": "RÜFÜS DU SOL",
+        "id": "1cfa6ee5-1189-4ade-97db-8f20a6ba5c76",
+        "type": "Group",
+        "country": "AU",
+        "sort-name": "RÜFÜS DU SOL",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Alive",
+    "asin": null,
+    "barcode": "054391920607",
+    "cover-art-archive": {
+     "darkened": false,
+     "count": 1,
+     "artwork": true,
+     "back": false,
+     "front": true
+    },
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "2021-07-13",
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]"
+      }
+     }
+    ]
+   },
+   {
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "release-events": [
+     {
+      "date": "2021-10-22",
+      "area": {
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type-id": null,
+       "type": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Surrender",
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [],
+     "primary-type": "Album",
+     "id": "9a87dc80-36e5-4721-b4c4-a00a749cf14b",
+     "first-release-date": "2021-10-21",
+     "title": "Surrender",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "name": "RÜFÜS DU SOL",
+       "artist": {
+        "disambiguation": "Australian band, fka RÜFÜS",
+        "id": "1cfa6ee5-1189-4ade-97db-8f20a6ba5c76",
+        "name": "RÜFÜS DU SOL",
+        "type": "Group",
+        "country": "AU",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "sort-name": "RÜFÜS DU SOL"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "barcode": null,
+    "cover-art-archive": {
+     "darkened": false,
+     "count": 1,
+     "artwork": true,
+     "back": false,
+     "front": true
+    },
+    "asin": null,
+    "disambiguation": "",
+    "packaging": "None",
+    "id": "b7d2274f-49cb-40a4-9c6f-d29b9275daa4",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "country": "XW",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "sort-name": "Rose Avenue Records",
+       "name": "Rose Avenue Records",
+       "label-code": null,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "09c6f96c-e9f6-409c-9cae-4327c7e43f1a",
+       "type": "Imprint",
+       "disambiguation": ""
+      },
+      "catalog-number": null
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "RÜFÜS DU SOL",
+      "artist": {
+       "disambiguation": "Australian band, fka RÜFÜS",
+       "name": "RÜFÜS DU SOL",
+       "id": "1cfa6ee5-1189-4ade-97db-8f20a6ba5c76",
+       "type": "Group",
+       "country": "AU",
+       "sort-name": "RÜFÜS DU SOL",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "date": "2021-10-22",
+    "relations": [
+     {
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "id": "abe25980-7c09-4aba-8ece-3249e0b9590c",
+       "resource": "https://www.zdigital.com.au/artist/rufus-du-sol/release/surrender-18281665"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for download",
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     }
+    ]
+   },
+   {
+    "status": "Official",
+    "text-representation": {
+     "language": null,
+     "script": null
+    },
+    "release-events": [
+     {
+      "date": "2021-12-24",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "sort-name": "United States",
+       "name": "United States",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type-id": null
+      }
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Surrender",
+    "release-group": {
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "9a87dc80-36e5-4721-b4c4-a00a749cf14b",
+     "first-release-date": "2021-10-21",
+     "title": "Surrender",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "name": "RÜFÜS DU SOL",
+        "id": "1cfa6ee5-1189-4ade-97db-8f20a6ba5c76",
+        "disambiguation": "Australian band, fka RÜFÜS",
+        "sort-name": "RÜFÜS DU SOL",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "type": "Group",
+        "country": "AU"
+       },
+       "name": "RÜFÜS DU SOL"
+      }
+     ],
+     "secondary-type-ids": []
+    },
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": true,
+     "count": 7,
+     "back": true,
+     "front": true
+    },
+    "barcode": "093624874799",
+    "asin": null,
+    "packaging": "Jewel Case",
+    "disambiguation": "",
+    "id": "d419cf77-dc2e-49ca-a2f5-e0837e3f3a4d",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": "093624874799",
+      "label": {
+       "name": "Reprise Records",
+       "sort-name": "Reprise Records",
+       "label-code": 322,
+       "type-id": null,
+       "id": "af6d6f49-2b4d-40fe-86d4-241906772b59",
+       "type": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "label": {
+       "name": "Rose Avenue Records",
+       "sort-name": "Rose Avenue Records",
+       "label-code": null,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "09c6f96c-e9f6-409c-9cae-4327c7e43f1a",
+       "type": "Imprint",
+       "disambiguation": ""
+      },
+      "catalog-number": "093624874799"
+     }
+    ],
+    "country": "US",
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "1cfa6ee5-1189-4ade-97db-8f20a6ba5c76",
+       "name": "RÜFÜS DU SOL",
+       "disambiguation": "Australian band, fka RÜFÜS",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "sort-name": "RÜFÜS DU SOL",
+       "country": "AU",
+       "type": "Group"
+      },
+      "name": "Rüfüs Du Sol",
+      "joinphrase": ""
+     }
+    ],
+    "relations": [
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "48008749-4b64-4152-861d-f2412d9246d3",
+       "resource": "https://www.discogs.com/release/21685027"
+      },
+      "attributes": [],
+      "type": "discogs",
+      "begin": null
+     }
+    ],
+    "date": "2021-12-24"
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type-id": null,
+       "type": null,
+       "disambiguation": ""
+      },
+      "date": "2021-10-21"
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "cover-art-archive": {
+     "darkened": false,
+     "back": false,
+     "front": true,
+     "artwork": true,
+     "count": 1
+    },
+    "barcode": "093624884736",
+    "asin": null,
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Surrender",
+    "release-group": {
+     "first-release-date": "2021-10-21",
+     "title": "Surrender",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "Australian band, fka RÜFÜS",
+        "id": "1cfa6ee5-1189-4ade-97db-8f20a6ba5c76",
+        "name": "RÜFÜS DU SOL",
+        "type": "Group",
+        "country": "AU",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "sort-name": "RÜFÜS DU SOL"
+       },
+       "name": "RÜFÜS DU SOL",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "9a87dc80-36e5-4721-b4c4-a00a749cf14b"
+    },
+    "id": "e7d73cae-52a1-46a1-b7ea-ad4b8061f3de",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "packaging": "None",
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "RÜFÜS DU SOL",
+       "id": "1cfa6ee5-1189-4ade-97db-8f20a6ba5c76",
+       "disambiguation": "Australian band, fka RÜFÜS",
+       "sort-name": "RÜFÜS DU SOL",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "country": "AU"
+      },
+      "name": "RÜFÜS DU SOL",
+      "joinphrase": ""
+     }
+    ],
+    "relations": [
+     {
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "resource": "https://open.spotify.com/album/3SB9ntsoNwC4oUP6xM9DIN",
+       "id": "02792126-4a57-4329-866d-dfde13aa2730"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {}
+     },
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "24bdd4cf-b195-4120-b9f2-b6f582b361b8",
+       "resource": "https://www.deezer.com/album/266806782"
+      },
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "resource": "https://music.apple.com/us/album/1585865534",
+       "id": "78aa78ad-376e-4075-b594-9f9cad785989"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null
+     }
+    ],
+    "date": "2021-10-21",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "",
+       "type": null,
+       "id": "af6d6f49-2b4d-40fe-86d4-241906772b59",
+       "type-id": null,
+       "label-code": 322,
+       "name": "Reprise Records",
+       "sort-name": "Reprise Records"
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "disambiguation": "",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "09c6f96c-e9f6-409c-9cae-4327c7e43f1a",
+       "name": "Rose Avenue Records",
+       "sort-name": "Rose Avenue Records",
+       "label-code": null
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "country": "XW"
+   },
+   {
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "faa63e0d-f9f5-4851-97be-95a15e73c05d",
+    "disambiguation": "",
+    "packaging": "None",
+    "date": "2021-09-23",
+    "relations": [
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "id": "1117fee4-1dbd-4645-ab4e-91cf2f97d32b",
+       "resource": "https://open.spotify.com/album/67AAnBLQfoNPbHLdtJHa6Q"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming"
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "sort-name": "RÜFÜS DU SOL",
+       "country": "AU",
+       "type": "Group",
+       "id": "1cfa6ee5-1189-4ade-97db-8f20a6ba5c76",
+       "name": "RÜFÜS DU SOL",
+       "disambiguation": "Australian band, fka RÜFÜS"
+      },
+      "joinphrase": "",
+      "name": "RÜFÜS DU SOL"
+     }
+    ],
+    "country": "XW",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "",
+       "type": "Imprint",
+       "id": "09c6f96c-e9f6-409c-9cae-4327c7e43f1a",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": null,
+       "sort-name": "Rose Avenue Records",
+       "name": "Rose Avenue Records"
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2021-09-23"
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "asin": null,
+    "barcode": "093624875581",
+    "cover-art-archive": {
+     "back": false,
+     "front": true,
+     "artwork": true,
+     "count": 1,
+     "darkened": false
+    },
+    "release-group": {
+     "first-release-date": "2021-09-23",
+     "title": "On My Knees",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "Australian band, fka RÜFÜS",
+        "id": "1cfa6ee5-1189-4ade-97db-8f20a6ba5c76",
+        "name": "RÜFÜS DU SOL",
+        "country": "AU",
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "sort-name": "RÜFÜS DU SOL"
+       },
+       "joinphrase": "",
+       "name": "RÜFÜS DU SOL"
+      }
+     ],
+     "secondary-types": [],
+     "disambiguation": "",
+     "id": "31f06384-dd5a-43f1-a8ef-ebbe4ce9c3d1",
+     "primary-type": "Single"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "On My Knees"
+   }
+  ]
+ }
+}

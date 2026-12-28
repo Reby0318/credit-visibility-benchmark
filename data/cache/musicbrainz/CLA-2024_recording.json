@@ -1,0 +1,330 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/0c8ccde7-c7fb-4b22-a82b-cac0b22e54ca?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "length": 56346,
+  "relations": [
+   {
+    "begin": null,
+    "attributes": [],
+    "direction": "backward",
+    "end": null,
+    "type": "conductor",
+    "target-type": "artist",
+    "type-id": "234670ce-5f22-4fd0-921b-ef1662695c5d",
+    "ended": false,
+    "artist": {
+     "disambiguation": "conductor and violinist",
+     "name": "Gustavo Dudamel",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "4c8702d6-86f9-4ef0-a9ee-08042481c542",
+     "country": "VE",
+     "type": "Person",
+     "sort-name": "Dudamel, Gustavo"
+    },
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "target-credit": ""
+   },
+   {
+    "target-type": "artist",
+    "type-id": "3b6616c5-88ba-4341-b4ee-81ce1e6d7ebb",
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "target-credit": "",
+    "ended": false,
+    "artist": {
+     "type": "Orchestra",
+     "sort-name": "Los Angeles Philharmonic",
+     "country": "US",
+     "id": "98e4313e-dfb0-4084-805c-3e42ef9301d0",
+     "disambiguation": "",
+     "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+     "name": "Los Angeles Philharmonic"
+    },
+    "begin": null,
+    "end": null,
+    "direction": "backward",
+    "type": "performing orchestra",
+    "attributes": []
+   },
+   {
+    "begin": null,
+    "work": {
+     "language": null,
+     "id": "a2acdc20-df56-4d11-9c9d-95648cc28e05",
+     "languages": [],
+     "iswcs": [],
+     "disambiguation": "",
+     "type-id": null,
+     "title": "Adès: Dante: Part I \"Inferno\": I. Abandon Hope—",
+     "type": null,
+     "relations": [
+      {
+       "type": "composer",
+       "end": null,
+       "direction": "backward",
+       "attributes": [],
+       "begin": null,
+       "source-credit": "",
+       "attribute-ids": {},
+       "target-credit": "",
+       "attribute-values": {},
+       "artist": {
+        "disambiguation": "British composer, pianist and conductor",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Thomas Adès",
+        "id": "7f557db7-8e75-434a-b96f-41b7873ce044",
+        "country": "GB",
+        "type": "Person",
+        "sort-name": "Adès, Thomas"
+       },
+       "ended": false,
+       "target-type": "artist",
+       "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+      },
+      {
+       "ended": false,
+       "attribute-values": {},
+       "target-credit": "",
+       "attribute-ids": {},
+       "source-credit": "",
+       "type-id": "ca8d3642-ce5f-49f8-91f2-125d72524e6a",
+       "target-type": "work",
+       "attributes": [],
+       "direction": "backward",
+       "end": null,
+       "type": "parts",
+       "ordering-key": 1,
+       "work": {
+        "attributes": [],
+        "title": "Dante: Part I \"Inferno\"",
+        "type": null,
+        "iswcs": [],
+        "disambiguation": "",
+        "type-id": null,
+        "language": null,
+        "languages": [],
+        "id": "a8cad3ca-92e4-491e-9ca3-34e79761f1e9"
+       },
+       "begin": null
+      }
+     ],
+     "attributes": []
+    },
+    "direction": "forward",
+    "end": null,
+    "type": "performance",
+    "attributes": [],
+    "target-type": "work",
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "target-credit": "",
+    "ended": false
+   }
+  ],
+  "isrcs": [
+   "USNO12200660"
+  ],
+  "title": "Dante: Part I \"Inferno\": I. Abandon Hope—",
+  "video": false,
+  "first-release-date": "2023-04-21",
+  "artist-credit": [
+   {
+    "joinphrase": ", ",
+    "name": "Los Angeles Philharmonic",
+    "artist": {
+     "type": "Orchestra",
+     "sort-name": "Los Angeles Philharmonic",
+     "country": "US",
+     "id": "98e4313e-dfb0-4084-805c-3e42ef9301d0",
+     "disambiguation": "",
+     "aliases": [
+      {
+       "name": "LA Phil",
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "locale": null,
+       "begin": null,
+       "ended": false,
+       "sort-name": "LA Phil",
+       "type": "Search hint",
+       "primary": null,
+       "end": null
+      },
+      {
+       "ended": false,
+       "primary": null,
+       "end": null,
+       "type": "Search hint",
+       "sort-name": "LA Philharmonic",
+       "locale": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "name": "LA Philharmonic",
+       "begin": null
+      },
+      {
+       "locale": null,
+       "type-id": null,
+       "name": "LA Philharmonic Orchestra",
+       "begin": null,
+       "ended": false,
+       "end": null,
+       "primary": null,
+       "type": null,
+       "sort-name": "LA Philharmonic Orchestra"
+      },
+      {
+       "ended": false,
+       "end": null,
+       "primary": null,
+       "type": "Search hint",
+       "sort-name": "LAP",
+       "locale": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "name": "LAP",
+       "begin": null
+      },
+      {
+       "ended": false,
+       "sort-name": "Los Angeles Philharmonic Orchestra",
+       "primary": null,
+       "end": null,
+       "type": null,
+       "type-id": null,
+       "name": "Los Angeles Philharmonic Orchestra",
+       "locale": null,
+       "begin": null
+      },
+      {
+       "ended": false,
+       "type": null,
+       "primary": null,
+       "end": null,
+       "sort-name": "Philharmonic Orchestra of Los Angeles, The",
+       "locale": null,
+       "name": "The Philharmonic Orchestra of Los Angeles",
+       "type-id": null,
+       "begin": null
+      },
+      {
+       "ended": false,
+       "sort-name": "ロサンゼルス・フィルハーモニック",
+       "primary": true,
+       "end": null,
+       "type": "Artist name",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "ロサンゼルス・フィルハーモニック",
+       "locale": "ja",
+       "begin": null
+      }
+     ],
+     "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+     "name": "Los Angeles Philharmonic"
+    }
+   },
+   {
+    "joinphrase": ", ",
+    "artist": {
+     "country": "US",
+     "sort-name": "Los Angeles Master Chorale",
+     "type": "Choir",
+     "name": "Los Angeles Master Chorale",
+     "type-id": "6124967d-7e3a-3eba-b642-c9a2ffb44d94",
+     "aliases": [
+      {
+       "type-id": null,
+       "name": "LA Master Chorale",
+       "locale": null,
+       "begin": null,
+       "ended": false,
+       "sort-name": "LA Master Chorale",
+       "end": null,
+       "primary": null,
+       "type": null
+      },
+      {
+       "begin": null,
+       "locale": null,
+       "type-id": null,
+       "name": "Los Angeles Master Choral",
+       "end": null,
+       "primary": null,
+       "type": null,
+       "sort-name": "Los Angeles Master Choral",
+       "ended": false
+      },
+      {
+       "begin": null,
+       "locale": null,
+       "type-id": null,
+       "name": "The Los Angeles Master Chorale",
+       "end": null,
+       "primary": null,
+       "type": null,
+       "sort-name": "The Los Angeles Master Chorale",
+       "ended": false
+      }
+     ],
+     "disambiguation": "",
+     "id": "1f934bfa-c92e-4e94-a664-a1f857928871"
+    },
+    "name": "Los Angeles Master Chorale"
+   },
+   {
+    "name": "Gustavo Dudamel",
+    "artist": {
+     "id": "4c8702d6-86f9-4ef0-a9ee-08042481c542",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Gustavo Dudamel",
+     "disambiguation": "conductor and violinist",
+     "aliases": [
+      {
+       "begin": null,
+       "name": "Dudamel",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "locale": null,
+       "sort-name": "Dudamel",
+       "type": "Artist name",
+       "end": null,
+       "primary": null,
+       "ended": false
+      },
+      {
+       "begin": null,
+       "locale": "ja",
+       "name": "グスターボ・ドゥダメル",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "type": "Artist name",
+       "end": null,
+       "primary": true,
+       "sort-name": "グスターボ・ドゥダメル",
+       "ended": false
+      },
+      {
+       "primary": false,
+       "end": null,
+       "type": "Artist name",
+       "sort-name": "ドゥダメル",
+       "ended": false,
+       "begin": null,
+       "locale": "ja",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "ドゥダメル"
+      }
+     ],
+     "sort-name": "Dudamel, Gustavo",
+     "type": "Person",
+     "country": "VE"
+    },
+    "joinphrase": ""
+   }
+  ],
+  "id": "0c8ccde7-c7fb-4b22-a82b-cac0b22e54ca",
+  "aliases": [],
+  "disambiguation": ""
+ }
+}

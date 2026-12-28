@@ -1,0 +1,558 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=cdf91988-0ca6-44f2-90c2-d63a62d56b62&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-27",
+ "reply": {
+  "release-count": 3,
+  "releases": [
+   {
+    "barcode": "602458285680",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": true,
+     "count": 9,
+     "artwork": true
+    },
+    "relations": [
+     {
+      "direction": "backward",
+      "attribute-ids": {
+       "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+      },
+      "attribute-values": {},
+      "attributes": [
+       "assistant"
+      ],
+      "end": null,
+      "type-id": "87e922ba-872e-418a-9f41-0a63aa3c30cc",
+      "begin": null,
+      "target-credit": "",
+      "target-type": "artist",
+      "source-credit": "",
+      "ended": false,
+      "artist": {
+       "name": "Steven Sacco",
+       "disambiguation": "engineer, USA",
+       "type": "Person",
+       "sort-name": "Sacco, Steven",
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "88cca7a0-8e81-4fe1-989f-6247567c7785"
+      },
+      "type": "engineer"
+     },
+     {
+      "begin": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "target-credit": "",
+      "target-type": "artist",
+      "source-credit": "",
+      "ended": false,
+      "artist": {
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "bae25738-885d-4de6-8454-b88dd5c012ea",
+       "disambiguation": "recording engineer, at Sear Sound since 2003",
+       "name": "Chris Allen",
+       "sort-name": "Allen, Chris",
+       "type": "Person"
+      },
+      "type": "mastering",
+      "direction": "backward",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "attributes": [],
+      "end": null
+     },
+     {
+      "end": null,
+      "attributes": [],
+      "attribute-values": {},
+      "attribute-ids": {},
+      "direction": "backward",
+      "type": "mix",
+      "artist": {
+       "type": "Person",
+       "sort-name": "Allen, Chris",
+       "name": "Chris Allen",
+       "disambiguation": "recording engineer, at Sear Sound since 2003",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "bae25738-885d-4de6-8454-b88dd5c012ea",
+       "country": "US"
+      },
+      "ended": false,
+      "source-credit": "",
+      "target-type": "artist",
+      "target-credit": "",
+      "type-id": "6cc958c0-533b-4540-a281-058fbb941890",
+      "begin": null
+     },
+     {
+      "attribute-ids": {},
+      "direction": "backward",
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "begin": null,
+      "type-id": "8bf377ba-8d71-4ecc-97f2-7bb2d8a2a75f",
+      "artist": {
+       "type": "Person",
+       "sort-name": "Pierson, Matt",
+       "name": "Matt Pierson",
+       "disambiguation": "producer",
+       "id": "aea3c187-dc1f-4531-8550-f87b66a2ac99",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "US"
+      },
+      "ended": false,
+      "type": "producer",
+      "target-credit": "",
+      "target-type": "artist",
+      "source-credit": ""
+     },
+     {
+      "artist": {
+       "type": "Person",
+       "sort-name": "Allen, Chris",
+       "name": "Chris Allen",
+       "disambiguation": "recording engineer, at Sear Sound since 2003",
+       "id": "bae25738-885d-4de6-8454-b88dd5c012ea",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "US"
+      },
+      "ended": false,
+      "type": "recording",
+      "target-credit": "",
+      "target-type": "artist",
+      "source-credit": "",
+      "begin": null,
+      "type-id": "023a6c6d-80af-4f88-ae69-f5f6213f9bf4",
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "attribute-ids": {},
+      "direction": "backward"
+     },
+     {
+      "url": {
+       "id": "919a8253-8aa2-490d-acde-604657b745a6",
+       "resource": "https://www.discogs.com/release/28833211"
+      },
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "target-type": "url",
+      "type": "discogs",
+      "ended": false,
+      "direction": "forward",
+      "attribute-ids": {},
+      "attributes": [],
+      "attribute-values": {},
+      "end": null
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "jazz label, aka “Verve Records”, use this for release labels",
+       "name": "Verve",
+       "sort-name": "Verve",
+       "label-code": 383,
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "99a24d71-54c1-4d3f-88cc-00fbcc4fce83"
+      },
+      "catalog-number": "602458285680"
+     }
+    ],
+    "country": "US",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "name": "United States",
+       "sort-name": "United States",
+       "type": null,
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98"
+      },
+      "date": "2023-10-27"
+     }
+    ],
+    "packaging": null,
+    "packaging-id": null,
+    "release-group": {
+     "first-release-date": "2023-10-27",
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type": "EP",
+     "title": "A Joyful Holiday",
+     "secondary-type-ids": [],
+     "primary-type-id": "6d0c5bf6-7a33-3420-a519-44fc63eedebf",
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "",
+        "name": "Samara Joy",
+        "sort-name": "Joy, Samara",
+        "type": "Person",
+        "country": "US",
+        "id": "bf9bd7ab-57f1-426e-bf4f-2da6103b9c17",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "joinphrase": "",
+       "name": "Samara Joy"
+      }
+     ],
+     "id": "bf8dd48b-ab42-4303-966f-2d7a0e13fa80"
+    },
+    "disambiguation": "",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "A Joyful Holiday",
+    "status": "Official",
+    "date": "2023-10-27",
+    "quality": "normal",
+    "asin": null,
+    "id": "7e58d7f3-9e65-42af-8fc2-7a003cd10e70",
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "Samara Joy",
+       "disambiguation": "",
+       "type": "Person",
+       "sort-name": "Joy, Samara",
+       "country": "US",
+       "id": "bf9bd7ab-57f1-426e-bf4f-2da6103b9c17",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": "",
+      "name": "Samara Joy"
+     }
+    ]
+   },
+   {
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "release-group": {
+     "first-release-date": "2024-12-06",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "primary-type": "Album",
+     "title": "Christmas With Family",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "add compilations to this artist",
+        "name": "Various Artists",
+        "sort-name": "Various Artists",
+        "type": "Other",
+        "country": null,
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377"
+       }
+      }
+     ],
+     "id": "64d8632c-6175-4957-ba5e-23448037aa10"
+    },
+    "disambiguation": "",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "title": "Christmas With Family",
+    "date": "2024-12-06",
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "country": null,
+       "sort-name": "Various Artists",
+       "type": "Other",
+       "disambiguation": "add compilations to this artist",
+       "name": "Various Artists"
+      },
+      "joinphrase": "",
+      "name": "Various Artists"
+     }
+    ],
+    "id": "c18b9aad-99b5-4e42-83ad-1038f60cc09f",
+    "asin": null,
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true
+    },
+    "barcode": "00602475646259",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "93ba13c1-5d3f-4618-a8e7-17aeffff1da6",
+       "disambiguation": "imprint of Universal Music Enterprises",
+       "name": "UMe",
+       "sort-name": "UMe",
+       "label-code": null,
+       "type": "Imprint"
+      }
+     }
+    ],
+    "relations": [
+     {
+      "direction": "forward",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "attributes": [],
+      "end": null,
+      "begin": null,
+      "url": {
+       "resource": "https://open.spotify.com/album/56cpMdd8gI1cttGpTXbWcZ",
+       "id": "262dd640-925c-4cd5-b079-ed371c8f2d74"
+      },
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "type": "free streaming"
+     },
+     {
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "type": "free streaming",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "url": {
+       "id": "05c5a7c2-ef22-4e23-b347-da7f31845ff6",
+       "resource": "https://www.deezer.com/album/676895961"
+      },
+      "begin": null,
+      "attribute-values": {},
+      "attributes": [],
+      "end": null,
+      "direction": "forward",
+      "attribute-ids": {}
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "url": {
+       "id": "049c1440-fe37-4627-a763-9d8ad5320417",
+       "resource": "https://tidal.com/album/402602962"
+      },
+      "begin": null,
+      "source-credit": "",
+      "target-type": "url",
+      "target-credit": "",
+      "type": "streaming",
+      "ended": false,
+      "direction": "forward",
+      "attribute-ids": {},
+      "attributes": [],
+      "attribute-values": {},
+      "end": null
+     }
+    ],
+    "country": null,
+    "release-events": [
+     {
+      "date": "2024-12-06",
+      "area": null
+     }
+    ]
+   },
+   {
+    "country": "XW",
+    "release-events": [
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type": null,
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "disambiguation": ""
+      },
+      "date": "2023-10-27"
+     }
+    ],
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "darkened": false,
+     "front": true,
+     "back": false
+    },
+    "barcode": "602458387278",
+    "relations": [
+     {
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "attribute-ids": {},
+      "direction": "forward",
+      "ended": false,
+      "type": "free streaming",
+      "target-credit": "",
+      "target-type": "url",
+      "source-credit": "",
+      "begin": null,
+      "url": {
+       "id": "3320d889-d6f3-4ea7-9fe4-e37cdd10c32f",
+       "resource": "https://www.deezer.com/album/502511061"
+      },
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "ended": false,
+      "type": "streaming",
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "url": {
+       "resource": "https://music.apple.com/us/album/1705309893",
+       "id": "38c5e746-d69a-46e9-80ba-5e943bc99e76"
+      },
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "attribute-ids": {},
+      "direction": "forward"
+     },
+     {
+      "attributes": [],
+      "attribute-values": {},
+      "end": null,
+      "direction": "forward",
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-credit": "",
+      "target-type": "url",
+      "type": "streaming",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "url": {
+       "id": "ca9f7834-fb9a-4958-b09f-9edd43e35a96",
+       "resource": "https://play.qobuz.com/album/ko09vl68ck0lb"
+      },
+      "begin": null
+     },
+     {
+      "type": "streaming",
+      "ended": false,
+      "source-credit": "",
+      "target-credit": "",
+      "target-type": "url",
+      "url": {
+       "resource": "https://tidal.com/album/322915156",
+       "id": "b5352d18-b163-4935-8639-7d9c801d31bc"
+      },
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "begin": null,
+      "end": null,
+      "attributes": [],
+      "attribute-values": {},
+      "attribute-ids": {},
+      "direction": "forward"
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "label-info": [
+     {
+      "label": {
+       "type": "Original Production",
+       "sort-name": "Verve",
+       "label-code": 383,
+       "name": "Verve",
+       "disambiguation": "jazz label, aka “Verve Records”, use this for release labels",
+       "id": "99a24d71-54c1-4d3f-88cc-00fbcc4fce83",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d"
+      },
+      "catalog-number": null
+     }
+    ],
+    "date": "2023-10-27",
+    "asin": null,
+    "id": "d880a6e4-b4e4-4672-9193-93f435a57e5b",
+    "artist-credit": [
+     {
+      "name": "Samara Joy",
+      "artist": {
+       "disambiguation": "",
+       "name": "Samara Joy",
+       "sort-name": "Joy, Samara",
+       "type": "Person",
+       "country": "US",
+       "id": "bf9bd7ab-57f1-426e-bf4f-2da6103b9c17",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "quality": "normal",
+    "release-group": {
+     "primary-type": "EP",
+     "title": "A Joyful Holiday",
+     "first-release-date": "2023-10-27",
+     "disambiguation": "",
+     "secondary-types": [],
+     "id": "bf8dd48b-ab42-4303-966f-2d7a0e13fa80",
+     "artist-credit": [
+      {
+       "name": "Samara Joy",
+       "artist": {
+        "type": "Person",
+        "sort-name": "Joy, Samara",
+        "name": "Samara Joy",
+        "disambiguation": "",
+        "id": "bf9bd7ab-57f1-426e-bf4f-2da6103b9c17",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "6d0c5bf6-7a33-3420-a519-44fc63eedebf"
+    },
+    "disambiguation": "",
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "title": "A Joyful Holiday",
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   }
+  ],
+  "release-offset": 0
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/78b0366d-61a0-409a-8686-fcedfdc40e71?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "artist-credit": [
+   {
+    "artist": {
+     "name": "Chick Corea Akoustic Band",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "disambiguation": "",
+     "country": null,
+     "type": "Group",
+     "aliases": [
+      {
+       "locale": null,
+       "begin": null,
+       "type": null,
+       "sort-name": "Chick Corea Acoustic Band",
+       "ended": false,
+       "primary": null,
+       "name": "Chick Corea Acoustic Band",
+       "type-id": null,
+       "end": null
+      }
+     ],
+     "id": "81fe165e-2cfe-4c52-9bf0-1853647bf489",
+     "sort-name": "Corea, Chick, Akoustic Band"
+    },
+    "joinphrase": "",
+    "name": "Chick Corea Akoustic Band"
+   }
+  ],
+  "relations": [],
+  "isrcs": [],
+  "disambiguation": "",
+  "length": 729000,
+  "aliases": [],
+  "id": "78b0366d-61a0-409a-8686-fcedfdc40e71",
+  "title": "Humpty Dumpty (Set 2)",
+  "video": false,
+  "first-release-date": "2021"
+ }
+}

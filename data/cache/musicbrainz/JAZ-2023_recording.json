@@ -1,0 +1,256 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/b426f51f-8a36-4d0c-91cb-0e67409ee34e?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "length": 1303000,
+  "title": "Endangered Species",
+  "disambiguation": "live: Detroit Jazz Festival, Detroit, MI, USA",
+  "relations": [
+   {
+    "attribute-values": {},
+    "attribute-ids": {
+     "drums (drum set)": "12092505-6ee1-46af-a15a-b5b468b6b155"
+    },
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Carrington, Terri Lyne",
+     "country": "US",
+     "id": "7062af1b-b491-40a2-9d82-77dd63a33dcb",
+     "name": "Terri Lyne Carrington",
+     "disambiguation": ""
+    },
+    "target-type": "artist",
+    "direction": "backward",
+    "end": null,
+    "begin": null,
+    "type": "instrument",
+    "ended": false,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attributes": [
+     "drums (drum set)"
+    ],
+    "target-credit": "",
+    "attribute-credits": {},
+    "source-credit": ""
+   },
+   {
+    "end": null,
+    "begin": null,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "ended": false,
+    "type": "instrument",
+    "attributes": [
+     "piano"
+    ],
+    "attribute-credits": {},
+    "source-credit": "",
+    "target-credit": "",
+    "attribute-values": {},
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Genovese, Leo",
+     "country": "AR",
+     "id": "4dd70558-9e1f-48e4-81c4-2fffa19e56ed",
+     "name": "Leo Genovese",
+     "disambiguation": "Argentine jazz pianist, keyboardist, and composer"
+    },
+    "attribute-ids": {
+     "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+    },
+    "direction": "backward",
+    "target-type": "artist"
+   },
+   {
+    "target-credit": "",
+    "attribute-credits": {},
+    "source-credit": "",
+    "attributes": [
+     "tenor saxophone"
+    ],
+    "type": "instrument",
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "ended": false,
+    "begin": null,
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "artist": {
+     "id": "2379937f-6e0d-46a2-b8ff-633fafd72002",
+     "name": "Wayne Shorter",
+     "disambiguation": "US jazz saxophonist and composer",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Shorter, Wayne",
+     "country": "US"
+    },
+    "attribute-ids": {
+     "tenor saxophone": "ef7382cf-d5b4-4923-8b9e-3c482ed84b5e"
+    },
+    "attribute-values": {}
+   },
+   {
+    "attribute-values": {},
+    "artist": {
+     "country": "US",
+     "sort-name": "Spalding, Esperanza",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "disambiguation": "",
+     "id": "5c12b265-5e59-44e0-b657-5cf4169f7316",
+     "name": "Esperanza Spalding"
+    },
+    "attribute-ids": {
+     "bass": "6505f98c-f698-4406-8bf4-8ca43d05c36f"
+    },
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "begin": null,
+    "ended": false,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "type": "instrument",
+    "attributes": [
+     "bass"
+    ],
+    "source-credit": "",
+    "attribute-credits": {},
+    "target-credit": ""
+   }
+  ],
+  "video": false,
+  "first-release-date": "2022-09-09",
+  "aliases": [],
+  "id": "b426f51f-8a36-4d0c-91cb-0e67409ee34e",
+  "isrcs": [
+   "QZR8K2221501"
+  ],
+  "artist-credit": [
+   {
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Shorter, Wayne",
+     "country": "US",
+     "aliases": [
+      {
+       "begin": null,
+       "end": null,
+       "primary": null,
+       "locale": null,
+       "name": "Wayne Shoter",
+       "sort-name": "Wayne Shoter",
+       "type": null,
+       "ended": false,
+       "type-id": null
+      },
+      {
+       "type": "Artist name",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "ended": false,
+       "sort-name": "ウェイン・ショーター",
+       "name": "ウェイン・ショーター",
+       "primary": false,
+       "locale": "ja",
+       "end": null,
+       "begin": null
+      }
+     ],
+     "id": "2379937f-6e0d-46a2-b8ff-633fafd72002",
+     "name": "Wayne Shorter",
+     "disambiguation": "US jazz saxophonist and composer"
+    },
+    "name": "Wayne Shorter",
+    "joinphrase": ", "
+   },
+   {
+    "joinphrase": " & ",
+    "name": "Terri Lyne Carrington",
+    "artist": {
+     "disambiguation": "",
+     "name": "Terri Lyne Carrington",
+     "id": "7062af1b-b491-40a2-9d82-77dd63a33dcb",
+     "aliases": [],
+     "country": "US",
+     "sort-name": "Carrington, Terri Lyne",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    }
+   },
+   {
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "aliases": [
+      {
+       "begin": null,
+       "end": null,
+       "primary": null,
+       "locale": null,
+       "name": "Esparanza Spaulding",
+       "sort-name": "Esparanza Spaulding",
+       "type": null,
+       "type-id": null,
+       "ended": false
+      },
+      {
+       "begin": null,
+       "end": null,
+       "locale": "en",
+       "primary": false,
+       "name": "Esperanza Emily Spalding",
+       "sort-name": "Spalding, Esperanza Emily",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "ended": false,
+       "type": "Legal name"
+      },
+      {
+       "sort-name": "Spalding, Esperanza",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "ended": false,
+       "type": "Legal name",
+       "locale": null,
+       "primary": null,
+       "name": "Esperanza Spalding",
+       "end": null,
+       "begin": null
+      },
+      {
+       "type": null,
+       "ended": false,
+       "type-id": null,
+       "sort-name": "Nejando, Irma",
+       "name": "Irma Nejando",
+       "primary": null,
+       "locale": null,
+       "end": null,
+       "begin": null
+      }
+     ],
+     "sort-name": "Spalding, Esperanza",
+     "country": "US",
+     "name": "Esperanza Spalding",
+     "id": "5c12b265-5e59-44e0-b657-5cf4169f7316",
+     "disambiguation": ""
+    },
+    "joinphrase": " feat. ",
+    "name": "Esperanza Spalding"
+   },
+   {
+    "artist": {
+     "disambiguation": "Argentine jazz pianist, keyboardist, and composer",
+     "id": "4dd70558-9e1f-48e4-81c4-2fffa19e56ed",
+     "name": "Leo Genovese",
+     "sort-name": "Genovese, Leo",
+     "country": "AR",
+     "aliases": [],
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person"
+    },
+    "joinphrase": "",
+    "name": "Leo Genovese"
+   }
+  ]
+ }
+}

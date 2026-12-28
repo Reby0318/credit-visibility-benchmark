@@ -1,0 +1,4132 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=378f8d61-8d50-45be-85e6-d442b9941ea5&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-27",
+ "reply": {
+  "release-offset": 0,
+  "release-count": 24,
+  "releases": [
+   {
+    "title": "RENAISSANCE",
+    "label-info": [
+     {
+      "catalog-number": "G010004868326X",
+      "label": {
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "name": "Columbia",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "label-code": 162,
+       "sort-name": "Columbia"
+      }
+     },
+     {
+      "label": {
+       "name": "Parkwood Entertainment",
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae",
+       "disambiguation": "",
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "sort-name": "Parkwood Entertainment",
+       "label-code": null
+      },
+      "catalog-number": "G010004868326X"
+     }
+    ],
+    "disambiguation": "clean, re-issue without slur and Milkshake interpolation",
+    "date": "2022-08-02",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "relations": [
+     {
+      "url": {
+       "resource": "https://open.spotify.com/album/3ctW8o8ABBCNWWkdIvEGgV",
+       "id": "a9da024a-6350-40c0-9039-22c246839c9e"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "begin": null,
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "type": "free streaming",
+      "attributes": [],
+      "source-credit": "",
+      "target-credit": ""
+     },
+     {
+      "source-credit": "",
+      "target-credit": "",
+      "attributes": [],
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "type": "free streaming",
+      "begin": null,
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://www.deezer.com/album/340072867",
+       "id": "da37429f-1aaa-473c-81f7-19d2f998c35c"
+      }
+     },
+     {
+      "target-credit": "",
+      "source-credit": "",
+      "type": "purchase for download",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "attributes": [],
+      "begin": null,
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://mora.jp/package/43000087/G010004868326X/",
+       "id": "08bfd5a6-76f7-423a-a98a-28b40bf79d13"
+      }
+     },
+     {
+      "url": {
+       "id": "91c86be4-cc3b-4e83-814e-e3ddf9cc2deb",
+       "resource": "https://www.qobuz.com/us-en/album/renaissance-beyonce/lj1sl65hdojta"
+      },
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "begin": null,
+      "end": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "type": "purchase for download",
+      "attributes": []
+     },
+     {
+      "url": {
+       "resource": "https://music.apple.com/us/album/1636789969",
+       "id": "1a55a3cc-ccdb-48db-b52e-732b4e23f148"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "begin": null,
+      "type": "streaming",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "attributes": [],
+      "target-credit": "",
+      "source-credit": ""
+     },
+     {
+      "begin": null,
+      "end": null,
+      "source-credit": "",
+      "target-credit": "",
+      "attributes": [],
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "type": "streaming",
+      "url": {
+       "resource": "https://tidal.com/album/240186968",
+       "id": "c531e58e-7071-4ae7-af6d-e6604b75faa8"
+      },
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "attribute-values": {}
+     },
+     {
+      "begin": null,
+      "end": null,
+      "source-credit": "",
+      "target-credit": "",
+      "attributes": [],
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "type": "streaming",
+      "url": {
+       "id": "91c86be4-cc3b-4e83-814e-e3ddf9cc2deb",
+       "resource": "https://www.qobuz.com/us-en/album/renaissance-beyonce/lj1sl65hdojta"
+      },
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "attribute-values": {}
+     }
+    ],
+    "country": null,
+    "quality": "normal",
+    "barcode": "196589344267",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Beyoncé",
+      "artist": {
+       "country": "US",
+       "sort-name": "Beyoncé",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Beyoncé",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8"
+      }
+     }
+    ],
+    "cover-art-archive": {
+     "back": false,
+     "artwork": true,
+     "darkened": false,
+     "front": true,
+     "count": 1
+    },
+    "packaging": "None",
+    "release-group": {
+     "primary-type": "Album",
+     "secondary-type-ids": [],
+     "first-release-date": "2022-07-29",
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0",
+     "secondary-types": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "sort-name": "Beyoncé",
+        "country": "US",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "name": "Beyoncé",
+        "disambiguation": ""
+       },
+       "name": "Beyoncé",
+       "joinphrase": ""
+      }
+     ],
+     "title": "RENAISSANCE",
+     "disambiguation": ""
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "release-events": [
+     {
+      "area": null,
+      "date": "2022-08-02"
+     }
+    ],
+    "id": "03912777-23e9-412b-ba58-c09243ae8e85",
+    "asin": null,
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    }
+   },
+   {
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "relations": [
+     {
+      "url": {
+       "resource": "https://www.discogs.com/release/24061625",
+       "id": "a8ea7944-346b-4820-bd3e-93c91617d300"
+      },
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "begin": null,
+      "end": null,
+      "target-credit": "",
+      "source-credit": "",
+      "attributes": [],
+      "type": "discogs",
+      "ended": false,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc"
+     },
+     {
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://open.spotify.com/album/6FJxoadUE4JNVwWHghBwnb",
+       "id": "f9c46515-93d5-4654-b618-45c682902e95"
+      },
+      "target-credit": "",
+      "source-credit": "",
+      "attributes": [],
+      "type": "free streaming",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "begin": null,
+      "end": null
+     },
+     {
+      "url": {
+       "resource": "https://www.deezer.com/album/340077257",
+       "id": "7e996fdc-7e94-4160-b12e-3275873e5447"
+      },
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "begin": null,
+      "end": null,
+      "source-credit": "",
+      "target-credit": "",
+      "attributes": [],
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "type": "free streaming"
+     },
+     {
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://mora.jp/package/43000087/G0100048435206/",
+       "id": "619628d1-b856-47a6-bcea-1c144fb2d8d0"
+      },
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "end": null
+     },
+     {
+      "type": "purchase for download",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attributes": [],
+      "target-credit": "",
+      "source-credit": "",
+      "end": null,
+      "begin": null,
+      "attribute-values": {},
+      "attribute-ids": {},
+      "target-type": "url",
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.qobuz.com/gb-en/album/renaissance-beyonce/t8v2gctijabkc",
+       "id": "e2575764-2a4f-41f6-b136-23181db244ec"
+      }
+     },
+     {
+      "begin": null,
+      "end": null,
+      "source-credit": "",
+      "target-credit": "",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "resource": "https://music.apple.com/us/album/1630005298",
+       "id": "cb5bdba9-eba8-41d1-9c6b-3c347a832aba"
+      },
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-values": {},
+      "attribute-ids": {}
+     },
+     {
+      "begin": null,
+      "end": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "id": "b30ccd9e-789b-4277-bdc3-7dc33cd2be2a",
+       "resource": "https://tidal.com/album/240189283"
+      },
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-values": {},
+      "attribute-ids": {}
+     }
+    ],
+    "date": "2022-08-02",
+    "label-info": [
+     {
+      "catalog-number": "G0100048435206",
+      "label": {
+       "name": "Columbia",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "sort-name": "Columbia",
+       "label-code": 162
+      }
+     },
+     {
+      "catalog-number": "G0100048435206",
+      "label": {
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "label-code": null,
+       "sort-name": "Parkwood Entertainment",
+       "name": "Parkwood Entertainment",
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "disambiguation": "explicit, re-issue without slur and Milkshake interpolation",
+    "title": "RENAISSANCE",
+    "quality": "normal",
+    "country": null,
+    "cover-art-archive": {
+     "back": false,
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "count": 1
+    },
+    "barcode": "196589246974",
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "US",
+       "sort-name": "Beyoncé",
+       "name": "Beyoncé",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "disambiguation": ""
+      },
+      "joinphrase": "",
+      "name": "Beyoncé"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "title": "RENAISSANCE",
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-types": [],
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0",
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "name": "Beyoncé",
+        "country": "US",
+        "sort-name": "Beyoncé",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person"
+       },
+       "joinphrase": "",
+       "name": "Beyoncé"
+      }
+     ],
+     "primary-type": "Album",
+     "first-release-date": "2022-07-29",
+     "secondary-type-ids": []
+    },
+    "packaging": "None",
+    "release-events": [
+     {
+      "date": "2022-08-02",
+      "area": null
+     }
+    ],
+    "status": "Official",
+    "asin": null,
+    "id": "09725180-0657-4b77-977a-f697a1f350cd",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    }
+   },
+   {
+    "relations": [
+     {
+      "end": null,
+      "begin": null,
+      "attributes": [],
+      "type": "discogs",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "url": {
+       "resource": "https://www.discogs.com/release/24068354",
+       "id": "b6a8334d-4d7b-4237-b8eb-93d0510d7cee"
+      },
+      "attribute-ids": {},
+      "attribute-values": {},
+      "target-type": "url",
+      "direction": "forward"
+     },
+     {
+      "end": null,
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for mail-order",
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "url": {
+       "id": "0ad48c8e-85ac-4fe3-8e29-3c50ad299c82",
+       "resource": "https://shop.beyonce.com/products/renaissance-vinyl"
+      },
+      "attribute-ids": {},
+      "attribute-values": {},
+      "target-type": "url",
+      "direction": "forward"
+     }
+    ],
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "date": "2022-07-29",
+    "label-info": [
+     {
+      "label": {
+       "label-code": 162,
+       "sort-name": "Columbia",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "name": "Columbia"
+      },
+      "catalog-number": "19658747571"
+     },
+     {
+      "label": {
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production",
+       "label-code": null,
+       "sort-name": "Parkwood Entertainment",
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae",
+       "name": "Parkwood Entertainment",
+       "disambiguation": ""
+      },
+      "catalog-number": "19658747571"
+     },
+     {
+      "catalog-number": "19658747571",
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "sort-name": "Sony Music",
+       "label-code": 10746,
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af",
+       "name": "Sony Music",
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment"
+      }
+     }
+    ],
+    "disambiguation": "limited edition",
+    "title": "RENAISSANCE",
+    "country": "US",
+    "quality": "normal",
+    "cover-art-archive": {
+     "count": 1,
+     "back": false,
+     "artwork": true,
+     "darkened": false,
+     "front": true
+    },
+    "barcode": "196587475710",
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "sort-name": "Beyoncé",
+       "country": "US",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "name": "Beyoncé",
+       "disambiguation": ""
+      },
+      "name": "Beyoncé",
+      "joinphrase": ""
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging": "Gatefold Cover",
+    "release-group": {
+     "secondary-types": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0",
+     "artist-credit": [
+      {
+       "name": "Beyoncé",
+       "joinphrase": "",
+       "artist": {
+        "sort-name": "Beyoncé",
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "disambiguation": "",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "name": "Beyoncé"
+       }
+      }
+     ],
+     "primary-type": "Album",
+     "first-release-date": "2022-07-29",
+     "secondary-type-ids": [],
+     "title": "RENAISSANCE",
+     "disambiguation": ""
+    },
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "name": "United States",
+       "sort-name": "United States",
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type-id": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98"
+      },
+      "date": "2022-07-29"
+     }
+    ],
+    "status": "Official",
+    "asin": null,
+    "id": "0d3d47a9-2c33-4d52-a97e-74255bfe6f2d",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    }
+   },
+   {
+    "packaging-id": "6c1b253b-aa08-4d1f-8381-3ee480ed57ab",
+    "relations": [
+     {
+      "attribute-values": {
+       "task": "billboard art"
+      },
+      "artist": {
+       "country": "BE",
+       "sort-name": "Heyman, Frederik",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "disambiguation": "Belgian photographer & visual artist",
+       "id": "88758061-d88b-4b94-9e76-272a6d0952a0",
+       "name": "Frederik Heyman"
+      },
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "direction": "backward",
+      "target-type": "artist",
+      "end": null,
+      "begin": null,
+      "type-id": "5acef56d-e676-4b4d-a581-db5d36afd213",
+      "ended": false,
+      "type": "artwork",
+      "attributes": [
+       "task"
+      ],
+      "source-credit": "",
+      "target-credit": ""
+     },
+     {
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "5acef56d-e676-4b4d-a581-db5d36afd213",
+      "type": "artwork",
+      "attributes": [
+       "task"
+      ],
+      "begin": null,
+      "end": null,
+      "direction": "backward",
+      "target-type": "artist",
+      "attribute-values": {
+       "task": "album art"
+      },
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "artist": {
+       "country": null,
+       "sort-name": "Renggli, Simon",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Simon Renggli",
+       "id": "3f79e5dd-574e-4799-a02b-4a481b778c79"
+      }
+     },
+     {
+      "attribute-values": {
+       "task": "album art"
+      },
+      "artist": {
+       "id": "a91315ce-e7aa-4006-8639-b2a1e7aa86a6",
+       "name": "Kelly Shami",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "sort-name": "Shami, Kelly",
+       "country": null
+      },
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "target-type": "artist",
+      "direction": "backward",
+      "type": "artwork",
+      "type-id": "5acef56d-e676-4b4d-a581-db5d36afd213",
+      "ended": false,
+      "attributes": [
+       "task"
+      ],
+      "target-credit": "",
+      "source-credit": "",
+      "end": null,
+      "begin": null
+     },
+     {
+      "end": null,
+      "begin": null,
+      "type": "design",
+      "type-id": "9c02ea37-7680-4fb5-8555-e330c7aa885b",
+      "ended": false,
+      "attributes": [],
+      "target-credit": "",
+      "source-credit": "",
+      "attribute-values": {},
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "sort-name": "Renggli, Simon",
+       "country": null,
+       "id": "3f79e5dd-574e-4799-a02b-4a481b778c79",
+       "name": "Simon Renggli",
+       "disambiguation": ""
+      },
+      "attribute-ids": {},
+      "target-type": "artist",
+      "direction": "backward"
+     },
+     {
+      "begin": null,
+      "end": null,
+      "target-credit": "",
+      "source-credit": "",
+      "type": "design",
+      "ended": false,
+      "type-id": "9c02ea37-7680-4fb5-8555-e330c7aa885b",
+      "attributes": [],
+      "target-type": "artist",
+      "direction": "backward",
+      "attribute-values": {},
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "sort-name": "Shami, Kelly",
+       "country": null,
+       "id": "a91315ce-e7aa-4006-8639-b2a1e7aa86a6",
+       "name": "Kelly Shami",
+       "disambiguation": ""
+      },
+      "attribute-ids": {}
+     },
+     {
+      "end": null,
+      "begin": null,
+      "attributes": [],
+      "type": "mastering",
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "attribute-ids": {},
+      "artist": {
+       "disambiguation": "mastering engineer",
+       "name": "Colin Leonard",
+       "id": "dd11c749-4ef1-4e0c-a527-efe9e6f6c0c8",
+       "sort-name": "Leonard, Colin",
+       "country": "US",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "attribute-values": {},
+      "target-type": "artist",
+      "direction": "backward"
+     },
+     {
+      "attributes": [
+       "task"
+      ],
+      "type": "misc",
+      "ended": false,
+      "type-id": "0b63af5e-85b2-4891-8234-bddab251399d",
+      "target-credit": "",
+      "source-credit": "",
+      "end": null,
+      "begin": null,
+      "artist": {
+       "name": "Sumire Fukuda",
+       "id": "05daa38b-b6ba-413e-b058-d6d7a8bd04c3",
+       "disambiguation": "",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Fukuda, Sumire",
+       "country": null
+      },
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "attribute-values": {
+       "task": "photo editor"
+      },
+      "target-type": "artist",
+      "direction": "backward"
+     },
+     {
+      "end": null,
+      "begin": null,
+      "ended": false,
+      "type-id": "0b63af5e-85b2-4891-8234-bddab251399d",
+      "type": "misc",
+      "attributes": [
+       "task"
+      ],
+      "source-credit": "",
+      "target-credit": "",
+      "attribute-values": {
+       "task": "photo editor"
+      },
+      "artist": {
+       "country": null,
+       "sort-name": "Germida, Laura",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Laura Germida",
+       "id": "2acd8912-c37a-4e0a-bf90-07792516556f"
+      },
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "direction": "backward",
+      "target-type": "artist"
+     },
+     {
+      "target-type": "artist",
+      "direction": "backward",
+      "attribute-values": {
+       "task": "photo editor"
+      },
+      "artist": {
+       "id": "3d97af6f-fa9d-47b9-a9bd-77a4b45fc2c1",
+       "name": "Tyler Johnson",
+       "disambiguation": "photo editor",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "country": null,
+       "sort-name": "Johnson, Tyler"
+      },
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "target-credit": "",
+      "source-credit": "",
+      "type": "misc",
+      "ended": false,
+      "type-id": "0b63af5e-85b2-4891-8234-bddab251399d",
+      "attributes": [
+       "task"
+      ],
+      "begin": null,
+      "end": null
+     },
+     {
+      "attribute-values": {
+       "task": "project manager"
+      },
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "artist": {
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Lawson, Ricky",
+       "country": null,
+       "name": "Ricky Lawson",
+       "id": "438f926e-52c0-4896-a643-ba2a57555f62",
+       "disambiguation": "project manager"
+      },
+      "direction": "backward",
+      "target-type": "artist",
+      "ended": false,
+      "type-id": "0b63af5e-85b2-4891-8234-bddab251399d",
+      "type": "misc",
+      "attributes": [
+       "task"
+      ],
+      "source-credit": "",
+      "target-credit": "",
+      "end": null,
+      "begin": null
+     },
+     {
+      "attribute-values": {
+       "task": "Parkwood head of music & touring"
+      },
+      "artist": {
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": null,
+       "sort-name": "Smith, Damien",
+       "name": "Damien Smith",
+       "id": "5eb6c211-8b21-4e7e-a0f0-4472724a4bbd",
+       "disambiguation": "Parkwood Entertainment"
+      },
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "direction": "backward",
+      "target-type": "artist",
+      "end": null,
+      "begin": null,
+      "ended": false,
+      "type-id": "0b63af5e-85b2-4891-8234-bddab251399d",
+      "type": "misc",
+      "attributes": [
+       "task"
+      ],
+      "source-credit": "",
+      "target-credit": ""
+     },
+     {
+      "target-credit": "",
+      "source-credit": "",
+      "type": "mix",
+      "ended": false,
+      "type-id": "6cc958c0-533b-4540-a281-058fbb941890",
+      "attributes": [],
+      "begin": null,
+      "end": null,
+      "target-type": "artist",
+      "direction": "backward",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "country": null,
+       "sort-name": "White, Stuart",
+       "id": "427e6a1b-c195-4619-80d6-43d2122e9e98",
+       "name": "Stuart White",
+       "disambiguation": ""
+      }
+     },
+     {
+      "source-credit": "",
+      "target-credit": "",
+      "attributes": [],
+      "ended": false,
+      "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf",
+      "type": "photography",
+      "begin": null,
+      "end": null,
+      "direction": "backward",
+      "target-type": "artist",
+      "attribute-ids": {},
+      "artist": {
+       "disambiguation": "",
+       "name": "Carlijn Jacobs",
+       "id": "26783119-e0d4-44df-ab4a-f787eaa02745",
+       "country": "NL",
+       "sort-name": "Jacobs, Carlijn",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "attribute-values": {}
+     },
+     {
+      "begin": null,
+      "end": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf",
+      "type": "photography",
+      "attributes": [],
+      "direction": "backward",
+      "target-type": "artist",
+      "attribute-values": {},
+      "artist": {
+       "id": "c437a5d3-af23-49f7-864e-74ec99609f3a",
+       "name": "Mason Poole",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "country": null,
+       "sort-name": "Poole, Mason"
+      },
+      "attribute-ids": {}
+     },
+     {
+      "artist": {
+       "country": null,
+       "sort-name": "Baker, Lauren",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "creative producer",
+       "name": "Lauren Baker",
+       "id": "9a65d203-8a1b-4e60-bd6d-48c697d4b1de"
+      },
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "attribute-values": {
+       "task": "senior creative producer"
+      },
+      "target-type": "artist",
+      "direction": "backward",
+      "attributes": [
+       "task"
+      ],
+      "type": "producer",
+      "ended": false,
+      "type-id": "8bf377ba-8d71-4ecc-97f2-7bb2d8a2a75f",
+      "target-credit": "",
+      "source-credit": "",
+      "end": null,
+      "begin": null
+     },
+     {
+      "end": null,
+      "begin": null,
+      "type": "producer",
+      "type-id": "8bf377ba-8d71-4ecc-97f2-7bb2d8a2a75f",
+      "ended": false,
+      "attributes": [
+       "executive"
+      ],
+      "target-credit": "Beyoncé Knowles‐Carter",
+      "source-credit": "",
+      "attribute-values": {},
+      "attribute-ids": {
+       "executive": "e0039285-6667-4f94-80d6-aa6520c6d359"
+      },
+      "artist": {
+       "sort-name": "Beyoncé",
+       "country": "US",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Beyoncé",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8"
+      },
+      "target-type": "artist",
+      "direction": "backward"
+     },
+     {
+      "begin": null,
+      "end": null,
+      "target-credit": "",
+      "source-credit": "",
+      "attributes": [
+       "task"
+      ],
+      "type": "producer",
+      "type-id": "8bf377ba-8d71-4ecc-97f2-7bb2d8a2a75f",
+      "ended": false,
+      "target-type": "artist",
+      "direction": "backward",
+      "artist": {
+       "country": null,
+       "sort-name": "Coy, Hillary",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "disambiguation": "",
+       "id": "6f767ad4-1d84-41e1-bb0a-cceefcfb4f2d",
+       "name": "Hillary Coy"
+      },
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "attribute-values": {
+       "task": "creative producer"
+      }
+     },
+     {
+      "end": null,
+      "begin": null,
+      "attributes": [],
+      "type": "discogs",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "url": {
+       "resource": "https://www.discogs.com/release/24037673",
+       "id": "92258774-98e5-4384-aa06-16e1f92681a8"
+      },
+      "attribute-ids": {},
+      "attribute-values": {},
+      "target-type": "url",
+      "direction": "forward"
+     }
+    ],
+    "date": "2022-07-29",
+    "label-info": [
+     {
+      "catalog-number": "19658744502",
+      "label": {
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "name": "Columbia",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e"
+      }
+     },
+     {
+      "catalog-number": "19658744502",
+      "label": {
+       "sort-name": "Parkwood Entertainment",
+       "label-code": null,
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production",
+       "disambiguation": "",
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae",
+       "name": "Parkwood Entertainment"
+      }
+     }
+    ],
+    "disambiguation": "",
+    "title": "RENAISSANCE",
+    "country": "US",
+    "quality": "high",
+    "cover-art-archive": {
+     "front": true,
+     "darkened": false,
+     "back": true,
+     "artwork": true,
+     "count": 24
+    },
+    "barcode": "196587445027",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Beyoncé",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "country": "US",
+       "sort-name": "Beyoncé",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "name": "Beyoncé",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "disambiguation": "",
+     "title": "RENAISSANCE",
+     "secondary-type-ids": [],
+     "first-release-date": "2022-07-29",
+     "primary-type": "Album",
+     "artist-credit": [
+      {
+       "name": "Beyoncé",
+       "joinphrase": "",
+       "artist": {
+        "name": "Beyoncé",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "disambiguation": "",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Beyoncé",
+        "country": "US"
+       }
+      }
+     ],
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-types": []
+    },
+    "packaging": "Digifile",
+    "release-events": [
+     {
+      "area": {
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "disambiguation": "",
+       "name": "United States",
+       "sort-name": "United States",
+       "type-id": null,
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ]
+      },
+      "date": "2022-07-29"
+     }
+    ],
+    "status": "Official",
+    "asin": null,
+    "id": "11e1c7e5-61fd-49a4-8030-1287f8f31a0f",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    }
+   },
+   {
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "type-id": null,
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f"
+      },
+      "date": "2022-07-22"
+     }
+    ],
+    "packaging": "None",
+    "release-group": {
+     "primary-type": "Single",
+     "first-release-date": "2022-06-20",
+     "secondary-type-ids": [],
+     "secondary-types": [],
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "id": "3241b97e-05d8-4810-8474-293f085d7e77",
+     "artist-credit": [
+      {
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "sort-name": "Beyoncé",
+        "country": "US",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "name": "Beyoncé",
+        "disambiguation": ""
+       },
+       "joinphrase": "",
+       "name": "Beyoncé"
+      }
+     ],
+     "title": "BREAK MY SOUL",
+     "disambiguation": ""
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "asin": null,
+    "id": "1cd98f0c-daa4-45b5-b80b-cefb0ff850d4",
+    "quality": "normal",
+    "country": "XW",
+    "title": "BREAK MY SOUL",
+    "relations": [
+     {
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "id": "f0d9a83b-0d7a-4e71-8ee1-dc906d978e19",
+       "resource": "https://open.spotify.com/album/5HVPAGU1Qx7LpZtnr1i8mK"
+      },
+      "source-credit": "",
+      "target-credit": "",
+      "attributes": [],
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "type": "free streaming",
+      "begin": null,
+      "end": null
+     },
+     {
+      "target-credit": "",
+      "source-credit": "",
+      "type": "free streaming",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attributes": [],
+      "begin": null,
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "url": {
+       "id": "75fcb622-fcf4-4a83-97f7-d62bee12c7c6",
+       "resource": "https://www.deezer.com/album/337778727"
+      }
+     },
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "direction": "forward",
+      "target-type": "url",
+      "url": {
+       "resource": "https://music.apple.com/us/album/1635595046",
+       "id": "11bd580d-c4cb-455e-93d6-81323f4606f2"
+      },
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "type": "streaming",
+      "attributes": [],
+      "source-credit": "",
+      "target-credit": "",
+      "end": null,
+      "begin": null
+     },
+     {
+      "url": {
+       "resource": "https://tidal.com/album/238806276",
+       "id": "13e76b73-4a1d-4399-a645-20a20ab434f1"
+      },
+      "attribute-ids": {},
+      "attribute-values": {},
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-credit": "",
+      "source-credit": ""
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "date": "2022-07-22",
+    "label-info": [
+     {
+      "catalog-number": "G010004865489G",
+      "label": {
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "name": "Columbia",
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint"
+      }
+     },
+     {
+      "catalog-number": "G010004865489G",
+      "label": {
+       "disambiguation": "",
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae",
+       "name": "Parkwood Entertainment",
+       "label-code": null,
+       "sort-name": "Parkwood Entertainment",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production"
+      }
+     }
+    ],
+    "disambiguation": "",
+    "cover-art-archive": {
+     "front": true,
+     "darkened": false,
+     "back": false,
+     "artwork": true,
+     "count": 1
+    },
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "Beyoncé",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "disambiguation": "",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "US",
+       "sort-name": "Beyoncé"
+      },
+      "name": "Beyoncé",
+      "joinphrase": ""
+     }
+    ],
+    "barcode": "196589334329"
+   },
+   {
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "disambiguation": "",
+     "title": "RENAISSANCE",
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "",
+        "name": "Beyoncé",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "sort-name": "Beyoncé",
+        "country": "US",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "joinphrase": "",
+       "name": "Beyoncé"
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-types": [],
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0",
+     "first-release-date": "2022-07-29",
+     "secondary-type-ids": [],
+     "primary-type": "Album"
+    },
+    "packaging": "Box",
+    "release-events": [
+     {
+      "area": {
+       "name": "United States",
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type-id": null,
+       "sort-name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98"
+      },
+      "date": "2022"
+     }
+    ],
+    "status": "Official",
+    "asin": null,
+    "id": "322a0ee7-2def-4149-9dbe-49fe0ebfffdf",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "packaging-id": "c1668fc7-8944-4a00-bc3e-46e8d861d211",
+    "relations": [
+     {
+      "attribute-ids": {},
+      "attribute-values": {},
+      "direction": "forward",
+      "target-type": "url",
+      "url": {
+       "id": "7dc16827-9991-423a-97d6-fdb861735956",
+       "resource": "https://www.discogs.com/release/26478590"
+      },
+      "attributes": [],
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "ended": false,
+      "type": "discogs",
+      "source-credit": "",
+      "target-credit": "",
+      "end": null,
+      "begin": null
+     }
+    ],
+    "disambiguation": "collector’s edition, re-issue without slur and Milkshake interpolation",
+    "label-info": [
+     {
+      "catalog-number": "19658719671",
+      "label": {
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "name": "Columbia",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e"
+      }
+     },
+     {
+      "label": {
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "sort-name": "Parkwood Entertainment",
+       "label-code": null,
+       "name": "Parkwood Entertainment",
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae",
+       "disambiguation": ""
+      },
+      "catalog-number": "19658719671"
+     }
+    ],
+    "date": "2022",
+    "title": "RENAISSANCE",
+    "quality": "normal",
+    "country": "US",
+    "cover-art-archive": {
+     "front": true,
+     "darkened": false,
+     "artwork": true,
+     "back": true,
+     "count": 2
+    },
+    "barcode": "196587196714",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Beyoncé",
+      "artist": {
+       "disambiguation": "",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "name": "Beyoncé",
+       "country": "US",
+       "sort-name": "Beyoncé",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person"
+      }
+     }
+    ]
+   },
+   {
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "disambiguation": "",
+     "title": "Hot Summer Party Mix",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "Summer Hits",
+       "artist": {
+        "sort-name": "Various Artists",
+        "country": null,
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "type": "Other",
+        "disambiguation": "add compilations to this artist",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists"
+       }
+      }
+     ],
+     "id": "10b89412-f61a-4dac-80b7-c46f2f9f6848",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "first-release-date": "2023-04-14",
+     "primary-type": "Album"
+    },
+    "packaging": "None",
+    "release-events": [
+     {
+      "area": null,
+      "date": "2023-04-14"
+     }
+    ],
+    "status": "Official",
+    "id": "393109cf-5ef7-4781-844c-ea3bbb0a08bd",
+    "asin": null,
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c",
+       "type": "Reissue Production",
+       "sort-name": "Legacy",
+       "label-code": 2361,
+       "id": "45ffe1d8-92da-4750-9a4a-f42861f46e2c",
+       "name": "Legacy",
+       "disambiguation": "reissue division of Sony Music Entertainment"
+      }
+     }
+    ],
+    "date": "2023-04-14",
+    "disambiguation": "",
+    "relations": [
+     {
+      "url": {
+       "resource": "https://open.spotify.com/album/5FqSRkuSXJ01hmYtMxOUMC",
+       "id": "9d7f7cb5-51ed-46ba-9ff3-a4d205f2324c"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "begin": null,
+      "type": "free streaming",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "attributes": [],
+      "target-credit": "",
+      "source-credit": ""
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "title": "Hot Summer Party Mix",
+    "quality": "normal",
+    "country": null,
+    "barcode": "196871002769",
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "sort-name": "Various Artists",
+       "country": null,
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other"
+      },
+      "name": "Summer Hits",
+      "joinphrase": ""
+     }
+    ],
+    "cover-art-archive": {
+     "front": true,
+     "darkened": false,
+     "artwork": true,
+     "back": false,
+     "count": 1
+    }
+   },
+   {
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "relations": [
+     {
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "url": {
+       "id": "33257c67-47c0-4497-8feb-52482b96387e",
+       "resource": "https://www.discogs.com/release/24033005"
+      },
+      "source-credit": "",
+      "target-credit": "",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "ended": false,
+      "type": "discogs",
+      "attributes": [],
+      "begin": null,
+      "end": null
+     }
+    ],
+    "date": "2022-07-29",
+    "label-info": [
+     {
+      "catalog-number": "19658744502",
+      "label": {
+       "label-code": 162,
+       "sort-name": "Columbia",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "name": "Columbia"
+      }
+     },
+     {
+      "catalog-number": "19658744502",
+      "label": {
+       "disambiguation": "",
+       "name": "Parkwood Entertainment",
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae",
+       "label-code": null,
+       "sort-name": "Parkwood Entertainment",
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d"
+      }
+     },
+     {
+      "catalog-number": "19658744502",
+      "label": {
+       "label-code": 10746,
+       "sort-name": "Sony Music",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment",
+       "name": "Sony Music",
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af"
+      }
+     }
+    ],
+    "disambiguation": "",
+    "title": "RENAISSANCE",
+    "quality": "normal",
+    "country": "XE",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "artwork": true,
+     "back": false,
+     "count": 1
+    },
+    "barcode": "196587445027",
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Beyoncé",
+       "country": "US",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Beyoncé",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8"
+      },
+      "name": "Beyoncé",
+      "joinphrase": ""
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging": "Gatefold Cover",
+    "release-group": {
+     "title": "RENAISSANCE",
+     "disambiguation": "",
+     "primary-type": "Album",
+     "secondary-type-ids": [],
+     "first-release-date": "2022-07-29",
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "Beyoncé",
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "disambiguation": "",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "name": "Beyoncé"
+       },
+       "joinphrase": "",
+       "name": "Beyoncé"
+      }
+     ]
+    },
+    "release-events": [
+     {
+      "area": {
+       "name": "Europe",
+       "disambiguation": "",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "type": null,
+       "sort-name": "Europe",
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a"
+      },
+      "date": "2022-07-29"
+     }
+    ],
+    "status": "Official",
+    "asin": null,
+    "id": "3d3b6aac-50a5-4c98-873a-0fb503869e0e",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    }
+   },
+   {
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "back": false,
+     "front": true,
+     "darkened": false
+    },
+    "barcode": "0196587445027",
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "sort-name": "Beyoncé",
+       "country": "US",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "name": "Beyoncé",
+       "disambiguation": ""
+      },
+      "name": "Beyoncé",
+      "joinphrase": ""
+     }
+    ],
+    "country": "AU",
+    "quality": "normal",
+    "relations": [
+     {
+      "url": {
+       "resource": "https://www.discogs.com/release/24031916",
+       "id": "3e808705-4b2d-41e7-80d2-61ed94a54755"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "begin": null,
+      "type": "discogs",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "ended": false,
+      "attributes": [],
+      "target-credit": "",
+      "source-credit": ""
+     }
+    ],
+    "packaging-id": null,
+    "label-info": [
+     {
+      "catalog-number": "19658744502",
+      "label": {
+       "name": "Columbia",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 162,
+       "sort-name": "Columbia"
+      }
+     },
+     {
+      "label": {
+       "sort-name": "Parkwood Entertainment",
+       "label-code": null,
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production",
+       "disambiguation": "",
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae",
+       "name": "Parkwood Entertainment"
+      },
+      "catalog-number": "19658744502"
+     },
+     {
+      "catalog-number": "19658744502",
+      "label": {
+       "sort-name": "Sony Music",
+       "label-code": 10746,
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment",
+       "name": "Sony Music",
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af"
+      }
+     }
+    ],
+    "date": "2022-07-29",
+    "disambiguation": "",
+    "title": "RENAISSANCE",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "asin": null,
+    "id": "44da45b6-03f3-4008-81d4-23a1227cf9a9",
+    "release-events": [
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "AU"
+       ],
+       "type": null,
+       "type-id": null,
+       "sort-name": "Australia",
+       "name": "Australia",
+       "disambiguation": "",
+       "id": "106e0bec-b638-3b37-b731-f53d507dc00e"
+      },
+      "date": "2022-07-29"
+     }
+    ],
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "title": "RENAISSANCE",
+     "disambiguation": "",
+     "primary-type": "Album",
+     "secondary-type-ids": [],
+     "first-release-date": "2022-07-29",
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "sort-name": "Beyoncé",
+        "country": "US",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "name": "Beyoncé",
+        "disambiguation": ""
+       },
+       "joinphrase": "",
+       "name": "Beyoncé"
+      }
+     ]
+    },
+    "packaging": null
+   },
+   {
+    "asin": null,
+    "id": "45cee9e4-5840-4e49-8ce5-8e3a314b355f",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "release-group": {
+     "title": "BREAK MY SOUL",
+     "disambiguation": "",
+     "id": "3241b97e-05d8-4810-8474-293f085d7e77",
+     "secondary-types": [],
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "artist-credit": [
+      {
+       "name": "Beyoncé",
+       "joinphrase": "",
+       "artist": {
+        "sort-name": "Beyoncé",
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "disambiguation": "",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "name": "Beyoncé"
+       }
+      }
+     ],
+     "primary-type": "Single",
+     "secondary-type-ids": [],
+     "first-release-date": "2022-06-20"
+    },
+    "packaging": "None",
+    "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
+    "status": "Withdrawn",
+    "release-events": [
+     {
+      "date": "2022-06-20",
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "sort-name": "[Worldwide]",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "disambiguation": "",
+       "name": "[Worldwide]"
+      }
+     }
+    ],
+    "cover-art-archive": {
+     "artwork": true,
+     "back": false,
+     "darkened": false,
+     "front": true,
+     "count": 2
+    },
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "country": "US",
+       "sort-name": "Beyoncé",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "name": "Beyoncé",
+       "disambiguation": ""
+      },
+      "name": "Beyoncé",
+      "joinphrase": ""
+     }
+    ],
+    "barcode": "196589261557",
+    "title": "BREAK MY SOUL",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "relations": [
+     {
+      "attributes": [],
+      "type": "free streaming",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": true,
+      "target-credit": "",
+      "source-credit": "",
+      "end": "2021-06-21",
+      "begin": null,
+      "attribute-ids": {},
+      "attribute-values": {},
+      "target-type": "url",
+      "direction": "forward",
+      "url": {
+       "id": "0ad079a1-86f3-4677-bcf7-1eef76c1de2f",
+       "resource": "https://www.deezer.com/album/328981167"
+      }
+     },
+     {
+      "source-credit": "",
+      "target-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": true,
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "end": "2022-06-21",
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://open.spotify.com/album/5JgCaA43ECaGeqbPEo6WUP",
+       "id": "5655a0b8-c1ac-4f4d-98c5-329e79743fd5"
+      }
+     },
+     {
+      "url": {
+       "id": "9bbef295-33c9-4ec3-8b42-db0e72b9f4d1",
+       "resource": "https://mora.jp/package/43000087/G010004845527Y/"
+      },
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "begin": null,
+      "end": "2022-06-23",
+      "target-credit": "",
+      "source-credit": "",
+      "type": "purchase for download",
+      "ended": true,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attributes": []
+     },
+     {
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "url": {
+       "id": "af2a9346-006b-46d4-a0f8-36ef3daf661d",
+       "resource": "https://tidal.com/album/234490134"
+      },
+      "target-credit": "",
+      "source-credit": "",
+      "type": "streaming",
+      "ended": true,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attributes": [],
+      "begin": null,
+      "end": "2022-06-21"
+     }
+    ],
+    "label-info": [
+     {
+      "label": {
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "name": "Columbia"
+      },
+      "catalog-number": "G010004845527Y"
+     },
+     {
+      "catalog-number": "G010004845527Y",
+      "label": {
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae",
+       "name": "Parkwood Entertainment",
+       "disambiguation": "",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production",
+       "label-code": null,
+       "sort-name": "Parkwood Entertainment"
+      }
+     }
+    ],
+    "date": "2022-06-20",
+    "disambiguation": "original cover art",
+    "country": "XW",
+    "quality": "normal"
+   },
+   {
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "name": "Europe",
+       "sort-name": "Europe",
+       "type-id": null,
+       "type": null,
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a"
+      },
+      "date": "2022-07-29"
+     },
+     {
+      "area": {
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "disambiguation": "",
+       "name": "United States",
+       "sort-name": "United States",
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type-id": null
+      },
+      "date": "2022-07-29"
+     }
+    ],
+    "release-group": {
+     "title": "RENAISSANCE",
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-types": [],
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0",
+     "artist-credit": [
+      {
+       "name": "Beyoncé",
+       "joinphrase": "",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "US",
+        "sort-name": "Beyoncé",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "name": "Beyoncé",
+        "disambiguation": ""
+       }
+      }
+     ],
+     "primary-type": "Album",
+     "first-release-date": "2022-07-29",
+     "secondary-type-ids": []
+    },
+    "packaging": "Box",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "id": "4e5de776-b9aa-4c5f-86d0-2eb2a6092b74",
+    "asin": null,
+    "country": "XE",
+    "quality": "normal",
+    "title": "RENAISSANCE",
+    "disambiguation": "box set",
+    "label-info": [
+     {
+      "catalog-number": "19658744502",
+      "label": {
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 162,
+       "sort-name": "Columbia",
+       "name": "Columbia",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX"
+      }
+     },
+     {
+      "label": {
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "label-code": null,
+       "sort-name": "Parkwood Entertainment",
+       "name": "Parkwood Entertainment",
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae",
+       "disambiguation": ""
+      },
+      "catalog-number": "19658744502"
+     },
+     {
+      "catalog-number": "19658744502",
+      "label": {
+       "label-code": 10746,
+       "sort-name": "Sony Music",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment",
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af",
+       "name": "Sony Music"
+      }
+     }
+    ],
+    "date": "2022-07-29",
+    "packaging-id": "c1668fc7-8944-4a00-bc3e-46e8d861d211",
+    "relations": [
+     {
+      "type": "discogs",
+      "ended": false,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attributes": [],
+      "target-credit": "",
+      "source-credit": "",
+      "end": null,
+      "begin": null,
+      "attribute-values": {},
+      "attribute-ids": {},
+      "target-type": "url",
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.discogs.com/release/26157920",
+       "id": "6d8f764d-f27d-4371-8294-8c532b555826"
+      }
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Beyoncé",
+      "joinphrase": "",
+      "artist": {
+       "name": "Beyoncé",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "disambiguation": "",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "US",
+       "sort-name": "Beyoncé"
+      }
+     }
+    ],
+    "barcode": "196587486327",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "artwork": true,
+     "count": 1
+    }
+   },
+   {
+    "packaging": "None",
+    "release-group": {
+     "secondary-type-ids": [],
+     "first-release-date": "2022-07-29",
+     "primary-type": "Album",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "Beyoncé",
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US",
+        "sort-name": "Beyoncé",
+        "name": "Beyoncé",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "disambiguation": ""
+       }
+      }
+     ],
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0",
+     "secondary-types": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "disambiguation": "",
+     "title": "RENAISSANCE"
+    },
+    "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
+    "status": "Withdrawn",
+    "release-events": [
+     {
+      "area": {
+       "id": "a63fbc7f-af00-33c7-8616-3e86df9fc16b",
+       "name": "Iran",
+       "disambiguation": "",
+       "type-id": null,
+       "type": null,
+       "iso-3166-1-codes": [
+        "IR"
+       ],
+       "sort-name": "Iran"
+      },
+      "date": "2022-07-29"
+     }
+    ],
+    "asin": null,
+    "id": "69702c27-6c5d-47b3-8959-d94556008900",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "title": "RENAISSANCE",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "relations": [
+     {
+      "url": {
+       "resource": "https://beelody.com/71081/",
+       "id": "b125cf1e-a7c8-4a05-bbc4-57ddfe0afd5a"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "target-type": "url",
+      "direction": "forward",
+      "end": "2022-08-02",
+      "begin": null,
+      "type": "purchase for download",
+      "ended": true,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attributes": [],
+      "target-credit": "",
+      "source-credit": ""
+     }
+    ],
+    "date": "2022-07-29",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "name": "Columbia",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 162,
+       "sort-name": "Columbia"
+      }
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "",
+       "name": "Parkwood Entertainment",
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae",
+       "label-code": null,
+       "sort-name": "Parkwood Entertainment",
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d"
+      }
+     }
+    ],
+    "disambiguation": "explicit",
+    "quality": "normal",
+    "country": "IR",
+    "cover-art-archive": {
+     "count": 1,
+     "back": false,
+     "artwork": true,
+     "front": true,
+     "darkened": false
+    },
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Beyoncé",
+       "country": "US",
+       "name": "Beyoncé",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "disambiguation": ""
+      },
+      "joinphrase": "",
+      "name": "Beyoncé"
+     }
+    ],
+    "barcode": null
+   },
+   {
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Beyoncé",
+      "artist": {
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "US",
+       "sort-name": "Beyoncé",
+       "name": "Beyoncé",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "barcode": "196589363558",
+    "cover-art-archive": {
+     "count": 1,
+     "darkened": false,
+     "front": true,
+     "artwork": true,
+     "back": false
+    },
+    "quality": "normal",
+    "country": "CN",
+    "title": "RENAISSANCE",
+    "date": "2022-07-29",
+    "label-info": [
+     {
+      "catalog-number": "G010004872024W",
+      "label": {
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "name": "Columbia",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "label-code": 162,
+       "sort-name": "Columbia"
+      }
+     },
+     {
+      "catalog-number": "G010004872024W",
+      "label": {
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae",
+       "name": "Parkwood Entertainment",
+       "disambiguation": "",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production",
+       "label-code": null,
+       "sort-name": "Parkwood Entertainment"
+      }
+     }
+    ],
+    "disambiguation": "explicit",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "relations": [
+     {
+      "url": {
+       "resource": "https://www.deezer.com/album/340812527",
+       "id": "674f4c18-d3a2-48bb-9b02-14bc2f559cd2"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "target-type": "url",
+      "direction": "forward",
+      "end": "2022-08-02",
+      "begin": null,
+      "type": "free streaming",
+      "ended": true,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attributes": [],
+      "target-credit": "",
+      "source-credit": ""
+     },
+     {
+      "attributes": [],
+      "ended": true,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "type": "streaming",
+      "source-credit": "",
+      "target-credit": "",
+      "end": "2022-08-02",
+      "begin": null,
+      "attribute-ids": {},
+      "attribute-values": {},
+      "direction": "forward",
+      "target-type": "url",
+      "url": {
+       "resource": "https://music.apple.com/cn/album/1637148265",
+       "id": "aa2621c3-7329-45f5-b6b0-4da4a14525a7"
+      }
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "id": "718002c3-5e59-4e17-920f-bf24e1d2c231",
+    "asin": null,
+    "status": "Withdrawn",
+    "release-events": [
+     {
+      "area": {
+       "name": "China",
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "CN"
+       ],
+       "type": null,
+       "type-id": null,
+       "sort-name": "China",
+       "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0"
+      },
+      "date": "2022-07-29"
+     }
+    ],
+    "packaging": "None",
+    "release-group": {
+     "title": "RENAISSANCE",
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-types": [],
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0",
+     "artist-credit": [
+      {
+       "artist": {
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "name": "Beyoncé",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "sort-name": "Beyoncé",
+        "country": "US"
+       },
+       "name": "Beyoncé",
+       "joinphrase": ""
+      }
+     ],
+     "primary-type": "Album",
+     "first-release-date": "2022-07-29",
+     "secondary-type-ids": []
+    },
+    "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b"
+   },
+   {
+    "status": "Withdrawn",
+    "release-events": [
+     {
+      "date": "2022-07-29",
+      "area": {
+       "sort-name": "China",
+       "type": null,
+       "iso-3166-1-codes": [
+        "CN"
+       ],
+       "type-id": null,
+       "disambiguation": "",
+       "name": "China",
+       "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0"
+      }
+     }
+    ],
+    "release-group": {
+     "primary-type": "Album",
+     "first-release-date": "2022-07-29",
+     "secondary-type-ids": [],
+     "secondary-types": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0",
+     "artist-credit": [
+      {
+       "artist": {
+        "name": "Beyoncé",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "disambiguation": "",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Beyoncé",
+        "country": "US"
+       },
+       "name": "Beyoncé",
+       "joinphrase": ""
+      }
+     ],
+     "title": "RENAISSANCE",
+     "disambiguation": ""
+    },
+    "packaging": "None",
+    "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "id": "7e0b6f12-9867-46e1-8d25-36cd4814f4ea",
+    "asin": null,
+    "quality": "normal",
+    "country": "CN",
+    "title": "RENAISSANCE",
+    "label-info": [
+     {
+      "label": {
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "name": "Columbia",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX"
+      },
+      "catalog-number": "G010004872062K"
+     },
+     {
+      "label": {
+       "label-code": null,
+       "sort-name": "Parkwood Entertainment",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production",
+       "disambiguation": "",
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae",
+       "name": "Parkwood Entertainment"
+      },
+      "catalog-number": "G010004872062K"
+     }
+    ],
+    "disambiguation": "clean",
+    "date": "2022-07-29",
+    "relations": [
+     {
+      "attributes": [],
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": true,
+      "type": "free streaming",
+      "source-credit": "",
+      "target-credit": "",
+      "end": "2022-08-02",
+      "begin": null,
+      "attribute-ids": {},
+      "attribute-values": {},
+      "direction": "forward",
+      "target-type": "url",
+      "url": {
+       "id": "2b088228-d5cd-4cbf-a6b2-b429f6a179b6",
+       "resource": "https://www.deezer.com/album/340812237"
+      }
+     },
+     {
+      "url": {
+       "resource": "https://music.apple.com/cn/album/1637139124",
+       "id": "ae7b0367-fbf8-4540-944c-d829efd617d8"
+      },
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "begin": null,
+      "end": "2022-08-02",
+      "source-credit": "",
+      "target-credit": "",
+      "attributes": [],
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": true,
+      "type": "streaming"
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "barcode": "196589363695",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Beyoncé",
+      "artist": {
+       "disambiguation": "",
+       "name": "Beyoncé",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "sort-name": "Beyoncé",
+       "country": "US",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      }
+     }
+    ],
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "back": false,
+     "front": true,
+     "darkened": false
+    }
+   },
+   {
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "id": "9086ee21-d528-44d0-98d3-a1d827555b32",
+    "asin": null,
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "2022-08-02",
+      "area": {
+       "disambiguation": "",
+       "name": "China",
+       "sort-name": "China",
+       "iso-3166-1-codes": [
+        "CN"
+       ],
+       "type": null,
+       "type-id": null,
+       "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0"
+      }
+     }
+    ],
+    "release-group": {
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "sort-name": "Beyoncé",
+        "country": "US",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "name": "Beyoncé",
+        "disambiguation": ""
+       },
+       "name": "Beyoncé",
+       "joinphrase": ""
+      }
+     ],
+     "primary-type": "Album",
+     "secondary-type-ids": [],
+     "first-release-date": "2022-07-29",
+     "title": "RENAISSANCE",
+     "disambiguation": ""
+    },
+    "packaging": "None",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "barcode": "196589363695",
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "name": "Beyoncé",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "country": "US",
+       "sort-name": "Beyoncé"
+      },
+      "name": "Beyoncé",
+      "joinphrase": ""
+     }
+    ],
+    "cover-art-archive": {
+     "count": 1,
+     "darkened": false,
+     "front": true,
+     "artwork": true,
+     "back": false
+    },
+    "quality": "normal",
+    "country": "CN",
+    "title": "RENAISSANCE",
+    "date": "2022-08-02",
+    "label-info": [
+     {
+      "label": {
+       "label-code": 162,
+       "sort-name": "Columbia",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "name": "Columbia"
+      },
+      "catalog-number": "G010004872062K"
+     },
+     {
+      "catalog-number": "G010004872062K",
+      "label": {
+       "disambiguation": "",
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae",
+       "name": "Parkwood Entertainment",
+       "sort-name": "Parkwood Entertainment",
+       "label-code": null,
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production"
+      }
+     }
+    ],
+    "disambiguation": "clean, re-issue without slur and Milkshake interpolation",
+    "relations": [
+     {
+      "target-credit": "",
+      "source-credit": "",
+      "type": "free streaming",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "attributes": [],
+      "begin": null,
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://www.deezer.com/album/340812237",
+       "id": "2b088228-d5cd-4cbf-a6b2-b429f6a179b6"
+      }
+     },
+     {
+      "begin": null,
+      "end": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "resource": "https://music.apple.com/cn/album/1637139124",
+       "id": "ae7b0367-fbf8-4540-944c-d829efd617d8"
+      },
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-values": {},
+      "attribute-ids": {}
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b"
+   },
+   {
+    "release-group": {
+     "disambiguation": "",
+     "title": "RENAISSANCE",
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "",
+        "name": "Beyoncé",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "country": "US",
+        "sort-name": "Beyoncé",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "joinphrase": "",
+       "name": "Beyoncé"
+      }
+     ],
+     "secondary-types": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0",
+     "first-release-date": "2022-07-29",
+     "secondary-type-ids": [],
+     "primary-type": "Album"
+    },
+    "packaging": "None",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "id": "7c81bb69-a99b-3487-b6d4-0f76d7a29ca0",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "CN"
+       ],
+       "type": null,
+       "sort-name": "China",
+       "name": "China",
+       "disambiguation": ""
+      },
+      "date": "2022-08-02"
+     }
+    ],
+    "id": "982394cf-48d5-4760-b3a3-4bd5dd62121f",
+    "asin": null,
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "title": "RENAISSANCE",
+    "date": "2022-08-02",
+    "label-info": [
+     {
+      "catalog-number": "G010004872024W",
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "name": "Columbia",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX"
+      }
+     },
+     {
+      "catalog-number": "G010004872024W",
+      "label": {
+       "name": "Parkwood Entertainment",
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae",
+       "disambiguation": "",
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "label-code": null,
+       "sort-name": "Parkwood Entertainment"
+      }
+     }
+    ],
+    "disambiguation": "explicit, re-issue without slur and Milkshake interpolation",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "relations": [
+     {
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "id": "674f4c18-d3a2-48bb-9b02-14bc2f559cd2",
+       "resource": "https://www.deezer.com/album/340812527"
+      },
+      "target-credit": "",
+      "source-credit": "",
+      "attributes": [],
+      "type": "free streaming",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "begin": null,
+      "end": null
+     },
+     {
+      "attribute-ids": {},
+      "attribute-values": {},
+      "direction": "forward",
+      "target-type": "url",
+      "url": {
+       "id": "aa2621c3-7329-45f5-b6b0-4da4a14525a7",
+       "resource": "https://music.apple.com/cn/album/1637148265"
+      },
+      "attributes": [],
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "type": "streaming",
+      "source-credit": "",
+      "target-credit": "",
+      "end": null,
+      "begin": null
+     }
+    ],
+    "quality": "normal",
+    "country": "CN",
+    "barcode": "196589363558",
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "name": "Beyoncé",
+       "sort-name": "Beyoncé",
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person"
+      },
+      "joinphrase": "",
+      "name": "Beyoncé"
+     }
+    ],
+    "cover-art-archive": {
+     "front": true,
+     "darkened": false,
+     "back": false,
+     "artwork": true,
+     "count": 1
+    }
+   },
+   {
+    "artist-credit": [
+     {
+      "name": "Beyoncé",
+      "joinphrase": "",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "country": "US",
+       "sort-name": "Beyoncé",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "name": "Beyoncé",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "barcode": null,
+    "cover-art-archive": {
+     "back": false,
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "count": 1
+    },
+    "quality": "normal",
+    "country": "IR",
+    "title": "RENAISSANCE",
+    "date": "2022-08-02",
+    "label-info": [
+     {
+      "label": {
+       "name": "Columbia",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 162,
+       "sort-name": "Columbia"
+      },
+      "catalog-number": null
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "",
+       "name": "Parkwood Entertainment",
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae",
+       "label-code": null,
+       "sort-name": "Parkwood Entertainment",
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d"
+      }
+     }
+    ],
+    "disambiguation": "explicit, re-issue without slur and Milkshake interpolation",
+    "relations": [
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "type": "purchase for download",
+      "attributes": [],
+      "source-credit": "",
+      "target-credit": "",
+      "end": null,
+      "begin": null,
+      "attribute-values": {},
+      "attribute-ids": {},
+      "direction": "forward",
+      "target-type": "url",
+      "url": {
+       "id": "b125cf1e-a7c8-4a05-bbc4-57ddfe0afd5a",
+       "resource": "https://beelody.com/71081/"
+      }
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "id": "a319ff79-8bd7-4677-b41d-e7ae17920ac4",
+    "asin": null,
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "id": "a63fbc7f-af00-33c7-8616-3e86df9fc16b",
+       "sort-name": "Iran",
+       "type": null,
+       "iso-3166-1-codes": [
+        "IR"
+       ],
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Iran"
+      },
+      "date": "2022-08-02"
+     }
+    ],
+    "release-group": {
+     "disambiguation": "",
+     "title": "RENAISSANCE",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "Beyoncé",
+       "artist": {
+        "disambiguation": "",
+        "name": "Beyoncé",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "sort-name": "Beyoncé",
+        "country": "US",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       }
+      }
+     ],
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-types": [],
+     "secondary-type-ids": [],
+     "first-release-date": "2022-07-29",
+     "primary-type": "Album"
+    },
+    "packaging": "None",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   },
+   {
+    "artist-credit": [
+     {
+      "name": "Beyoncé",
+      "joinphrase": "",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "sort-name": "Beyoncé",
+       "country": "US",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "name": "Beyoncé",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "barcode": "196589344267",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "artwork": true,
+     "count": 1
+    },
+    "quality": "normal",
+    "country": null,
+    "label-info": [
+     {
+      "catalog-number": "G010004868326X",
+      "label": {
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "name": "Columbia",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "sort-name": "Columbia",
+       "label-code": 162
+      }
+     },
+     {
+      "catalog-number": "G010004868326X",
+      "label": {
+       "sort-name": "Parkwood Entertainment",
+       "label-code": null,
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "",
+       "name": "Parkwood Entertainment",
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae"
+      }
+     }
+    ],
+    "disambiguation": "clean",
+    "date": "2022-07-29",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "relations": [
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "direction": "forward",
+      "target-type": "url",
+      "url": {
+       "resource": "https://open.spotify.com/album/3ctW8o8ABBCNWWkdIvEGgV",
+       "id": "a9da024a-6350-40c0-9039-22c246839c9e"
+      },
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "type": "free streaming",
+      "attributes": [],
+      "source-credit": "",
+      "target-credit": "",
+      "end": null,
+      "begin": null
+     },
+     {
+      "url": {
+       "resource": "https://www.deezer.com/album/340072867",
+       "id": "da37429f-1aaa-473c-81f7-19d2f998c35c"
+      },
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "begin": null,
+      "end": null,
+      "source-credit": "",
+      "target-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "type": "free streaming",
+      "attributes": []
+     },
+     {
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "url": {
+       "id": "08bfd5a6-76f7-423a-a98a-28b40bf79d13",
+       "resource": "https://mora.jp/package/43000087/G010004868326X/"
+      },
+      "source-credit": "",
+      "target-credit": "",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "end": null
+     },
+     {
+      "source-credit": "",
+      "target-credit": "",
+      "attributes": [],
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "type": "streaming",
+      "begin": null,
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "id": "1a55a3cc-ccdb-48db-b52e-732b4e23f148",
+       "resource": "https://music.apple.com/us/album/1636789969"
+      }
+     }
+    ],
+    "title": "RENAISSANCE",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "id": "adc8b9d0-4f39-4251-a7bd-3b37cc7fe876",
+    "asin": null,
+    "release-events": [
+     {
+      "date": "2022-07-29",
+      "area": null
+     }
+    ],
+    "status": "Withdrawn",
+    "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
+    "release-group": {
+     "disambiguation": "",
+     "title": "RENAISSANCE",
+     "first-release-date": "2022-07-29",
+     "secondary-type-ids": [],
+     "primary-type": "Album",
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "Beyoncé",
+        "country": "US",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Beyoncé",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8"
+       },
+       "name": "Beyoncé",
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-types": [],
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0"
+    },
+    "packaging": "None"
+   },
+   {
+    "barcode": null,
+    "artist-credit": [
+     {
+      "artist": {
+       "country": "US",
+       "sort-name": "Beyoncé",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Beyoncé",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8"
+      },
+      "joinphrase": "",
+      "name": "Beyoncé"
+     }
+    ],
+    "cover-art-archive": {
+     "count": 0,
+     "back": false,
+     "artwork": false,
+     "front": false,
+     "darkened": false
+    },
+    "country": null,
+    "quality": "normal",
+    "title": "RENAISSANCE",
+    "disambiguation": "",
+    "label-info": [],
+    "date": "2022-07-30",
+    "packaging-id": null,
+    "relations": [],
+    "text-representation": {
+     "language": null,
+     "script": null
+    },
+    "id": "aeb17c80-1c03-4f8f-934e-98f1a87d1087",
+    "asin": null,
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "2022-07-30",
+      "area": null
+     }
+    ],
+    "release-group": {
+     "primary-type": "Album",
+     "secondary-type-ids": [],
+     "first-release-date": "2022-07-29",
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0",
+     "secondary-types": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Beyoncé",
+        "country": "US",
+        "name": "Beyoncé",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "disambiguation": ""
+       },
+       "joinphrase": "",
+       "name": "Beyoncé"
+      }
+     ],
+     "title": "RENAISSANCE",
+     "disambiguation": ""
+    },
+    "packaging": null,
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   },
+   {
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type": null,
+       "sort-name": "[Worldwide]"
+      },
+      "date": "2022-06-21"
+     }
+    ],
+    "release-group": {
+     "artist-credit": [
+      {
+       "name": "Beyoncé",
+       "joinphrase": "",
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Beyoncé",
+        "country": "US",
+        "name": "Beyoncé",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "disambiguation": ""
+       }
+      }
+     ],
+     "secondary-types": [],
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "id": "3241b97e-05d8-4810-8474-293f085d7e77",
+     "first-release-date": "2022-06-20",
+     "secondary-type-ids": [],
+     "primary-type": "Single",
+     "disambiguation": "",
+     "title": "BREAK MY SOUL"
+    },
+    "packaging": "None",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "asin": null,
+    "id": "d52de34d-dd7b-42f9-b44c-df9552983ef9",
+    "country": "XW",
+    "quality": "normal",
+    "title": "BREAK MY SOUL",
+    "relations": [
+     {
+      "target-credit": "",
+      "source-credit": "",
+      "type": "free streaming",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attributes": [],
+      "begin": null,
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "url": {
+       "id": "5655a0b8-c1ac-4f4d-98c5-329e79743fd5",
+       "resource": "https://open.spotify.com/album/5JgCaA43ECaGeqbPEo6WUP"
+      }
+     },
+     {
+      "url": {
+       "id": "0ad079a1-86f3-4677-bcf7-1eef76c1de2f",
+       "resource": "https://www.deezer.com/album/328981167"
+      },
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "begin": null,
+      "end": null,
+      "target-credit": "",
+      "source-credit": "",
+      "type": "free streaming",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attributes": []
+     },
+     {
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "type": "purchase for download",
+      "attributes": [],
+      "source-credit": "",
+      "target-credit": "",
+      "end": null,
+      "begin": "2022-06-23",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "direction": "forward",
+      "target-type": "url",
+      "url": {
+       "resource": "https://mora.jp/package/43000087/G010004845527Y/",
+       "id": "9bbef295-33c9-4ec3-8b42-db0e72b9f4d1"
+      }
+     },
+     {
+      "type": "streaming",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attributes": [],
+      "target-credit": "",
+      "source-credit": "",
+      "end": null,
+      "begin": null,
+      "attribute-values": {},
+      "attribute-ids": {},
+      "target-type": "url",
+      "direction": "forward",
+      "url": {
+       "id": "af2a9346-006b-46d4-a0f8-36ef3daf661d",
+       "resource": "https://tidal.com/album/234490134"
+      }
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "disambiguation": "",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "name": "Columbia",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "label-code": 162,
+       "sort-name": "Columbia",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      },
+      "catalog-number": "G010004845527Y"
+     },
+     {
+      "catalog-number": "G010004845527Y",
+      "label": {
+       "disambiguation": "",
+       "name": "Parkwood Entertainment",
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae",
+       "label-code": null,
+       "sort-name": "Parkwood Entertainment",
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d"
+      }
+     }
+    ],
+    "date": "2022-06-21",
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "back": false,
+     "front": true,
+     "darkened": false
+    },
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Beyoncé",
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "disambiguation": "",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "name": "Beyoncé"
+      },
+      "name": "Beyoncé",
+      "joinphrase": ""
+     }
+    ],
+    "barcode": "196589261557"
+   },
+   {
+    "title": "ルネッサンス",
+    "disambiguation": "",
+    "label-info": [
+     {
+      "catalog-number": "SICP-6483",
+      "label": {
+       "disambiguation": "Japanese TEXTLESS boxed Walking Eye imprint",
+       "id": "c9a4ea86-7611-4fff-9f4f-41f18be7e14b",
+       "name": "Sony Records International",
+       "sort-name": "Sony Records International",
+       "label-code": null,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint"
+      }
+     }
+    ],
+    "date": "2022-09-14",
+    "relations": [
+     {
+      "end": null,
+      "begin": null,
+      "type": "discogs",
+      "ended": false,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attributes": [],
+      "target-credit": "",
+      "source-credit": "",
+      "url": {
+       "id": "4c8180ed-eaa8-4abe-a7f3-5cf7229dbd16",
+       "resource": "https://www.discogs.com/release/24508745"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "target-type": "url",
+      "direction": "forward"
+     }
+    ],
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "quality": "normal",
+    "country": "JP",
+    "barcode": "4547366579758",
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "country": "US",
+       "sort-name": "Beyoncé",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "name": "Beyoncé",
+       "disambiguation": ""
+      },
+      "name": "ビヨンセ",
+      "joinphrase": ""
+     }
+    ],
+    "cover-art-archive": {
+     "count": 2,
+     "back": true,
+     "artwork": true,
+     "darkened": false,
+     "front": true
+    },
+    "packaging": "Gatefold Cover",
+    "release-group": {
+     "disambiguation": "",
+     "title": "RENAISSANCE",
+     "secondary-type-ids": [],
+     "first-release-date": "2022-07-29",
+     "primary-type": "Album",
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "Beyoncé",
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "disambiguation": "",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "name": "Beyoncé"
+       },
+       "joinphrase": "",
+       "name": "Beyoncé"
+      }
+     ],
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0",
+     "secondary-types": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "name": "Japan",
+       "sort-name": "Japan",
+       "type-id": null,
+       "type": null,
+       "iso-3166-1-codes": [
+        "JP"
+       ],
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c"
+      },
+      "date": "2022-09-14"
+     }
+    ],
+    "id": "dc15d1e2-d72b-42c8-a70d-2666f8c77925",
+    "asin": null,
+    "text-representation": {
+     "script": "Jpan",
+     "language": "eng"
+    }
+   },
+   {
+    "country": "TW",
+    "quality": "normal",
+    "title": "潮流復興",
+    "disambiguation": "",
+    "label-info": [
+     {
+      "label": {
+       "name": "Columbia",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "sort-name": "Columbia",
+       "label-code": 162
+      },
+      "catalog-number": "19658744502"
+     },
+     {
+      "label": {
+       "sort-name": "Parkwood Entertainment",
+       "label-code": null,
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "",
+       "name": "Parkwood Entertainment",
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae"
+      },
+      "catalog-number": "19658744502"
+     },
+     {
+      "label": {
+       "name": "Sony Music",
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af",
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "sort-name": "Sony Music",
+       "label-code": 10746
+      },
+      "catalog-number": "19658744502"
+     }
+    ],
+    "date": "2022-08-12",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "relations": [
+     {
+      "url": {
+       "id": "b250335a-47a3-45c8-ad3a-c64579a5d38b",
+       "resource": "https://www.discogs.com/release/24243806"
+      },
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "begin": null,
+      "end": null,
+      "source-credit": "",
+      "target-credit": "",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "ended": false,
+      "type": "discogs",
+      "attributes": []
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Beyoncé",
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "disambiguation": "",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "name": "Beyoncé"
+      },
+      "joinphrase": "",
+      "name": "碧昂絲"
+     }
+    ],
+    "barcode": "196589246974",
+    "cover-art-archive": {
+     "front": true,
+     "darkened": false,
+     "artwork": true,
+     "back": true,
+     "count": 2
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "name": "Taiwan",
+       "disambiguation": "",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "TW"
+       ],
+       "type": null,
+       "sort-name": "Taiwan",
+       "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+       "iso-3166-2-codes": [
+        "CN-71"
+       ]
+      },
+      "date": "2022-08-12"
+     }
+    ],
+    "release-group": {
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "name": "Beyoncé",
+        "sort-name": "Beyoncé",
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person"
+       },
+       "name": "Beyoncé",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-types": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0",
+     "first-release-date": "2022-07-29",
+     "secondary-type-ids": [],
+     "primary-type": "Album",
+     "disambiguation": "",
+     "title": "RENAISSANCE"
+    },
+    "packaging": "Gatefold Cover",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "id": "dd63cf64-9da4-4f47-a5bb-7d5c50488ffc",
+    "asin": null
+   },
+   {
+    "barcode": "196589246974",
+    "artist-credit": [
+     {
+      "artist": {
+       "country": "US",
+       "sort-name": "Beyoncé",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "disambiguation": "",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "name": "Beyoncé"
+      },
+      "joinphrase": "",
+      "name": "Beyoncé"
+     }
+    ],
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "back": false,
+     "front": true,
+     "darkened": false
+    },
+    "disambiguation": "explicit",
+    "label-info": [
+     {
+      "label": {
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 162,
+       "sort-name": "Columbia",
+       "name": "Columbia",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX"
+      },
+      "catalog-number": "G0100048435206"
+     },
+     {
+      "catalog-number": "G0100048435206",
+      "label": {
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production",
+       "sort-name": "Parkwood Entertainment",
+       "label-code": null,
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae",
+       "name": "Parkwood Entertainment",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "date": "2022-07-29",
+    "relations": [
+     {
+      "target-credit": "",
+      "source-credit": "",
+      "type": "free streaming",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attributes": [],
+      "begin": null,
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://open.spotify.com/album/6FJxoadUE4JNVwWHghBwnb",
+       "id": "f9c46515-93d5-4654-b618-45c682902e95"
+      }
+     },
+     {
+      "url": {
+       "resource": "https://www.deezer.com/album/340077257",
+       "id": "7e996fdc-7e94-4160-b12e-3275873e5447"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "begin": null,
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "type": "free streaming",
+      "attributes": [],
+      "source-credit": "",
+      "target-credit": ""
+     },
+     {
+      "url": {
+       "id": "619628d1-b856-47a6-bcea-1c144fb2d8d0",
+       "resource": "https://mora.jp/package/43000087/G0100048435206/"
+      },
+      "attribute-ids": {},
+      "attribute-values": {},
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for download",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-credit": "",
+      "source-credit": ""
+     },
+     {
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://music.apple.com/gb/album/1630005298",
+       "id": "9e9a6725-0e0b-442e-8216-2ae1137cd096"
+      },
+      "source-credit": "",
+      "target-credit": "",
+      "attributes": [],
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "type": "purchase for download",
+      "begin": null,
+      "end": null
+     },
+     {
+      "end": null,
+      "begin": null,
+      "attributes": [],
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "type": "purchase for download",
+      "source-credit": "",
+      "target-credit": "",
+      "url": {
+       "resource": "https://www.qobuz.com/gb-en/album/renaissance-beyonce/t8v2gctijabkc",
+       "id": "e2575764-2a4f-41f6-b136-23181db244ec"
+      },
+      "attribute-ids": {},
+      "attribute-values": {},
+      "direction": "forward",
+      "target-type": "url"
+     },
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "direction": "forward",
+      "target-type": "url",
+      "url": {
+       "resource": "https://music.apple.com/gb/album/1630005298",
+       "id": "9e9a6725-0e0b-442e-8216-2ae1137cd096"
+      },
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "type": "streaming",
+      "attributes": [],
+      "source-credit": "",
+      "target-credit": "",
+      "end": null,
+      "begin": null
+     },
+     {
+      "target-credit": "",
+      "source-credit": "",
+      "type": "streaming",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "attributes": [],
+      "begin": null,
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://music.apple.com/us/album/1630005298",
+       "id": "cb5bdba9-eba8-41d1-9c6b-3c347a832aba"
+      }
+     },
+     {
+      "url": {
+       "id": "b30ccd9e-789b-4277-bdc3-7dc33cd2be2a",
+       "resource": "https://tidal.com/album/240189283"
+      },
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "begin": null,
+      "end": null,
+      "target-credit": "",
+      "source-credit": "",
+      "attributes": [],
+      "type": "streaming",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb"
+     },
+     {
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "type": "streaming",
+      "attributes": [],
+      "begin": null,
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://www.qobuz.com/gb-en/album/renaissance-beyonce/t8v2gctijabkc",
+       "id": "e2575764-2a4f-41f6-b136-23181db244ec"
+      }
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "title": "RENAISSANCE",
+    "country": null,
+    "quality": "normal",
+    "id": "dfb0eb62-e729-4fc3-b198-c50283d9ed17",
+    "asin": null,
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
+    "packaging": "None",
+    "release-group": {
+     "title": "RENAISSANCE",
+     "disambiguation": "",
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "Beyoncé",
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "disambiguation": "",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "name": "Beyoncé"
+       },
+       "joinphrase": "",
+       "name": "Beyoncé"
+      }
+     ],
+     "primary-type": "Album",
+     "secondary-type-ids": [],
+     "first-release-date": "2022-07-29"
+    },
+    "release-events": [
+     {
+      "date": "2022-07-29",
+      "area": null
+     }
+    ],
+    "status": "Withdrawn"
+   },
+   {
+    "quality": "normal",
+    "country": "US",
+    "relations": [
+     {
+      "attributes": [],
+      "type": "discogs",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "end": null,
+      "begin": null,
+      "attribute-ids": {},
+      "attribute-values": {},
+      "target-type": "url",
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.discogs.com/release/24600890",
+       "id": "e054517b-068d-45eb-ba39-9c939212b696"
+      }
+     }
+    ],
+    "packaging-id": "c1668fc7-8944-4a00-bc3e-46e8d861d211",
+    "disambiguation": "collector’s edition",
+    "label-info": [
+     {
+      "catalog-number": "19658719671",
+      "label": {
+       "label-code": 162,
+       "sort-name": "Columbia",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "name": "Columbia"
+      }
+     },
+     {
+      "label": {
+       "id": "31eb6796-abba-4a02-b650-a556aa65f9ae",
+       "name": "Parkwood Entertainment",
+       "disambiguation": "",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production",
+       "sort-name": "Parkwood Entertainment",
+       "label-code": null
+      },
+      "catalog-number": "19658719671"
+     }
+    ],
+    "date": "2022-10-07",
+    "title": "RENAISSANCE",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "artwork": true,
+     "back": true,
+     "count": 2
+    },
+    "artist-credit": [
+     {
+      "name": "Beyoncé",
+      "joinphrase": "",
+      "artist": {
+       "country": "US",
+       "sort-name": "Beyoncé",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "disambiguation": "",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "name": "Beyoncé"
+      }
+     }
+    ],
+    "barcode": "196587196714",
+    "release-events": [
+     {
+      "area": {
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "sort-name": "United States",
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type-id": null,
+       "disambiguation": "",
+       "name": "United States"
+      },
+      "date": "2022-10-07"
+     }
+    ],
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging": "Box",
+    "release-group": {
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "Beyoncé",
+        "country": "US",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Beyoncé",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8"
+       },
+       "name": "Beyoncé",
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-types": [],
+     "id": "2c385052-5083-43a2-b1e5-36566d2ae3c0",
+     "first-release-date": "2022-07-29",
+     "secondary-type-ids": [],
+     "primary-type": "Album",
+     "disambiguation": "",
+     "title": "RENAISSANCE"
+    },
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "asin": null,
+    "id": "f95e09d8-1e04-43fa-b0f4-d1c3964079b2"
+   }
+  ]
+ }
+}

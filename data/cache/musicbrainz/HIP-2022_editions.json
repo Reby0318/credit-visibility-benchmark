@@ -1,0 +1,3074 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=90cb5c47-78e7-45f7-96a5-81b52989a0a2&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "release-offset": 0,
+  "releases": [
+   {
+    "status": "Official",
+    "quality": "normal",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "cover-art-archive": {
+     "front": true,
+     "count": 1,
+     "darkened": false,
+     "back": false,
+     "artwork": true
+    },
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Ye",
+       "disambiguation": "formerly Kanye West",
+       "sort-name": "Ye",
+       "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+       "country": "US"
+      },
+      "name": "Kanye West",
+      "joinphrase": ""
+     }
+    ],
+    "country": "XW",
+    "packaging": "None",
+    "label-info": [
+     {
+      "label": {
+       "label-code": 8427,
+       "type": "Original Production",
+       "name": "Def Jam Recordings",
+       "sort-name": "Def Jam Recordings",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "US",
+       "id": "a92d1684-4edb-48aa-b913-30e9da213004"
+      },
+      "catalog-number": null
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "",
+       "id": "2053285d-8763-428f-8c54-778c65375737",
+       "type": "Imprint",
+       "label-code": null,
+       "name": "Getting Out Our Dreams II",
+       "sort-name": "Getting Out Our Dreams II"
+      }
+     }
+    ],
+    "asin": null,
+    "disambiguation": "deluxe",
+    "release-group": {
+     "secondary-types": [],
+     "secondary-type-ids": [],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "7f4792fe-b563-4554-849a-95a89be71f84",
+     "first-release-date": "2021-08-29",
+     "title": "Donda",
+     "artist-credit": [
+      {
+       "name": "Kanye West",
+       "joinphrase": "",
+       "artist": {
+        "name": "Ye",
+        "disambiguation": "formerly Kanye West",
+        "sort-name": "Ye",
+        "country": "US",
+        "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       }
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "barcode": "00602445249848",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "relations": [
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-ids": {},
+      "source-credit": "",
+      "type": "purchase for download",
+      "url": {
+       "id": "9441f73d-3373-4ef1-a2b5-b5271d8d6395",
+       "resource": "https://music.apple.com/us/album/1595496182"
+      },
+      "target-credit": "",
+      "begin": null,
+      "attribute-values": {},
+      "target-type": "url",
+      "attributes": [],
+      "ended": false,
+      "end": null,
+      "direction": "forward"
+     },
+     {
+      "attribute-ids": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "url": {
+       "resource": "https://music.apple.com/us/album/1595496182",
+       "id": "9441f73d-3373-4ef1-a2b5-b5271d8d6395"
+      },
+      "source-credit": "",
+      "type": "streaming",
+      "target-type": "url",
+      "attributes": [],
+      "target-credit": "",
+      "begin": null,
+      "attribute-values": {},
+      "direction": "forward",
+      "ended": false,
+      "end": null
+     }
+    ],
+    "title": "Donda",
+    "date": "2021-11-14",
+    "id": "05230775-7f56-47da-a487-0572150ffdf1",
+    "release-events": [
+     {
+      "date": "2021-11-14",
+      "area": {
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "sort-name": "[Worldwide]",
+       "type": null,
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "status": "Official",
+    "quality": "normal",
+    "country": "AU",
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "sort-name": "Ye",
+       "country": "US",
+       "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+       "name": "Ye",
+       "disambiguation": "formerly Kanye West"
+      },
+      "name": "Kanye West",
+      "joinphrase": ""
+     }
+    ],
+    "cover-art-archive": {
+     "back": false,
+     "artwork": false,
+     "front": false,
+     "count": 0,
+     "darkened": false
+    },
+    "asin": null,
+    "packaging": "Jewel Case",
+    "label-info": [
+     {
+      "label": {
+       "type": "Original Production",
+       "label-code": 8427,
+       "sort-name": "Def Jam Recordings",
+       "name": "Def Jam Recordings",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "a92d1684-4edb-48aa-b913-30e9da213004",
+       "disambiguation": "US"
+      },
+      "catalog-number": "B003444702"
+     },
+     {
+      "label": {
+       "id": "e36fde8b-924d-4ed0-9c8b-1fcb70ce42ec",
+       "disambiguation": "Getting Out Our Dreams",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "sort-name": "G.O.O.D. Music",
+       "name": "G.O.O.D. Music",
+       "label-code": null,
+       "type": "Original Production"
+      },
+      "catalog-number": "B003444702"
+     }
+    ],
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "Kanye West",
+       "artist": {
+        "sort-name": "Ye",
+        "country": "US",
+        "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "name": "Ye",
+        "disambiguation": "formerly Kanye West",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person"
+       }
+      }
+     ],
+     "title": "Donda",
+     "id": "7f4792fe-b563-4554-849a-95a89be71f84",
+     "first-release-date": "2021-08-29",
+     "disambiguation": "",
+     "primary-type": "Album",
+     "secondary-type-ids": [],
+     "secondary-types": []
+    },
+    "disambiguation": "deluxe",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "relations": [
+     {
+      "end": null,
+      "ended": false,
+      "direction": "forward",
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "discogs",
+      "source-credit": "",
+      "url": {
+       "id": "0fd56f06-75d6-44a1-a870-45ef0acf0df8",
+       "resource": "https://www.discogs.com/release/22136443"
+      },
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-ids": {}
+     }
+    ],
+    "title": "Donda",
+    "barcode": "602508643385",
+    "date": "2022-02-11",
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "Australia",
+       "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+       "name": "Australia",
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "AU"
+       ],
+       "type-id": null,
+       "type": null
+      },
+      "date": "2022-02-11"
+     },
+     {
+      "area": {
+       "id": "8524c7d9-f472-3890-a458-f28d5081d9c4",
+       "sort-name": "New Zealand",
+       "disambiguation": "",
+       "name": "New Zealand",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "NZ"
+       ],
+       "type": null
+      },
+      "date": "2022-02-11"
+     }
+    ],
+    "id": "1b0567d1-9475-4607-8cfe-49cf3f51da7c"
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "type": null,
+       "sort-name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "name": "[Worldwide]",
+       "disambiguation": ""
+      },
+      "date": "2021-11-14"
+     }
+    ],
+    "id": "23883c62-18b7-407b-a8d1-2c66cb58fb7a",
+    "date": "2021-11-14",
+    "relations": [
+     {
+      "attribute-ids": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "url": {
+       "id": "b4eb2238-032c-4061-aab1-df1269f0f66a",
+       "resource": "https://www.deezer.com/album/272700102"
+      },
+      "type": "free streaming",
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "direction": "forward",
+      "ended": false,
+      "end": null
+     },
+     {
+      "target-credit": "",
+      "begin": null,
+      "attribute-values": {},
+      "attributes": [],
+      "target-type": "url",
+      "end": null,
+      "ended": false,
+      "direction": "forward",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-ids": {},
+      "source-credit": "",
+      "type": "purchase for download",
+      "url": {
+       "resource": "https://mora.jp/package/43000006/00602445249817/",
+       "id": "44987182-9585-4980-8ac4-cc17e4317be0"
+      }
+     },
+     {
+      "target-credit": "",
+      "begin": null,
+      "attribute-values": {},
+      "attributes": [],
+      "target-type": "url",
+      "end": null,
+      "ended": false,
+      "direction": "forward",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-ids": {},
+      "source-credit": "",
+      "type": "purchase for download",
+      "url": {
+       "resource": "https://mora.jp/package/43000006/00602445249817_L/",
+       "id": "95f109ec-d69b-4a73-ac7a-26b95d1acf2d"
+      }
+     },
+     {
+      "direction": "forward",
+      "end": null,
+      "ended": false,
+      "attributes": [],
+      "target-type": "url",
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "url": {
+       "id": "bb2753c9-cefa-4d6e-be6a-d8832aab0917",
+       "resource": "https://us.7digital.com/artist/kanye-west/release/donda-deluxe-18674824"
+      },
+      "type": "purchase for download",
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     },
+     {
+      "attribute-ids": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "url": {
+       "id": "82e709ba-83ca-4b4f-bd48-621b9fb6e0f5",
+       "resource": "https://tidal.com/album/205175995"
+      },
+      "type": "streaming",
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "attribute-values": {},
+      "begin": null,
+      "target-credit": "",
+      "direction": "forward",
+      "end": null,
+      "ended": false
+     },
+     {
+      "ended": false,
+      "end": null,
+      "direction": "forward",
+      "attribute-values": {},
+      "begin": null,
+      "target-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "streaming",
+      "source-credit": "",
+      "url": {
+       "id": "97534697-2142-4a6a-93e5-9bc2f8151b3c",
+       "resource": "https://www.qobuz.com/us-en/album/donda-kanye-west/zbi1subejzu0a"
+      },
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-ids": {}
+     }
+    ],
+    "title": "Donda",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "barcode": "00602445249817",
+    "release-group": {
+     "title": "Donda",
+     "artist-credit": [
+      {
+       "artist": {
+        "name": "Ye",
+        "disambiguation": "formerly Kanye West",
+        "sort-name": "Ye",
+        "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "country": "US",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "joinphrase": "",
+       "name": "Kanye West"
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-types": [],
+     "secondary-type-ids": [],
+     "primary-type": "Album",
+     "disambiguation": "",
+     "first-release-date": "2021-08-29",
+     "id": "7f4792fe-b563-4554-849a-95a89be71f84"
+    },
+    "disambiguation": "deluxe",
+    "asin": null,
+    "label-info": [
+     {
+      "label": {
+       "id": "a92d1684-4edb-48aa-b913-30e9da213004",
+       "disambiguation": "US",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "sort-name": "Def Jam Recordings",
+       "name": "Def Jam Recordings",
+       "type": "Original Production",
+       "label-code": 8427
+      },
+      "catalog-number": null
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "sort-name": "Getting Out Our Dreams II",
+       "name": "Getting Out Our Dreams II",
+       "label-code": null,
+       "type": "Imprint",
+       "id": "2053285d-8763-428f-8c54-778c65375737",
+       "disambiguation": "",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      }
+     }
+    ],
+    "packaging": "None",
+    "country": "XW",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Kanye West",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "sort-name": "Ye",
+       "country": "US",
+       "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+       "name": "Ye",
+       "disambiguation": "formerly Kanye West"
+      }
+     }
+    ],
+    "cover-art-archive": {
+     "count": 1,
+     "front": true,
+     "darkened": false,
+     "artwork": true,
+     "back": false
+    },
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "quality": "normal",
+    "status": "Official"
+   },
+   {
+    "id": "36cbd3f5-a595-4acb-bc82-412e27905beb",
+    "release-events": [
+     {
+      "date": "2021-08-29",
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "sort-name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f"
+      }
+     }
+    ],
+    "date": "2021-08-29",
+    "relations": [
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "source-credit": "",
+      "url": {
+       "resource": "https://itunes.apple.com/us/album/id1583449420",
+       "id": "9d5002be-41fd-425e-ba37-034d104e3407"
+      },
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "end": null,
+      "ended": true,
+      "direction": "forward"
+     },
+     {
+      "type": "streaming",
+      "source-credit": "",
+      "url": {
+       "id": "c7d03aaa-4ac8-4d2a-9cbc-88b4b2f6dc6e",
+       "resource": "https://music.apple.com/us/album/1583449420"
+      },
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-ids": {},
+      "end": null,
+      "ended": true,
+      "direction": "forward",
+      "attribute-values": {},
+      "begin": null,
+      "target-credit": "",
+      "target-type": "url",
+      "attributes": []
+     }
+    ],
+    "title": "Donda",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "barcode": "00602438844715",
+    "disambiguation": "",
+    "release-group": {
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "Kanye West",
+       "artist": {
+        "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "country": "US",
+        "sort-name": "Ye",
+        "disambiguation": "formerly Kanye West",
+        "name": "Ye",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person"
+       }
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Donda",
+     "primary-type": "Album",
+     "disambiguation": "",
+     "first-release-date": "2021-08-29",
+     "id": "7f4792fe-b563-4554-849a-95a89be71f84",
+     "secondary-types": [],
+     "secondary-type-ids": []
+    },
+    "asin": null,
+    "label-info": [
+     {
+      "label": {
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678",
+       "disambiguation": "IDJ is an acronym for the former Island Def Jam Music Group",
+       "id": "6d808481-47c8-47c2-a3a6-4f80aee3c11b",
+       "type": "Production",
+       "label-code": null,
+       "name": "IDJ",
+       "sort-name": "IDJ"
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "",
+       "id": "2bef55a6-6325-4360-a94b-b5f6e86306a5",
+       "type": "Imprint",
+       "label-code": null,
+       "name": "Kanye LP7",
+       "sort-name": "Kanye LP7"
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "61d901a4-dee7-4f61-98d0-19b52180bb37",
+       "disambiguation": "",
+       "type": "Imprint",
+       "label-code": null,
+       "sort-name": "Rock the World",
+       "name": "Rock the World"
+      },
+      "catalog-number": null
+     }
+    ],
+    "packaging": "None",
+    "country": "XW",
+    "artist-credit": [
+     {
+      "name": "Kanye West",
+      "joinphrase": "",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "country": "US",
+       "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+       "sort-name": "Ye",
+       "disambiguation": "formerly Kanye West",
+       "name": "Ye"
+      }
+     }
+    ],
+    "cover-art-archive": {
+     "back": false,
+     "artwork": true,
+     "darkened": false,
+     "front": true,
+     "count": 1
+    },
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
+    "quality": "normal",
+    "status": "Withdrawn"
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "sort-name": "United States",
+       "disambiguation": "",
+       "name": "United States"
+      },
+      "date": "2022-02-11"
+     }
+    ],
+    "id": "443be500-ea4c-4398-a22f-b47486ba2dd0",
+    "date": "2022-02-11",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "relations": [
+     {
+      "attribute-ids": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "url": {
+       "resource": "https://www.discogs.com/release/22095718",
+       "id": "fb740c3e-1e69-4aad-92fe-19df528fecbc"
+      },
+      "type": "discogs",
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "attribute-values": {},
+      "begin": null,
+      "target-credit": "",
+      "direction": "forward",
+      "end": null,
+      "ended": false
+     }
+    ],
+    "title": "Donda",
+    "barcode": "602508643385",
+    "release-group": {
+     "first-release-date": "2021-08-29",
+     "id": "7f4792fe-b563-4554-849a-95a89be71f84",
+     "primary-type": "Album",
+     "disambiguation": "",
+     "secondary-type-ids": [],
+     "secondary-types": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "formerly Kanye West",
+        "name": "Ye",
+        "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "country": "US",
+        "sort-name": "Ye",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "joinphrase": "",
+       "name": "Kanye West"
+      }
+     ],
+     "title": "Donda"
+    },
+    "disambiguation": "deluxe",
+    "asin": null,
+    "packaging": "Jewel Case",
+    "label-info": [
+     {
+      "label": {
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "a92d1684-4edb-48aa-b913-30e9da213004",
+       "disambiguation": "US",
+       "type": "Original Production",
+       "label-code": 8427,
+       "sort-name": "Def Jam Recordings",
+       "name": "Def Jam Recordings"
+      },
+      "catalog-number": "B0034447-02"
+     },
+     {
+      "catalog-number": "B0034447-02",
+      "label": {
+       "type": "Original Production",
+       "label-code": null,
+       "name": "G.O.O.D. Music",
+       "sort-name": "G.O.O.D. Music",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "Getting Out Our Dreams",
+       "id": "e36fde8b-924d-4ed0-9c8b-1fcb70ce42ec"
+      }
+     }
+    ],
+    "country": "US",
+    "cover-art-archive": {
+     "back": false,
+     "artwork": true,
+     "darkened": false,
+     "front": true,
+     "count": 1
+    },
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Ye",
+       "country": "US",
+       "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+       "name": "Ye",
+       "disambiguation": "formerly Kanye West",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person"
+      },
+      "name": "Kanye West",
+      "joinphrase": ""
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "status": "Official",
+    "quality": "normal"
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "sort-name": "[Worldwide]",
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type": null
+      },
+      "date": "2021-09-28"
+     }
+    ],
+    "id": "4fe35510-4695-4c62-9901-43a31193fd46",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "relations": [
+     {
+      "target-credit": "",
+      "begin": null,
+      "attribute-values": {},
+      "target-type": "url",
+      "attributes": [],
+      "end": null,
+      "ended": false,
+      "direction": "forward",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-ids": {},
+      "source-credit": "",
+      "type": "free streaming",
+      "url": {
+       "id": "6bee1e4c-e00a-4d88-804d-4cde8b7c0c85",
+       "resource": "https://open.spotify.com/album/5CnpZV3q5BcESefcB3WJmz"
+      }
+     },
+     {
+      "target-type": "url",
+      "attributes": [],
+      "target-credit": "",
+      "begin": null,
+      "attribute-values": {},
+      "direction": "forward",
+      "end": null,
+      "ended": false,
+      "attribute-ids": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "url": {
+       "id": "79701dda-ab5e-4fa4-adcb-862a8d6a88a6",
+       "resource": "https://www.deezer.com/album/261749392"
+      },
+      "source-credit": "",
+      "type": "free streaming"
+     }
+    ],
+    "title": "Donda",
+    "barcode": "00602438975518",
+    "date": "2021-09-28",
+    "asin": null,
+    "packaging": "None",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type": "Production",
+       "label-code": null,
+       "sort-name": "IDJ",
+       "name": "IDJ",
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678",
+       "id": "6d808481-47c8-47c2-a3a6-4f80aee3c11b",
+       "disambiguation": "IDJ is an acronym for the former Island Def Jam Music Group"
+      }
+     },
+     {
+      "label": {
+       "name": "Kanye LP7",
+       "sort-name": "Kanye LP7",
+       "label-code": null,
+       "type": "Imprint",
+       "disambiguation": "",
+       "id": "2bef55a6-6325-4360-a94b-b5f6e86306a5",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "id": "61d901a4-dee7-4f61-98d0-19b52180bb37",
+       "disambiguation": "",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "sort-name": "Rock the World",
+       "name": "Rock the World",
+       "type": "Imprint",
+       "label-code": null
+      },
+      "catalog-number": null
+     }
+    ],
+    "release-group": {
+     "first-release-date": "2021-08-29",
+     "id": "7f4792fe-b563-4554-849a-95a89be71f84",
+     "primary-type": "Album",
+     "disambiguation": "",
+     "secondary-type-ids": [],
+     "secondary-types": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "name": "Kanye West",
+       "joinphrase": "",
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "formerly Kanye West",
+        "name": "Ye",
+        "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "country": "US",
+        "sort-name": "Ye"
+       }
+      }
+     ],
+     "title": "Donda"
+    },
+    "disambiguation": "updated version",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "status": "Official",
+    "quality": "normal",
+    "country": "XW",
+    "cover-art-archive": {
+     "artwork": true,
+     "back": false,
+     "count": 1,
+     "front": true,
+     "darkened": false
+    },
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Ye",
+       "country": "US",
+       "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+       "name": "Ye",
+       "disambiguation": "formerly Kanye West",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person"
+      },
+      "joinphrase": "",
+      "name": "Kanye West"
+     }
+    ]
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "Russia",
+       "id": "1f1fc3a4-9500-39b8-9f10-f0a465557eef",
+       "name": "Russia",
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "RU"
+       ],
+       "type-id": null,
+       "type": null
+      },
+      "date": "2021"
+     }
+    ],
+    "id": "61b235f7-a362-4d4a-b6ce-a325964d313e",
+    "barcode": "",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "title": "Donda",
+    "relations": [
+     {
+      "source-credit": "",
+      "type": "discogs",
+      "url": {
+       "id": "d9987808-a211-4937-a797-c198ecc44044",
+       "resource": "https://www.discogs.com/release/20685679"
+      },
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-ids": {},
+      "end": null,
+      "ended": false,
+      "direction": "forward",
+      "target-credit": "",
+      "begin": null,
+      "attribute-values": {},
+      "target-type": "url",
+      "attributes": []
+     }
+    ],
+    "date": "2021",
+    "packaging": null,
+    "label-info": [
+     {
+      "catalog-number": "AA2104",
+      "label": {
+       "type-id": "fdac9b96-359b-3488-9322-ad99c2473636",
+       "disambiguation": "",
+       "id": "3599e8e0-ca8f-4488-b0f2-4e93d51bab01",
+       "type": "Bootleg Production",
+       "label-code": null,
+       "name": "ООО “Камертон”",
+       "sort-name": "ООО “Камертон”"
+      }
+     }
+    ],
+    "asin": null,
+    "release-group": {
+     "secondary-types": [],
+     "secondary-type-ids": [],
+     "primary-type": "Album",
+     "disambiguation": "",
+     "first-release-date": "2021-08-29",
+     "id": "7f4792fe-b563-4554-849a-95a89be71f84",
+     "title": "Donda",
+     "artist-credit": [
+      {
+       "name": "Kanye West",
+       "joinphrase": "",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "sort-name": "Ye",
+        "country": "US",
+        "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "name": "Ye",
+        "disambiguation": "formerly Kanye West"
+       }
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "disambiguation": "",
+    "status": "Bootleg",
+    "quality": "normal",
+    "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+    "packaging-id": null,
+    "cover-art-archive": {
+     "front": false,
+     "count": 0,
+     "darkened": false,
+     "back": false,
+     "artwork": false
+    },
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Ye",
+       "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+       "country": "US",
+       "name": "Ye",
+       "disambiguation": "formerly Kanye West",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person"
+      },
+      "joinphrase": "",
+      "name": "Kanye West"
+     }
+    ],
+    "country": "RU"
+   },
+   {
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "quality": "normal",
+    "status": "Official",
+    "country": "XE",
+    "cover-art-archive": {
+     "back": true,
+     "artwork": true,
+     "darkened": false,
+     "front": true,
+     "count": 2
+    },
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Ye",
+       "disambiguation": "formerly Kanye West",
+       "sort-name": "Ye",
+       "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+       "country": "US"
+      },
+      "joinphrase": "",
+      "name": "Kanye West"
+     }
+    ],
+    "asin": null,
+    "label-info": [
+     {
+      "catalog-number": "00602508643385",
+      "label": {
+       "name": "Def Jam Recordings",
+       "sort-name": "Def Jam Recordings",
+       "label-code": 8427,
+       "type": "Original Production",
+       "disambiguation": "US",
+       "id": "a92d1684-4edb-48aa-b913-30e9da213004",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d"
+      }
+     },
+     {
+      "label": {
+       "disambiguation": "Getting Out Our Dreams",
+       "id": "e36fde8b-924d-4ed0-9c8b-1fcb70ce42ec",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "G.O.O.D. Music",
+       "sort-name": "G.O.O.D. Music",
+       "type": "Original Production",
+       "label-code": null
+      },
+      "catalog-number": "00602508643385"
+     }
+    ],
+    "packaging": "Jewel Case",
+    "release-group": {
+     "secondary-type-ids": [],
+     "secondary-types": [],
+     "first-release-date": "2021-08-29",
+     "id": "7f4792fe-b563-4554-849a-95a89be71f84",
+     "primary-type": "Album",
+     "disambiguation": "",
+     "title": "Donda",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "name": "Kanye West",
+       "joinphrase": "",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "US",
+        "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "sort-name": "Ye",
+        "disambiguation": "formerly Kanye West",
+        "name": "Ye"
+       }
+      }
+     ]
+    },
+    "disambiguation": "deluxe",
+    "relations": [
+     {
+      "attributes": [],
+      "target-type": "url",
+      "attribute-values": {},
+      "begin": null,
+      "target-credit": "",
+      "direction": "forward",
+      "end": null,
+      "ended": false,
+      "attribute-ids": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "url": {
+       "id": "5269c729-8946-47f1-8c3c-a33a3ce59576",
+       "resource": "https://www.discogs.com/release/22117462"
+      },
+      "type": "discogs",
+      "source-credit": ""
+     }
+    ],
+    "title": "Donda",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "barcode": "602508643385",
+    "date": "2022-02-11",
+    "id": "65767812-ccb3-40f1-af9b-fb5d04419107",
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "type": null,
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "sort-name": "Europe",
+       "disambiguation": "",
+       "name": "Europe"
+      },
+      "date": "2022-02-11"
+     }
+    ]
+   },
+   {
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "formerly Kanye West",
+        "name": "Ye",
+        "country": "US",
+        "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "sort-name": "Ye"
+       },
+       "joinphrase": "",
+       "name": "Kanye West"
+      }
+     ],
+     "title": "Donda",
+     "first-release-date": "2021-08-29",
+     "id": "7f4792fe-b563-4554-849a-95a89be71f84",
+     "primary-type": "Album",
+     "disambiguation": "",
+     "secondary-type-ids": [],
+     "secondary-types": []
+    },
+    "disambiguation": "",
+    "asin": null,
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "US",
+       "id": "a92d1684-4edb-48aa-b913-30e9da213004",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Def Jam Recordings",
+       "sort-name": "Def Jam Recordings",
+       "label-code": 8427,
+       "type": "Original Production"
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "sort-name": "Getting Out Our Dreams II",
+       "name": "Getting Out Our Dreams II",
+       "label-code": null,
+       "type": "Imprint",
+       "id": "2053285d-8763-428f-8c54-778c65375737",
+       "disambiguation": "",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      },
+      "catalog-number": null
+     }
+    ],
+    "packaging": "None",
+    "country": "XW",
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "formerly Kanye West",
+       "name": "Ye",
+       "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+       "country": "US",
+       "sort-name": "Ye",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": "",
+      "name": "Kanye West"
+     }
+    ],
+    "cover-art-archive": {
+     "artwork": true,
+     "back": false,
+     "front": true,
+     "count": 1,
+     "darkened": false
+    },
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
+    "quality": "normal",
+    "status": "Withdrawn",
+    "release-events": [
+     {
+      "date": "2021-08-29",
+      "area": {
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "sort-name": "[Worldwide]",
+       "type": null,
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ]
+      }
+     }
+    ],
+    "id": "69d635ca-ebeb-4eb0-8776-66108b66d7e4",
+    "date": "2021-08-29",
+    "relations": [
+     {
+      "attribute-ids": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "url": {
+       "resource": "https://music.apple.com/us/album/1583456868",
+       "id": "e2574fd9-1833-4ba8-a156-e604c1618b26"
+      },
+      "type": "streaming",
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "attribute-values": {},
+      "begin": null,
+      "target-credit": "",
+      "direction": "forward",
+      "ended": true,
+      "end": null
+     }
+    ],
+    "title": "Donda",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "barcode": "00602438847365"
+   },
+   {
+    "barcode": "602508643378",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "relations": [
+     {
+      "attributes": [],
+      "target-type": "url",
+      "attribute-values": {},
+      "begin": null,
+      "target-credit": "",
+      "direction": "forward",
+      "end": null,
+      "ended": false,
+      "attribute-ids": {},
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "url": {
+       "id": "60f1b713-c2fb-4688-ba27-db8d0cba715e",
+       "resource": "https://www.amazon.com/gp/product/B09RLNCVG7"
+      },
+      "type": "amazon asin",
+      "source-credit": ""
+     },
+     {
+      "attribute-ids": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "url": {
+       "id": "5cd57aed-cfd0-40dd-84e4-2e76dc375eac",
+       "resource": "https://www.discogs.com/release/23668211"
+      },
+      "source-credit": "",
+      "type": "discogs",
+      "attributes": [],
+      "target-type": "url",
+      "target-credit": "",
+      "attribute-values": {},
+      "begin": null,
+      "direction": "forward",
+      "ended": false,
+      "end": null
+     },
+     {
+      "target-credit": "",
+      "attribute-values": {},
+      "begin": null,
+      "target-type": "url",
+      "attributes": [],
+      "ended": false,
+      "end": null,
+      "direction": "forward",
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "attribute-ids": {},
+      "source-credit": "",
+      "type": "purchase for mail-order",
+      "url": {
+       "id": "2b122edb-2970-4e55-a047-ad6ec1a56247",
+       "resource": "https://shop.kanyewest.com/products/donda-deluxe-4lp"
+      }
+     }
+    ],
+    "title": "Donda",
+    "date": "2022-06-24",
+    "id": "786f7bee-1985-449c-bf5e-d77804655314",
+    "release-events": [
+     {
+      "area": {
+       "name": "United States",
+       "disambiguation": "",
+       "sort-name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type-id": null
+      },
+      "date": "2022-06-24"
+     }
+    ],
+    "status": "Official",
+    "quality": "normal",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging-id": null,
+    "cover-art-archive": {
+     "back": false,
+     "artwork": true,
+     "front": true,
+     "count": 1,
+     "darkened": false
+    },
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Ye",
+       "disambiguation": "formerly Kanye West",
+       "sort-name": "Ye",
+       "country": "US",
+       "id": "164f0d73-1234-4e2c-8743-d77bf2191051"
+      },
+      "joinphrase": "",
+      "name": "Kanye West"
+     }
+    ],
+    "country": "US",
+    "packaging": null,
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "US",
+       "id": "a92d1684-4edb-48aa-b913-30e9da213004",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Def Jam Recordings",
+       "sort-name": "Def Jam Recordings",
+       "label-code": 8427,
+       "type": "Original Production"
+      },
+      "catalog-number": "B0034448-01"
+     },
+     {
+      "catalog-number": "B0034448-01",
+      "label": {
+       "id": "e36fde8b-924d-4ed0-9c8b-1fcb70ce42ec",
+       "disambiguation": "Getting Out Our Dreams",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "sort-name": "G.O.O.D. Music",
+       "name": "G.O.O.D. Music",
+       "type": "Original Production",
+       "label-code": null
+      }
+     }
+    ],
+    "asin": "B09RLNCVG7",
+    "disambiguation": "deluxe",
+    "release-group": {
+     "first-release-date": "2021-08-29",
+     "id": "7f4792fe-b563-4554-849a-95a89be71f84",
+     "primary-type": "Album",
+     "disambiguation": "",
+     "secondary-type-ids": [],
+     "secondary-types": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "formerly Kanye West",
+        "name": "Ye",
+        "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "country": "US",
+        "sort-name": "Ye"
+       },
+       "joinphrase": "",
+       "name": "Kanye West"
+      }
+     ],
+     "title": "Donda"
+    }
+   },
+   {
+    "disambiguation": "deluxe",
+    "release-group": {
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "formerly Kanye West",
+        "name": "Ye",
+        "country": "US",
+        "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "sort-name": "Ye"
+       },
+       "joinphrase": "",
+       "name": "Kanye West"
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Donda",
+     "primary-type": "Album",
+     "disambiguation": "",
+     "first-release-date": "2021-08-29",
+     "id": "7f4792fe-b563-4554-849a-95a89be71f84",
+     "secondary-types": [],
+     "secondary-type-ids": []
+    },
+    "label-info": [
+     {
+      "label": {
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "a92d1684-4edb-48aa-b913-30e9da213004",
+       "disambiguation": "US",
+       "label-code": 8427,
+       "type": "Original Production",
+       "sort-name": "Def Jam Recordings",
+       "name": "Def Jam Recordings"
+      },
+      "catalog-number": null
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "label-code": null,
+       "type": "Imprint",
+       "sort-name": "Getting Out Our Dreams II",
+       "name": "Getting Out Our Dreams II",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "2053285d-8763-428f-8c54-778c65375737",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "packaging": "None",
+    "asin": null,
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "count": 1,
+     "back": false,
+     "artwork": true
+    },
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "sort-name": "Ye",
+       "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+       "country": "US",
+       "name": "Ye",
+       "disambiguation": "formerly Kanye West"
+      },
+      "joinphrase": "",
+      "name": "Kanye West"
+     }
+    ],
+    "country": "XW",
+    "quality": "normal",
+    "status": "Official",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "id": "8052a9d4-3d20-4f66-a94b-cc9d8cbc437a",
+    "release-events": [
+     {
+      "date": "2021-11-14",
+      "area": {
+       "type": null,
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "sort-name": "[Worldwide]"
+      }
+     }
+    ],
+    "date": "2021-11-14",
+    "barcode": "00602445249831",
+    "relations": [
+     {
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "ended": false,
+      "end": null,
+      "direction": "forward",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-ids": {},
+      "type": "free streaming",
+      "source-credit": "",
+      "url": {
+       "id": "4c2935f0-cc53-42e0-a738-e3c23d9bdce9",
+       "resource": "https://open.spotify.com/album/2Wiyo7LzdeBCsVZiRA6vVZ"
+      }
+     }
+    ],
+    "title": "Donda",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    }
+   },
+   {
+    "release-group": {
+     "secondary-type-ids": [],
+     "secondary-types": [],
+     "first-release-date": "2021-08-29",
+     "id": "7f4792fe-b563-4554-849a-95a89be71f84",
+     "primary-type": "Album",
+     "disambiguation": "",
+     "title": "Donda",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "Kanye West",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "country": "US",
+        "sort-name": "Ye",
+        "disambiguation": "formerly Kanye West",
+        "name": "Ye"
+       }
+      }
+     ]
+    },
+    "disambiguation": "updated version",
+    "asin": null,
+    "label-info": [
+     {
+      "label": {
+       "type": "Original Production",
+       "label-code": 8427,
+       "name": "Def Jam Recordings",
+       "sort-name": "Def Jam Recordings",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "US",
+       "id": "a92d1684-4edb-48aa-b913-30e9da213004"
+      },
+      "catalog-number": null
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "id": "2053285d-8763-428f-8c54-778c65375737",
+       "disambiguation": "",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "sort-name": "Getting Out Our Dreams II",
+       "name": "Getting Out Our Dreams II",
+       "label-code": null,
+       "type": "Imprint"
+      }
+     }
+    ],
+    "packaging": "None",
+    "country": "XW",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Kanye West",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+       "country": "US",
+       "sort-name": "Ye",
+       "disambiguation": "formerly Kanye West",
+       "name": "Ye"
+      }
+     }
+    ],
+    "cover-art-archive": {
+     "artwork": true,
+     "back": false,
+     "darkened": false,
+     "count": 1,
+     "front": true
+    },
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "quality": "normal",
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "type": null,
+       "sort-name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "name": "[Worldwide]",
+       "disambiguation": ""
+      },
+      "date": "2021-09-28"
+     }
+    ],
+    "id": "808493ce-4e02-4e01-b249-1c37de9d015c",
+    "date": "2021-09-28",
+    "relations": [
+     {
+      "url": {
+       "resource": "https://mora.jp/package/43000006/00602438975525/",
+       "id": "5ff6e435-98eb-4d8c-841d-ce66182eddba"
+      },
+      "type": "purchase for download",
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "direction": "forward",
+      "end": null,
+      "ended": false,
+      "target-type": "url",
+      "attributes": [],
+      "attribute-values": {},
+      "begin": null,
+      "target-credit": ""
+     },
+     {
+      "direction": "forward",
+      "ended": false,
+      "end": null,
+      "target-type": "url",
+      "attributes": [],
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "url": {
+       "resource": "https://mora.jp/package/43000006/00602438975525_L/",
+       "id": "f8631225-0278-449c-bab4-9613d185bfd3"
+      },
+      "type": "purchase for download",
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     },
+     {
+      "ended": false,
+      "end": null,
+      "direction": "forward",
+      "target-credit": "",
+      "attribute-values": {},
+      "begin": null,
+      "target-type": "url",
+      "attributes": [],
+      "source-credit": "",
+      "type": "purchase for download",
+      "url": {
+       "resource": "https://us.7digital.com/artist/kanye-west/release/donda-17995268",
+       "id": "a31f3a3e-5fdd-47db-bef5-f061109a0d9e"
+      },
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-ids": {}
+     },
+     {
+      "ended": false,
+      "end": null,
+      "direction": "forward",
+      "target-credit": "",
+      "begin": null,
+      "attribute-values": {},
+      "target-type": "url",
+      "attributes": [],
+      "source-credit": "",
+      "type": "streaming",
+      "url": {
+       "id": "daa4fc33-fd6d-40cf-90d0-e05ad72644a3",
+       "resource": "https://tidal.com/album/199143803"
+      },
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-ids": {}
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-ids": {},
+      "source-credit": "",
+      "type": "streaming",
+      "url": {
+       "id": "6a93b897-a109-42c7-9ca8-6a85537e1a24",
+       "resource": "https://www.qobuz.com/us-en/album/donda-kanye-west/ilusmugankc5b"
+      },
+      "target-credit": "",
+      "begin": null,
+      "attribute-values": {},
+      "target-type": "url",
+      "attributes": [],
+      "ended": false,
+      "end": null,
+      "direction": "forward"
+     }
+    ],
+    "title": "Donda",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "barcode": "00602438975525"
+   },
+   {
+    "barcode": "00602438625338",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "relations": [
+     {
+      "attribute-ids": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "url": {
+       "resource": "https://open.spotify.com/album/340MjPcVdiQRnMigrPybZA",
+       "id": "54ef26bf-b130-41e6-88f0-1294bd043c6f"
+      },
+      "type": "free streaming",
+      "source-credit": "",
+      "attributes": [],
+      "target-type": "url",
+      "attribute-values": {},
+      "begin": null,
+      "target-credit": "",
+      "direction": "forward",
+      "ended": true,
+      "end": null
+     },
+     {
+      "end": null,
+      "ended": true,
+      "direction": "forward",
+      "target-credit": "",
+      "begin": null,
+      "attribute-values": {},
+      "target-type": "url",
+      "attributes": [],
+      "source-credit": "",
+      "type": "free streaming",
+      "url": {
+       "resource": "https://www.deezer.com/album/255066162",
+       "id": "8bd6bc65-5d08-4d77-883b-b9a8b52c86fe"
+      },
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-ids": {}
+     }
+    ],
+    "title": "Donda",
+    "date": "2021-08-29",
+    "id": "9384fcbc-d8e0-47ae-9e23-2603b4b6ec5a",
+    "release-events": [
+     {
+      "date": "2021-08-29",
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "sort-name": "[Worldwide]",
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type": null
+      }
+     }
+    ],
+    "status": "Withdrawn",
+    "quality": "normal",
+    "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "artist-credit": [
+     {
+      "name": "Kanye West",
+      "joinphrase": "",
+      "artist": {
+       "name": "Ye",
+       "disambiguation": "formerly Kanye West",
+       "sort-name": "Ye",
+       "country": "US",
+       "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      }
+     }
+    ],
+    "cover-art-archive": {
+     "darkened": false,
+     "count": 1,
+     "front": true,
+     "back": false,
+     "artwork": true
+    },
+    "country": "XW",
+    "packaging": "None",
+    "label-info": [
+     {
+      "label": {
+       "type": "Production",
+       "label-code": null,
+       "sort-name": "IDJ",
+       "name": "IDJ",
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678",
+       "id": "6d808481-47c8-47c2-a3a6-4f80aee3c11b",
+       "disambiguation": "IDJ is an acronym for the former Island Def Jam Music Group"
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "name": "Kanye LP7",
+       "sort-name": "Kanye LP7",
+       "type": "Imprint",
+       "label-code": null,
+       "disambiguation": "",
+       "id": "2bef55a6-6325-4360-a94b-b5f6e86306a5",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "61d901a4-dee7-4f61-98d0-19b52180bb37",
+       "disambiguation": "",
+       "label-code": null,
+       "type": "Imprint",
+       "sort-name": "Rock the World",
+       "name": "Rock the World"
+      },
+      "catalog-number": null
+     }
+    ],
+    "asin": null,
+    "disambiguation": "",
+    "release-group": {
+     "secondary-type-ids": [],
+     "secondary-types": [],
+     "id": "7f4792fe-b563-4554-849a-95a89be71f84",
+     "first-release-date": "2021-08-29",
+     "disambiguation": "",
+     "primary-type": "Album",
+     "title": "Donda",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "Kanye West",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "sort-name": "Ye",
+        "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "country": "US",
+        "name": "Ye",
+        "disambiguation": "formerly Kanye West"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "9ccd7896-5c59-4aca-92e4-7f4242552f67",
+    "release-events": [
+     {
+      "date": "2021-09-28",
+      "area": {
+       "sort-name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "type": null
+      }
+     }
+    ],
+    "barcode": "00602438975563",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "relations": [
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-ids": {},
+      "source-credit": "",
+      "type": "purchase for download",
+      "url": {
+       "id": "5009b7a1-090d-41a1-ba46-5233a14959d8",
+       "resource": "https://music.apple.com/us/album/1587795158"
+      },
+      "target-credit": "",
+      "begin": null,
+      "attribute-values": {},
+      "target-type": "url",
+      "attributes": [],
+      "ended": false,
+      "end": null,
+      "direction": "forward"
+     },
+     {
+      "source-credit": "",
+      "type": "streaming",
+      "url": {
+       "id": "5009b7a1-090d-41a1-ba46-5233a14959d8",
+       "resource": "https://music.apple.com/us/album/1587795158"
+      },
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-ids": {},
+      "ended": false,
+      "end": null,
+      "direction": "forward",
+      "target-credit": "",
+      "attribute-values": {},
+      "begin": null,
+      "attributes": [],
+      "target-type": "url"
+     }
+    ],
+    "title": "Donda",
+    "date": "2021-09-28",
+    "packaging": "None",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "name": "IDJ",
+       "sort-name": "IDJ",
+       "type": "Production",
+       "label-code": null,
+       "disambiguation": "IDJ is an acronym for the former Island Def Jam Music Group",
+       "id": "6d808481-47c8-47c2-a3a6-4f80aee3c11b",
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678"
+      }
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "sort-name": "Kanye LP7",
+       "name": "Kanye LP7",
+       "label-code": null,
+       "type": "Imprint",
+       "id": "2bef55a6-6325-4360-a94b-b5f6e86306a5",
+       "disambiguation": "",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      }
+     },
+     {
+      "label": {
+       "type": "Imprint",
+       "label-code": null,
+       "name": "Rock the World",
+       "sort-name": "Rock the World",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "",
+       "id": "61d901a4-dee7-4f61-98d0-19b52180bb37"
+      },
+      "catalog-number": null
+     }
+    ],
+    "asin": null,
+    "disambiguation": "updated version",
+    "release-group": {
+     "title": "Donda",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "country": "US",
+        "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "sort-name": "Ye",
+        "disambiguation": "formerly Kanye West",
+        "name": "Ye",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person"
+       },
+       "joinphrase": "",
+       "name": "Kanye West"
+      }
+     ],
+     "secondary-type-ids": [],
+     "secondary-types": [],
+     "id": "7f4792fe-b563-4554-849a-95a89be71f84",
+     "first-release-date": "2021-08-29",
+     "disambiguation": "",
+     "primary-type": "Album"
+    },
+    "status": "Official",
+    "quality": "normal",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "formerly Kanye West",
+       "name": "Ye",
+       "country": "US",
+       "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+       "sort-name": "Ye",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": "",
+      "name": "Kanye West"
+     }
+    ],
+    "cover-art-archive": {
+     "darkened": false,
+     "count": 1,
+     "front": true,
+     "artwork": true,
+     "back": false
+    },
+    "country": "XW"
+   },
+   {
+    "disambiguation": "updated version",
+    "release-group": {
+     "secondary-types": [],
+     "secondary-type-ids": [],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "7f4792fe-b563-4554-849a-95a89be71f84",
+     "first-release-date": "2021-08-29",
+     "title": "Donda",
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "formerly Kanye West",
+        "name": "Ye",
+        "country": "US",
+        "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "sort-name": "Ye"
+       },
+       "name": "Kanye West",
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "asin": null,
+    "packaging": "None",
+    "label-info": [
+     {
+      "label": {
+       "type": "Original Production",
+       "label-code": 8427,
+       "sort-name": "Def Jam Recordings",
+       "name": "Def Jam Recordings",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "a92d1684-4edb-48aa-b913-30e9da213004",
+       "disambiguation": "US"
+      },
+      "catalog-number": null
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "name": "Getting Out Our Dreams II",
+       "sort-name": "Getting Out Our Dreams II",
+       "type": "Imprint",
+       "label-code": null,
+       "disambiguation": "",
+       "id": "2053285d-8763-428f-8c54-778c65375737",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      }
+     }
+    ],
+    "country": "XW",
+    "artist-credit": [
+     {
+      "name": "Kanye West",
+      "joinphrase": "",
+      "artist": {
+       "sort-name": "Ye",
+       "country": "US",
+       "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+       "name": "Ye",
+       "disambiguation": "formerly Kanye West",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person"
+      }
+     }
+    ],
+    "cover-art-archive": {
+     "back": false,
+     "artwork": true,
+     "darkened": false,
+     "front": true,
+     "count": 1
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "status": "Official",
+    "quality": "normal",
+    "release-events": [
+     {
+      "date": "2021-09-28",
+      "area": {
+       "sort-name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "type": null
+      }
+     }
+    ],
+    "id": "ae190b5a-6ede-4e0d-bb6b-2ca387d8716b",
+    "date": "2021-09-28",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "relations": [
+     {
+      "target-type": "url",
+      "attributes": [],
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "direction": "forward",
+      "end": null,
+      "ended": false,
+      "attribute-ids": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "url": {
+       "resource": "https://mora.jp/package/43000006/00602438975501/",
+       "id": "52d5e483-89bb-4efe-bbce-deb955697137"
+      },
+      "type": "purchase for download",
+      "source-credit": ""
+     },
+     {
+      "type": "purchase for download",
+      "source-credit": "",
+      "url": {
+       "id": "0bf0e984-541e-4492-b476-931760c3a0c1",
+       "resource": "https://us.7digital.com/artist/kanye-west/release/donda-17995246"
+      },
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-ids": {},
+      "ended": false,
+      "end": null,
+      "direction": "forward",
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "target-type": "url",
+      "attributes": []
+     },
+     {
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "end": null,
+      "ended": false,
+      "direction": "forward",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-ids": {},
+      "type": "streaming",
+      "source-credit": "",
+      "url": {
+       "id": "d252b1d7-eea7-497f-819c-a63d69df65ec",
+       "resource": "https://tidal.com/album/199142349"
+      }
+     },
+     {
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "ended": false,
+      "end": null,
+      "direction": "forward",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-ids": {},
+      "type": "streaming",
+      "source-credit": "",
+      "url": {
+       "id": "3b3e9fc3-3c5a-4656-bf8e-59f37056fb73",
+       "resource": "https://www.qobuz.com/us-en/album/donda-kanye-west/l172xgk2w8vpb"
+      }
+     }
+    ],
+    "title": "Donda",
+    "barcode": "00602438975501"
+   },
+   {
+    "id": "c17c919f-892d-4cd6-bd9a-d37fcc2f544d",
+    "release-events": [
+     {
+      "date": "2021-08-29",
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "sort-name": "[Worldwide]",
+       "disambiguation": "",
+       "name": "[Worldwide]"
+      }
+     }
+    ],
+    "date": "2021-08-29",
+    "relations": [
+     {
+      "attribute-ids": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "url": {
+       "resource": "https://mora.jp/package/43000006/00602438625376/",
+       "id": "cb94f9b9-9a3c-405c-9557-d67194e5aa0d"
+      },
+      "type": "purchase for download",
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "direction": "forward",
+      "ended": true,
+      "end": null
+     },
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "source-credit": "",
+      "url": {
+       "resource": "https://www.qobuz.com/us-en/album/donda-kanye-west/e05bv5fsl7sga",
+       "id": "2e567934-f2b7-42c6-a8f2-10d921e46681"
+      },
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "attributes": [],
+      "target-type": "url",
+      "end": null,
+      "ended": true,
+      "direction": "forward"
+     },
+     {
+      "url": {
+       "resource": "https://play.qobuz.com/album/e05bv5fsl7sga",
+       "id": "c3079166-445a-4543-b4db-42cc2bf822a5"
+      },
+      "type": "streaming",
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "direction": "forward",
+      "end": null,
+      "ended": true,
+      "target-type": "url",
+      "attributes": [],
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": ""
+     }
+    ],
+    "title": "Donda",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "barcode": "00602438625376",
+    "release-group": {
+     "secondary-type-ids": [],
+     "secondary-types": [],
+     "first-release-date": "2021-08-29",
+     "id": "7f4792fe-b563-4554-849a-95a89be71f84",
+     "primary-type": "Album",
+     "disambiguation": "",
+     "title": "Donda",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "Kanye West",
+       "artist": {
+        "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "country": "US",
+        "sort-name": "Ye",
+        "disambiguation": "formerly Kanye West",
+        "name": "Ye",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person"
+       }
+      }
+     ]
+    },
+    "disambiguation": "",
+    "asin": null,
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678",
+       "id": "6d808481-47c8-47c2-a3a6-4f80aee3c11b",
+       "disambiguation": "IDJ is an acronym for the former Island Def Jam Music Group",
+       "label-code": null,
+       "type": "Production",
+       "sort-name": "IDJ",
+       "name": "IDJ"
+      }
+     },
+     {
+      "label": {
+       "label-code": null,
+       "type": "Imprint",
+       "sort-name": "Kanye LP7",
+       "name": "Kanye LP7",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "2bef55a6-6325-4360-a94b-b5f6e86306a5",
+       "disambiguation": ""
+      },
+      "catalog-number": null
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "id": "61d901a4-dee7-4f61-98d0-19b52180bb37",
+       "disambiguation": "",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "sort-name": "Rock the World",
+       "name": "Rock the World",
+       "type": "Imprint",
+       "label-code": null
+      }
+     }
+    ],
+    "packaging": "None",
+    "country": "XW",
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Ye",
+       "disambiguation": "formerly Kanye West",
+       "sort-name": "Ye",
+       "country": "US",
+       "id": "164f0d73-1234-4e2c-8743-d77bf2191051"
+      },
+      "name": "Kanye West",
+      "joinphrase": ""
+     }
+    ],
+    "cover-art-archive": {
+     "back": false,
+     "artwork": true,
+     "darkened": false,
+     "count": 1,
+     "front": true
+    },
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
+    "quality": "normal",
+    "status": "Withdrawn"
+   },
+   {
+    "cover-art-archive": {
+     "front": true,
+     "count": 1,
+     "darkened": false,
+     "back": false,
+     "artwork": true
+    },
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Kanye West",
+      "artist": {
+       "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+       "country": "US",
+       "sort-name": "Ye",
+       "disambiguation": "formerly Kanye West",
+       "name": "Ye",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person"
+      }
+     }
+    ],
+    "country": "XW",
+    "quality": "normal",
+    "status": "Official",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "disambiguation": "deluxe",
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "Kanye West",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "sort-name": "Ye",
+        "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "country": "US",
+        "name": "Ye",
+        "disambiguation": "formerly Kanye West"
+       }
+      }
+     ],
+     "title": "Donda",
+     "first-release-date": "2021-08-29",
+     "id": "7f4792fe-b563-4554-849a-95a89be71f84",
+     "primary-type": "Album",
+     "disambiguation": "",
+     "secondary-type-ids": [],
+     "secondary-types": []
+    },
+    "label-info": [
+     {
+      "label": {
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "US",
+       "id": "a92d1684-4edb-48aa-b913-30e9da213004",
+       "label-code": 8427,
+       "type": "Original Production",
+       "name": "Def Jam Recordings",
+       "sort-name": "Def Jam Recordings"
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "",
+       "id": "2053285d-8763-428f-8c54-778c65375737",
+       "label-code": null,
+       "type": "Imprint",
+       "name": "Getting Out Our Dreams II",
+       "sort-name": "Getting Out Our Dreams II"
+      },
+      "catalog-number": null
+     }
+    ],
+    "packaging": "None",
+    "asin": null,
+    "date": "2021-11-14",
+    "barcode": "00602445249824",
+    "relations": [
+     {
+      "target-credit": "",
+      "attribute-values": {},
+      "begin": null,
+      "target-type": "url",
+      "attributes": [],
+      "ended": false,
+      "end": null,
+      "direction": "forward",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-ids": {},
+      "source-credit": "",
+      "type": "purchase for download",
+      "url": {
+       "id": "2aec5072-26e8-4ea1-b60e-3c2dc04fc4fc",
+       "resource": "https://mora.jp/package/43000006/00602445249824/"
+      }
+     },
+     {
+      "direction": "forward",
+      "end": null,
+      "ended": false,
+      "attributes": [],
+      "target-type": "url",
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "url": {
+       "resource": "https://us.7digital.com/artist/kanye-west/release/donda-deluxe-18674825",
+       "id": "2a6d2b48-fd48-4423-9a1a-3ea8a6b2afc5"
+      },
+      "type": "purchase for download",
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     },
+     {
+      "attribute-values": {},
+      "begin": null,
+      "target-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "end": null,
+      "ended": false,
+      "direction": "forward",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "source-credit": "",
+      "url": {
+       "id": "0b6258e3-7177-4d9d-bcd0-3323f67ab270",
+       "resource": "https://www.hdtracks.com/#/album/6192bf089f33fe1ebcdb7128"
+      }
+     },
+     {
+      "source-credit": "",
+      "type": "purchase for download",
+      "url": {
+       "resource": "https://www.qobuz.com/us-en/album/donda-kanye-west/eo2s4v2gmlz6b",
+       "id": "3ecfdcc0-c44e-45b2-995e-a072a1c590d7"
+      },
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-ids": {},
+      "ended": false,
+      "end": null,
+      "direction": "forward",
+      "target-credit": "",
+      "attribute-values": {},
+      "begin": null,
+      "target-type": "url",
+      "attributes": []
+     },
+     {
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "end": null,
+      "ended": false,
+      "direction": "forward",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-ids": {},
+      "type": "streaming",
+      "source-credit": "",
+      "url": {
+       "id": "c6cf475c-dce8-45ac-b7d8-901eb84f6fa6",
+       "resource": "https://tidal.com/album/205177628"
+      }
+     },
+     {
+      "attribute-ids": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "url": {
+       "id": "3ecfdcc0-c44e-45b2-995e-a072a1c590d7",
+       "resource": "https://www.qobuz.com/us-en/album/donda-kanye-west/eo2s4v2gmlz6b"
+      },
+      "type": "streaming",
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "direction": "forward",
+      "end": null,
+      "ended": false
+     }
+    ],
+    "title": "Donda",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "id": "c3947e5b-8c83-4110-8439-0384c13adf35",
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "sort-name": "[Worldwide]"
+      },
+      "date": "2021-11-14"
+     }
+    ]
+   },
+   {
+    "release-events": [
+     {
+      "date": "2021-10-26",
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "type-id": null,
+       "name": "United Kingdom",
+       "disambiguation": "",
+       "sort-name": "United Kingdom",
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed"
+      }
+     },
+     {
+      "date": "2021-10-26",
+      "area": {
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type-id": null,
+       "type": null,
+       "sort-name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "name": "United States",
+       "disambiguation": ""
+      }
+     },
+     {
+      "area": {
+       "id": "e01da61e-99a8-3c76-a27d-774c3f4982f0",
+       "sort-name": "Andorra",
+       "disambiguation": "",
+       "name": "Andorra",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "AD"
+       ],
+       "type": null
+      },
+      "date": ""
+     },
+     {
+      "date": "",
+      "area": {
+       "sort-name": "Australia",
+       "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+       "name": "Australia",
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "AU"
+       ],
+       "type-id": null,
+       "type": null
+      }
+     },
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "CA"
+       ],
+       "type-id": null,
+       "type": null,
+       "sort-name": "Canada",
+       "id": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+       "name": "Canada",
+       "disambiguation": ""
+      },
+      "date": ""
+     },
+     {
+      "date": "",
+      "area": {
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "sort-name": "Europe",
+       "disambiguation": "",
+       "name": "Europe",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "type": null
+      }
+     },
+     {
+      "date": "",
+      "area": {
+       "iso-3166-1-codes": [
+        "HK"
+       ],
+       "type-id": null,
+       "type": null,
+       "sort-name": "Hong Kong",
+       "id": "0373cdff-eac8-3fbc-92dc-36a607da06d1",
+       "iso-3166-2-codes": [
+        "CN-91"
+       ],
+       "name": "Hong Kong",
+       "disambiguation": ""
+      }
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "name": "Japan",
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+       "sort-name": "Japan",
+       "type": null,
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "JP"
+       ]
+      },
+      "date": ""
+     },
+     {
+      "area": {
+       "sort-name": "Liechtenstein",
+       "id": "d2007481-eefe-37c0-be71-2256dfe148cb",
+       "name": "Liechtenstein",
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "LI"
+       ],
+       "type-id": null,
+       "type": null
+      },
+      "date": ""
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "name": "Mexico",
+       "id": "3e08b2cd-69f3-317c-b1e4-e71be581839e",
+       "sort-name": "Mexico",
+       "type": null,
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "MX"
+       ]
+      },
+      "date": ""
+     },
+     {
+      "date": "",
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "MC"
+       ],
+       "type-id": null,
+       "name": "Monaco",
+       "disambiguation": "",
+       "sort-name": "Monaco",
+       "id": "6f26d528-4467-3ecb-b105-10daf3466b40"
+      }
+     },
+     {
+      "area": {
+       "sort-name": "New Zealand",
+       "id": "8524c7d9-f472-3890-a458-f28d5081d9c4",
+       "name": "New Zealand",
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "NZ"
+       ],
+       "type-id": null,
+       "type": null
+      },
+      "date": ""
+     },
+     {
+      "area": {
+       "id": "6743d351-6f37-3049-9724-5041161fff4d",
+       "sort-name": "Norway",
+       "disambiguation": "",
+       "name": "Norway",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "NO"
+       ],
+       "type": null
+      },
+      "date": ""
+     },
+     {
+      "date": "",
+      "area": {
+       "iso-3166-1-codes": [
+        "SM"
+       ],
+       "type-id": null,
+       "type": null,
+       "sort-name": "San Marino",
+       "id": "d4dd44b6-fa46-30f5-b331-ce9e88d06242",
+       "name": "San Marino",
+       "disambiguation": ""
+      }
+     },
+     {
+      "area": {
+       "name": "Singapore",
+       "disambiguation": "",
+       "sort-name": "Singapore",
+       "id": "aa344640-fd57-3960-afb4-84d0d3b69d3d",
+       "type": null,
+       "iso-3166-1-codes": [
+        "SG"
+       ],
+       "type-id": null
+      },
+      "date": ""
+     },
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "KR"
+       ],
+       "type-id": null,
+       "type": null,
+       "sort-name": "South Korea",
+       "id": "b9f7d640-46e8-313e-b158-ded6d18593b3",
+       "name": "South Korea",
+       "disambiguation": ""
+      },
+      "date": ""
+     },
+     {
+      "date": "",
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "CH"
+       ],
+       "type": null,
+       "id": "1333ff06-8e3d-3c8e-9f3a-13a2a38b41df",
+       "sort-name": "Switzerland",
+       "disambiguation": "",
+       "name": "Switzerland"
+      }
+     },
+     {
+      "date": "",
+      "area": {
+       "iso-3166-1-codes": [
+        "TR"
+       ],
+       "type-id": null,
+       "type": null,
+       "sort-name": "Türkiye",
+       "id": "d3be28b4-41f7-3752-8a05-ed45e1d1e492",
+       "name": "Türkiye",
+       "disambiguation": ""
+      }
+     },
+     {
+      "date": "",
+      "area": {
+       "iso-3166-1-codes": [
+        "AE"
+       ],
+       "type-id": null,
+       "type": null,
+       "sort-name": "United Arab Emirates",
+       "id": "fe40c648-ba74-3e17-b768-58181d5ee563",
+       "name": "United Arab Emirates",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "id": "c805bfdf-5d8d-493b-b089-da144c2da00e",
+    "date": "2021-10-26",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "title": "Donda",
+    "relations": [
+     {
+      "target-credit": "",
+      "attribute-values": {},
+      "begin": null,
+      "target-type": "url",
+      "attributes": [],
+      "end": null,
+      "ended": false,
+      "direction": "forward",
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "attribute-ids": {},
+      "source-credit": "",
+      "type": "purchase for mail-order",
+      "url": {
+       "resource": "https://www.stemplayer.com/",
+       "id": "4168adb1-4c35-45ee-b093-f23430671c3e"
+      }
+     },
+     {
+      "attributes": [],
+      "target-type": "url",
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "direction": "forward",
+      "ended": true,
+      "end": null,
+      "attribute-ids": {},
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "url": {
+       "id": "43fcd7b9-42de-430a-8116-f43008c50837",
+       "resource": "https://www.kanyewest.com/"
+      },
+      "type": "purchase for mail-order",
+      "source-credit": ""
+     }
+    ],
+    "barcode": null,
+    "disambiguation": "Stem Player version",
+    "release-group": {
+     "secondary-types": [],
+     "secondary-type-ids": [],
+     "primary-type": "Album",
+     "disambiguation": "",
+     "first-release-date": "2021-08-29",
+     "id": "7f4792fe-b563-4554-849a-95a89be71f84",
+     "title": "Donda",
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "Ye",
+        "country": "US",
+        "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+        "name": "Ye",
+        "disambiguation": "formerly Kanye West",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person"
+       },
+       "joinphrase": "",
+       "name": "Kanye West"
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "asin": null,
+    "packaging": "Box",
+    "label-info": [],
+    "country": "GB",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": false,
+     "count": 0,
+     "artwork": false,
+     "back": false
+    },
+    "artist-credit": [
+     {
+      "name": "Kanye West",
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "formerly Kanye West",
+       "name": "Ye",
+       "country": "US",
+       "id": "164f0d73-1234-4e2c-8743-d77bf2191051",
+       "sort-name": "Ye",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      }
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging-id": "c1668fc7-8944-4a00-bc3e-46e8d861d211",
+    "status": "Official",
+    "quality": "normal"
+   }
+  ],
+  "release-count": 18
+ }
+}

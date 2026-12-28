@@ -1,0 +1,488 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/398bf241-7d57-4993-860b-1f9ef496c97f?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "title": "HUMBLE.",
+  "id": "398bf241-7d57-4993-860b-1f9ef496c97f",
+  "aliases": [
+   {
+    "end": null,
+    "type-id": null,
+    "name": "Humble",
+    "primary": null,
+    "sort-name": "Humble",
+    "ended": false,
+    "begin": null,
+    "type": null,
+    "locale": null
+   },
+   {
+    "end": null,
+    "type-id": null,
+    "primary": null,
+    "name": "Humble.",
+    "ended": false,
+    "sort-name": "Humble.",
+    "type": null,
+    "begin": null,
+    "locale": null
+   }
+  ],
+  "video": false,
+  "first-release-date": "2017-03-31",
+  "relations": [
+   {
+    "artist": {
+     "sort-name": "Schaeffer, Matt",
+     "country": null,
+     "id": "4929f1b6-f7a7-469a-98f0-f30ecf83463d",
+     "type": "Person",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Matt Schaeffer"
+    },
+    "attribute-credits": {},
+    "type": "instrument",
+    "attribute-ids": {
+     "guitar": "63021302-86cd-4aee-80df-2270d54f4978"
+    },
+    "attributes": [
+     "guitar"
+    ],
+    "end": null,
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "begin": null,
+    "target-credit": "Matt Schaefer",
+    "ended": false,
+    "source-credit": "",
+    "target-type": "artist",
+    "direction": "backward"
+   },
+   {
+    "attribute-ids": {},
+    "type": "mix",
+    "attributes": [],
+    "artist": {
+     "disambiguation": "TDE mixing engineer",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Derek Ali",
+     "sort-name": "Ali, Derek",
+     "country": null,
+     "id": "39a9fdf6-4db1-4748-9b39-0cf0e9f510a0",
+     "type": "Person"
+    },
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "Derek “MixedByAli” Ali",
+    "ended": false,
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "attribute-values": {},
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe"
+   },
+   {
+    "artist": {
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Tyler Page",
+     "sort-name": "Page, Tyler",
+     "country": null,
+     "id": "8f23e54a-9c5f-44fd-8ffb-8aa440136a0a",
+     "type": "Person"
+    },
+    "attributes": [
+     "assistant"
+    ],
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "type": "mix",
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "attribute-values": {},
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "begin": null
+   },
+   {
+    "end": null,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "attribute-values": {},
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "begin": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "artist": {
+     "country": "US",
+     "sort-name": "Taghipour, Cyrus “Nois”",
+     "type": "Person",
+     "id": "c3856b6d-292d-4645-9738-e30ff7e8d517",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Cyrus “Nois” Taghipour"
+    },
+    "type": "mix",
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "attributes": [
+     "assistant"
+    ]
+   },
+   {
+    "attribute-values": {},
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "Mike Will Made It",
+    "ended": false,
+    "artist": {
+     "id": "5a2071aa-0787-49fb-931c-fa85ba86e681",
+     "type": "Person",
+     "sort-name": "Mike WiLL Made‐It",
+     "country": "US",
+     "name": "Mike WiLL Made‐It",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "producer"
+   },
+   {
+    "url": {
+     "resource": "https://www.deezer.com/track/421055462",
+     "id": "08eec78a-4796-4aa2-89d4-85c82a0d936a"
+    },
+    "attributes": [],
+    "type": "free streaming",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "end": null,
+    "target-type": "url",
+    "direction": "forward",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": ""
+   },
+   {
+    "attribute-ids": {},
+    "type": "other databases",
+    "attributes": [],
+    "url": {
+     "id": "cd8a2bfc-6156-4c3d-b80b-cbdf8840cd54",
+     "resource": "https://www.offiziellecharts.de/charts/titel-details-1649234"
+    },
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "target-type": "url",
+    "direction": "forward",
+    "end": null,
+    "attribute-values": {},
+    "type-id": "bc21877b-e993-42ed-a7ce-9187ec9b638f"
+   },
+   {
+    "end": null,
+    "attribute-values": {},
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "direction": "forward",
+    "target-type": "url",
+    "attribute-ids": {},
+    "type": "streaming",
+    "url": {
+     "id": "678bdb1f-b0bd-4f14-b301-d9068c85e365",
+     "resource": "https://tidal.com/track/80349810"
+    },
+    "attributes": []
+   },
+   {
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "performance",
+    "work": {
+     "relations": [
+      {
+       "attribute-ids": {},
+       "type": "writer",
+       "attributes": [],
+       "artist": {
+        "country": "US",
+        "sort-name": "Lamar, Kendrick",
+        "type": "Person",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Kendrick Lamar"
+       },
+       "begin": null,
+       "ended": false,
+       "target-credit": "Kendrick Duckworth",
+       "source-credit": "",
+       "target-type": "artist",
+       "direction": "backward",
+       "end": null,
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68"
+      },
+      {
+       "target-type": "artist",
+       "direction": "backward",
+       "begin": null,
+       "ended": false,
+       "target-credit": "Michael Williams II",
+       "source-credit": "",
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "attributes": [],
+       "attribute-ids": {},
+       "type": "writer",
+       "artist": {
+        "sort-name": "Mike WiLL Made‐It",
+        "country": "US",
+        "id": "5a2071aa-0787-49fb-931c-fa85ba86e681",
+        "type": "Person",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Mike WiLL Made‐It"
+       }
+      },
+      {
+       "end": null,
+       "type-id": "587fdd8f-080e-46a9-97af-6425ebbcb3a2",
+       "attribute-values": {},
+       "target-credit": "",
+       "source-credit": "",
+       "ended": false,
+       "begin": null,
+       "target-type": "url",
+       "direction": "backward",
+       "type": "wikidata",
+       "attribute-ids": {},
+       "url": {
+        "resource": "https://www.wikidata.org/wiki/Q29352319",
+        "id": "b39a0d5c-aa21-45e4-8515-031600d7dde1"
+       },
+       "attributes": []
+      },
+      {
+       "end": null,
+       "attribute-values": {},
+       "type-id": "c5decae0-535c-4730-aa5f-ab78eadd98ba",
+       "work": {
+        "title": "Welcome",
+        "languages": [],
+        "type": "Song",
+        "iswcs": [],
+        "id": "f83644e1-6e24-4046-b89d-8bd8506cd9b1",
+        "attributes": [],
+        "language": null,
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "disambiguation": ""
+       },
+       "begin": null,
+       "target-credit": "",
+       "ended": false,
+       "source-credit": "",
+       "target-type": "work",
+       "direction": "backward",
+       "type": "musical quotation",
+       "attribute-ids": {},
+       "attributes": []
+      },
+      {
+       "attributes": [
+        "parody"
+       ],
+       "type": "other version",
+       "attribute-ids": {
+        "parody": "d73de9d3-934b-419c-8c83-2e48a5773b14"
+       },
+       "type-id": "7440b539-19ab-4243-8c03-4f5942ca2218",
+       "work": {
+        "language": null,
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "disambiguation": "",
+        "attributes": [],
+        "type": "Song",
+        "iswcs": [],
+        "id": "78984184-354d-4f1c-8a3c-1732de5cb57c",
+        "title": "MED DOWN",
+        "languages": []
+       },
+       "attribute-values": {},
+       "end": null,
+       "direction": "forward",
+       "target-type": "work",
+       "target-credit": "",
+       "ended": false,
+       "source-credit": "",
+       "begin": null
+      }
+     ],
+     "disambiguation": "",
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "language": "eng",
+     "languages": [
+      "eng"
+     ],
+     "title": "HUMBLE.",
+     "id": "49bf6fb0-bd76-431c-a65c-48033dc5676f",
+     "iswcs": [
+      "T-921.214.940-1"
+     ],
+     "type": "Song",
+     "attributes": []
+    },
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "attribute-values": {},
+    "end": null,
+    "direction": "forward",
+    "target-type": "work",
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "begin": null
+   }
+  ],
+  "artist-credit": [
+   {
+    "joinphrase": "",
+    "artist": {
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Kendrick Lamar",
+     "country": "US",
+     "sort-name": "Lamar, Kendrick",
+     "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+     "aliases": [
+      {
+       "end": null,
+       "name": "K. Dot",
+       "primary": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "begin": null,
+       "type": "Search hint",
+       "sort-name": "K. Dot",
+       "ended": false,
+       "locale": null
+      },
+      {
+       "sort-name": "K. Duckworth",
+       "ended": false,
+       "begin": null,
+       "type": "Search hint",
+       "locale": null,
+       "end": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "name": "K. Duckworth",
+       "primary": null
+      },
+      {
+       "locale": null,
+       "begin": null,
+       "type": "Search hint",
+       "sort-name": "Kendrick Duckworth",
+       "ended": false,
+       "name": "Kendrick Duckworth",
+       "primary": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "end": null
+      },
+      {
+       "end": null,
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "name": "Kendrick Lamar Duckworth",
+       "primary": null,
+       "ended": false,
+       "sort-name": "Duckworth, Kendrick Lamar",
+       "type": "Legal name",
+       "begin": null,
+       "locale": null
+      },
+      {
+       "name": "Kendrick Lamar, SZA",
+       "primary": null,
+       "type-id": null,
+       "end": null,
+       "locale": null,
+       "begin": null,
+       "type": null,
+       "sort-name": "Kendrick LAmar & SZA",
+       "ended": false
+      },
+      {
+       "end": null,
+       "primary": null,
+       "name": "K‐Dot",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "begin": null,
+       "type": "Artist name",
+       "sort-name": "K‐Dot",
+       "ended": false,
+       "locale": null
+      },
+      {
+       "type": "Search hint",
+       "begin": null,
+       "ended": false,
+       "sort-name": "OKLAMA",
+       "locale": null,
+       "end": null,
+       "name": "OKLAMA",
+       "primary": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e"
+      },
+      {
+       "ended": false,
+       "sort-name": "ケンドリック・ラマー",
+       "type": "Artist name",
+       "begin": null,
+       "locale": "ja",
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": true,
+       "name": "ケンドリック・ラマー"
+      },
+      {
+       "locale": "ko",
+       "type": "Artist name",
+       "begin": null,
+       "ended": false,
+       "sort-name": "켄드릭 라마",
+       "primary": true,
+       "name": "켄드릭 라마",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null
+      }
+     ],
+     "type": "Person"
+    },
+    "name": "Kendrick Lamar"
+   }
+  ],
+  "isrcs": [
+   "USUM71703085"
+  ],
+  "disambiguation": "explicit",
+  "length": 177000
+ }
+}

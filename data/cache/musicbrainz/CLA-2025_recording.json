@@ -1,0 +1,332 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/bae53e41-c5de-4d13-9b99-541fcbeee416?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "disambiguation": "",
+  "aliases": [],
+  "artist-credit": [
+   {
+    "name": "María Dueñas",
+    "artist": {
+     "type": "Person",
+     "sort-name": "Dueñas, María",
+     "country": "ES",
+     "id": "4118c9c3-7a29-4c9b-8b23-cac8e4a994bf",
+     "disambiguation": "violinist",
+     "aliases": [],
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "María Dueñas"
+    },
+    "joinphrase": ", "
+   },
+   {
+    "joinphrase": ", ",
+    "name": "Los Angeles Philharmonic",
+    "artist": {
+     "disambiguation": "",
+     "aliases": [
+      {
+       "name": "LA Phil",
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "locale": null,
+       "begin": null,
+       "ended": false,
+       "sort-name": "LA Phil",
+       "type": "Search hint",
+       "primary": null,
+       "end": null
+      },
+      {
+       "ended": false,
+       "type": "Search hint",
+       "end": null,
+       "primary": null,
+       "sort-name": "LA Philharmonic",
+       "locale": null,
+       "name": "LA Philharmonic",
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "begin": null
+      },
+      {
+       "ended": false,
+       "sort-name": "LA Philharmonic Orchestra",
+       "primary": null,
+       "end": null,
+       "type": null,
+       "type-id": null,
+       "name": "LA Philharmonic Orchestra",
+       "locale": null,
+       "begin": null
+      },
+      {
+       "sort-name": "LAP",
+       "type": "Search hint",
+       "primary": null,
+       "end": null,
+       "ended": false,
+       "begin": null,
+       "name": "LAP",
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "locale": null
+      },
+      {
+       "sort-name": "Los Angeles Philharmonic Orchestra",
+       "end": null,
+       "primary": null,
+       "type": null,
+       "ended": false,
+       "begin": null,
+       "type-id": null,
+       "name": "Los Angeles Philharmonic Orchestra",
+       "locale": null
+      },
+      {
+       "sort-name": "Philharmonic Orchestra of Los Angeles, The",
+       "type": null,
+       "end": null,
+       "primary": null,
+       "ended": false,
+       "begin": null,
+       "name": "The Philharmonic Orchestra of Los Angeles",
+       "type-id": null,
+       "locale": null
+      },
+      {
+       "ended": false,
+       "sort-name": "ロサンゼルス・フィルハーモニック",
+       "type": "Artist name",
+       "end": null,
+       "primary": true,
+       "name": "ロサンゼルス・フィルハーモニック",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "locale": "ja",
+       "begin": null
+      }
+     ],
+     "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+     "name": "Los Angeles Philharmonic",
+     "id": "98e4313e-dfb0-4084-805c-3e42ef9301d0",
+     "country": "US",
+     "type": "Orchestra",
+     "sort-name": "Los Angeles Philharmonic"
+    }
+   },
+   {
+    "name": "Gustavo Dudamel",
+    "artist": {
+     "id": "4c8702d6-86f9-4ef0-a9ee-08042481c542",
+     "aliases": [
+      {
+       "type": "Artist name",
+       "end": null,
+       "primary": null,
+       "sort-name": "Dudamel",
+       "ended": false,
+       "begin": null,
+       "locale": null,
+       "name": "Dudamel",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+      },
+      {
+       "begin": null,
+       "locale": "ja",
+       "name": "グスターボ・ドゥダメル",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "type": "Artist name",
+       "end": null,
+       "primary": true,
+       "sort-name": "グスターボ・ドゥダメル",
+       "ended": false
+      },
+      {
+       "ended": false,
+       "sort-name": "ドゥダメル",
+       "end": null,
+       "primary": false,
+       "type": "Artist name",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "ドゥダメル",
+       "locale": "ja",
+       "begin": null
+      }
+     ],
+     "disambiguation": "conductor and violinist",
+     "name": "Gustavo Dudamel",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Dudamel, Gustavo",
+     "country": "VE"
+    },
+    "joinphrase": ""
+   }
+  ],
+  "id": "bae53e41-c5de-4d13-9b99-541fcbeee416",
+  "first-release-date": "2024-06-07",
+  "video": false,
+  "isrcs": [
+   "US23A1574495"
+  ],
+  "title": "Altar de cuerda: I. Morisco chilango",
+  "relations": [
+   {
+    "target-type": "artist",
+    "type-id": "234670ce-5f22-4fd0-921b-ef1662695c5d",
+    "artist": {
+     "id": "4c8702d6-86f9-4ef0-a9ee-08042481c542",
+     "disambiguation": "conductor and violinist",
+     "name": "Gustavo Dudamel",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Dudamel, Gustavo",
+     "country": "VE"
+    },
+    "ended": false,
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-credit": "",
+    "attribute-values": {},
+    "begin": null,
+    "attributes": [],
+    "type": "conductor",
+    "direction": "backward",
+    "end": null
+   },
+   {
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "target-type": "artist",
+    "target-credit": "",
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {
+     "violin": "089f123c-0f7d-4105-a64e-49de81ca8fa4",
+     "solo": "63daa0d3-9b63-4434-acff-4977c07808ca"
+    },
+    "ended": false,
+    "artist": {
+     "type": "Person",
+     "sort-name": "Dueñas, María",
+     "country": "ES",
+     "id": "4118c9c3-7a29-4c9b-8b23-cac8e4a994bf",
+     "disambiguation": "violinist",
+     "name": "María Dueñas",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "attribute-credits": {},
+    "begin": null,
+    "type": "instrument",
+    "end": null,
+    "direction": "backward",
+    "attributes": [
+     "solo",
+     "violin"
+    ]
+   },
+   {
+    "attributes": [],
+    "type": "performing orchestra",
+    "direction": "backward",
+    "end": null,
+    "begin": null,
+    "artist": {
+     "id": "98e4313e-dfb0-4084-805c-3e42ef9301d0",
+     "disambiguation": "",
+     "name": "Los Angeles Philharmonic",
+     "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+     "type": "Orchestra",
+     "sort-name": "Los Angeles Philharmonic",
+     "country": "US"
+    },
+    "ended": false,
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-credit": "",
+    "attribute-values": {},
+    "target-type": "artist",
+    "type-id": "3b6616c5-88ba-4341-b4ee-81ce1e6d7ebb"
+   },
+   {
+    "target-type": "work",
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "target-credit": "",
+    "ended": false,
+    "begin": null,
+    "work": {
+     "attributes": [],
+     "title": "Altar de cuerda: I. Morisco chilango",
+     "type": null,
+     "relations": [
+      {
+       "attributes": [],
+       "direction": "backward",
+       "end": "2021-12",
+       "type": "composer",
+       "begin": "2021-09",
+       "artist": {
+        "sort-name": "Ortiz, Gabriela",
+        "type": "Person",
+        "country": "MX",
+        "id": "2b634db5-8d06-45d4-b00b-733be0fa660f",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Gabriela Ortiz",
+        "disambiguation": "Mexican composer"
+       },
+       "ended": true,
+       "attribute-ids": {},
+       "source-credit": "",
+       "attribute-values": {},
+       "target-credit": "",
+       "target-type": "artist",
+       "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+      },
+      {
+       "attribute-ids": {
+        "movement": "1d05bc4b-9884-4c9f-9f69-616f119047f3"
+       },
+       "source-credit": "",
+       "attribute-values": {},
+       "target-credit": "",
+       "ended": false,
+       "target-type": "work",
+       "type-id": "ca8d3642-ce5f-49f8-91f2-125d72524e6a",
+       "direction": "backward",
+       "end": null,
+       "type": "parts",
+       "attributes": [
+        "movement"
+       ],
+       "begin": null,
+       "ordering-key": 1,
+       "work": {
+        "iswcs": [],
+        "disambiguation": "",
+        "type-id": "dad81031-607b-3039-bd5b-80c0f4575272",
+        "id": "ed56e3df-4fcb-44e0-80cc-9df391201c35",
+        "languages": [],
+        "language": null,
+        "attributes": [],
+        "type": "Concerto",
+        "title": "Altar de cuerda"
+       }
+      }
+     ],
+     "iswcs": [],
+     "disambiguation": "",
+     "type-id": null,
+     "language": "zxx",
+     "languages": [
+      "zxx"
+     ],
+     "id": "6b4fb3d9-d257-4540-ae30-0cf63533c16c"
+    },
+    "direction": "forward",
+    "end": null,
+    "type": "performance",
+    "attributes": []
+   }
+  ],
+  "length": 526000
+ }
+}

@@ -1,0 +1,841 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=57f1c843-1c14-4f35-b864-34115a4cd278&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-27",
+ "reply": {
+  "release-offset": 0,
+  "release-count": 2,
+  "releases": [
+   {
+    "relations": [
+     {
+      "type-id": "b0f98226-7121-4db5-a69c-552e6d061da2",
+      "type": "booking",
+      "attributes": [],
+      "target-type": "artist",
+      "begin": null,
+      "end": null,
+      "ended": false,
+      "attribute-ids": {},
+      "attribute-values": {},
+      "direction": "backward",
+      "source-credit": "",
+      "target-credit": "",
+      "artist": {
+       "id": "8111a620-2c18-404b-b0b6-4e678184fb2f",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "name": "Jean-Jacques Cesbron",
+       "disambiguation": "manager",
+       "sort-name": "Cesbron, Jean-Jacques",
+       "country": null
+      }
+     },
+     {
+      "attribute-credits": {},
+      "artist": {
+       "type": "Person",
+       "id": "4d54e19b-f78d-4d2b-bdcd-a8d0348d6e6f",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Brian Blade",
+       "disambiguation": "US jazz drummer, composer, and session musician",
+       "country": "US",
+       "sort-name": "Blade, Brian"
+      },
+      "direction": "backward",
+      "target-credit": "",
+      "source-credit": "",
+      "attribute-ids": {
+       "drums (drum set)": "12092505-6ee1-46af-a15a-b5b468b6b155"
+      },
+      "attribute-values": {},
+      "end": null,
+      "ended": false,
+      "target-type": "artist",
+      "begin": null,
+      "type-id": "67555849-61e5-455b-96e3-29733f0115f5",
+      "attributes": [
+       "drums (drum set)"
+      ],
+      "type": "instrument"
+     },
+     {
+      "begin": null,
+      "target-type": "artist",
+      "type": "instrument",
+      "attributes": [
+       "piano"
+      ],
+      "type-id": "67555849-61e5-455b-96e3-29733f0115f5",
+      "attribute-values": {},
+      "attribute-ids": {
+       "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+      },
+      "ended": false,
+      "end": null,
+      "direction": "backward",
+      "target-credit": "",
+      "source-credit": "",
+      "attribute-credits": {},
+      "artist": {
+       "country": "US",
+       "sort-name": "Corea, Chick",
+       "disambiguation": "jazz pianist",
+       "name": "Chick Corea",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2"
+      }
+     },
+     {
+      "attribute-values": {},
+      "attribute-ids": {
+       "bass": "6505f98c-f698-4406-8bf4-8ca43d05c36f"
+      },
+      "ended": false,
+      "end": null,
+      "begin": null,
+      "target-type": "artist",
+      "attributes": [
+       "bass"
+      ],
+      "type": "instrument",
+      "type-id": "67555849-61e5-455b-96e3-29733f0115f5",
+      "attribute-credits": {},
+      "artist": {
+       "id": "6035000d-b53b-4b01-b5a0-a7572c34e806",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "name": "Christian McBride",
+       "disambiguation": "American jazz bassist",
+       "sort-name": "McBride, Christian",
+       "country": "US"
+      },
+      "direction": "backward",
+      "source-credit": "",
+      "target-credit": ""
+     },
+     {
+      "end": null,
+      "ended": false,
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "01323b4f-7aba-410c-8c91-cb224b963a40",
+      "attributes": [],
+      "type": "liner notes",
+      "target-type": "artist",
+      "begin": null,
+      "artist": {
+       "name": "Brian Blade",
+       "type": "Person",
+       "id": "4d54e19b-f78d-4d2b-bdcd-a8d0348d6e6f",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "US",
+       "sort-name": "Blade, Brian",
+       "disambiguation": "US jazz drummer, composer, and session musician"
+      },
+      "direction": "backward",
+      "source-credit": "",
+      "target-credit": ""
+     },
+     {
+      "ended": false,
+      "end": null,
+      "attribute-values": {},
+      "attribute-ids": {},
+      "attributes": [],
+      "type": "liner notes",
+      "type-id": "01323b4f-7aba-410c-8c91-cb224b963a40",
+      "begin": null,
+      "target-type": "artist",
+      "artist": {
+       "name": "Christian McBride",
+       "id": "6035000d-b53b-4b01-b5a0-a7572c34e806",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "sort-name": "McBride, Christian",
+       "country": "US",
+       "disambiguation": "American jazz bassist"
+      },
+      "target-credit": "",
+      "source-credit": "",
+      "direction": "backward"
+     },
+     {
+      "source-credit": "",
+      "target-credit": "",
+      "direction": "backward",
+      "artist": {
+       "id": "d667a70b-dcf1-457a-9e88-aaa5714d5884",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "name": "Bernie Grundman",
+       "disambiguation": "",
+       "sort-name": "Grundman, Bernie",
+       "country": "US"
+      },
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "type": "mastering",
+      "attributes": [],
+      "target-type": "artist",
+      "begin": null,
+      "end": null,
+      "ended": false,
+      "attribute-ids": {},
+      "attribute-values": {}
+     },
+     {
+      "direction": "backward",
+      "source-credit": "",
+      "target-credit": "",
+      "artist": {
+       "disambiguation": "tour manager; performs with Chick Corea",
+       "country": null,
+       "sort-name": "Campbell, Kris",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "caea1772-2f10-4eeb-8643-928a1d0814bc",
+       "name": "Kris Campbell"
+      },
+      "type-id": "0b63af5e-85b2-4891-8234-bddab251399d",
+      "type": "misc",
+      "attributes": [
+       "task"
+      ],
+      "target-type": "artist",
+      "begin": null,
+      "end": null,
+      "ended": false,
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "attribute-values": {
+       "task": "tour manager"
+      }
+     },
+     {
+      "direction": "backward",
+      "source-credit": "",
+      "target-credit": "",
+      "artist": {
+       "sort-name": "Pinkus, Jordin Jaz",
+       "country": null,
+       "disambiguation": "photographer; performs with Chick Corea",
+       "name": "Jordin Jaz Pinkus",
+       "id": "27821c27-5712-4477-8d47-a669575eb92a",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person"
+      },
+      "begin": null,
+      "target-type": "artist",
+      "type": "misc",
+      "attributes": [
+       "task"
+      ],
+      "type-id": "0b63af5e-85b2-4891-8234-bddab251399d",
+      "attribute-values": {
+       "task": "project manager"
+      },
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "ended": false,
+      "end": null
+     },
+     {
+      "target-type": "artist",
+      "begin": null,
+      "type-id": "6cc958c0-533b-4540-a281-058fbb941890",
+      "attributes": [],
+      "type": "mix",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "end": null,
+      "ended": false,
+      "source-credit": "",
+      "target-credit": "",
+      "direction": "backward",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "7a59f861-013d-4664-b0cf-5c01b09283b5",
+       "type": "Person",
+       "name": "Brian Vibberts",
+       "disambiguation": "",
+       "sort-name": "Vibberts, Brian",
+       "country": "US"
+      }
+     },
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "ended": false,
+      "end": null,
+      "begin": null,
+      "target-type": "artist",
+      "attributes": [],
+      "type": "photography",
+      "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf",
+      "artist": {
+       "sort-name": "Muse, Dan",
+       "country": null,
+       "disambiguation": "photographer; performs with Chick Corea",
+       "name": "Dan Muse",
+       "id": "a2655031-ebc4-4f16-813f-b4856544e338",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person"
+      },
+      "source-credit": "",
+      "target-credit": "",
+      "direction": "backward"
+     },
+     {
+      "target-type": "artist",
+      "begin": null,
+      "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf",
+      "type": "photography",
+      "attributes": [],
+      "attribute-ids": {},
+      "attribute-values": {},
+      "end": null,
+      "ended": false,
+      "source-credit": "",
+      "target-credit": "",
+      "direction": "backward",
+      "artist": {
+       "sort-name": "Pinkus, Jordin Jaz",
+       "country": null,
+       "disambiguation": "photographer; performs with Chick Corea",
+       "name": "Jordin Jaz Pinkus",
+       "id": "27821c27-5712-4477-8d47-a669575eb92a",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person"
+      }
+     },
+     {
+      "artist": {
+       "id": "2ffa07be-10f2-41b2-82b5-f44256a6afa6",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "name": "Toshihiro Sakurai",
+       "disambiguation": "photographer",
+       "sort-name": "Sakurai, Toshihiro",
+       "country": null
+      },
+      "target-credit": "Toshi Sakurai",
+      "source-credit": "",
+      "direction": "backward",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "end": null,
+      "ended": false,
+      "target-type": "artist",
+      "begin": null,
+      "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf",
+      "type": "photography",
+      "attributes": []
+     },
+     {
+      "target-credit": "",
+      "source-credit": "",
+      "direction": "backward",
+      "artist": {
+       "disambiguation": "",
+       "sort-name": "Kirsh, Bernie",
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "a19d3e1a-ef70-464a-a91c-4aef822ea97d",
+       "type": "Person",
+       "name": "Bernie Kirsh"
+      },
+      "attributes": [],
+      "type": "producer",
+      "type-id": "8bf377ba-8d71-4ecc-97f2-7bb2d8a2a75f",
+      "begin": null,
+      "target-type": "artist",
+      "ended": false,
+      "end": null,
+      "attribute-values": {},
+      "attribute-ids": {}
+     },
+     {
+      "type": "producer",
+      "attributes": [
+       "executive"
+      ],
+      "type-id": "8bf377ba-8d71-4ecc-97f2-7bb2d8a2a75f",
+      "begin": null,
+      "target-type": "artist",
+      "ended": false,
+      "end": null,
+      "attribute-values": {},
+      "attribute-ids": {
+       "executive": "e0039285-6667-4f94-80d6-aa6520c6d359"
+      },
+      "target-credit": "",
+      "source-credit": "",
+      "direction": "backward",
+      "artist": {
+       "sort-name": "Pinkus, Jordin Jaz",
+       "country": null,
+       "disambiguation": "photographer; performs with Chick Corea",
+       "name": "Jordin Jaz Pinkus",
+       "id": "27821c27-5712-4477-8d47-a669575eb92a",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person"
+      }
+     },
+     {
+      "artist": {
+       "name": "Bernie Kirsh",
+       "id": "a19d3e1a-ef70-464a-a91c-4aef822ea97d",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "sort-name": "Kirsh, Bernie",
+       "country": "US",
+       "disambiguation": ""
+      },
+      "target-credit": "",
+      "source-credit": "",
+      "direction": "backward",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "ended": false,
+      "end": null,
+      "begin": null,
+      "target-type": "artist",
+      "attributes": [],
+      "type": "recording",
+      "type-id": "023a6c6d-80af-4f88-ae69-f5f6213f9bf4"
+     },
+     {
+      "direction": "forward",
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "end": null,
+      "attribute-values": {},
+      "attribute-ids": {},
+      "type": "discogs",
+      "attributes": [],
+      "url": {
+       "id": "e4f0728b-2c80-4da5-8246-a447c358dfa9",
+       "resource": "https://www.discogs.com/release/34936601"
+      },
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "begin": null,
+      "target-type": "url"
+     }
+    ],
+    "artist-credit": [
+     {
+      "joinphrase": ", ",
+      "name": "Chick Corea",
+      "artist": {
+       "name": "Chick Corea",
+       "id": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "sort-name": "Corea, Chick",
+       "country": "US",
+       "disambiguation": "jazz pianist"
+      }
+     },
+     {
+      "joinphrase": " & ",
+      "name": "Brian Blade",
+      "artist": {
+       "disambiguation": "US jazz drummer, composer, and session musician",
+       "sort-name": "Blade, Brian",
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "4d54e19b-f78d-4d2b-bdcd-a8d0348d6e6f",
+       "type": "Person",
+       "name": "Brian Blade"
+      }
+     },
+     {
+      "name": "Christian McBride",
+      "joinphrase": "",
+      "artist": {
+       "country": "US",
+       "sort-name": "McBride, Christian",
+       "disambiguation": "American jazz bassist",
+       "name": "Christian McBride",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "6035000d-b53b-4b01-b5a0-a7572c34e806"
+      }
+     }
+    ],
+    "asin": null,
+    "cover-art-archive": {
+     "artwork": true,
+     "count": 2,
+     "front": true,
+     "darkened": false,
+     "back": true
+    },
+    "release-group": {
+     "id": "775d3d59-e3e4-4637-ab8a-6bf981b644a4",
+     "artist-credit": [
+      {
+       "joinphrase": ", ",
+       "name": "Chick Corea",
+       "artist": {
+        "disambiguation": "jazz pianist",
+        "country": "US",
+        "sort-name": "Corea, Chick",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+        "name": "Chick Corea"
+       }
+      },
+      {
+       "artist": {
+        "sort-name": "Blade, Brian",
+        "country": "US",
+        "disambiguation": "US jazz drummer, composer, and session musician",
+        "name": "Brian Blade",
+        "id": "4d54e19b-f78d-4d2b-bdcd-a8d0348d6e6f",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person"
+       },
+       "name": "Brian Blade",
+       "joinphrase": " & "
+      },
+      {
+       "name": "Christian McBride",
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "American jazz bassist",
+        "sort-name": "McBride, Christian",
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "6035000d-b53b-4b01-b5a0-a7572c34e806",
+        "type": "Person",
+        "name": "Christian McBride"
+       }
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ],
+     "disambiguation": "",
+     "title": "Trilogy 3",
+     "first-release-date": "2025-02-28",
+     "primary-type": "Album",
+     "secondary-types": [
+      "Live"
+     ]
+    },
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "quality": "normal",
+    "country": "US",
+    "release-events": [
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "disambiguation": "",
+       "sort-name": "United States",
+       "type-id": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type": null,
+       "name": "United States"
+      },
+      "date": "2025-09-12"
+     }
+    ],
+    "packaging-id": null,
+    "date": "2025-09-12",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "id": "61977dbd-b3ed-4a62-9880-7ee0610f1676",
+    "packaging": null,
+    "title": "Trilogy 3",
+    "label-info": [
+     {
+      "catalog-number": "CAN33542",
+      "label": {
+       "id": "809c7522-9b8c-42dc-9d3f-8e1f69771be8",
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678",
+       "type": "Production",
+       "name": "Candid",
+       "disambiguation": "",
+       "sort-name": "Candid",
+       "label-code": 585
+      }
+     }
+    ],
+    "disambiguation": "",
+    "barcode": "708857335428"
+   },
+   {
+    "date": "2025-02-28",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "id": "6ad9cdaf-246a-45be-9c7c-3a699c7cfe1a",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "",
+       "label-code": 585,
+       "sort-name": "Candid",
+       "type": "Production",
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678",
+       "id": "809c7522-9b8c-42dc-9d3f-8e1f69771be8",
+       "name": "Candid"
+      },
+      "catalog-number": "[none]"
+     }
+    ],
+    "disambiguation": "",
+    "barcode": "708857335435",
+    "packaging": "None",
+    "title": "Trilogy 3",
+    "artist-credit": [
+     {
+      "joinphrase": ", ",
+      "name": "Chick Corea",
+      "artist": {
+       "sort-name": "Corea, Chick",
+       "country": "US",
+       "disambiguation": "jazz pianist",
+       "name": "Chick Corea",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+       "type": "Person"
+      }
+     },
+     {
+      "artist": {
+       "type": "Person",
+       "id": "6035000d-b53b-4b01-b5a0-a7572c34e806",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Christian McBride",
+       "disambiguation": "American jazz bassist",
+       "country": "US",
+       "sort-name": "McBride, Christian"
+      },
+      "name": "Christian McBride",
+      "joinphrase": " & "
+     },
+     {
+      "joinphrase": "",
+      "name": "Brian Blade",
+      "artist": {
+       "name": "Brian Blade",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "4d54e19b-f78d-4d2b-bdcd-a8d0348d6e6f",
+       "country": "US",
+       "sort-name": "Blade, Brian",
+       "disambiguation": "US jazz drummer, composer, and session musician"
+      }
+     }
+    ],
+    "asin": null,
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [
+      "Live"
+     ],
+     "title": "Trilogy 3",
+     "primary-type": "Album",
+     "first-release-date": "2025-02-28",
+     "id": "775d3d59-e3e4-4637-ab8a-6bf981b644a4",
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+        "name": "Chick Corea",
+        "disambiguation": "jazz pianist",
+        "country": "US",
+        "sort-name": "Corea, Chick"
+       },
+       "joinphrase": ", ",
+       "name": "Chick Corea"
+      },
+      {
+       "name": "Brian Blade",
+       "joinphrase": " & ",
+       "artist": {
+        "disambiguation": "US jazz drummer, composer, and session musician",
+        "sort-name": "Blade, Brian",
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "4d54e19b-f78d-4d2b-bdcd-a8d0348d6e6f",
+        "type": "Person",
+        "name": "Brian Blade"
+       }
+      },
+      {
+       "artist": {
+        "disambiguation": "American jazz bassist",
+        "sort-name": "McBride, Christian",
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "6035000d-b53b-4b01-b5a0-a7572c34e806",
+        "type": "Person",
+        "name": "Christian McBride"
+       },
+       "joinphrase": "",
+       "name": "Christian McBride"
+      }
+     ],
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "cover-art-archive": {
+     "front": true,
+     "count": 1,
+     "artwork": true,
+     "back": false,
+     "darkened": false
+    },
+    "relations": [
+     {
+      "url": {
+       "resource": "https://open.spotify.com/album/1TfKOn7USTqlVKw00xSGiy",
+       "id": "7c528125-1a09-4556-93cb-772c421257b0"
+      },
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "type": "free streaming",
+      "attributes": [],
+      "target-type": "url",
+      "begin": null,
+      "end": null,
+      "ended": false,
+      "attribute-ids": {},
+      "attribute-values": {},
+      "source-credit": "",
+      "target-credit": "",
+      "direction": "forward"
+     },
+     {
+      "attribute-ids": {},
+      "attribute-values": {},
+      "end": null,
+      "ended": false,
+      "target-type": "url",
+      "begin": null,
+      "url": {
+       "id": "8614fd68-b63a-42d0-a349-6cd455ff538b",
+       "resource": "https://www.deezer.com/album/686223141"
+      },
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attributes": [],
+      "type": "free streaming",
+      "source-credit": "",
+      "target-credit": "",
+      "direction": "forward"
+     },
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "url": {
+       "resource": "https://music.apple.com/gb/album/1786409637",
+       "id": "5f683a2e-4d1e-4793-863d-fb3fe83a33ee"
+      },
+      "attributes": [],
+      "type": "purchase for download",
+      "target-type": "url",
+      "begin": null,
+      "end": null,
+      "ended": false,
+      "attribute-ids": {},
+      "attribute-values": {},
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": ""
+     },
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "ended": false,
+      "end": null,
+      "begin": null,
+      "target-type": "url",
+      "type": "purchase for download",
+      "attributes": [],
+      "url": {
+       "id": "f0c61973-5e41-4977-be71-f0ff1dcd0078",
+       "resource": "https://www.qobuz.com/gb-en/album/trilogy-3-chick-corea-christian-mcbride-brian-blade/qztbvjp9hfmaa"
+      },
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": ""
+     },
+     {
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": "",
+      "begin": null,
+      "target-type": "url",
+      "type": "streaming",
+      "attributes": [],
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "url": {
+       "resource": "https://music.apple.com/gb/album/1786409637",
+       "id": "5f683a2e-4d1e-4793-863d-fb3fe83a33ee"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "ended": false,
+      "end": null
+     },
+     {
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": "",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "ended": false,
+      "end": null,
+      "begin": null,
+      "target-type": "url",
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "resource": "https://www.qobuz.com/gb-en/album/trilogy-3-chick-corea-christian-mcbride-brian-blade/qztbvjp9hfmaa",
+       "id": "f0c61973-5e41-4977-be71-f0ff1dcd0078"
+      },
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb"
+     }
+    ],
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "sort-name": "[Worldwide]",
+       "type": null,
+       "type-id": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "name": "[Worldwide]"
+      },
+      "date": "2025-02-28"
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "quality": "normal",
+    "country": "XW"
+   }
+  ]
+ }
+}

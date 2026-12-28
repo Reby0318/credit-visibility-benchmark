@@ -1,0 +1,535 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/e288e33a-5c40-4b9f-98f6-0062be760e4a?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "isrcs": [
+   "USCM51500238"
+  ],
+  "aliases": [],
+  "disambiguation": "",
+  "length": 267000,
+  "id": "e288e33a-5c40-4b9f-98f6-0062be760e4a",
+  "title": "Hotline Bling",
+  "first-release-date": "2015-07-31",
+  "relations": [
+   {
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "target-type": "artist",
+    "type": "mix",
+    "attributes": [
+     "assistant"
+    ],
+    "begin": null,
+    "direction": "backward",
+    "target-credit": "Noah \"40\" Shebib",
+    "ended": false,
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "40",
+     "type": "Person",
+     "country": "CA",
+     "id": "9759df23-f2a5-4887-8926-e62ef15d7e6c",
+     "name": "40",
+     "disambiguation": "Noah Shebib"
+    },
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "end": null
+   },
+   {
+    "begin": null,
+    "attributes": [],
+    "type": "mix",
+    "direction": "backward",
+    "attribute-values": {},
+    "target-type": "artist",
+    "attribute-ids": {},
+    "source-credit": "",
+    "end": null,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "artist": {
+     "sort-name": "Campbell, Noel",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "CA",
+     "type": "Person",
+     "name": "Noel Campbell",
+     "id": "4291e678-8ba1-4b1b-a146-1685ca1dc414",
+     "disambiguation": "mixing"
+    },
+    "target-credit": "Noel \"Gadget\" Campbell",
+    "ended": false
+   },
+   {
+    "ended": false,
+    "target-credit": "Gregg Morrison",
+    "artist": {
+     "country": "CA",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Morrison, Greg",
+     "disambiguation": "engineer",
+     "id": "9980149e-7548-4945-ae34-962ea040785f",
+     "name": "Greg Morrison"
+    },
+    "end": null,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "source-credit": "",
+    "target-type": "artist",
+    "attribute-values": {},
+    "direction": "backward",
+    "attributes": [
+     "assistant"
+    ],
+    "type": "mix",
+    "begin": null
+   },
+   {
+    "artist": {
+     "name": "Peter Vickers",
+     "id": "d7fa307a-e19c-49bc-86d2-d487f1e7f72a",
+     "disambiguation": "",
+     "sort-name": "Vickers, Peter",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": null,
+     "type": "Person"
+    },
+    "end": null,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "target-credit": "",
+    "ended": false,
+    "attributes": [
+     "assistant"
+    ],
+    "type": "mix",
+    "begin": null,
+    "direction": "backward",
+    "attribute-values": {},
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "source-credit": "",
+    "target-type": "artist"
+   },
+   {
+    "target-credit": "",
+    "ended": false,
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Nineteen85",
+     "type": "Person",
+     "country": "CA",
+     "id": "3c5abd66-7e1f-4124-b00f-192984a2ab30",
+     "name": "Nineteen85",
+     "disambiguation": ""
+    },
+    "end": null,
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-type": "artist",
+    "attributes": [],
+    "type": "producer",
+    "begin": null,
+    "direction": "backward"
+   },
+   {
+    "ended": false,
+    "target-credit": "",
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "end": null,
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "40",
+     "country": "CA",
+     "type": "Person",
+     "id": "9759df23-f2a5-4887-8926-e62ef15d7e6c",
+     "name": "40",
+     "disambiguation": "Noah Shebib"
+    },
+    "target-type": "artist",
+    "source-credit": "",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "direction": "backward",
+    "begin": null,
+    "type": "recording",
+    "attributes": []
+   },
+   {
+    "attribute-values": {},
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "source-credit": "",
+    "target-type": "artist",
+    "attributes": [
+     "assistant"
+    ],
+    "type": "recording",
+    "begin": null,
+    "direction": "backward",
+    "target-credit": "",
+    "ended": false,
+    "artist": {
+     "type": "Person",
+     "country": null,
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Arsenault, Harley",
+     "disambiguation": "",
+     "id": "1dfbe5ca-8926-4236-8586-b6839cfc9652",
+     "name": "Harley Arsenault"
+    },
+    "end": null,
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926"
+   },
+   {
+    "target-type": "artist",
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "direction": "backward",
+    "begin": null,
+    "attributes": [],
+    "type": "recording",
+    "ended": false,
+    "target-credit": "",
+    "end": null,
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "artist": {
+     "disambiguation": "",
+     "name": "Noel Cadastre",
+     "id": "345d6c22-77c8-4cc7-b03c-c5084e3a8540",
+     "country": "CA",
+     "type": "Person",
+     "sort-name": "Cadastre, Noel",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    }
+   },
+   {
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "end": null,
+    "artist": {
+     "country": null,
+     "type": "Person",
+     "sort-name": "Moffet, Greg",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Greg Moffet",
+     "id": "a1c3c1dc-6c12-490b-b6a4-891941851519"
+    },
+    "target-credit": "",
+    "ended": false,
+    "begin": null,
+    "type": "recording",
+    "attributes": [
+     "assistant"
+    ],
+    "direction": "backward",
+    "attribute-values": {},
+    "target-type": "artist",
+    "source-credit": "",
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    }
+   },
+   {
+    "target-credit": "",
+    "ended": false,
+    "end": null,
+    "type-id": "578ee04d-3227-4335-ba2c-11e8ba420e0b",
+    "artist": {
+     "country": "CA",
+     "type": "Person",
+     "sort-name": "Director X",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "Canadian music video director, formerly Little X",
+     "name": "Director X",
+     "id": "a09e075d-cf66-4f22-ad72-e719ae04c850"
+    },
+    "attribute-values": {},
+    "target-type": "artist",
+    "attribute-ids": {},
+    "source-credit": "",
+    "begin": null,
+    "attributes": [],
+    "type": "video director",
+    "direction": "backward"
+   },
+   {
+    "direction": "backward",
+    "type": "vocal",
+    "attributes": [],
+    "begin": null,
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-type": "artist",
+    "attribute-values": {},
+    "artist": {
+     "country": "CA",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Drake",
+     "disambiguation": "Canadian rapper",
+     "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+     "name": "Drake"
+    },
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "end": null,
+    "ended": false,
+    "target-credit": ""
+   },
+   {
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-type": "url",
+    "type": "other databases",
+    "attributes": [],
+    "begin": null,
+    "direction": "forward",
+    "url": {
+     "id": "74a9a105-6cb7-48d8-a170-9f52148b10c0",
+     "resource": "https://www.whosampled.com/Drake/Hotline-Bling/"
+    },
+    "target-credit": "",
+    "ended": false,
+    "type-id": "bc21877b-e993-42ed-a7ce-9187ec9b638f",
+    "end": null
+   },
+   {
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-type": "work",
+    "attribute-values": {},
+    "direction": "forward",
+    "work": {
+     "disambiguation": "",
+     "id": "1d6f5a61-e53b-4ac7-bd46-8557a0435347",
+     "attributes": [],
+     "type": "Song",
+     "iswcs": [
+      "T-917.339.939-8"
+     ],
+     "language": "eng",
+     "title": "Hotline Bling",
+     "relations": [
+      {
+       "target-credit": "Aubrey Graham",
+       "ended": false,
+       "end": null,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "artist": {
+        "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "disambiguation": "Canadian rapper",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Drake",
+        "type": "Person",
+        "country": "CA"
+       },
+       "attribute-values": {},
+       "target-type": "artist",
+       "attribute-ids": {},
+       "source-credit": "",
+       "begin": null,
+       "attributes": [],
+       "type": "writer",
+       "direction": "backward"
+      },
+      {
+       "attribute-values": {},
+       "source-credit": "",
+       "attribute-ids": {},
+       "target-type": "artist",
+       "type": "writer",
+       "attributes": [],
+       "begin": null,
+       "direction": "backward",
+       "target-credit": "Paul Jefferies",
+       "ended": false,
+       "artist": {
+        "disambiguation": "",
+        "id": "3c5abd66-7e1f-4124-b00f-192984a2ab30",
+        "name": "Nineteen85",
+        "country": "CA",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Nineteen85"
+       },
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null
+      },
+      {
+       "artist": {
+        "id": "7e092d19-6726-4b9a-a879-157065833481",
+        "name": "Timmy Thomas",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Thomas, Timmy",
+        "type": "Person",
+        "country": "US"
+       },
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "ended": false,
+       "target-credit": "",
+       "direction": "backward",
+       "type": "writer",
+       "attributes": [],
+       "begin": null,
+       "source-credit": "",
+       "attribute-ids": {},
+       "target-type": "artist",
+       "attribute-values": {}
+      },
+      {
+       "attributes": [],
+       "type": "allmusic",
+       "begin": null,
+       "direction": "backward",
+       "url": {
+        "resource": "https://www.allmusic.com/song/mt0052279352",
+        "id": "74a78982-92ae-4b15-a99c-5e08b1d969c9"
+       },
+       "attribute-values": {},
+       "attribute-ids": {},
+       "source-credit": "",
+       "target-type": "url",
+       "end": null,
+       "type-id": "ca9c9f46-11bd-423a-b134-9109cbebe9d7",
+       "target-credit": "",
+       "ended": false
+      },
+      {
+       "target-credit": "",
+       "ended": false,
+       "type-id": "e38e65aa-75e0-42ba-ace0-072aeb91a538",
+       "end": null,
+       "attribute-values": {},
+       "source-credit": "",
+       "attribute-ids": {},
+       "target-type": "url",
+       "type": "lyrics",
+       "attributes": [],
+       "begin": null,
+       "direction": "backward",
+       "url": {
+        "id": "fdc5c103-d0dc-4675-b9df-c24cfb4e209f",
+        "resource": "https://genius.com/Drake-hotline-bling-lyrics"
+       }
+      },
+      {
+       "end": null,
+       "type-id": "587fdd8f-080e-46a9-97af-6425ebbcb3a2",
+       "ended": false,
+       "target-credit": "",
+       "url": {
+        "id": "4ef40270-d83f-413d-ba62-24adf3289eb1",
+        "resource": "https://www.wikidata.org/wiki/Q20992398"
+       },
+       "direction": "backward",
+       "begin": null,
+       "attributes": [],
+       "type": "wikidata",
+       "target-type": "url",
+       "attribute-ids": {},
+       "source-credit": "",
+       "attribute-values": {}
+      }
+     ],
+     "languages": [
+      "eng"
+     ],
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    "attributes": [],
+    "type": "performance",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "end": null,
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0"
+   }
+  ],
+  "artist-credit": [
+   {
+    "artist": {
+     "disambiguation": "Canadian rapper",
+     "aliases": [
+      {
+       "name": "Aubrey Drake Graham",
+       "ended": false,
+       "locale": null,
+       "primary": null,
+       "type": "Legal name",
+       "begin": null,
+       "sort-name": "Graham, Aubrey Drake",
+       "end": null,
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf"
+      },
+      {
+       "sort-name": "Aubrey Graham",
+       "type-id": null,
+       "end": null,
+       "type": null,
+       "primary": null,
+       "begin": null,
+       "name": "Aubrey Graham",
+       "locale": null,
+       "ended": false
+      },
+      {
+       "ended": false,
+       "locale": null,
+       "name": "C. Papi",
+       "begin": null,
+       "primary": null,
+       "type": "Artist name",
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "sort-name": "C. Papi"
+      },
+      {
+       "ended": false,
+       "locale": null,
+       "name": "Champagne Papi",
+       "end": null,
+       "type-id": null,
+       "sort-name": "Champagne Papi",
+       "begin": null,
+       "primary": null,
+       "type": null
+      },
+      {
+       "name": "ドレイク",
+       "locale": "ja_JP",
+       "ended": false,
+       "sort-name": "Drake",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null,
+       "type": "Artist name",
+       "primary": true,
+       "begin": null
+      }
+     ],
+     "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+     "name": "Drake",
+     "type": "Person",
+     "country": "CA",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Drake"
+    },
+    "joinphrase": "",
+    "name": "Drake"
+   }
+  ],
+  "video": false
+ }
+}

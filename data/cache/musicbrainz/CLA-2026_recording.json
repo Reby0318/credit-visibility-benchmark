@@ -1,0 +1,356 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/cdfcb59a-5a40-4adf-bf72-5c14c1e7b01f?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "disambiguation": "",
+  "first-release-date": "2024-12-05",
+  "relations": [
+   {
+    "begin": null,
+    "type-id": "234670ce-5f22-4fd0-921b-ef1662695c5d",
+    "target-credit": "Andris Nelsons",
+    "target-type": "artist",
+    "source-credit": "",
+    "ended": false,
+    "artist": {
+     "name": "Andris Nelsons",
+     "disambiguation": "conductor",
+     "type": "Person",
+     "sort-name": "Nelsons, Andris",
+     "country": "LV",
+     "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "type": "conductor",
+    "direction": "backward",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "attributes": [],
+    "end": null
+   },
+   {
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "begin": null,
+    "target-credit": "Cécile Lartigau",
+    "target-type": "artist",
+    "source-credit": "",
+    "ended": false,
+    "artist": {
+     "sort-name": "Lartigau, Cécile",
+     "type": "Person",
+     "disambiguation": "ondes Martenot player",
+     "name": "Cécile Lartigau",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "59218d99-4212-4a7c-8d3c-326cc4d54bff",
+     "country": null
+    },
+    "type": "instrument",
+    "direction": "backward",
+    "attribute-credits": {},
+    "attribute-ids": {
+     "ondes Martenot": "51b6b587-43bb-4944-8b98-7fb04404b28a"
+    },
+    "attribute-values": {},
+    "attributes": [
+     "ondes Martenot"
+    ],
+    "end": null
+   },
+   {
+    "end": null,
+    "attributes": [
+     "piano"
+    ],
+    "attribute-values": {},
+    "attribute-ids": {
+     "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+    },
+    "direction": "backward",
+    "attribute-credits": {},
+    "type": "instrument",
+    "artist": {
+     "id": "841236a2-176d-4032-a371-b2539f18ddca",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "CN",
+     "type": "Person",
+     "sort-name": "Wang, Yuja",
+     "name": "王羽佳",
+     "disambiguation": "pianist"
+    },
+    "ended": false,
+    "source-credit": "",
+    "target-credit": "Yuja Wang",
+    "target-type": "artist",
+    "begin": null,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461"
+   },
+   {
+    "source-credit": "",
+    "target-type": "artist",
+    "target-credit": "Boston Symphony Orchestra",
+    "type": "performing orchestra",
+    "ended": false,
+    "artist": {
+     "country": "US",
+     "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+     "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+     "name": "Boston Symphony Orchestra",
+     "disambiguation": "",
+     "type": "Orchestra",
+     "sort-name": "Boston Symphony Orchestra"
+    },
+    "begin": null,
+    "type-id": "3b6616c5-88ba-4341-b4ee-81ce1e6d7ebb",
+    "attributes": [],
+    "attribute-values": {},
+    "end": null,
+    "direction": "backward",
+    "attribute-ids": {}
+   },
+   {
+    "attribute-ids": {},
+    "direction": "forward",
+    "end": null,
+    "work": {
+     "iswcs": [],
+     "languages": [],
+     "disambiguation": "",
+     "attributes": [],
+     "type": null,
+     "relations": [
+      {
+       "attribute-values": {},
+       "attributes": [],
+       "end": "1948",
+       "direction": "backward",
+       "attribute-ids": {},
+       "target-credit": "",
+       "target-type": "artist",
+       "source-credit": "",
+       "artist": {
+        "sort-name": "Messiaen, Olivier",
+        "type": "Person",
+        "disambiguation": "composer and organist",
+        "name": "Olivier Messiaen",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "c6e5c5f4-984e-432a-87b8-b6afa288bca1",
+        "country": "FR"
+       },
+       "ended": true,
+       "type": "composer",
+       "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+       "begin": "1946"
+      },
+      {
+       "type-id": "ca8d3642-ce5f-49f8-91f2-125d72524e6a",
+       "begin": null,
+       "target-type": "work",
+       "target-credit": "",
+       "source-credit": "",
+       "ended": false,
+       "type": "parts",
+       "ordering-key": 1,
+       "direction": "backward",
+       "attribute-ids": {},
+       "attribute-values": {},
+       "work": {
+        "language": null,
+        "id": "ec48e2cb-8e50-4648-89ba-ec86fb914304",
+        "type-id": null,
+        "attributes": [],
+        "disambiguation": "",
+        "iswcs": [],
+        "languages": [],
+        "type": null,
+        "title": "Turangalîla-Symphonie, I/29"
+       },
+       "attributes": [],
+       "end": null
+      }
+     ],
+     "title": "Turangalîla-Symphonie, I/29: I. Introduction",
+     "language": null,
+     "type-id": null,
+     "id": "2fab6e26-4698-43f5-9164-042675b5181c"
+    },
+    "attributes": [],
+    "attribute-values": {},
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "begin": null,
+    "type": "performance",
+    "ended": false,
+    "source-credit": "",
+    "target-type": "work",
+    "target-credit": ""
+   }
+  ],
+  "isrcs": [
+   "DEN962436901"
+  ],
+  "title": "Turangalîla‐Symphonie: I. Introduction",
+  "aliases": [],
+  "length": 394000,
+  "id": "cdfcb59a-5a40-4adf-bf72-5c14c1e7b01f",
+  "artist-credit": [
+   {
+    "joinphrase": ", ",
+    "artist": {
+     "sort-name": "Lartigau, Cécile",
+     "type": "Person",
+     "disambiguation": "ondes Martenot player",
+     "name": "Cécile Lartigau",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "59218d99-4212-4a7c-8d3c-326cc4d54bff",
+     "country": null,
+     "aliases": []
+    },
+    "name": "Cécile Lartigau"
+   },
+   {
+    "name": "Yuja Wang",
+    "artist": {
+     "name": "王羽佳",
+     "disambiguation": "pianist",
+     "type": "Person",
+     "sort-name": "Wang, Yuja",
+     "aliases": [
+      {
+       "name": "Wáng Yǔjiā",
+       "type": null,
+       "primary": null,
+       "sort-name": "Wáng Yǔjiā",
+       "end": null,
+       "ended": false,
+       "locale": null,
+       "type-id": null,
+       "begin": null
+      },
+      {
+       "name": "Yuja Wang",
+       "end": null,
+       "ended": false,
+       "primary": true,
+       "type": "Artist name",
+       "sort-name": "Wang, Yuja",
+       "locale": "en",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "begin": null
+      },
+      {
+       "ended": false,
+       "end": null,
+       "sort-name": "王羽佳",
+       "type": "Artist name",
+       "primary": true,
+       "name": "王羽佳",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "begin": null,
+       "locale": "zh"
+      }
+     ],
+     "country": "CN",
+     "id": "841236a2-176d-4032-a371-b2539f18ddca",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "joinphrase": ", "
+   },
+   {
+    "artist": {
+     "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+     "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+     "country": "US",
+     "aliases": [
+      {
+       "begin": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "locale": null,
+       "end": null,
+       "ended": false,
+       "sort-name": "BSO",
+       "primary": null,
+       "type": "Search hint",
+       "name": "BSO"
+      },
+      {
+       "sort-name": "Boston S O",
+       "primary": null,
+       "type": null,
+       "end": null,
+       "ended": false,
+       "name": "Boston S O",
+       "type-id": null,
+       "begin": null,
+       "locale": null
+      },
+      {
+       "end": null,
+       "ended": false,
+       "primary": false,
+       "type": "Artist name",
+       "sort-name": "Orchestre Symphonique de Boston",
+       "name": "Orchestre Symphonique de Boston",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "begin": null,
+       "locale": "fr"
+      },
+      {
+       "sort-name": "ボストン交響楽団",
+       "type": "Artist name",
+       "primary": false,
+       "end": null,
+       "ended": false,
+       "name": "ボストン交響楽団",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "begin": null,
+       "locale": "ja"
+      }
+     ],
+     "type": "Orchestra",
+     "sort-name": "Boston Symphony Orchestra",
+     "name": "Boston Symphony Orchestra",
+     "disambiguation": ""
+    },
+    "joinphrase": ", ",
+    "name": "Boston Symphony Orchestra"
+   },
+   {
+    "joinphrase": "",
+    "artist": {
+     "country": "LV",
+     "aliases": [
+      {
+       "begin": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "locale": "ja",
+       "type": "Artist name",
+       "primary": false,
+       "sort-name": "ネルソンス, アンドリス",
+       "ended": false,
+       "end": null,
+       "name": "アンドリス・ネルソンス"
+      },
+      {
+       "begin": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "locale": "ja",
+       "primary": false,
+       "type": "Artist name",
+       "sort-name": "ネルソンス",
+       "ended": false,
+       "end": null,
+       "name": "ネルソンス"
+      }
+     ],
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+     "disambiguation": "conductor",
+     "name": "Andris Nelsons",
+     "sort-name": "Nelsons, Andris",
+     "type": "Person"
+    },
+    "name": "Andris Nelsons"
+   }
+  ],
+  "video": false
+ }
+}

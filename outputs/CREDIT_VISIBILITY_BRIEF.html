@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find the people behind the song</title>
+<style>
+:root { color-scheme: light; --ink:#191919; --soft:#5c5c5c; --rule:#dedede; --facts:#257de0; --creators:#f47230; --before:#9dc8f7; --after:#1b64be; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: var(--ink); font: 16px/1.55 "Helvetica Neue", Helvetica, Arial, sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+main { max-width: 820px; margin: 0 auto; padding: 56px 24px 64px; }
+h1 { font-size: clamp(32px, 6vw, 46px); line-height: 1.1; letter-spacing: -.02em; margin: 0 0 14px; text-wrap: balance; }
+h2 { font-size: 23px; line-height: 1.25; margin: 48px 0 8px; text-wrap: balance; }
+h3 { font-size: 16px; margin: 20px 0 6px; }
+p { margin: 0 0 12px; max-width: 68ch; }
+.lead { font-size: 19px; line-height: 1.5; }
+.by, .note, figcaption, footer { color: var(--soft); font-size: 14px; }
+.advice { border-top: 2px solid var(--ink); border-bottom: 1px solid var(--rule); padding: 16px 0; margin: 28px 0 0; font-size: 18px; max-width: none; }
+figure { margin: 20px 0 12px; }
+figcaption { margin-top: 12px; }
+.key { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 14px; margin-bottom: 14px; }
+.key i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 7px; vertical-align: -1px; }
+.row { display: grid; grid-template-columns: 150px 1fr; gap: 14px; align-items: center; padding: 8px 0; border-top: 1px solid var(--rule); }
+.row b { font-weight: 600; line-height: 1.3; } .row small { display: block; font-weight: 400; color: var(--soft); font-size: 13px; }
+.bar { display: flex; align-items: center; gap: 8px; height: 16px; margin: 2px 0; padding-right: 48px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.bar i { height: 14px; border-radius: 0 4px 4px 0; flex: none; }
+table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 14px 9px 0; border-bottom: 1px solid var(--rule); }
+th { font-size: 14px; border-bottom-color: var(--ink); }
+ul, ol { padding-left: 20px; margin: 8px 0 12px; max-width: 70ch; } li { margin-bottom: 7px; }
+a { color: #1757ac; }
+footer { margin-top: 48px; border-top: 1px solid var(--rule); padding-top: 14px; overflow-wrap: anywhere; }
+footer li { margin-bottom: 4px; }
+@media (max-width: 560px) { main { padding-top: 32px; } .row { grid-template-columns: 96px 1fr; gap: 10px; font-size: 14px; } }
+@media print {
+  @page { margin: 15mm; }
+  body { font-size: 10.5pt; } main { max-width: none; padding: 0; }
+  h1 { font-size: 27pt; } h2 { font-size: 15pt; margin-top: 22pt; } .lead, .advice { font-size: 12pt; }
+  h2, h3 { break-after: avoid; } figure, table, li { break-inside: avoid; } a { color: inherit; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Find the people behind the song</h1>
+<p class="lead">Open music data knows who sang a Grammy winner far better than who wrote, produced or mixed it. And many people who are credited can't be found by the name on the winners' list.</p>
+<p class="by">Rebecca Wu. Data collected December 26 to 27, 2026.</p>
+
+<p class="advice"><strong>Recommendation:</strong> connect each person's names first, then collect the missing classical and jazz credits.</p>
+
+<h2>The missing credits are in jazz and classical</h2>
+<p>Across 50 Grammy-winning recordings, 95% of the commercial facts were there, but only 71% of the creator credits. I expected hip-hop and electronic to be weakest, because so many people work on each track. They weren't.</p>
+<figure><div class="key"><span><i style="background:var(--facts)"></i>Commercial facts (artist, label, ISRC, release date)</span><span><i style="background:var(--creators)"></i>Creator credits (writers, producers, mix or mastering engineers)</span></div><div class="row"><b>Jazz<small>47-point gap</small></b><div><div class="bar" title="Jazz, commercial facts (artist, label, isrc, release date): 80%"><i style="width:80.0%;background:var(--facts)"></i>80%</div><div class="bar" title="Jazz, creator credits (writers, producers, mix or mastering engineers): 33%"><i style="width:33.3%;background:var(--creators)"></i>33%</div></div></div><div class="row"><b>Classical<small>45-point gap</small></b><div><div class="bar" title="Classical, commercial facts (artist, label, isrc, release date): 95%"><i style="width:95.0%;background:var(--facts)"></i>95%</div><div class="bar" title="Classical, creator credits (writers, producers, mix or mastering engineers): 50%"><i style="width:50.0%;background:var(--creators)"></i>50%</div></div></div><div class="row"><b>Electronic<small>20-point gap</small></b><div><div class="bar" title="Electronic, commercial facts (artist, label, isrc, release date): 100%"><i style="width:100.0%;background:var(--facts)"></i>100%</div><div class="bar" title="Electronic, creator credits (writers, producers, mix or mastering engineers): 80%"><i style="width:80.0%;background:var(--creators)"></i>80%</div></div></div><div class="row"><b>Hip-Hop<small>7-point gap</small></b><div><div class="bar" title="Hip-Hop, commercial facts (artist, label, isrc, release date): 100%"><i style="width:100.0%;background:var(--facts)"></i>100%</div><div class="bar" title="Hip-Hop, creator credits (writers, producers, mix or mastering engineers): 93%"><i style="width:93.3%;background:var(--creators)"></i>93%</div></div></div><div class="row"><b>Pop<small>0-point gap</small></b><div><div class="bar" title="Pop, commercial facts (artist, label, isrc, release date): 100%"><i style="width:100.0%;background:var(--facts)"></i>100%</div><div class="bar" title="Pop, creator credits (writers, producers, mix or mastering engineers): 100%"><i style="width:100.0%;background:var(--creators)"></i>100%</div></div></div><figcaption>Observed. Share of credits found in MusicBrainz or Wikidata, 10 tracks per genre.</figcaption></figure>
+<p>Classical composers are nearly always named (90%). The producers of the same recordings mostly aren't (30%).</p>
+
+<h2>Many credits exist but can't be found</h2>
+<p>I ran 90 simulated searches with known right answers. Searching the name exactly as the winners' list prints it gave a complete answer 43% of the time. Adding the aliases already stored in the same database raised that to 70%, with no new credits collected.</p>
+<figure><div class="key"><span><i style="background:var(--before)"></i>Exact name</span><span><i style="background:var(--after)"></i>With known aliases</span></div><div class="row"><b>Rap songwriters<small>44 searches</small></b><div><div class="bar" title="Rap songwriters, exact name: 30%"><i style="width:29.5%;background:var(--before)"></i>30%</div><div class="bar" title="Rap songwriters, with known aliases: 75%"><i style="width:75.0%;background:var(--after)"></i>75%</div></div></div><div class="row"><b>Dance producers<small>20 searches</small></b><div><div class="bar" title="Dance producers, exact name: 50%"><i style="width:50.0%;background:var(--before)"></i>50%</div><div class="bar" title="Dance producers, with known aliases: 60%"><i style="width:60.0%;background:var(--after)"></i>60%</div></div></div><div class="row"><b>Dance mixers<small>14 searches</small></b><div><div class="bar" title="Dance mixers, exact name: 50%"><i style="width:50.0%;background:var(--before)"></i>50%</div><div class="bar" title="Dance mixers, with known aliases: 57%"><i style="width:57.1%;background:var(--after)"></i>57%</div></div></div><div class="row"><b>Classical composers<small>7 searches</small></b><div><div class="bar" title="Classical composers, exact name: 71%"><i style="width:71.4%;background:var(--before)"></i>71%</div><div class="bar" title="Classical composers, with known aliases: 86%"><i style="width:85.7%;background:var(--after)"></i>86%</div></div></div><div class="row"><b>Conductors<small>5 searches</small></b><div><div class="bar" title="Conductors, exact name: 80%"><i style="width:80.0%;background:var(--before)"></i>80%</div><div class="bar" title="Conductors, with known aliases: 80%"><i style="width:80.0%;background:var(--after)"></i>80%</div></div></div><div class="row"><b>All searches<small>90 searches</small></b><div><div class="bar" title="All searches, exact name: 43%"><i style="width:43.3%;background:var(--before)"></i>43%</div><div class="bar" title="All searches, with known aliases: 70%"><i style="width:70.0%;background:var(--after)"></i>70%</div></div></div><figcaption>Simulated. Share of MusicBrainz searches that returned every right track in the sample. The smaller groups are only examples.</figcaption></figure>
+<p>For example, the winners' list says Dijon McFarlane, while the database shows his stage name, Mustard.</p>
+
+<h2>Why it matters now</h2>
+<ul>
+<li>A 2026 UK government study found no writer information on 20% of recordings that people had played. [S1]</li>
+<li>Spotify widened its credits in November 2025, but it can only show what labels and distributors deliver. [S6]</li>
+<li>Its published search filters cover artist, label, year and genre. None covers writer, producer or engineer. [S15]</li>
+</ul>
+
+<h2>What to do</h2>
+<table>
+<thead><tr><th>Who</th><th>Action</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Streaming services</td><td>Give each person one identity that holds their legal, stage and past names. Then add role filters to search.</td><td>Aliases raised complete answers from 43% to 70%</td></tr>
+<tr><td>Distributors and labels</td><td>Ask for producer and engineer on every classical and jazz delivery, attached to the track.</td><td>Producers were found on 30% of classical and 30% of jazz tracks</td></tr>
+</tbody>
+</table>
+
+<h3>Test it in 90 days</h3>
+<ol>
+<li><strong>Days 1 to 30:</strong> pick 1,000 classical and jazz recordings, measure coverage, and check 100 by hand.</li>
+<li><strong>Days 31 to 60:</strong> join names and request missing credits from labels.</li>
+<li><strong>Days 61 to 90:</strong> show tappable credits and role filters to a random half of listeners.</li>
+</ol>
+<p>I'd call it a success if complete search answers rise by at least 20 points and fewer than 1 in 100 checked name links are wrong. These are proposed targets, not forecasts.</p>
+
+<h2>What this can't tell you</h2>
+<ul>
+<li>Open databases stand in for streaming services, whose own credit data isn't public.</li>
+<li>Ten tracks per genre is a lead, not proof. Grammy winners are probably better documented than most music.</li>
+<li>Volunteers write MusicBrainz, so some gaps show what volunteers care about, not what labels fail to deliver.</li>
+<li>I created the searches by rule. No real listener typed them.</li>
+<li>Discogs wasn't measured, because its API needs a login.</li>
+</ul>
+
+<footer>
+<p>Credits were read from two free public databases, <a href="https://musicbrainz.org">MusicBrainz</a> and <a href="https://www.wikidata.org">Wikidata</a>. The tracks are Recording Academy winners from the last ten ceremonies [S23], and the right answers for the searches come from Wikipedia's winners' tables [S24]. Every result traces to a cell in <a href="dsp_credit_benchmark.xlsx">the workbook</a>, where each track name links to its public database page.</p>
+<ul style="list-style:none;padding:0"><li>[S1] <a href="https://www.gov.uk/government/publications/music-streaming-metadata-report-and-project-update/executive-summary-music-streaming-metadata-report">Executive Summary: Music streaming metadata report</a>, UK Intellectual Property Office, 2026-04-14.</li><li>[S6] <a href="https://artists.spotify.com/en/blog/spotlighting-the-people-connections-and-stories-behind-your-music">Spotlighting the people, connections, and stories behind your music</a>, Spotify for Artists, 2025-11-19.</li><li>[S15] <a href="https://support.spotify.com/us/article/search/">Search on Spotify</a>, Spotify support, Accessed 2026-12-26.</li><li>[S23] <a href="https://www.grammy.com/awards/68th-annual-grammy-awards-2025">Annual Grammy Awards winners, 59th to 68th</a>, Recording Academy, 2017 to 2026.</li><li>[S24] <a href="https://en.wikipedia.org/wiki/Grammy_Award_for_Best_Rap_Song">Best Rap Song, Dance/Electronic Recording, Orchestral Performance</a>, Wikipedia, Accessed 2026-12-26.</li></ul>
+</footer>
+</main>
+</body>
+</html>

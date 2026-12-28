@@ -1,0 +1,1747 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=397fe429-7c1b-4c5f-9a89-108ea5426d46&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "release-count": 11,
+  "release-offset": 0,
+  "releases": [
+   {
+    "artist-credit": [
+     {
+      "name": "Megan Thee Stallion",
+      "artist": {
+       "name": "Megan Thee Stallion",
+       "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+       "disambiguation": "",
+       "sort-name": "Megan Thee Stallion",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "US",
+       "type": "Person"
+      },
+      "joinphrase": " feat. "
+     },
+     {
+      "artist": {
+       "disambiguation": "",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "name": "Beyoncé",
+       "type": "Person",
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Beyoncé"
+      },
+      "joinphrase": "",
+      "name": "Beyoncé"
+     }
+    ],
+    "relations": [
+     {
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "url": {
+       "resource": "https://open.spotify.com/album/6M4VOF1ExBRii1x20Pk0GR",
+       "id": "53cf6696-74ac-4086-9d6c-5daf4c4ca21f"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {}
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "url": {
+       "resource": "https://www.deezer.com/album/145271952",
+       "id": "0066e628-e497-4619-84aa-861319a57453"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null
+     },
+     {
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "731d82f7-63c9-4d3e-99ad-01587d3c3d4e",
+       "resource": "https://itunes.apple.com/us/album/id1510814138"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "url": {
+       "id": "774f1741-2ee7-4a0b-bb81-2b303f9d389a",
+       "resource": "https://music.apple.com/us/album/1510814138"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": ""
+     }
+    ],
+    "date": "2020-04-29",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "",
+       "type": "Distributor",
+       "id": "c6f355ed-2e44-4a91-b07d-bf138ce8a500",
+       "type-id": "53ab8dcc-9946-3b62-966e-7634d78e5034",
+       "label-code": null,
+       "sort-name": "300 Entertainment",
+       "name": "300 Entertainment"
+      },
+      "catalog-number": null
+     }
+    ],
+    "country": "XW",
+    "id": "3716ef61-c899-454e-895f-a2836f2ceed7",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "packaging": "None",
+    "disambiguation": "explicit",
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "front": true,
+     "back": false,
+     "darkened": false
+    },
+    "barcode": "810043680929",
+    "asin": null,
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Savage (remix)",
+    "release-group": {
+     "title": "Savage (remix)",
+     "first-release-date": "2020-04-28",
+     "secondary-type-ids": [
+      "0c60f497-ff81-3818-befd-abfc84a4858b"
+     ],
+     "artist-credit": [
+      {
+       "joinphrase": " feat. ",
+       "artist": {
+        "name": "Megan Thee Stallion",
+        "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+        "disambiguation": "",
+        "sort-name": "Megan Thee Stallion",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "US"
+       },
+       "name": "Megan Thee Stallion"
+      },
+      {
+       "artist": {
+        "sort-name": "Beyoncé",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US",
+        "type": "Person",
+        "name": "Beyoncé",
+        "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+        "disambiguation": ""
+       },
+       "joinphrase": "",
+       "name": "Beyoncé"
+      }
+     ],
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "disambiguation": "",
+     "secondary-types": [
+      "Remix"
+     ],
+     "primary-type": "Single",
+     "id": "e57c9bb6-5aed-4517-a36c-c3c40624367c"
+    },
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "type-id": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ]
+      },
+      "date": "2020-04-29"
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    }
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "sort-name": "United States",
+       "name": "United States",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2021-05-17"
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "barcode": "810043683715",
+    "cover-art-archive": {
+     "count": 0,
+     "artwork": false,
+     "front": false,
+     "back": false,
+     "darkened": false
+    },
+    "asin": null,
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Good News",
+    "release-group": {
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "Megan Thee Stallion",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US",
+        "type": "Person",
+        "name": "Megan Thee Stallion",
+        "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+        "disambiguation": ""
+       },
+       "name": "Megan Thee Stallion",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Good News",
+     "first-release-date": "2020-11-20",
+     "primary-type": "Album",
+     "id": "c7e0972a-f876-429f-b9ad-b9c281dee7dc",
+     "disambiguation": "",
+     "secondary-types": []
+    },
+    "id": "5940e64f-73a9-45a0-b5dc-3c2869d36dea",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "disambiguation": "Urban Outfitters exclusive",
+    "packaging": "Gatefold Cover",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "sort-name": "Megan Thee Stallion",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "country": "US",
+       "name": "Megan Thee Stallion",
+       "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+       "disambiguation": ""
+      },
+      "name": "Megan Thee Stallion"
+     }
+    ],
+    "date": "2021-05-17",
+    "relations": [
+     {
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "type": "discogs",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "d2ae7b45-ab7b-421a-becc-841346086e20",
+       "resource": "https://www.discogs.com/release/18771835"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url"
+     }
+    ],
+    "country": "US",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "",
+       "type": "Distributor",
+       "type-id": "53ab8dcc-9946-3b62-966e-7634d78e5034",
+       "id": "c6f355ed-2e44-4a91-b07d-bf138ce8a500",
+       "sort-name": "300 Entertainment",
+       "name": "300 Entertainment",
+       "label-code": null
+      }
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "id": "ec59e58c-8a07-4e95-9bae-8f70075e7ea5",
+       "name": "1501 Certified Entertainment",
+       "sort-name": "1501 Certified Entertainment",
+       "label-code": null
+      }
+     }
+    ]
+   },
+   {
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Megan Thee Stallion",
+       "country": "US",
+       "type": "Person",
+       "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+       "name": "Megan Thee Stallion",
+       "disambiguation": ""
+      },
+      "name": "Megan Thee Stallion",
+      "joinphrase": ""
+     }
+    ],
+    "relations": [
+     {
+      "begin": null,
+      "type": "discogs",
+      "attributes": [],
+      "url": {
+       "id": "d653329e-55e1-4512-918e-9b61590ac1cc",
+       "resource": "https://www.discogs.com/release/18837925"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "purchase for mail-order",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.target.com/p/-/A-82647516",
+       "id": "431143f1-244f-4143-bfdd-45dca5433172"
+      }
+     }
+    ],
+    "date": "2021-05-21",
+    "label-info": [
+     {
+      "label": {
+       "type": "Distributor",
+       "disambiguation": "",
+       "label-code": null,
+       "name": "300 Entertainment",
+       "sort-name": "300 Entertainment",
+       "id": "c6f355ed-2e44-4a91-b07d-bf138ce8a500",
+       "type-id": "53ab8dcc-9946-3b62-966e-7634d78e5034"
+      },
+      "catalog-number": null
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "type": null,
+       "disambiguation": "",
+       "name": "1501 Certified Entertainment",
+       "sort-name": "1501 Certified Entertainment",
+       "label-code": null,
+       "type-id": null,
+       "id": "ec59e58c-8a07-4e95-9bae-8f70075e7ea5"
+      }
+     }
+    ],
+    "quality": "normal",
+    "country": "US",
+    "id": "6543b7a4-a910-405b-b434-85c9c9eb6957",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "packaging": "Gatefold Cover",
+    "disambiguation": "Target exclusive",
+    "cover-art-archive": {
+     "count": 0,
+     "artwork": false,
+     "front": false,
+     "back": false,
+     "darkened": false
+    },
+    "barcode": "810043683722",
+    "asin": null,
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Good News",
+    "release-group": {
+     "title": "Good News",
+     "first-release-date": "2020-11-20",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "",
+        "name": "Megan Thee Stallion",
+        "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+        "country": "US",
+        "type": "Person",
+        "sort-name": "Megan Thee Stallion",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "name": "Megan Thee Stallion"
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "disambiguation": "",
+     "secondary-types": [],
+     "primary-type": "Album",
+     "id": "c7e0972a-f876-429f-b9ad-b9c281dee7dc"
+    },
+    "release-events": [
+     {
+      "date": "2021-05-21",
+      "area": {
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type-id": null,
+       "name": "United States",
+       "sort-name": "United States",
+       "disambiguation": "",
+       "type": null
+      }
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    }
+   },
+   {
+    "release-group": {
+     "primary-type": "Album",
+     "id": "c7e0972a-f876-429f-b9ad-b9c281dee7dc",
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "",
+        "name": "Megan Thee Stallion",
+        "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+        "type": "Person",
+        "country": "US",
+        "sort-name": "Megan Thee Stallion",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "name": "Megan Thee Stallion"
+      }
+     ],
+     "secondary-type-ids": [],
+     "first-release-date": "2020-11-20",
+     "title": "Good News"
+    },
+    "title": "Good News",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "asin": null,
+    "cover-art-archive": {
+     "artwork": false,
+     "count": 0,
+     "front": false,
+     "back": false,
+     "darkened": false
+    },
+    "barcode": "810043683746",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "sort-name": "United States",
+       "name": "United States",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2021-11-20"
+     }
+    ],
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "id": "c6f355ed-2e44-4a91-b07d-bf138ce8a500",
+       "type-id": "53ab8dcc-9946-3b62-966e-7634d78e5034",
+       "label-code": null,
+       "sort-name": "300 Entertainment",
+       "name": "300 Entertainment",
+       "disambiguation": "",
+       "type": "Distributor"
+      }
+     },
+     {
+      "label": {
+       "type": null,
+       "disambiguation": "",
+       "label-code": null,
+       "name": "1501 Certified Entertainment",
+       "sort-name": "1501 Certified Entertainment",
+       "id": "ec59e58c-8a07-4e95-9bae-8f70075e7ea5",
+       "type-id": null
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "country": "US",
+    "relations": [
+     {
+      "begin": null,
+      "attributes": [],
+      "type": "discography entry",
+      "url": {
+       "id": "740955cc-db41-4a2e-8da4-cb97b00d4f48",
+       "resource": "https://recordstoreday.com/UPC/810043683746"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "end": null,
+      "type-id": "823656dd-0309-4247-b282-b92d287d59c5",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "discogs",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.discogs.com/release/18766162",
+       "id": "16e2d219-27f9-4803-9d5a-f31048f7e677"
+      },
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc"
+     },
+     {
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.300merch.com/en/300-entertainment/artists/megan-thee-stallion/good-news-blue-and-white-swirl-2lp-vinyl/810043683746.html",
+       "id": "a2ea34a7-fc7d-4a7a-b3f8-88c0ea4a2bdc"
+      },
+      "type": "purchase for mail-order",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {}
+     }
+    ],
+    "date": "2021-11-20",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "name": "Megan Thee Stallion",
+       "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+       "disambiguation": "",
+       "sort-name": "Megan Thee Stallion",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "US",
+       "type": "Person"
+      },
+      "name": "Megan Thee Stallion"
+     }
+    ],
+    "packaging": "Gatefold Cover",
+    "disambiguation": "indie exclusive",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "id": "82f35b1a-16d1-4f61-947f-9334c9f21cb7"
+   },
+   {
+    "title": "Good News",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "id": "c7e0972a-f876-429f-b9ad-b9c281dee7dc",
+     "primary-type": "Album",
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "country": "US",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Megan Thee Stallion",
+        "disambiguation": "",
+        "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+        "name": "Megan Thee Stallion"
+       },
+       "name": "Megan Thee Stallion",
+       "joinphrase": ""
+      }
+     ],
+     "title": "Good News",
+     "first-release-date": "2020-11-20"
+    },
+    "barcode": "810043683364",
+    "cover-art-archive": {
+     "darkened": false,
+     "count": 1,
+     "artwork": true,
+     "front": true,
+     "back": false
+    },
+    "asin": null,
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "release-events": [
+     {
+      "date": "2020-11-20",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f"
+      }
+     }
+    ],
+    "country": "XW",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "sort-name": "300 Entertainment",
+       "name": "300 Entertainment",
+       "label-code": null,
+       "type-id": "53ab8dcc-9946-3b62-966e-7634d78e5034",
+       "id": "c6f355ed-2e44-4a91-b07d-bf138ce8a500",
+       "type": "Distributor",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "artist": {
+       "country": "US",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Megan Thee Stallion",
+       "disambiguation": "",
+       "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+       "name": "Megan Thee Stallion"
+      },
+      "joinphrase": "",
+      "name": "Megan Thee Stallion"
+     }
+    ],
+    "date": "2020-11-20",
+    "relations": [
+     {
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "resource": "https://open.spotify.com/album/0KjckH1EE6HRRurMIXSc0r",
+       "id": "1d372670-4e3a-4390-b749-1e3ffe4de05a"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     }
+    ],
+    "disambiguation": "explicit",
+    "packaging": "None",
+    "id": "8a5123fa-941b-468d-bec7-7d389fda9b6f",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b"
+   },
+   {
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "name": "United States",
+       "sort-name": "United States",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type": null,
+       "disambiguation": ""
+      },
+      "date": "2020-11-20"
+     }
+    ],
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [],
+     "primary-type": "Album",
+     "id": "c7e0972a-f876-429f-b9ad-b9c281dee7dc",
+     "title": "Good News",
+     "first-release-date": "2020-11-20",
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "",
+        "name": "Megan Thee Stallion",
+        "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+        "type": "Person",
+        "country": "US",
+        "sort-name": "Megan Thee Stallion",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "name": "Megan Thee Stallion",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Good News",
+    "asin": null,
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true,
+     "darkened": false
+    },
+    "barcode": "810043683388",
+    "packaging": "Jewel Case",
+    "disambiguation": "",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "id": "93e2727c-bcb1-4dc2-96a1-fcca251736ae",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "53ab8dcc-9946-3b62-966e-7634d78e5034",
+       "id": "c6f355ed-2e44-4a91-b07d-bf138ce8a500",
+       "sort-name": "300 Entertainment",
+       "name": "300 Entertainment",
+       "label-code": null,
+       "disambiguation": "",
+       "type": "Distributor"
+      }
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": null,
+       "id": "ec59e58c-8a07-4e95-9bae-8f70075e7ea5",
+       "sort-name": "1501 Certified Entertainment",
+       "name": "1501 Certified Entertainment",
+       "label-code": null,
+       "disambiguation": "",
+       "type": null
+      }
+     }
+    ],
+    "country": "US",
+    "relations": [
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "discogs",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.discogs.com/release/16287959",
+       "id": "29368441-7619-45d5-85b7-39d131241ba3"
+      }
+     }
+    ],
+    "date": "2020-11-20",
+    "artist-credit": [
+     {
+      "name": "Megan Thee Stallion",
+      "artist": {
+       "sort-name": "Megan Thee Stallion",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "US",
+       "type": "Person",
+       "name": "Megan Thee Stallion",
+       "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+       "disambiguation": ""
+      },
+      "joinphrase": ""
+     }
+    ]
+   },
+   {
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "",
+       "type": "Distributor",
+       "id": "c6f355ed-2e44-4a91-b07d-bf138ce8a500",
+       "type-id": "53ab8dcc-9946-3b62-966e-7634d78e5034",
+       "label-code": null,
+       "sort-name": "300 Entertainment",
+       "name": "300 Entertainment"
+      }
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "sort-name": "1501 Certified Entertainment",
+       "name": "1501 Certified Entertainment",
+       "label-code": null,
+       "type-id": null,
+       "id": "ec59e58c-8a07-4e95-9bae-8f70075e7ea5",
+       "type": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "quality": "normal",
+    "country": "US",
+    "relations": [
+     {
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "resource": "https://www.discogs.com/release/29933275",
+       "id": "ec5fce45-21b7-4bbc-b4ab-9e33ce0cbda5"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "discogs",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {}
+     }
+    ],
+    "date": "2020-11-20",
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Megan Thee Stallion",
+       "country": "US",
+       "type": "Person",
+       "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+       "name": "Megan Thee Stallion",
+       "disambiguation": ""
+      },
+      "joinphrase": "",
+      "name": "Megan Thee Stallion"
+     }
+    ],
+    "packaging": "Digipak",
+    "disambiguation": "Disc Makers",
+    "packaging-id": "8f931351-d2e2-310f-afc6-37b89ddba246",
+    "id": "9c675886-85b9-4a07-bc01-8c822031b73f",
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [],
+     "primary-type": "Album",
+     "id": "c7e0972a-f876-429f-b9ad-b9c281dee7dc",
+     "first-release-date": "2020-11-20",
+     "title": "Good News",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "",
+        "name": "Megan Thee Stallion",
+        "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+        "type": "Person",
+        "country": "US",
+        "sort-name": "Megan Thee Stallion",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "name": "Megan Thee Stallion"
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Good News",
+    "asin": null,
+    "cover-art-archive": {
+     "back": false,
+     "front": false,
+     "count": 0,
+     "artwork": false,
+     "darkened": false
+    },
+    "barcode": "810043683326",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "name": "United States",
+       "sort-name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type-id": null,
+       "type": null,
+       "disambiguation": ""
+      },
+      "date": "2020-11-20"
+     }
+    ]
+   },
+   {
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type-id": null,
+       "name": "United States",
+       "sort-name": "United States"
+      },
+      "date": "2020-11-20"
+     }
+    ],
+    "title": "Good News",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "title": "Good News",
+     "first-release-date": "2020-11-20",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Person",
+        "country": "US",
+        "sort-name": "Megan Thee Stallion",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Megan Thee Stallion",
+        "id": "ee27b2d8-648c-4a9d-a68c-e55066959975"
+       },
+       "joinphrase": "",
+       "name": "Megan Thee Stallion"
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "disambiguation": "",
+     "secondary-types": [],
+     "primary-type": "Album",
+     "id": "c7e0972a-f876-429f-b9ad-b9c281dee7dc"
+    },
+    "barcode": "810043683326",
+    "cover-art-archive": {
+     "artwork": false,
+     "count": 0,
+     "back": false,
+     "front": false,
+     "darkened": false
+    },
+    "asin": null,
+    "disambiguation": "CD Video Manufacturing",
+    "packaging": "Digipak",
+    "id": "ae4a7c74-b516-448c-8258-cf58c3e66dda",
+    "packaging-id": "8f931351-d2e2-310f-afc6-37b89ddba246",
+    "country": "US",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "type": "Distributor",
+       "disambiguation": "",
+       "label-code": null,
+       "name": "300 Entertainment",
+       "sort-name": "300 Entertainment",
+       "id": "c6f355ed-2e44-4a91-b07d-bf138ce8a500",
+       "type-id": "53ab8dcc-9946-3b62-966e-7634d78e5034"
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "type-id": null,
+       "id": "ec59e58c-8a07-4e95-9bae-8f70075e7ea5",
+       "name": "1501 Certified Entertainment",
+       "sort-name": "1501 Certified Entertainment",
+       "label-code": null,
+       "disambiguation": "",
+       "type": null
+      },
+      "catalog-number": null
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Megan Thee Stallion",
+      "artist": {
+       "disambiguation": "",
+       "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+       "name": "Megan Thee Stallion",
+       "type": "Person",
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Megan Thee Stallion"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "date": "2020-11-20",
+    "relations": [
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "discogs",
+      "url": {
+       "resource": "https://www.discogs.com/release/16291144",
+       "id": "234e0f5b-5ca9-4fc9-b716-638e96fd6713"
+      },
+      "direction": "forward"
+     }
+    ]
+   },
+   {
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "d090e5fc-8cec-4ede-94a7-0e3db1812f48",
+    "disambiguation": "explicit",
+    "packaging": "None",
+    "date": "2020-11-20",
+    "relations": [
+     {
+      "end": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Dean, Mike",
+       "type": "Person",
+       "country": "US",
+       "id": "73e36439-1e9a-4925-bf2c-1d7f7885fbb0",
+       "name": "Mike Dean",
+       "disambiguation": "US “dirty south” hip‐hop producer & mix engineer"
+      },
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "attributes": [],
+      "type": "mastering",
+      "direction": "backward",
+      "attribute-values": {},
+      "target-type": "artist",
+      "attribute-ids": {},
+      "source-credit": ""
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "artist": {
+       "disambiguation": "mastering engineer",
+       "name": "Colin Leonard",
+       "id": "dd11c749-4ef1-4e0c-a527-efe9e6f6c0c8",
+       "country": "US",
+       "type": "Person",
+       "sort-name": "Leonard, Colin",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "target-type": "artist",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "direction": "backward",
+      "begin": null,
+      "attributes": [],
+      "type": "mastering"
+     },
+     {
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.amazon.com/gp/product/B08ND1ZDCT",
+       "id": "a31833b7-b809-4dce-bab4-d4b08f78547a"
+      },
+      "type": "amazon asin",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "end": null,
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "resource": "https://www.discogs.com/release/21845230",
+       "id": "d983ca3a-87b0-4740-bad2-1d251adb3b47"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "discogs"
+     },
+     {
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "resource": "https://www.deezer.com/album/187733132",
+       "id": "036c386d-84ff-4490-9ac5-8c023d5f1ddf"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {}
+     },
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "1d366d5c-6a75-4a8a-83b5-4970336b5831",
+       "resource": "https://itunes.apple.com/us/album/id1540031620"
+      },
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "702c932e-deb9-440b-9c86-1de81a8d52dc",
+       "resource": "https://mora.jp/package/43000008/810043683203_L/"
+      }
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://ototoy.jp/_/default/p/641979",
+       "id": "bcf33a6b-b2d8-428c-ad92-668ad377f909"
+      }
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "04b63fd0-60d1-482e-a291-2e41dd76e354",
+       "resource": "https://www.beatport.com/release/good-news/3203650"
+      },
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null
+     },
+     {
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-credit": "",
+      "ended": false,
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "6c7d05c4-297d-4d77-b6cd-a07c12bc0b90",
+       "resource": "https://www.qobuz.com/us-en/album/good-news-megan-thee-stallion/kpi40maaa1d3b"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url"
+     },
+     {
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://music.apple.com/us/album/1540031620",
+       "id": "5209957b-8115-4b03-ab17-2f0818441e8e"
+      },
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb"
+     },
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "url": {
+       "id": "3fed227e-bc07-4010-89e2-59398597e335",
+       "resource": "https://tidal.com/album/162814354"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": ""
+     },
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-credit": "",
+      "ended": false,
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.qobuz.com/us-en/album/good-news-megan-thee-stallion/kpi40maaa1d3b",
+       "id": "6c7d05c4-297d-4d77-b6cd-a07c12bc0b90"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url"
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Person",
+       "country": "US",
+       "sort-name": "Megan Thee Stallion",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Megan Thee Stallion",
+       "id": "ee27b2d8-648c-4a9d-a68c-e55066959975"
+      },
+      "joinphrase": "",
+      "name": "Megan Thee Stallion"
+     }
+    ],
+    "country": "XW",
+    "label-info": [
+     {
+      "label": {
+       "id": "c6f355ed-2e44-4a91-b07d-bf138ce8a500",
+       "type-id": "53ab8dcc-9946-3b62-966e-7634d78e5034",
+       "label-code": null,
+       "sort-name": "300 Entertainment",
+       "name": "300 Entertainment",
+       "disambiguation": "",
+       "type": "Distributor"
+      },
+      "catalog-number": "810043683203"
+     },
+     {
+      "label": {
+       "type": null,
+       "disambiguation": "",
+       "name": "1501 Certified Entertainment",
+       "sort-name": "1501 Certified Entertainment",
+       "label-code": null,
+       "type-id": null,
+       "id": "ec59e58c-8a07-4e95-9bae-8f70075e7ea5"
+      },
+      "catalog-number": "810043683203"
+     }
+    ],
+    "quality": "normal",
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type-id": null,
+       "type": null,
+       "disambiguation": ""
+      },
+      "date": "2020-11-20"
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "asin": "B08ND1ZDCT",
+    "barcode": "810043683203",
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": true,
+     "count": 1,
+     "back": false,
+     "front": true
+    },
+    "release-group": {
+     "primary-type": "Album",
+     "id": "c7e0972a-f876-429f-b9ad-b9c281dee7dc",
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "country": "US",
+        "type": "Person",
+        "sort-name": "Megan Thee Stallion",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Megan Thee Stallion",
+        "id": "ee27b2d8-648c-4a9d-a68c-e55066959975"
+       },
+       "name": "Megan Thee Stallion"
+      }
+     ],
+     "secondary-type-ids": [],
+     "first-release-date": "2020-11-20",
+     "title": "Good News"
+    },
+    "title": "Good News",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   },
+   {
+    "asin": null,
+    "barcode": "810043683333",
+    "cover-art-archive": {
+     "count": 0,
+     "artwork": false,
+     "front": false,
+     "back": false,
+     "darkened": false
+    },
+    "release-group": {
+     "secondary-types": [],
+     "disambiguation": "",
+     "id": "c7e0972a-f876-429f-b9ad-b9c281dee7dc",
+     "primary-type": "Album",
+     "first-release-date": "2020-11-20",
+     "title": "Good News",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+        "name": "Megan Thee Stallion",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Megan Thee Stallion",
+        "country": "US",
+        "type": "Person"
+       },
+       "joinphrase": "",
+       "name": "Megan Thee Stallion"
+      }
+     ],
+     "secondary-type-ids": []
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Good News",
+    "release-events": [
+     {
+      "date": "2020-11-20",
+      "area": {
+       "name": "United States",
+       "sort-name": "United States",
+       "type-id": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "date": "2020-11-20",
+    "relations": [
+     {
+      "url": {
+       "resource": "https://www.discogs.com/release/16300380",
+       "id": "88e5789e-38cd-4574-a12d-0e4962570444"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "discogs",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "ended": false,
+      "target-credit": ""
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Megan Thee Stallion",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "US",
+       "type": "Person",
+       "name": "Megan Thee Stallion",
+       "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+       "disambiguation": ""
+      },
+      "joinphrase": "",
+      "name": "Megan Thee Stallion"
+     }
+    ],
+    "country": "US",
+    "label-info": [
+     {
+      "label": {
+       "type": "Distributor",
+       "disambiguation": "",
+       "label-code": null,
+       "name": "300 Entertainment",
+       "sort-name": "300 Entertainment",
+       "id": "c6f355ed-2e44-4a91-b07d-bf138ce8a500",
+       "type-id": "53ab8dcc-9946-3b62-966e-7634d78e5034"
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "sort-name": "1501 Certified Entertainment",
+       "name": "1501 Certified Entertainment",
+       "label-code": null,
+       "type-id": null,
+       "id": "ec59e58c-8a07-4e95-9bae-8f70075e7ea5",
+       "type": null,
+       "disambiguation": ""
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "packaging-id": "c70b737a-0114-39a9-88f7-82843e54f906",
+    "id": "e99d9fde-5b8c-4324-9319-c95f42d14a26",
+    "disambiguation": "",
+    "packaging": "Cassette Case"
+   },
+   {
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "id": "edb23587-fc86-4370-8e33-2f256324386d",
+    "packaging": "Gatefold Cover",
+    "disambiguation": "picture disc",
+    "relations": [
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "discogs",
+      "url": {
+       "resource": "https://www.discogs.com/release/21178696",
+       "id": "53e0c6b2-86a4-4d98-b11c-22296126c628"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc"
+     }
+    ],
+    "date": "2021-11-26",
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "Megan Thee Stallion",
+       "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+       "disambiguation": "",
+       "sort-name": "Megan Thee Stallion",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "US",
+       "type": "Person"
+      },
+      "joinphrase": "",
+      "name": "Megan Thee Stallion"
+     }
+    ],
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "",
+       "type": "Distributor",
+       "id": "c6f355ed-2e44-4a91-b07d-bf138ce8a500",
+       "type-id": "53ab8dcc-9946-3b62-966e-7634d78e5034",
+       "label-code": null,
+       "sort-name": "300 Entertainment",
+       "name": "300 Entertainment"
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "type-id": null,
+       "id": "ec59e58c-8a07-4e95-9bae-8f70075e7ea5",
+       "name": "1501 Certified Entertainment",
+       "sort-name": "1501 Certified Entertainment",
+       "label-code": null,
+       "disambiguation": "",
+       "type": null
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "country": "US",
+    "release-events": [
+     {
+      "date": "2021-11-26",
+      "area": {
+       "type-id": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "sort-name": "United States",
+       "name": "United States",
+       "disambiguation": "",
+       "type": null
+      }
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "asin": null,
+    "cover-art-archive": {
+     "darkened": false,
+     "back": false,
+     "front": false,
+     "artwork": false,
+     "count": 0
+    },
+    "barcode": "",
+    "release-group": {
+     "artist-credit": [
+      {
+       "artist": {
+        "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+        "name": "Megan Thee Stallion",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Megan Thee Stallion",
+        "type": "Person",
+        "country": "US"
+       },
+       "joinphrase": "",
+       "name": "Megan Thee Stallion"
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2020-11-20",
+     "title": "Good News",
+     "primary-type": "Album",
+     "id": "c7e0972a-f876-429f-b9ad-b9c281dee7dc",
+     "disambiguation": "",
+     "secondary-types": []
+    },
+    "title": "Good News",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   }
+  ]
+ }
+}

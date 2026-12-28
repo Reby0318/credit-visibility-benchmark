@@ -1,0 +1,490 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/b39cc76d-0994-4486-b188-f4828cc588c0?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "first-release-date": "2016-09-23",
+  "title": "I’m So Lonesome I Could Cry",
+  "artist-credit": [
+   {
+    "artist": {
+     "id": "cbfd7f01-87c3-44bf-a3a2-fe4dbff20ad2",
+     "name": "John Scofield",
+     "disambiguation": "US guitarist/composer",
+     "aliases": [
+      {
+       "begin": null,
+       "type": "Legal name",
+       "primary": null,
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "end": null,
+       "sort-name": "Scofield, John Leavitt",
+       "locale": null,
+       "ended": false,
+       "name": "John Leavitt Scofield"
+      },
+      {
+       "type": null,
+       "primary": false,
+       "begin": null,
+       "sort-name": "Scofield",
+       "type-id": null,
+       "end": null,
+       "name": "Scofield",
+       "locale": "en",
+       "ended": false
+      }
+     ],
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Scofield, John",
+     "country": "US",
+     "type": "Person"
+    },
+    "name": "John Scofield",
+    "joinphrase": ""
+   }
+  ],
+  "video": false,
+  "relations": [
+   {
+    "direction": "backward",
+    "type": "instrument",
+    "attributes": [
+     "Hammond organ"
+    ],
+    "begin": "2016-04-03",
+    "source-credit": "",
+    "attribute-ids": {
+     "Hammond organ": "0fa6ef90-4c92-4456-9965-ad3f96c51db3"
+    },
+    "target-type": "artist",
+    "attribute-values": {},
+    "artist": {
+     "id": "c42811d0-8881-4bb0-ac42-300401e0a69c",
+     "name": "Larry Goldings",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Goldings, Larry",
+     "country": "US",
+     "type": "Person"
+    },
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "end": "2016-04-04",
+    "ended": true,
+    "target-credit": "",
+    "attribute-credits": {}
+   },
+   {
+    "end": "2016-04-04",
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "artist": {
+     "sort-name": "Scofield, John",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "US",
+     "type": "Person",
+     "name": "John Scofield",
+     "id": "cbfd7f01-87c3-44bf-a3a2-fe4dbff20ad2",
+     "disambiguation": "US guitarist/composer"
+    },
+    "ended": true,
+    "attribute-credits": {},
+    "target-credit": "",
+    "direction": "backward",
+    "begin": "2016-04-03",
+    "attributes": [
+     "guitar"
+    ],
+    "type": "instrument",
+    "target-type": "artist",
+    "attribute-ids": {
+     "guitar": "63021302-86cd-4aee-80df-2270d54f4978"
+    },
+    "source-credit": "",
+    "attribute-values": {}
+   },
+   {
+    "ended": true,
+    "target-credit": "",
+    "attribute-credits": {},
+    "artist": {
+     "sort-name": "Stewart, Bill",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "US",
+     "type": "Person",
+     "name": "Bill Stewart",
+     "id": "47ca3bd6-1f40-4995-b25a-c02158af5643",
+     "disambiguation": "US jazz drummer"
+    },
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "end": "2016-04-04",
+    "source-credit": "",
+    "attribute-ids": {
+     "drums (drum set)": "12092505-6ee1-46af-a15a-b5b468b6b155"
+    },
+    "target-type": "artist",
+    "attribute-values": {},
+    "direction": "backward",
+    "type": "instrument",
+    "attributes": [
+     "drums (drum set)"
+    ],
+    "begin": "2016-04-03"
+   },
+   {
+    "attribute-values": {},
+    "target-type": "artist",
+    "attribute-ids": {
+     "electric bass guitar": "0b9d87fa-93fa-4956-8b6a-a419566cc915"
+    },
+    "source-credit": "",
+    "begin": "2016-04-03",
+    "attributes": [
+     "electric bass guitar"
+    ],
+    "type": "instrument",
+    "direction": "backward",
+    "attribute-credits": {},
+    "target-credit": "",
+    "ended": true,
+    "end": "2016-04-04",
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Swallow, Steve",
+     "type": "Person",
+     "country": "US",
+     "id": "d94cd4f9-3178-4cc5-9e96-c9306385ffb0",
+     "name": "Steve Swallow",
+     "disambiguation": ""
+    }
+   },
+   {
+    "end": null,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "artist": {
+     "country": "US",
+     "type": "Person",
+     "sort-name": "Newland, Jay",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "producer, engineer and mixer",
+     "name": "Jay Newland",
+     "id": "0ac0c806-d8a5-492a-a94b-574b6047866a"
+    },
+    "target-credit": "",
+    "ended": false,
+    "begin": null,
+    "attributes": [],
+    "type": "mix",
+    "direction": "backward",
+    "attribute-values": {},
+    "target-type": "artist",
+    "attribute-ids": {},
+    "source-credit": ""
+   },
+   {
+    "ended": false,
+    "target-credit": "",
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "end": null,
+    "artist": {
+     "disambiguation": "US guitarist/composer",
+     "name": "John Scofield",
+     "id": "cbfd7f01-87c3-44bf-a3a2-fe4dbff20ad2",
+     "type": "Person",
+     "country": "US",
+     "sort-name": "Scofield, John",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "target-type": "artist",
+    "source-credit": "",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "direction": "backward",
+    "begin": null,
+    "type": "producer",
+    "attributes": []
+   },
+   {
+    "target-credit": "",
+    "ended": true,
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "end": "2014-04-04",
+    "artist": {
+     "disambiguation": "producer, engineer and mixer",
+     "name": "Jay Newland",
+     "id": "0ac0c806-d8a5-492a-a94b-574b6047866a",
+     "type": "Person",
+     "country": "US",
+     "sort-name": "Newland, Jay",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "attribute-values": {},
+    "target-type": "artist",
+    "source-credit": "",
+    "attribute-ids": {},
+    "begin": "2014-04-03",
+    "type": "recording",
+    "attributes": [],
+    "direction": "backward"
+   },
+   {
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "source-credit": "",
+    "target-type": "artist",
+    "attribute-values": {},
+    "direction": "backward",
+    "attributes": [
+     "assistant"
+    ],
+    "type": "recording",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "artist": {
+     "disambiguation": "recording engineer",
+     "name": "Mikhail Pivovarov",
+     "id": "7a1a5ff4-8ca8-4772-82c0-419c6105cad6",
+     "type": "Person",
+     "country": null,
+     "sort-name": "Pivovarov, Mikhail",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "end": null,
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926"
+   },
+   {
+    "direction": "forward",
+    "work": {
+     "languages": [
+      "eng"
+     ],
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "relations": [
+      {
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Williams, Hank",
+        "type": "Person",
+        "country": "US",
+        "id": "906bddec-bc73-49f8-ac1e-eaee691c6cf9",
+        "name": "Hank Williams",
+        "disambiguation": "country music legend"
+       },
+       "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+       "end": null,
+       "ended": false,
+       "target-credit": "",
+       "direction": "backward",
+       "type": "composer",
+       "attributes": [],
+       "begin": null,
+       "source-credit": "",
+       "attribute-ids": {},
+       "target-type": "artist",
+       "attribute-values": {}
+      },
+      {
+       "ended": false,
+       "target-credit": "",
+       "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+       "end": null,
+       "artist": {
+        "type": "Person",
+        "country": "US",
+        "sort-name": "Williams, Hank",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "country music legend",
+        "name": "Hank Williams",
+        "id": "906bddec-bc73-49f8-ac1e-eaee691c6cf9"
+       },
+       "target-type": "artist",
+       "source-credit": "",
+       "attribute-ids": {},
+       "attribute-values": {},
+       "direction": "backward",
+       "begin": null,
+       "type": "lyricist",
+       "attributes": []
+      },
+      {
+       "type-id": "b80dff64-9560-445a-b824-c8b432d77a52",
+       "end": null,
+       "ended": false,
+       "target-credit": "",
+       "direction": "backward",
+       "url": {
+        "resource": "https://secondhandsongs.com/work/3824",
+        "id": "e7e0268a-b198-47e6-a59d-718776b16b99"
+       },
+       "type": "secondhandsongs",
+       "attributes": [],
+       "begin": null,
+       "source-credit": "",
+       "attribute-ids": {},
+       "target-type": "url",
+       "attribute-values": {}
+      },
+      {
+       "attribute-values": {},
+       "target-type": "url",
+       "attribute-ids": {},
+       "source-credit": "",
+       "begin": null,
+       "attributes": [],
+       "type": "wikidata",
+       "url": {
+        "id": "54759a2e-6268-400d-bdc7-4d8b1b15c62d",
+        "resource": "https://www.wikidata.org/wiki/Q671197"
+       },
+       "direction": "backward",
+       "target-credit": "",
+       "ended": false,
+       "end": null,
+       "type-id": "587fdd8f-080e-46a9-97af-6425ebbcb3a2"
+      },
+      {
+       "target-credit": "",
+       "ended": false,
+       "end": null,
+       "type-id": "6bb1df6b-57f3-434d-8a39-5dc363d2eb78",
+       "attribute-values": {},
+       "attribute-ids": {},
+       "source-credit": "",
+       "target-type": "work",
+       "attributes": [],
+       "type": "based on",
+       "begin": null,
+       "direction": "forward",
+       "work": {
+        "iswcs": [],
+        "title": "Vü föd ned",
+        "language": null,
+        "attributes": [],
+        "type": "Song",
+        "languages": [],
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "disambiguation": "",
+        "id": "6a4fdd44-d82b-4445-bf3b-edfb423b841d"
+       }
+      },
+      {
+       "attribute-values": {},
+       "target-type": "work",
+       "attribute-ids": {},
+       "source-credit": "",
+       "begin": null,
+       "attributes": [],
+       "type": "lyrical quotation",
+       "work": {
+        "disambiguation": "",
+        "id": "caf0a8bf-1db5-459b-aea9-fe4cd4c7069b",
+        "type": "Song",
+        "attributes": [],
+        "title": "Song for Another Time",
+        "language": null,
+        "iswcs": [],
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "languages": []
+       },
+       "direction": "backward",
+       "target-credit": "",
+       "ended": false,
+       "end": null,
+       "type-id": "c8283596-6f1f-42db-be9c-def66d387e78"
+      },
+      {
+       "ended": false,
+       "target-credit": "",
+       "type-id": "7440b539-19ab-4243-8c03-4f5942ca2218",
+       "end": null,
+       "target-type": "work",
+       "source-credit": "",
+       "attribute-ids": {
+        "translated": "ed11fcb1-5a18-4e1d-b12c-633ed19c8ee1"
+       },
+       "attribute-values": {},
+       "work": {
+        "disambiguation": "",
+        "id": "69946162-de79-4f62-884c-e56db2a3f7bd",
+        "iswcs": [],
+        "title": "Nunca se lo digan",
+        "language": null,
+        "attributes": [],
+        "type": "Song",
+        "languages": [],
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+       },
+       "direction": "forward",
+       "begin": null,
+       "type": "other version",
+       "attributes": [
+        "translated"
+       ]
+      },
+      {
+       "end": null,
+       "type-id": "7440b539-19ab-4243-8c03-4f5942ca2218",
+       "ended": false,
+       "target-credit": "",
+       "work": {
+        "languages": [],
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "iswcs": [],
+        "title": "’k Ben alleen zodat ik ween",
+        "language": null,
+        "attributes": [],
+        "type": "Song",
+        "id": "7c6526d9-41ca-457a-85db-9c9e88a07b90",
+        "disambiguation": ""
+       },
+       "direction": "forward",
+       "begin": null,
+       "attributes": [
+        "translated"
+       ],
+       "type": "other version",
+       "target-type": "work",
+       "attribute-ids": {
+        "translated": "ed11fcb1-5a18-4e1d-b12c-633ed19c8ee1"
+       },
+       "source-credit": "",
+       "attribute-values": {}
+      }
+     ],
+     "iswcs": [
+      "T-904.017.744-4"
+     ],
+     "language": "eng",
+     "title": "I’m So Lonesome I Could Cry",
+     "attributes": [],
+     "type": "Song",
+     "id": "9294eeaf-6da0-330d-aeaf-7e77c2158472",
+     "disambiguation": ""
+    },
+    "type": "performance",
+    "attributes": [
+     "instrumental"
+    ],
+    "begin": "2016-04-03",
+    "source-credit": "",
+    "attribute-ids": {
+     "instrumental": "c031ed4f-c9bb-4394-8cf5-e8ce4db512ae"
+    },
+    "target-type": "work",
+    "attribute-values": {},
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "end": "2016-04-04",
+    "ended": true,
+    "target-credit": ""
+   }
+  ],
+  "isrcs": [
+   "FRUM71601370"
+  ],
+  "aliases": [],
+  "disambiguation": "",
+  "id": "b39cc76d-0994-4486-b188-f4828cc588c0",
+  "length": 421000
+ }
+}

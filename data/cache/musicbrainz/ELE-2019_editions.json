@@ -1,0 +1,4277 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=22c44f60-8e7d-4177-a9ce-caf42a7ed3f1&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-27",
+ "reply": {
+  "releases": [
+   {
+    "release-events": [
+     {
+      "area": {
+       "id": "c6500277-9a3d-349b-bf30-41afdbf42add",
+       "iso-3166-1-codes": [
+        "IT"
+       ],
+       "type-id": null,
+       "name": "Italy",
+       "sort-name": "Italy",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2018"
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "asin": null,
+    "barcode": "0600753858875",
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true,
+     "darkened": false
+    },
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Other",
+        "country": null,
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "disambiguation": "add compilations to this artist",
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377"
+       },
+       "joinphrase": "",
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "title": "Hot Party Winter 2019",
+     "first-release-date": "2018",
+     "primary-type": "Album",
+     "id": "7094a869-8203-4543-8b4f-e209429ccc3e",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": ""
+    },
+    "title": "Hot Party Winter 2019",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging-id": null,
+    "id": "1f863bc9-9a1f-4447-9514-968d4c4b408d",
+    "disambiguation": "",
+    "packaging": null,
+    "date": "2018",
+    "relations": [
+     {
+      "begin": null,
+      "type": "discogs",
+      "attributes": [],
+      "url": {
+       "id": "1183807a-af39-4abe-a54f-dfb58df55dd2",
+       "resource": "https://www.discogs.com/release/12815359"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "target-credit": "",
+      "ended": false
+     }
+    ],
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other",
+       "country": null,
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "disambiguation": "add compilations to this artist"
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "country": "IT",
+    "label-info": [
+     {
+      "catalog-number": "0600753858875",
+      "label": {
+       "disambiguation": "has logo with just “Universal Music Group”",
+       "type": "Holding",
+       "id": "19d052fa-570a-4b17-9a3d-8f2f029b7b57",
+       "type-id": "43f31a62-97e4-36f6-9752-453c131b71ed",
+       "label-code": null,
+       "name": "Universal Music Group",
+       "sort-name": "Universal Music Group"
+      }
+     }
+    ],
+    "quality": "normal"
+   },
+   {
+    "country": "DE",
+    "label-info": [
+     {
+      "label": {
+       "label-code": 2604,
+       "sort-name": "SME Media",
+       "name": "SME Media",
+       "id": "1f20540f-61ac-4b6b-8292-37fcb62df46c",
+       "type-id": null,
+       "type": null,
+       "disambiguation": "Sony Music"
+      },
+      "catalog-number": "19075 89943 2"
+     }
+    ],
+    "quality": "normal",
+    "date": "2018-11-09",
+    "relations": [
+     {
+      "url": {
+       "resource": "https://www.amazon.de/gp/product/B07GVXDZMP",
+       "id": "5edfdb6d-6c5a-4078-81ed-bb5b05fd1056"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "amazon asin",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "end": null,
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "attributes": [],
+      "type": "discogs",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.discogs.com/release/12812708",
+       "id": "263ac717-df75-47dc-b862-b0ef5dddcf0b"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "target-credit": "",
+      "ended": false
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "disambiguation": "add compilations to this artist",
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "country": null,
+       "type": "Other"
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "disambiguation": "",
+    "packaging": "Digipak",
+    "packaging-id": "8f931351-d2e2-310f-afc6-37b89ddba246",
+    "id": "24b101a8-3904-44e3-b651-2fda60026bae",
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "primary-type": "Album",
+     "id": "bd344df1-5f4c-4bcb-8a24-7cb4a4a276c6",
+     "title": "Club Sounds: The Ultimate Club Dance Collection, Vol. 87",
+     "first-release-date": "2018-11-09",
+     "artist-credit": [
+      {
+       "artist": {
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "country": null,
+        "type": "Other"
+       },
+       "name": "Various Artists",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Club Sounds: The Ultimate Club Dance Collection, Vol. 87",
+    "asin": "B07GVXDZMP",
+    "barcode": "190758994321",
+    "cover-art-archive": {
+     "darkened": false,
+     "count": 2,
+     "artwork": true,
+     "front": true,
+     "back": true
+    },
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "2018-11-09",
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "DE"
+       ],
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+       "type-id": null,
+       "sort-name": "Germany",
+       "name": "Germany"
+      }
+     }
+    ]
+   },
+   {
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "2018-10-19",
+      "area": null
+     }
+    ],
+    "release-group": {
+     "title": "Dua Lipa",
+     "first-release-date": "2017-06-02",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "sort-name": "Lipa, Dua",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "GB",
+        "name": "Dua Lipa",
+        "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+        "disambiguation": ""
+       },
+       "name": "Dua Lipa"
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "disambiguation": "",
+     "secondary-types": [],
+     "primary-type": "Album",
+     "id": "93747376-b698-4610-a023-d256de075460"
+    },
+    "title": "Dua Lipa (complete edition)",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "asin": null,
+    "barcode": "190295559472",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true
+    },
+    "disambiguation": "explicit",
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "2a355e68-9c0c-4389-acae-d390836c11ed",
+    "country": null,
+    "label-info": [
+     {
+      "catalog-number": "A10302B0004532580A",
+      "label": {
+       "disambiguation": "1958–2019; “WB” logo, with or without “records” beneath or on banner across",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "c595c289-47ce-4fba-b999-b87503e8cb71",
+       "name": "Warner Bros. Records",
+       "sort-name": "Warner Bros. Records",
+       "label-code": 392
+      }
+     }
+    ],
+    "quality": "normal",
+    "date": "2018-10-19",
+    "relations": [
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "artist",
+      "attributes": [],
+      "type": "mastering",
+      "begin": null,
+      "direction": "backward",
+      "target-credit": "",
+      "ended": false,
+      "artist": {
+       "country": "GB",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Davis, John",
+       "disambiguation": "mastering engineer at Metropolis Studios; ex-Whitfield Street, Alchemy Soho",
+       "id": "9e353a50-7ad6-41b3-96f7-154d63bec57c",
+       "name": "John Davis"
+      },
+      "end": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e"
+     },
+     {
+      "direction": "backward",
+      "begin": null,
+      "attributes": [],
+      "type": "mastering",
+      "target-type": "artist",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "artist": {
+       "type": "Person",
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Gehringer, Chris",
+       "disambiguation": "",
+       "id": "94366895-b6bc-4580-9550-c7221f795eea",
+       "name": "Chris Gehringer"
+      },
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "artist": {
+       "disambiguation": "mix engineer",
+       "id": "363a55c8-8251-4751-8d3d-a0dc6c048dff",
+       "name": "Matty Green",
+       "type": "Person",
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Green, Matty"
+      },
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "end": null,
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "artist",
+      "type": "mastering",
+      "attributes": [],
+      "begin": null,
+      "direction": "backward"
+     },
+     {
+      "type": "allmusic",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "9a009500-6fd6-4e4b-a93a-6ec8021b8512",
+       "resource": "https://www.allmusic.com/album/release/mr0004966817"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type-id": "90ff18ad-3e9d-4472-a3d1-71d4df7e8484",
+      "end": null,
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "attributes": [],
+      "type": "discogs",
+      "url": {
+       "id": "11b74059-4e4b-462a-bdf7-f9217303eb5a",
+       "resource": "https://www.discogs.com/release/12691566"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": ""
+     },
+     {
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://music.youtube.com/playlist?list=OLAK5uy_nM_cAmKcAhPBGa-C5NKXzF9cZup1XJHNg",
+       "id": "ade14797-0dbb-41c0-9696-c2d8bf44bf55"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "id": "25b0a807-45cb-414a-9b52-01555bf3248e",
+       "resource": "https://open.spotify.com/album/0obMz8EHnr3dg6NCUK4xWp"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "free streaming",
+      "attributes": []
+     },
+     {
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "id": "cc59abc6-9118-4243-96bc-0c60c65168ca",
+       "resource": "https://soundcloud.com/dualipa/sets/dua-lipa-complete-edition-1"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.deezer.com/album/75775892",
+       "id": "65511895-9c1e-4934-aca0-5122c1180bb2"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "other databases",
+      "attributes": [],
+      "url": {
+       "resource": "https://rateyourmusic.com/release/album/dua-lipa/dua-lipa-7/",
+       "id": "768658d1-0fbf-4ac1-8e37-d41a3c4aa76a"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "c74dee45-3c85-41e9-a804-92ab1c654446",
+      "end": null
+     },
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": "2025-08-07",
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.beatport.com/release/dua-lipa-complete-edition/5237770",
+       "id": "2839e464-199a-48f9-a23e-884bd4e41a0d"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url"
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": "2026-04-09",
+      "type": "purchase for download",
+      "attributes": [],
+      "url": {
+       "id": "4f3b3e7c-af72-4d49-8c5e-e39a6a15c0d2",
+       "resource": "https://uk.7digital.com/artist/dua-lipa/release/dua-lipa-complete-edition-explicit-8529366"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null
+     },
+     {
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for download",
+      "url": {
+       "id": "81c45f54-a870-420b-bf4a-48dda00896da",
+       "resource": "https://mora.jp/package/43000008/190295559472/"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": ""
+     },
+     {
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "resource": "https://mora.jp/package/43000008/190295559472_L/",
+       "id": "88ef319e-aa1c-4de8-8aaf-879f19e95115"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for download",
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     },
+     {
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://music.apple.com/gb/album/1434849473",
+       "id": "12c88fd3-faad-48e4-8b67-56be76a64497"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "ended": false,
+      "target-credit": "",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null
+     },
+     {
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "resource": "https://ototoy.jp/_/default/p/156560",
+       "id": "7ba95a89-7ae2-49f8-90f3-58cbcb52159a"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for download",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {}
+     },
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "id": "cd081edf-7bc6-4b68-aa74-ba73476ce286",
+       "resource": "https://www.hdtracks.com/#/album/5dc9252cf0bb0e70e5cb6f82"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {}
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.junodownload.com/products/5894485-02/",
+       "id": "9c9832c5-23c6-4262-ba57-a133acd259be"
+      }
+     },
+     {
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.qobuz.com/gb-en/album/_/p3fboei86fvdb",
+       "id": "a72907dc-a786-40d5-981f-7375f166591f"
+      },
+      "target-credit": "",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null
+     },
+     {
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": true,
+      "target-credit": "",
+      "url": {
+       "resource": "https://itunes.apple.com/gb/album/id1434849473",
+       "id": "342a87f9-489a-495b-93b9-dc0a11099aa7"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for download",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {}
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "streaming",
+      "attributes": [],
+      "begin": "2025-08-07",
+      "direction": "forward",
+      "url": {
+       "id": "2839e464-199a-48f9-a23e-884bd4e41a0d",
+       "resource": "https://www.beatport.com/release/dua-lipa-complete-edition/5237770"
+      }
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "type": "streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "088b087b-fc71-4190-9a7b-0012d33abb0e",
+       "resource": "https://music.amazon.com/albums/B07GZSS8PV"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url"
+     },
+     {
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://music.apple.com/gb/album/1434849473",
+       "id": "12c88fd3-faad-48e4-8b67-56be76a64497"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "id": "780c3710-cce8-43e2-b91e-980c6c46fafc",
+       "resource": "https://open.qobuz.com/album/p3fboei86fvdb"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://tidal.com/album/96348623",
+       "id": "fa7e843b-898d-4888-bfd6-a2929831103c"
+      }
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Dua Lipa",
+      "artist": {
+       "type": "Person",
+       "country": "GB",
+       "sort-name": "Lipa, Dua",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Dua Lipa",
+       "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f"
+      },
+      "joinphrase": ""
+     }
+    ]
+   },
+   {
+    "release-events": [
+     {
+      "date": "2019-03-15",
+      "area": {
+       "name": "France",
+       "sort-name": "France",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "FR"
+       ],
+       "id": "08310658-51eb-3801-80de-5a0739207115",
+       "type": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "asin": null,
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true
+    },
+    "barcode": "886447514153",
+    "release-group": {
+     "primary-type": "Album",
+     "id": "bf3dc9b3-aa24-4f30-9365-c4e5faf464c9",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "country": null,
+        "type": "Other",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist"
+       },
+       "name": "Various Artists"
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "NRJ Just Hits 2019",
+     "first-release-date": "2019-03-15"
+    },
+    "title": "NRJ Just Hits 2019",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "3290a132-fa95-41f6-8c34-4d946dcb5ace",
+    "packaging": "None",
+    "disambiguation": "",
+    "relations": [
+     {
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "id": "7449e774-410e-4fa2-a898-a1cdf9fce713",
+       "resource": "https://itunes.apple.com/fr/album/id1455103136"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for download",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {}
+     }
+    ],
+    "date": "2019-03-15",
+    "artist-credit": [
+     {
+      "artist": {
+       "country": null,
+       "type": "Other",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "disambiguation": "add compilations to this artist",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists"
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "sub-label of Sony Music France",
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "08ca741e-d980-4ffe-bcb4-d7a946572f19",
+       "name": "SMART",
+       "sort-name": "SMART",
+       "label-code": null
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "country": "FR"
+   },
+   {
+    "release-events": [
+     {
+      "area": null,
+      "date": "2024-09-26"
+     }
+    ],
+    "text-representation": {
+     "language": "por",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "asin": null,
+    "barcode": "196872481242",
+    "cover-art-archive": {
+     "darkened": false,
+     "back": false,
+     "front": true,
+     "artwork": true,
+     "count": 1
+    },
+    "release-group": {
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "6abb111a-db30-4fab-9a20-4ab32872b3ef",
+     "title": "Projeto verão - Músicas para academia",
+     "first-release-date": "2024-09-26",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "country": null,
+        "type": "Other",
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "disambiguation": "add compilations to this artist"
+       },
+       "name": "Various Artists",
+       "joinphrase": ""
+      }
+     ]
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Projeto verão - Músicas para academia",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "37bef6af-0fe7-46b5-9bb5-38865b36a68f",
+    "disambiguation": "",
+    "packaging": "None",
+    "date": "2024-09-26",
+    "relations": [
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "b1b22d15-5b2e-4f5f-9b03-d155921d2c67",
+       "resource": "https://open.spotify.com/album/6fS3uxtva55BNXIh7TSxMH"
+      }
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "url": {
+       "id": "5ab42b32-5275-4cc9-a4dc-5ac21e61680d",
+       "resource": "https://www.deezer.com/album/645302491"
+      },
+      "direction": "forward"
+     }
+    ],
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type": "Other",
+       "country": null,
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "disambiguation": "add compilations to this artist",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists"
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "country": null,
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type": "Imprint",
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment",
+       "sort-name": "Sony Music",
+       "name": "Sony Music",
+       "label-code": 10746,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af"
+      }
+     }
+    ]
+   },
+   {
+    "asin": "B08847Y9TY",
+    "barcode": "194397784626",
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "front": true,
+     "back": false,
+     "darkened": false
+    },
+    "release-group": {
+     "primary-type": "Album",
+     "id": "b7584402-11eb-4139-85a2-0a889817d3bc",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "disambiguation": "add compilations to this artist",
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "country": null,
+        "type": "Other"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "NOW 100 Hits: Summer",
+     "first-release-date": "2020-06-26"
+    },
+    "title": "NOW 100 Hits: Summer",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "sort-name": "United Kingdom",
+       "name": "United Kingdom"
+      },
+      "date": "2020-06-26"
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "date": "2020-06-26",
+    "relations": [
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "amazon asin",
+      "attributes": [],
+      "url": {
+       "resource": "https://www.amazon.co.uk/gp/product/B08847Y9TY",
+       "id": "4fce4548-8f62-4491-86fb-e6c9b0d852ec"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "end": null
+     },
+     {
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.discogs.com/release/15485042",
+       "id": "682b07a6-2e9b-4ce8-a685-230b1e01f5d0"
+      },
+      "attributes": [],
+      "type": "discogs",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc"
+     }
+    ],
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "country": null,
+       "type": "Other",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist"
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "country": "GB",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af",
+       "name": "Sony Music",
+       "sort-name": "Sony Music",
+       "label-code": 10746,
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment",
+       "type": "Imprint"
+      },
+      "catalog-number": "CDNNNOW96"
+     },
+     {
+      "catalog-number": "CDNNNOW96",
+      "label": {
+       "id": "3dd064d1-0dd8-4a34-b3b5-4858f767ed47",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": null,
+       "sort-name": "Universal Music on Demand",
+       "name": "Universal Music on Demand",
+       "disambiguation": "",
+       "type": "Imprint"
+      }
+     }
+    ],
+    "packaging-id": null,
+    "id": "37d84292-5c2d-4102-b090-eec552b38325",
+    "disambiguation": "",
+    "packaging": null
+   },
+   {
+    "country": "XW",
+    "label-info": [
+     {
+      "label": {
+       "type": "Imprint",
+       "disambiguation": "2019–present; circle imprint with “Warner Records” next to it",
+       "name": "Warner Records",
+       "sort-name": "Warner Records",
+       "label-code": null,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "d4cd174f-784d-48d7-91c6-7427bd5d57fe"
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "",
+       "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+       "name": "Dua Lipa",
+       "country": "GB",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Lipa, Dua"
+      },
+      "name": "Dua Lipa",
+      "joinphrase": ""
+     }
+    ],
+    "date": "2026-05-22",
+    "relations": [
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.beatport.com/release/dua-lipa-live-from-mexico/6984271",
+       "id": "76a9d7e7-2bc2-42d3-8d6a-b50633375f0e"
+      },
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null
+     }
+    ],
+    "disambiguation": "",
+    "packaging": "None",
+    "id": "3e5c6d50-67f1-4c67-a5a8-33aa49e29cef",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "title": "Live from Mexico",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "title": "Live from Mexico",
+     "first-release-date": "2026-05-22",
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+        "name": "Dua Lipa",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Lipa, Dua",
+        "country": "GB",
+        "type": "Person"
+       },
+       "name": "Dua Lipa"
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "disambiguation": "",
+     "secondary-types": [
+      "Live"
+     ],
+     "primary-type": "Album",
+     "id": "821973d7-d774-4cc5-b2e5-660ab3d8b2b9"
+    },
+    "barcode": "1200214104207",
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "front": true,
+     "back": false,
+     "darkened": false
+    },
+    "asin": null,
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2026-05-22"
+     }
+    ]
+   },
+   {
+    "title": "The Dome, Vol. 88",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "first-release-date": "2018-11-30",
+     "title": "The Dome, Vol. 88",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "country": null,
+        "type": "Other",
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "disambiguation": "add compilations to this artist",
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377"
+       },
+       "joinphrase": "",
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "eb838d8f-7b54-43ab-9912-db3360b69ff3"
+    },
+    "barcode": "886447070116",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "artwork": true,
+     "count": 1
+    },
+    "asin": null,
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "release-events": [
+     {
+      "date": "2018-11-30",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "sort-name": "Germany",
+       "name": "Germany",
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+       "iso-3166-1-codes": [
+        "DE"
+       ],
+       "type-id": null
+      }
+     }
+    ],
+    "country": "DE",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "",
+       "type": "Imprint",
+       "id": "f752481c-2e26-446f-bccf-e487aea582ed",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 2604,
+       "name": "Sony Music Media",
+       "sort-name": "Sony Music Media"
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other",
+       "country": null,
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "disambiguation": "add compilations to this artist"
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "date": "2018-11-30",
+    "relations": [
+     {
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "id": "f75e044f-d0d4-4332-93e0-ba65becb850c",
+       "resource": "https://de.7digital.com/artist/various-artists/release/the-dome-vol-88-explicit-8639660"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for download",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {}
+     },
+     {
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-credit": "",
+      "ended": false,
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://itunes.apple.com/de/album/id1441686551",
+       "id": "79eed812-e31b-454b-8edd-b3599d09f1fd"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url"
+     }
+    ],
+    "disambiguation": "",
+    "packaging": "None",
+    "id": "47d8b0aa-b266-44f8-8128-1cb50eb64da3",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b"
+   },
+   {
+    "barcode": null,
+    "cover-art-archive": {
+     "darkened": false,
+     "count": 0,
+     "artwork": false,
+     "back": false,
+     "front": false
+    },
+    "asin": null,
+    "title": "Electricity (extended remix)",
+    "status-id": null,
+    "release-group": {
+     "primary-type": "Single",
+     "id": "dc319342-d065-4739-8a78-87cc913f8565",
+     "disambiguation": "",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "joinphrase": " & ",
+       "artist": {
+        "country": "GB",
+        "type": "Group",
+        "sort-name": "Silk City",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "disambiguation": "Diplo and Mark Ronson",
+        "name": "Silk City",
+        "id": "151cf172-bc15-4f77-b80e-d56fc0f6cfb9"
+       },
+       "name": "Silk City"
+      },
+      {
+       "artist": {
+        "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+        "name": "Dua Lipa",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Lipa, Dua",
+        "type": "Person",
+        "country": "GB"
+       },
+       "joinphrase": "",
+       "name": "Dua Lipa"
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "title": "Electricity",
+     "first-release-date": "2018-09-06"
+    },
+    "release-events": [
+     {
+      "area": null,
+      "date": "2018-09-06"
+     }
+    ],
+    "status": null,
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "Silk City",
+       "id": "151cf172-bc15-4f77-b80e-d56fc0f6cfb9",
+       "disambiguation": "Diplo and Mark Ronson",
+       "sort-name": "Silk City",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "country": "GB"
+      },
+      "joinphrase": " & ",
+      "name": "Silk City"
+     },
+     {
+      "artist": {
+       "country": "GB",
+       "type": "Person",
+       "sort-name": "Lipa, Dua",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Dua Lipa",
+       "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f"
+      },
+      "joinphrase": "",
+      "name": "Dua Lipa"
+     }
+    ],
+    "date": "2018-09-06",
+    "relations": [],
+    "country": null,
+    "quality": "low",
+    "label-info": [],
+    "id": "4a7e4705-4958-4d5a-bce5-732194434d9f",
+    "packaging-id": null,
+    "disambiguation": "",
+    "packaging": null
+   },
+   {
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "id": "606ab41a-a273-462b-8428-be4ec7498247",
+    "packaging": "Jewel Case",
+    "disambiguation": "",
+    "relations": [
+     {
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.discogs.com/release/13290345",
+       "id": "c0dbbabc-c0a0-483c-b80d-a324430ed9ee"
+      },
+      "attributes": [],
+      "type": "discogs",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc"
+     }
+    ],
+    "date": "2019-03-01",
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "country": null,
+       "type": "Other",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "disambiguation": "add compilations to this artist"
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "plain logo: “Universal Music”",
+       "type": "Imprint",
+       "id": "13a464dc-b9fd-4d16-a4f4-d4316f6a46c7",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 1846,
+       "sort-name": "Universal Music",
+       "name": "Universal Music"
+      },
+      "catalog-number": "538 624-1"
+     }
+    ],
+    "country": "NL",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "NL"
+       ],
+       "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7",
+       "type-id": null,
+       "sort-name": "Netherlands",
+       "name": "Netherlands"
+      },
+      "date": "2019-03-01"
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "asin": null,
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": true,
+     "count": 2,
+     "back": true,
+     "front": true
+    },
+    "barcode": "0600753862414",
+    "release-group": {
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "add compilations to this artist",
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "type": "Other",
+        "country": null,
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86"
+       },
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "538: Hitzone 88",
+     "first-release-date": "2019-03-01",
+     "primary-type": "Album",
+     "id": "92048c43-e546-47c9-87b7-72bdae6dd9e9",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ]
+    },
+    "title": "538: Hitzone 88",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   },
+   {
+    "id": "61b51020-04c5-4612-93ad-86d792d48e1b",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "disambiguation": "",
+    "packaging": "None",
+    "artist-credit": [
+     {
+      "joinphrase": " & ",
+      "artist": {
+       "disambiguation": "Diplo and Mark Ronson",
+       "name": "Silk City",
+       "id": "151cf172-bc15-4f77-b80e-d56fc0f6cfb9",
+       "country": "GB",
+       "type": "Group",
+       "sort-name": "Silk City",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+      },
+      "name": "Silk City"
+     },
+     {
+      "artist": {
+       "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+       "name": "Dua Lipa",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Lipa, Dua",
+       "type": "Person",
+       "country": "GB"
+      },
+      "name": "Dua Lipa",
+      "joinphrase": ""
+     }
+    ],
+    "date": "2018-09-06",
+    "relations": [
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.deezer.com/album/72333032",
+       "id": "f32a1e66-24fb-46a6-a738-786620468901"
+      },
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null
+     },
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "resource": "https://itunes.apple.com/us/album/id1434745598",
+       "id": "92fa0a2b-aeef-4430-9c62-349fabe81d14"
+      },
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {}
+     }
+    ],
+    "country": "XW",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type": "Imprint",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "name": "Columbia",
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e"
+      }
+     }
+    ],
+    "release-events": [
+     {
+      "date": "2018-09-06",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type-id": null
+      }
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "barcode": "886447284360",
+    "cover-art-archive": {
+     "back": false,
+     "front": true,
+     "count": 1,
+     "artwork": true,
+     "darkened": false
+    },
+    "asin": null,
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Electricity",
+    "release-group": {
+     "title": "Electricity",
+     "first-release-date": "2018-09-06",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "name": "Silk City",
+        "id": "151cf172-bc15-4f77-b80e-d56fc0f6cfb9",
+        "disambiguation": "Diplo and Mark Ronson",
+        "sort-name": "Silk City",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "country": "GB",
+        "type": "Group"
+       },
+       "joinphrase": " & ",
+       "name": "Silk City"
+      },
+      {
+       "artist": {
+        "disambiguation": "",
+        "name": "Dua Lipa",
+        "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+        "type": "Person",
+        "country": "GB",
+        "sort-name": "Lipa, Dua",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "name": "Dua Lipa",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-types": [],
+     "disambiguation": "",
+     "id": "dc319342-d065-4739-8a78-87cc913f8565",
+     "primary-type": "Single"
+    }
+   },
+   {
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "type": "Other",
+        "country": null,
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "disambiguation": "add compilations to this artist"
+       },
+       "joinphrase": "",
+       "name": "Various Artists"
+      }
+     ],
+     "first-release-date": "2019-03",
+     "title": "Q Run to You",
+     "primary-type": "Album",
+     "id": "1533c618-8226-40a2-9706-fa6e7a311acf",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": ""
+    },
+    "title": "Q Run to You",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "asin": null,
+    "barcode": "5411530819065",
+    "cover-art-archive": {
+     "darkened": false,
+     "count": 5,
+     "artwork": true,
+     "back": true,
+     "front": true
+    },
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "2019-03",
+      "area": {
+       "sort-name": "Belgium",
+       "name": "Belgium",
+       "iso-3166-1-codes": [
+        "BE"
+       ],
+       "id": "5b8a5ee5-0bb3-34cf-9a75-c27c44e341fc",
+       "type-id": null,
+       "type": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "country": "BE",
+    "label-info": [
+     {
+      "catalog-number": "AL 30692",
+      "label": {
+       "disambiguation": "",
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "c6ab9081-a04d-4a5a-a1e5-3ff5d3956565",
+       "sort-name": "Mostiko",
+       "name": "Mostiko",
+       "label-code": null
+      }
+     }
+    ],
+    "quality": "normal",
+    "date": "2019-03",
+    "relations": [
+     {
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "id": "40b572fd-0b98-4336-9792-399c8bbd2a0b",
+       "resource": "https://www.discogs.com/release/14761398"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "discogs",
+      "attributes": [],
+      "ended": false,
+      "target-credit": "",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null
+     }
+    ],
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "country": null,
+       "type": "Other",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "disambiguation": "add compilations to this artist",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists"
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "disambiguation": "",
+    "packaging": null,
+    "packaging-id": null,
+    "id": "635f1696-4346-4689-90d1-fab3e2e922c2"
+   },
+   {
+    "disambiguation": "",
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "6d203409-8ea0-4f7b-b9e8-eb259965e2b2",
+    "country": "AT",
+    "label-info": [
+     {
+      "label": {
+       "sort-name": "Warner Music Germany",
+       "name": "Warner Music Germany",
+       "label-code": 4751,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "d1233880-17c2-41a8-91f5-764f37a37c63",
+       "type": "Imprint",
+       "disambiguation": ""
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "date": "2020-02-07",
+    "relations": [
+     {
+      "url": {
+       "resource": "https://itunes.apple.com/de/album/id1495237547",
+       "id": "c237bc47-668f-4c35-bef3-2905a0bd8922"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "ended": false,
+      "target-credit": ""
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "artist": {
+       "type": "Other",
+       "country": null,
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "disambiguation": "add compilations to this artist",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "2020-02-07",
+      "area": {
+       "name": "Austria",
+       "sort-name": "Austria",
+       "id": "caac77d1-a5c8-3e6e-8e27-90b44dcc1446",
+       "iso-3166-1-codes": [
+        "AT"
+       ],
+       "type-id": null,
+       "type": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "area": {
+       "type-id": null,
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+       "iso-3166-1-codes": [
+        "DE"
+       ],
+       "sort-name": "Germany",
+       "name": "Germany",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2020-02-07"
+     },
+     {
+      "date": "2020-02-07",
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "id": "1333ff06-8e3d-3c8e-9f3a-13a2a38b41df",
+       "iso-3166-1-codes": [
+        "CH"
+       ],
+       "type-id": null,
+       "sort-name": "Switzerland",
+       "name": "Switzerland"
+      }
+     }
+    ],
+    "release-group": {
+     "id": "53f031be-d745-457c-9271-a9668fd526c7",
+     "primary-type": "Album",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "type": "Other",
+        "country": null,
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist"
+       },
+       "name": "Various Artists",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "first-release-date": "2020-02-07",
+     "title": "ENERGY Party Hits 2020"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "ENERGY Party Hits 2020",
+    "asin": null,
+    "barcode": "190295274221",
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true,
+     "darkened": false
+    }
+   },
+   {
+    "id": "740a4153-1c95-48eb-802b-cdaf75dc943f",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "disambiguation": "",
+    "packaging": "None",
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "",
+       "name": "Dua Lipa",
+       "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+       "country": "GB",
+       "type": "Person",
+       "sort-name": "Lipa, Dua",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": "",
+      "name": "Dua Lipa"
+     }
+    ],
+    "date": "2026-05-29",
+    "relations": [
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "46ac712f-2145-4ead-9e1d-e5a7c401fe21",
+       "resource": "https://open.spotify.com/album/6NC5rf0j1JcmXhKNlZqWkr"
+      }
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "e31d32f1-1a54-4182-9820-873f910e30aa",
+       "resource": "https://www.deezer.com/album/988919181"
+      }
+     },
+     {
+      "direction": "forward",
+      "url": {
+       "id": "09cfccc0-ba4e-44aa-a6ca-53afaf30ed37",
+       "resource": "https://music.apple.com/gb/album/6772178540"
+      },
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.qobuz.com/gb-en/album/dua-lipa-live-from-mexico-dua-lipa/zznnig9l8gpsk",
+       "id": "37af3fb7-c583-4f1e-902d-2c5936c81e97"
+      },
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "url": {
+       "resource": "https://music.apple.com/gb/album/6772178540",
+       "id": "09cfccc0-ba4e-44aa-a6ca-53afaf30ed37"
+      },
+      "direction": "forward"
+     },
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "175cb73f-8ed8-44b9-b496-9b2e1f7e77a5",
+       "resource": "https://tidal.com/album/527098567"
+      },
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb"
+     }
+    ],
+    "country": null,
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "label-code": null,
+       "name": "Warner Records",
+       "sort-name": "Warner Records",
+       "id": "d4cd174f-784d-48d7-91c6-7427bd5d57fe",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "disambiguation": "2019–present; circle imprint with “Warner Records” next to it"
+      }
+     }
+    ],
+    "release-events": [
+     {
+      "date": "2026-05-29",
+      "area": null
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "barcode": "1200214104207",
+    "cover-art-archive": {
+     "artwork": true,
+     "count": 1,
+     "back": false,
+     "front": true,
+     "darkened": false
+    },
+    "asin": null,
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Live from Mexico",
+    "release-group": {
+     "artist-credit": [
+      {
+       "artist": {
+        "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+        "name": "Dua Lipa",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Lipa, Dua",
+        "type": "Person",
+        "country": "GB"
+       },
+       "name": "Dua Lipa",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Live from Mexico",
+     "first-release-date": "2026-05-22",
+     "primary-type": "Album",
+     "id": "821973d7-d774-4cc5-b2e5-660ab3d8b2b9",
+     "disambiguation": "",
+     "secondary-types": [
+      "Live"
+     ]
+    }
+   },
+   {
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "front": true,
+     "back": false,
+     "darkened": false
+    },
+    "barcode": "886447282915",
+    "asin": null,
+    "title": "Electricity",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "secondary-types": [],
+     "disambiguation": "",
+     "id": "dc319342-d065-4739-8a78-87cc913f8565",
+     "primary-type": "Single",
+     "title": "Electricity",
+     "first-release-date": "2018-09-06",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "name": "Silk City",
+       "artist": {
+        "disambiguation": "Diplo and Mark Ronson",
+        "name": "Silk City",
+        "id": "151cf172-bc15-4f77-b80e-d56fc0f6cfb9",
+        "country": "GB",
+        "type": "Group",
+        "sort-name": "Silk City",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+       },
+       "joinphrase": " & "
+      },
+      {
+       "name": "Dua Lipa",
+       "artist": {
+        "disambiguation": "",
+        "name": "Dua Lipa",
+        "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+        "country": "GB",
+        "type": "Person",
+        "sort-name": "Lipa, Dua",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "joinphrase": ""
+      }
+     ]
+    },
+    "release-events": [
+     {
+      "date": "2018-09-06",
+      "area": {
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "artist-credit": [
+     {
+      "joinphrase": " & ",
+      "artist": {
+       "disambiguation": "Diplo and Mark Ronson",
+       "id": "151cf172-bc15-4f77-b80e-d56fc0f6cfb9",
+       "name": "Silk City",
+       "type": "Group",
+       "country": "GB",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "sort-name": "Silk City"
+      },
+      "name": "Silk City"
+     },
+     {
+      "artist": {
+       "type": "Person",
+       "country": "GB",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Lipa, Dua",
+       "disambiguation": "",
+       "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+       "name": "Dua Lipa"
+      },
+      "joinphrase": "",
+      "name": "Dua Lipa"
+     }
+    ],
+    "relations": [
+     {
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "resource": "https://open.spotify.com/album/429B3se6xtZuvblNnS2iy7",
+       "id": "e6860abc-7dd2-499b-943e-5a62787211f0"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {}
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "url": {
+       "resource": "https://www.deezer.com/album/72333032",
+       "id": "f32a1e66-24fb-46a6-a738-786620468901"
+      },
+      "direction": "forward"
+     }
+    ],
+    "date": "2018-09-06",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "name": "Columbia",
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "type": "Imprint",
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX"
+      }
+     }
+    ],
+    "country": "XW",
+    "id": "85b9572c-3ea7-451c-a627-df782816a578",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "packaging": "None",
+    "disambiguation": ""
+   },
+   {
+    "title": "MNM Party 2019, Vol. 1",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "id": "369573c1-ccf2-4d6f-8a9c-84e8fca13b6c",
+     "primary-type": "Album",
+     "first-release-date": "2019-03-15",
+     "title": "MNM Party 2019, Vol. 1",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "artist": {
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "type": "Other",
+        "country": null,
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist"
+       },
+       "name": "Various Artists",
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "barcode": "5414165107439",
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": false,
+     "count": 0,
+     "back": false,
+     "front": false
+    },
+    "asin": null,
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "BE"
+       ],
+       "id": "5b8a5ee5-0bb3-34cf-9a75-c27c44e341fc",
+       "type-id": null,
+       "sort-name": "Belgium",
+       "name": "Belgium"
+      },
+      "date": "2019-03-15"
+     }
+    ],
+    "country": "BE",
+    "label-info": [
+     {
+      "catalog-number": "541821CD",
+      "label": {
+       "disambiguation": "",
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "ab090e48-760f-46f0-838a-8db4e31bcc3f",
+       "sort-name": "Universal Music Belgium",
+       "name": "Universal Music Belgium",
+       "label-code": null
+      }
+     }
+    ],
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "country": null,
+       "type": "Other"
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "date": "2019-03-15",
+    "relations": [
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "3911062f-f56e-4ad4-8d2a-52022678c0f8",
+       "resource": "https://www.discogs.com/release/13493335"
+      },
+      "type": "discogs",
+      "attributes": [],
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null
+     }
+    ],
+    "disambiguation": "",
+    "packaging": null,
+    "id": "8a409db5-090d-4e9b-b795-2cade0144f56",
+    "packaging-id": null
+   },
+   {
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "release-events": [
+     {
+      "date": "2018",
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+       "iso-3166-1-codes": [
+        "DE"
+       ],
+       "sort-name": "Germany",
+       "name": "Germany"
+      }
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "RTL HITS 2018",
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "primary-type": "Other",
+     "id": "92e265fd-3617-4e4f-8fa4-37a715e31d91",
+     "first-release-date": "2018",
+     "title": "RTL HITS 2018",
+     "artist-credit": [
+      {
+       "artist": {
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "type": "Other",
+        "country": null,
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist"
+       },
+       "joinphrase": "",
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "4fc3be2b-de1e-396b-a933-beb8f1607a22"
+    },
+    "barcode": "190759011829",
+    "cover-art-archive": {
+     "artwork": true,
+     "count": 2,
+     "front": true,
+     "back": true,
+     "darkened": false
+    },
+    "asin": "B07H62J1YV",
+    "disambiguation": "",
+    "packaging": "Jewel Case",
+    "id": "9af110a8-6599-4abc-86af-43822545d675",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "country": "DE",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af",
+       "name": "Sony Music",
+       "sort-name": "Sony Music",
+       "label-code": 10746
+      },
+      "catalog-number": "19075901182"
+     }
+    ],
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "country": null,
+       "type": "Other",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists"
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "date": "2018",
+    "relations": [
+     {
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "type": "amazon asin",
+      "attributes": [],
+      "url": {
+       "resource": "https://www.amazon.de/gp/product/B07H62J1YV",
+       "id": "e9a267b6-3b5d-4eeb-b36b-6a61a18ff8af"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {}
+     },
+     {
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "discogs",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.discogs.com/release/27917865",
+       "id": "5d9c2b3a-ef68-410c-a40a-20dd1f2f36e7"
+      },
+      "target-credit": "",
+      "ended": false,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null
+     }
+    ]
+   },
+   {
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "NOW That’s What I Call a Party 2019",
+    "release-group": {
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "UK",
+     "primary-type": "Album",
+     "id": "53c4fed5-4395-40f0-b65a-3b7969d1c87b",
+     "title": "NOW That’s What I Call a Party 2019",
+     "first-release-date": "2018-11-30",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "add compilations to this artist",
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "country": null,
+        "type": "Other",
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86"
+       },
+       "name": "Various Artists"
+      }
+     ]
+    },
+    "barcode": "190758979724",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": true,
+     "artwork": true,
+     "count": 4
+    },
+    "asin": "B07HSXYB3X",
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "name": "United Kingdom",
+       "sort-name": "United Kingdom",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2018-11-30"
+     }
+    ],
+    "country": "GB",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": "CDNNNOW79",
+      "label": {
+       "sort-name": "Sony Music",
+       "name": "Sony Music",
+       "label-code": 10746,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af",
+       "type": "Imprint",
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment"
+      }
+     },
+     {
+      "label": {
+       "label-code": null,
+       "name": "Universal Music on Demand",
+       "sort-name": "Universal Music on Demand",
+       "id": "3dd064d1-0dd8-4a34-b3b5-4858f767ed47",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "disambiguation": ""
+      },
+      "catalog-number": "CDNNNOW79"
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Other",
+       "country": null,
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "disambiguation": "add compilations to this artist",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists"
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "date": "2018-11-30",
+    "relations": [
+     {
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "id": "272b5442-5795-4f6b-9253-867172a6f854",
+       "resource": "https://www.amazon.co.uk/gp/product/B07HSXYB3X"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "amazon asin",
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87"
+     },
+     {
+      "attributes": [],
+      "type": "discogs",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.discogs.com/release/13899421",
+       "id": "e1a00659-a6be-4960-bb90-71985a33f67e"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "target-credit": "",
+      "ended": false
+     }
+    ],
+    "disambiguation": "",
+    "packaging": null,
+    "id": "9f83fc64-69bd-4730-b312-6c6c1d590df3",
+    "packaging-id": null
+   },
+   {
+    "asin": null,
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": true,
+     "count": 1,
+     "front": true,
+     "back": false
+    },
+    "barcode": "196872481280",
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "primary-type": "Album",
+     "id": "ce9a3e39-728e-432e-9ee4-8e0ec0c98e73",
+     "title": "Academia 2024/2025 - Treino Animado",
+     "first-release-date": "2024-09-26",
+     "artist-credit": [
+      {
+       "artist": {
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "disambiguation": "add compilations to this artist",
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "type": "Other",
+        "country": null
+       },
+       "name": "Various Artists",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "title": "Academia 2024/2025 - Treino Animado",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "area": null,
+      "date": "2024-09-26"
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "por"
+    },
+    "status": "Official",
+    "relations": [
+     {
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "resource": "https://open.spotify.com/album/2OmAprtLO5yfgqjQcQSMVC",
+       "id": "9d482519-03af-4932-bcff-81074d3e52cc"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.deezer.com/album/645302481",
+       "id": "1e9d8eae-6b34-4bf8-9ede-83df676e8a5d"
+      }
+     }
+    ],
+    "date": "2024-09-26",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "type": "Other",
+       "country": null,
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist"
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "label-code": 10746,
+       "sort-name": "Sony Music",
+       "name": "Sony Music",
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment"
+      },
+      "catalog-number": null
+     }
+    ],
+    "country": null,
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "b215b5f2-62a3-451f-80c7-8a6e33e3d165",
+    "packaging": "None",
+    "disambiguation": ""
+   },
+   {
+    "disambiguation": "",
+    "packaging": "Jewel Case",
+    "id": "c8e227d6-a8ad-488a-a1ce-9dac516c0e49",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "country": "NL",
+    "label-info": [
+     {
+      "catalog-number": "538 508-6",
+      "label": {
+       "type": "Imprint",
+       "disambiguation": "plain logo: “Universal Music”",
+       "name": "Universal Music",
+       "sort-name": "Universal Music",
+       "label-code": 1846,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "13a464dc-b9fd-4d16-a4f4-d4316f6a46c7"
+      }
+     }
+    ],
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "country": null,
+       "type": "Other",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist"
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "date": "2018-11-23",
+    "relations": [
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "discogs",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.discogs.com/release/12846452",
+       "id": "62329a94-7cc5-403c-bb79-27178008e814"
+      }
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7",
+       "iso-3166-1-codes": [
+        "NL"
+       ],
+       "type-id": null,
+       "sort-name": "Netherlands",
+       "name": "Netherlands"
+      },
+      "date": "2018-11-23"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "538: Hitzone: Best of 2018",
+    "release-group": {
+     "title": "538: Hitzone: Best of 2018",
+     "first-release-date": "2018-11-23",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "type": "Other",
+        "country": null,
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "id": "1953b0f8-48da-4a9f-a6ad-e643d9dcb9b2",
+     "primary-type": "Album"
+    },
+    "barcode": "0600753850862",
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": true,
+     "count": 1,
+     "front": true,
+     "back": false
+    },
+    "asin": null
+   },
+   {
+    "title": "Dua Lipa (complete edition)",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "title": "Dua Lipa",
+     "first-release-date": "2017-06-02",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Lipa, Dua",
+        "type": "Person",
+        "country": "GB",
+        "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+        "name": "Dua Lipa",
+        "disambiguation": ""
+       },
+       "joinphrase": "",
+       "name": "Dua Lipa"
+      }
+     ],
+     "secondary-type-ids": [],
+     "secondary-types": [],
+     "disambiguation": "",
+     "id": "93747376-b698-4610-a023-d256de075460",
+     "primary-type": "Album"
+    },
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "back": false,
+     "front": true,
+     "darkened": false
+    },
+    "barcode": "190295549213",
+    "asin": null,
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "BH"
+       ],
+       "id": "65f4f7a6-d3c1-3a6b-a726-85e147d555b7",
+       "type-id": null,
+       "sort-name": "Bahrain",
+       "name": "Bahrain"
+      },
+      "date": "2018-10-19"
+     },
+     {
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "Canada",
+       "sort-name": "Canada",
+       "iso-3166-1-codes": [
+        "CA"
+       ],
+       "id": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+       "type-id": null
+      },
+      "date": "2018-10-19"
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "id": "8e0551f2-95c2-3cc0-a0a9-f2d344f10667",
+       "iso-3166-1-codes": [
+        "EG"
+       ],
+       "sort-name": "Egypt",
+       "name": "Egypt"
+      },
+      "date": "2018-10-19"
+     },
+     {
+      "date": "2018-10-19",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "sort-name": "Jordan",
+       "name": "Jordan",
+       "type-id": null,
+       "id": "2e40127e-0b8a-3a01-bfbc-58c7fcdba532",
+       "iso-3166-1-codes": [
+        "JO"
+       ]
+      }
+     },
+     {
+      "date": "2018-10-19",
+      "area": {
+       "name": "Lebanon",
+       "sort-name": "Lebanon",
+       "iso-3166-1-codes": [
+        "LB"
+       ],
+       "id": "8138206e-5786-3f86-a53b-19a7303e7419",
+       "type-id": null,
+       "type": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "OM"
+       ],
+       "id": "7ccdff29-2e00-3e50-9520-b9ea1e918bc2",
+       "type-id": null,
+       "name": "Oman",
+       "sort-name": "Oman"
+      },
+      "date": "2018-10-19"
+     },
+     {
+      "area": {
+       "type-id": null,
+       "id": "348dcc25-7bb6-3f75-8739-97eabc84a330",
+       "iso-3166-1-codes": [
+        "QA"
+       ],
+       "sort-name": "Qatar",
+       "name": "Qatar",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2018-10-19"
+     },
+     {
+      "date": "2018-10-19",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "sort-name": "Saudi Arabia",
+       "name": "Saudi Arabia",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "SA"
+       ],
+       "id": "9705be0d-51fb-3990-8726-ec9f56c66ba0"
+      }
+     },
+     {
+      "date": "2018-10-19",
+      "area": {
+       "sort-name": "Tunisia",
+       "name": "Tunisia",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "TN"
+       ],
+       "id": "58955071-67c1-3491-8dec-48d28f824bda",
+       "type": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "area": {
+       "id": "fe40c648-ba74-3e17-b768-58181d5ee563",
+       "iso-3166-1-codes": [
+        "AE"
+       ],
+       "type-id": null,
+       "name": "United Arab Emirates",
+       "sort-name": "United Arab Emirates",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2018-10-19"
+     }
+    ],
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "1958–2019; “WB” logo, with or without “records” beneath or on banner across",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "c595c289-47ce-4fba-b999-b87503e8cb71",
+       "sort-name": "Warner Bros. Records",
+       "name": "Warner Bros. Records",
+       "label-code": 392
+      }
+     }
+    ],
+    "quality": "normal",
+    "country": "BH",
+    "artist-credit": [
+     {
+      "name": "Dua Lipa",
+      "artist": {
+       "type": "Person",
+       "country": "GB",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Lipa, Dua",
+       "disambiguation": "",
+       "id": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+       "name": "Dua Lipa"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "relations": [
+     {
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "resource": "https://open.spotify.com/album/2wKlXxlwYDByrGY1aAUh6o",
+       "id": "624c3c30-4de6-4c6b-9af2-0248dac1ec2d"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {}
+     },
+     {
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.deezer.com/album/75775882",
+       "id": "323d6a37-278b-4da8-8b0c-52e725b84916"
+      },
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {}
+     }
+    ],
+    "date": "2018-10-19",
+    "packaging": "None",
+    "disambiguation": "clean",
+    "id": "d31bf151-195b-4e43-9467-601e2100c40b",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b"
+   },
+   {
+    "packaging": "Jewel Case",
+    "disambiguation": "",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "id": "d8b28c39-5c09-4c7e-8d0e-2f27636ba6c8",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "type": null,
+       "disambiguation": "Sony Music",
+       "name": "SME Media",
+       "sort-name": "SME Media",
+       "label-code": 2604,
+       "type-id": null,
+       "id": "1f20540f-61ac-4b6b-8292-37fcb62df46c"
+      },
+      "catalog-number": null
+     }
+    ],
+    "country": "DE",
+    "relations": [
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "end": null,
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "amazon asin",
+      "attributes": [],
+      "url": {
+       "id": "2d6ba79c-b92b-44ad-a440-47135265b6b6",
+       "resource": "https://www.amazon.de/gp/product/B07HC3KMZM"
+      },
+      "direction": "forward"
+     }
+    ],
+    "date": "2018-11-30",
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "country": null,
+       "type": "Other"
+      },
+      "joinphrase": "",
+      "name": "Various Artists"
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "mul"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "2018-11-30",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "sort-name": "Germany",
+       "name": "Germany",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "DE"
+       ],
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad"
+      }
+     }
+    ],
+    "release-group": {
+     "first-release-date": "2018-11-30",
+     "title": "The Dome, Vol. 88",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "type": "Other",
+        "country": null,
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "eb838d8f-7b54-43ab-9912-db3360b69ff3"
+    },
+    "title": "The Dome, Vol. 88",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "asin": "B07HC3KMZM",
+    "cover-art-archive": {
+     "artwork": false,
+     "count": 0,
+     "front": false,
+     "back": false,
+     "darkened": false
+    },
+    "barcode": "0190758605722"
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "FR"
+       ],
+       "id": "08310658-51eb-3801-80de-5a0739207115",
+       "type-id": null,
+       "name": "France",
+       "sort-name": "France",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2019-03-15"
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "mul"
+    },
+    "status": "Official",
+    "asin": "B07NN37WH4",
+    "barcode": "190759345726",
+    "cover-art-archive": {
+     "count": 0,
+     "artwork": false,
+     "back": false,
+     "front": false,
+     "darkened": false
+    },
+    "release-group": {
+     "title": "NRJ Just Hits 2019",
+     "first-release-date": "2019-03-15",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "disambiguation": "add compilations to this artist",
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "type": "Other",
+        "country": null,
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "primary-type": "Album",
+     "id": "c82f344b-13ff-4d0b-9cf5-daefcb18e020"
+    },
+    "title": "NRJ Just Hits 2019",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "id": "e7bf40da-7e7e-4614-8559-66f9fcc30442",
+    "disambiguation": "",
+    "packaging": "Jewel Case",
+    "date": "2019-03-15",
+    "relations": [
+     {
+      "ended": false,
+      "target-credit": "",
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "end": null,
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://www.amazon.fr/gp/product/B07NN37WH4",
+       "id": "c2d34ed0-d31b-47e6-94f8-de4323a6da10"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "amazon asin",
+      "attributes": []
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "type": "Other",
+       "country": null,
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86"
+      },
+      "joinphrase": "",
+      "name": "Various Artists"
+     }
+    ],
+    "country": "FR",
+    "label-info": [
+     {
+      "catalog-number": "19075934572",
+      "label": {
+       "type": "Original Production",
+       "disambiguation": "sub-label of Sony Music France",
+       "label-code": null,
+       "sort-name": "SMART",
+       "name": "SMART",
+       "id": "08ca741e-d980-4ffe-bcb4-d7a946572f19",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d"
+      }
+     }
+    ],
+    "quality": "normal"
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "NZ"
+       ],
+       "id": "8524c7d9-f472-3890-a458-f28d5081d9c4",
+       "type-id": null,
+       "name": "New Zealand",
+       "sort-name": "New Zealand",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2018"
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "cover-art-archive": {
+     "count": 3,
+     "artwork": true,
+     "back": true,
+     "front": true,
+     "darkened": false
+    },
+    "barcode": "0600753858974",
+    "asin": null,
+    "title": "Now That’s What I Call Music 58",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "title": "Now That’s What I Call Music 58",
+     "first-release-date": "2018",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "type": "Other",
+        "country": null,
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "disambiguation": "add compilations to this artist",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "New Zealand",
+     "id": "27beb4c5-4df5-43de-8042-f81bf072fe8a",
+     "primary-type": "Album"
+    },
+    "id": "ed27c87c-357d-4411-9bd5-48c696c8b4fe",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "packaging": "Jewel Case",
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "disambiguation": "add compilations to this artist",
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "country": null,
+       "type": "Other"
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "relations": [
+     {
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "target-credit": "",
+      "ended": false,
+      "attributes": [],
+      "type": "discogs",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.discogs.com/release/30665248",
+       "id": "48b800cb-d8ea-4008-8a61-1c5766a64fb3"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url"
+     }
+    ],
+    "date": "2018",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "type": "Imprint",
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment",
+       "label-code": 10746,
+       "sort-name": "Sony Music",
+       "name": "Sony Music",
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      },
+      "catalog-number": "5385897"
+     },
+     {
+      "label": {
+       "sort-name": "Universal Music New Zealand Limited",
+       "name": "Universal Music New Zealand Limited",
+       "label-code": null,
+       "type-id": "43f31a62-97e4-36f6-9752-453c131b71ed",
+       "id": "eb2d4a1a-22d9-4804-8fa1-a59618c1871c",
+       "type": "Holding",
+       "disambiguation": "Universal’s subsidiary in New Zealand; DO NOT USE as an imprint"
+      },
+      "catalog-number": "5385897"
+     },
+     {
+      "label": {
+       "label-code": null,
+       "name": "Warner Music New Zealand",
+       "sort-name": "Warner Music New Zealand",
+       "id": "b310b9e1-37c3-40fa-b723-c66f31f068bb",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "disambiguation": ""
+      },
+      "catalog-number": "5385897"
+     }
+    ],
+    "country": "NZ"
+   },
+   {
+    "cover-art-archive": {
+     "front": false,
+     "back": false,
+     "count": 0,
+     "artwork": false,
+     "darkened": false
+    },
+    "barcode": "190759353912",
+    "asin": null,
+    "title": "Electricity",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type": "EP",
+     "id": "fe4938b8-25b2-4441-865e-4d9b1481b340",
+     "title": "Electricity",
+     "first-release-date": "2019-04-13",
+     "primary-type-id": "6d0c5bf6-7a33-3420-a519-44fc63eedebf",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "Diplo and Mark Ronson",
+        "id": "151cf172-bc15-4f77-b80e-d56fc0f6cfb9",
+        "name": "Silk City",
+        "country": "GB",
+        "type": "Group",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "sort-name": "Silk City"
+       },
+       "name": "Silk City"
+      }
+     ]
+    },
+    "release-events": [
+     {
+      "date": "2019-04-13",
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "sort-name": "Europe",
+       "name": "Europe"
+      }
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "151cf172-bc15-4f77-b80e-d56fc0f6cfb9",
+       "name": "Silk City",
+       "disambiguation": "Diplo and Mark Ronson",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "sort-name": "Silk City",
+       "type": "Group",
+       "country": "GB"
+      },
+      "name": "Silk City",
+      "joinphrase": ""
+     }
+    ],
+    "relations": [
+     {
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "attributes": [],
+      "type": "discogs",
+      "url": {
+       "id": "fa22b53c-b8c9-40be-8007-8eb358e21513",
+       "resource": "https://www.discogs.com/release/13479841"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": ""
+     }
+    ],
+    "date": "2019-04-13",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "011d1192-6f65-45bd-85c4-0400dd45693e",
+       "name": "Columbia",
+       "sort-name": "Columbia",
+       "label-code": 162,
+       "disambiguation": "owned by Sony Music Entertainment, worldwide except JP; formerly owned by CBS between 1938–1990 within US/CA/MX",
+       "type": "Imprint"
+      }
+     }
+    ],
+    "quality": "normal",
+    "country": "XE",
+    "id": "f507f2c6-da90-40cf-be94-788aa3255af7",
+    "packaging-id": null,
+    "packaging": null,
+    "disambiguation": ""
+   },
+   {
+    "title": "MNM Big Hits: Best of 2018",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "primary-type": "Album",
+     "id": "bd74c067-7984-456b-b30d-62597a9b8437",
+     "first-release-date": "2018-11-23",
+     "title": "MNM Big Hits: Best of 2018",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "country": null,
+        "type": "Other"
+       },
+       "name": "Various Artists"
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true,
+     "darkened": false
+    },
+    "barcode": "0600753854945",
+    "asin": null,
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "release-events": [
+     {
+      "area": {
+       "id": "5b8a5ee5-0bb3-34cf-9a75-c27c44e341fc",
+       "iso-3166-1-codes": [
+        "BE"
+       ],
+       "type-id": null,
+       "name": "Belgium",
+       "sort-name": "Belgium",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2018-11-23"
+     }
+    ],
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "",
+       "type": "Original Production",
+       "id": "ab090e48-760f-46f0-838a-8db4e31bcc3f",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "label-code": null,
+       "name": "Universal Music Belgium",
+       "sort-name": "Universal Music Belgium"
+      },
+      "catalog-number": "538.549-4"
+     }
+    ],
+    "quality": "normal",
+    "country": "BE",
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "country": null,
+       "type": "Other",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "relations": [
+     {
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.discogs.com/release/12854643",
+       "id": "7e59f155-d27e-4545-b7ee-92c6de8e1f96"
+      },
+      "attributes": [],
+      "type": "discogs",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "ended": false,
+      "target-credit": ""
+     }
+    ],
+    "date": "2018-11-23",
+    "packaging": "Jewel Case",
+    "disambiguation": "",
+    "id": "f8293f03-6ea9-48f3-948b-043f6d939073",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a"
+   },
+   {
+    "asin": "B07N3RVMJX",
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "back": false,
+     "front": true,
+     "darkened": false
+    },
+    "barcode": "5054197041396",
+    "release-group": {
+     "id": "7a4b8bc0-2ab4-46fe-b5b2-871a4794a5e4",
+     "primary-type": "Album",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "country": null,
+        "type": "Other"
+       },
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "first-release-date": "2019-03-08",
+     "title": "Fun Dance 2019"
+    },
+    "title": "Fun Dance 2019",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "date": "2019-03-08",
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "FR"
+       ],
+       "id": "08310658-51eb-3801-80de-5a0739207115",
+       "sort-name": "France",
+       "name": "France"
+      }
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "mul"
+    },
+    "status": "Official",
+    "relations": [
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "6821ff44-9296-43aa-8e76-30e841119d5f",
+       "resource": "https://www.amazon.fr/gp/product/B07N3RVMJX"
+      },
+      "attributes": [],
+      "type": "amazon asin",
+      "begin": null
+     }
+    ],
+    "date": "2019-03-08",
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "disambiguation": "add compilations to this artist",
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "country": null,
+       "type": "Other"
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "",
+       "type": "Distributor",
+       "id": "50c60cf9-cecb-4e30-a6e0-e8b64434627b",
+       "type-id": "53ab8dcc-9946-3b62-966e-7634d78e5034",
+       "label-code": null,
+       "name": "Warner Music France",
+       "sort-name": "Warner Music France"
+      },
+      "catalog-number": "5054197041396"
+     }
+    ],
+    "country": "FR",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "id": "fbf0afff-24d5-4c78-a43d-488f68b8f046",
+    "packaging": "Jewel Case",
+    "disambiguation": ""
+   },
+   {
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "id": "46eb9c7f-16e3-4f7e-8a7f-026c30cd19fd",
+     "primary-type": "Album",
+     "title": "Internacional Animadas",
+     "first-release-date": "2024-11-22",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "type": "Other",
+        "country": null,
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "disambiguation": "add compilations to this artist",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists"
+       },
+       "name": "Various Artists"
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Internacional Animadas",
+    "asin": null,
+    "barcode": "196872666014",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "artwork": true,
+     "count": 1
+    },
+    "text-representation": {
+     "language": "por",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "area": null,
+      "date": "2024-11-22"
+     }
+    ],
+    "country": null,
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment",
+       "type": "Imprint",
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 10746,
+       "name": "Sony Music",
+       "sort-name": "Sony Music"
+      }
+     }
+    ],
+    "quality": "normal",
+    "date": "2024-11-22",
+    "relations": [
+     {
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "resource": "https://open.spotify.com/album/0SUK8T53mt8wyyisBjldgl",
+       "id": "71b4f48e-87ad-4be2-9c26-ace47c8f2b28"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {}
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://www.deezer.com/album/670374441",
+       "id": "b28d93b6-d873-4faf-9b3a-07ab4030a821"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "free streaming",
+      "attributes": []
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "url": {
+       "id": "1c93d151-d6f3-447a-861c-d0d944e198a9",
+       "resource": "https://music.apple.com/br/album/1779830510"
+      },
+      "direction": "forward"
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "id": "1c93d151-d6f3-447a-861c-d0d944e198a9",
+       "resource": "https://music.apple.com/br/album/1779830510"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "streaming"
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "country": null,
+       "type": "Other",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "disambiguation": "",
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "fc622f4b-9fd9-459f-b16b-9c6fdcad4665"
+   }
+  ],
+  "release-offset": 0,
+  "release-count": 28
+ }
+}

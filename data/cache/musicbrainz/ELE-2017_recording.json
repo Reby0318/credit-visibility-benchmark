@@ -1,0 +1,447 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/c02e64c8-c4fa-4e46-9a1c-73343717b32e?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-27",
+ "reply": {
+  "disambiguation": "",
+  "aliases": [
+   {
+    "ended": false,
+    "sort-name": "Don't Let Me Down",
+    "primary": null,
+    "end": null,
+    "type": null,
+    "type-id": null,
+    "name": "Don't Let Me Down",
+    "locale": null,
+    "begin": null
+   },
+   {
+    "locale": null,
+    "type-id": null,
+    "name": "Don't Let Me Down (feat. Daya)",
+    "begin": null,
+    "ended": false,
+    "primary": null,
+    "end": null,
+    "type": null,
+    "sort-name": "Don't Let Me Down (feat. Daya)"
+   },
+   {
+    "sort-name": "Don’t Let Me Down",
+    "type": null,
+    "end": null,
+    "primary": null,
+    "ended": false,
+    "begin": null,
+    "name": "Don’t Let Me Down",
+    "type-id": null,
+    "locale": null
+   }
+  ],
+  "id": "c02e64c8-c4fa-4e46-9a1c-73343717b32e",
+  "artist-credit": [
+   {
+    "artist": {
+     "id": "91a81925-92f9-4fc9-b897-93cf01226282",
+     "name": "The Chainsmokers",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "aliases": [
+      {
+       "ended": false,
+       "type": null,
+       "primary": null,
+       "end": null,
+       "sort-name": "Chainsmokers",
+       "locale": null,
+       "name": "Chainsmokers",
+       "type-id": null,
+       "begin": null
+      }
+     ],
+     "disambiguation": "",
+     "sort-name": "Chainsmokers, The",
+     "type": "Group",
+     "country": "US"
+    },
+    "name": "The Chainsmokers",
+    "joinphrase": " feat. "
+   },
+   {
+    "joinphrase": "",
+    "name": "Daya",
+    "artist": {
+     "type": "Person",
+     "sort-name": "Daya",
+     "country": "US",
+     "id": "9e8a4e92-1598-47d9-80f7-646802abce76",
+     "aliases": [
+      {
+       "sort-name": "Tandon, Grace Martine",
+       "primary": null,
+       "end": null,
+       "type": "Legal name",
+       "ended": false,
+       "begin": null,
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "name": "Grace Martine Tandon",
+       "locale": null
+      }
+     ],
+     "disambiguation": "American singer",
+     "name": "Daya",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    }
+   }
+  ],
+  "video": false,
+  "first-release-date": "2016-02-05",
+  "relations": [
+   {
+    "target-type": "artist",
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "ended": false,
+    "artist": {
+     "name": "DJ Swivel",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "Canadian producer Jordan Young",
+     "id": "9b568e6c-6611-407b-bb5a-44638ee936a3",
+     "country": "CA",
+     "sort-name": "Swivel, DJ",
+     "type": "Person"
+    },
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "target-credit": "",
+    "begin": null,
+    "attributes": [],
+    "direction": "backward",
+    "end": null,
+    "type": "mix"
+   },
+   {
+    "type": "performer",
+    "direction": "backward",
+    "end": null,
+    "attributes": [
+     "guest"
+    ],
+    "begin": null,
+    "target-credit": "",
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {
+     "guest": "b3045913-62ac-433e-9211-ac683cdf6b5c"
+    },
+    "artist": {
+     "id": "9e8a4e92-1598-47d9-80f7-646802abce76",
+     "disambiguation": "American singer",
+     "name": "Daya",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Daya",
+     "country": "US"
+    },
+    "ended": false,
+    "type-id": "628a9658-f54c-4142-b0c0-95f031b544da",
+    "target-type": "artist"
+   },
+   {
+    "artist": {
+     "disambiguation": "",
+     "name": "Gino Barletta",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "29a50849-07a8-46e0-9249-c278d95d7381",
+     "country": "US",
+     "type": "Person",
+     "sort-name": "Barletta, Gino"
+    },
+    "ended": false,
+    "attribute-values": {},
+    "target-credit": "",
+    "attribute-ids": {},
+    "source-credit": "",
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "target-type": "artist",
+    "attributes": [],
+    "end": null,
+    "direction": "backward",
+    "type": "producer",
+    "begin": null
+   },
+   {
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "target-credit": "",
+    "ended": false,
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Jaime P. Velez",
+     "disambiguation": "Recording and Mixing Engineer",
+     "id": "756a49d3-eb81-4ae9-a3bf-58f160014548",
+     "country": "US",
+     "sort-name": "Velez, Jaime P.",
+     "type": "Person"
+    },
+    "target-type": "artist",
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "direction": "backward",
+    "end": null,
+    "type": "recording",
+    "attributes": [],
+    "begin": null
+   },
+   {
+    "begin": null,
+    "direction": "forward",
+    "end": null,
+    "type": "free streaming",
+    "attributes": [],
+    "target-type": "url",
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "target-credit": "",
+    "url": {
+     "resource": "https://open.spotify.com/track/1i1fxkWeaMmKEB4T7zqbzK",
+     "id": "ccea98ef-97ca-4a15-8a3a-772938e51a6a"
+    },
+    "ended": false
+   },
+   {
+    "attributes": [],
+    "direction": "forward",
+    "end": null,
+    "type": "free streaming",
+    "begin": null,
+    "url": {
+     "id": "6cf5b7da-0d88-42b0-b458-39225d1372d4",
+     "resource": "https://www.deezer.com/track/119302924"
+    },
+    "ended": false,
+    "attribute-values": {},
+    "target-credit": "",
+    "attribute-ids": {},
+    "source-credit": "",
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "target-type": "url"
+   },
+   {
+    "type": "purchase for download",
+    "end": null,
+    "direction": "forward",
+    "attributes": [],
+    "begin": null,
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-credit": "",
+    "attribute-values": {},
+    "ended": false,
+    "url": {
+     "id": "16a044d5-7b6d-490e-be3c-9e2625241923",
+     "resource": "https://open.qobuz.com/track/29905792"
+    },
+    "target-type": "url",
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1"
+   },
+   {
+    "begin": null,
+    "attributes": [],
+    "direction": "forward",
+    "end": null,
+    "type": "purchase for download",
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "target-type": "url",
+    "url": {
+     "resource": "https://www.beatport.com/track/dont-let-me-down/7588983",
+     "id": "cdf9becb-6b08-4309-afbb-362d90cc455b"
+    },
+    "ended": false,
+    "attribute-values": {},
+    "target-credit": "",
+    "attribute-ids": {},
+    "source-credit": ""
+   },
+   {
+    "begin": null,
+    "attributes": [],
+    "direction": "forward",
+    "end": null,
+    "type": "streaming",
+    "target-type": "url",
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "url": {
+     "resource": "https://tidal.com/track/99863730",
+     "id": "4e2533e1-7ab5-4b8d-a6f4-ec8e0d797a2d"
+    },
+    "ended": false,
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "target-credit": ""
+   },
+   {
+    "begin": null,
+    "work": {
+     "language": "eng",
+     "id": "fd881e93-c199-4c86-81a7-cabc044948d0",
+     "languages": [
+      "eng"
+     ],
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "iswcs": [
+      "T-918.964.354-7",
+      "T-919.019.302-3"
+     ],
+     "disambiguation": "",
+     "relations": [
+      {
+       "end": null,
+       "direction": "backward",
+       "type": "writer",
+       "attributes": [],
+       "begin": null,
+       "attribute-values": {},
+       "target-credit": "",
+       "attribute-ids": {},
+       "source-credit": "",
+       "artist": {
+        "country": "US",
+        "type": "Person",
+        "sort-name": "Harris, Scott",
+        "disambiguation": "American songwriter",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Scott Harris",
+        "id": "543b6a51-3802-4fd7-811d-e5bd76daffed"
+       },
+       "ended": false,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "target-type": "artist"
+      },
+      {
+       "begin": null,
+       "end": null,
+       "direction": "backward",
+       "type": "writer",
+       "attributes": [],
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "target-type": "artist",
+       "attribute-values": {},
+       "target-credit": "",
+       "attribute-ids": {},
+       "source-credit": "",
+       "artist": {
+        "id": "52a6be71-904a-42d4-a81b-ff62f8fe8da8",
+        "disambiguation": "",
+        "name": "Andrew Taggart",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "sort-name": "Taggart, Andrew",
+        "country": null
+       },
+       "ended": false
+      },
+      {
+       "target-credit": "",
+       "attribute-values": {},
+       "source-credit": "",
+       "attribute-ids": {},
+       "artist": {
+        "sort-name": "Warren, Emily",
+        "type": "Person",
+        "country": "US",
+        "id": "28f4bb72-3ff1-427d-8cff-236585327375",
+        "name": "Emily Warren",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": ""
+       },
+       "ended": false,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "target-type": "artist",
+       "type": "writer",
+       "direction": "backward",
+       "end": null,
+       "attributes": [],
+       "begin": null
+      },
+      {
+       "begin": null,
+       "type": "lyrics",
+       "end": null,
+       "direction": "backward",
+       "attributes": [],
+       "target-type": "url",
+       "type-id": "e38e65aa-75e0-42ba-ace0-072aeb91a538",
+       "source-credit": "",
+       "attribute-ids": {},
+       "target-credit": "",
+       "attribute-values": {},
+       "ended": false,
+       "url": {
+        "id": "5b195dc8-c2ad-44ce-9467-d4250fcc972d",
+        "resource": "https://genius.com/The-chainsmokers-dont-let-me-down-lyrics"
+       }
+      },
+      {
+       "url": {
+        "resource": "https://secondhandsongs.com/work/154943",
+        "id": "d9e07c0b-d576-4a8b-bdd7-586ac38809ee"
+       },
+       "ended": false,
+       "attribute-ids": {},
+       "source-credit": "",
+       "attribute-values": {},
+       "target-credit": "",
+       "target-type": "url",
+       "type-id": "b80dff64-9560-445a-b824-c8b432d77a52",
+       "attributes": [],
+       "end": null,
+       "direction": "backward",
+       "type": "secondhandsongs",
+       "begin": null
+      },
+      {
+       "begin": null,
+       "attributes": [],
+       "type": "wikidata",
+       "direction": "backward",
+       "end": null,
+       "target-type": "url",
+       "type-id": "587fdd8f-080e-46a9-97af-6425ebbcb3a2",
+       "ended": false,
+       "url": {
+        "resource": "https://www.wikidata.org/wiki/Q23013594",
+        "id": "c770b5ea-e982-4892-b542-0cfefed36bc0"
+       },
+       "source-credit": "",
+       "attribute-ids": {},
+       "target-credit": "",
+       "attribute-values": {}
+      }
+     ],
+     "title": "Don’t Let Me Down",
+     "type": "Song",
+     "attributes": []
+    },
+    "end": null,
+    "direction": "forward",
+    "type": "performance",
+    "attributes": [],
+    "target-type": "work",
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "target-credit": "",
+    "ended": false
+   }
+  ],
+  "length": 207707,
+  "title": "Don’t Let Me Down",
+  "isrcs": [
+   "USQX91600011"
+  ]
+ }
+}

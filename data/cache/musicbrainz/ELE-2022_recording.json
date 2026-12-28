@@ -1,0 +1,67 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/13a8df61-784a-4863-97b5-4c862e5ad796?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-27",
+ "reply": {
+  "video": false,
+  "first-release-date": "2021-07-13",
+  "title": "Alive",
+  "id": "13a8df61-784a-4863-97b5-4c862e5ad796",
+  "aliases": [],
+  "length": 334000,
+  "disambiguation": "",
+  "isrcs": [
+   "USRE12100559"
+  ],
+  "artist-credit": [
+   {
+    "artist": {
+     "name": "RÜFÜS DU SOL",
+     "disambiguation": "Australian band, fka RÜFÜS",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "country": "AU",
+     "aliases": [
+      {
+       "name": "RÜFÜS",
+       "primary": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": "2018-05",
+       "locale": null,
+       "type": "Artist name",
+       "begin": "2010-11-25",
+       "ended": true,
+       "sort-name": "RÜFÜS"
+      },
+      {
+       "name": "RÜFÜS / RÜFÜS DU SOL",
+       "primary": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": "2018-05",
+       "locale": null,
+       "type": "Artist name",
+       "begin": "2014-01",
+       "ended": true,
+       "sort-name": "RÜFÜS / RÜFÜS DU SOL"
+      },
+      {
+       "sort-name": "RÜFÜS DU SOL",
+       "ended": false,
+       "begin": "2014-01",
+       "type": "Artist name",
+       "locale": null,
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "RÜFÜS DU SOL",
+       "primary": null
+      }
+     ],
+     "id": "1cfa6ee5-1189-4ade-97db-8f20a6ba5c76",
+     "type": "Group",
+     "sort-name": "RÜFÜS DU SOL"
+    },
+    "joinphrase": "",
+    "name": "RÜFÜS DU SOL"
+   }
+  ],
+  "relations": []
+ }
+}

@@ -1,0 +1,998 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=9065f590-f983-4075-a288-a11662a36e4d&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "release-count": 5,
+  "releases": [
+   {
+    "relations": [
+     {
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-values": {},
+      "type": "discogs",
+      "attribute-ids": {},
+      "url": {
+       "id": "1a5627f9-ac48-4850-8b1a-ac024b0fb0b6",
+       "resource": "https://www.discogs.com/release/14597093"
+      },
+      "attributes": []
+     }
+    ],
+    "packaging": null,
+    "date": "2019",
+    "asin": null,
+    "barcode": "888072122130",
+    "cover-art-archive": {
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "count": 4,
+     "back": true
+    },
+    "title": "Trilogy 2",
+    "packaging-id": null,
+    "release-events": [
+     {
+      "area": {
+       "name": "Europe",
+       "type-id": null,
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "type": null,
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "sort-name": "Europe"
+      },
+      "date": "2019"
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Chick Corea",
+      "artist": {
+       "disambiguation": "jazz pianist",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Chick Corea",
+       "sort-name": "Corea, Chick",
+       "country": "US",
+       "id": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+       "type": "Person"
+      },
+      "joinphrase": ", "
+     },
+     {
+      "artist": {
+       "type": "Person",
+       "id": "6035000d-b53b-4b01-b5a0-a7572c34e806",
+       "country": "US",
+       "sort-name": "McBride, Christian",
+       "name": "Christian McBride",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "American jazz bassist"
+      },
+      "joinphrase": ", ",
+      "name": "Christian McBride"
+     },
+     {
+      "name": "Brian Blade",
+      "joinphrase": "",
+      "artist": {
+       "id": "4d54e19b-f78d-4d2b-bdcd-a8d0348d6e6f",
+       "type": "Person",
+       "sort-name": "Blade, Brian",
+       "country": "US",
+       "name": "Brian Blade",
+       "disambiguation": "US jazz drummer, composer, and session musician",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      }
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "country": "XE",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "disambiguation": "",
+    "quality": "normal",
+    "id": "86d52c72-5c97-4ce1-91dc-a065c1e0f658",
+    "label-info": [
+     {
+      "catalog-number": "CJA00183",
+      "label": {
+       "name": "Concord Jazz",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "",
+       "type": "Original Production",
+       "id": "8ec4f16d-a43f-4e80-b3b0-935dbdbb598a",
+       "label-code": 4643,
+       "sort-name": "Concord Jazz"
+      }
+     }
+    ],
+    "release-group": {
+     "first-release-date": "2018-12-05",
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ],
+     "primary-type": "Album",
+     "id": "e81026e1-99a1-4cb2-b729-7f0ee28fbad8",
+     "title": "Trilogy 2",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "disambiguation": "",
+     "artist-credit": [
+      {
+       "artist": {
+        "name": "Chick Corea",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "jazz pianist",
+        "type": "Person",
+        "id": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+        "country": "US",
+        "sort-name": "Corea, Chick"
+       },
+       "joinphrase": ", ",
+       "name": "Chick Corea"
+      },
+      {
+       "artist": {
+        "name": "Christian McBride",
+        "disambiguation": "American jazz bassist",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "6035000d-b53b-4b01-b5a0-a7572c34e806",
+        "type": "Person",
+        "sort-name": "McBride, Christian",
+        "country": "US"
+       },
+       "joinphrase": ", ",
+       "name": "Christian McBride"
+      },
+      {
+       "name": "Brian Blade",
+       "joinphrase": "",
+       "artist": {
+        "sort-name": "Blade, Brian",
+        "country": "US",
+        "id": "4d54e19b-f78d-4d2b-bdcd-a8d0348d6e6f",
+        "type": "Person",
+        "disambiguation": "US jazz drummer, composer, and session musician",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Brian Blade"
+       }
+      }
+     ],
+     "secondary-types": [
+      "Live"
+     ]
+    }
+   },
+   {
+    "asin": "B07J34K4DY",
+    "packaging": "Jewel Case",
+    "date": "2018-12-05",
+    "relations": [
+     {
+      "begin": null,
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "attribute-values": {},
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "attribute-ids": {},
+      "type": "amazon asin",
+      "url": {
+       "id": "9d0c8d2a-7dee-43e1-9826-03a4dab89e0e",
+       "resource": "https://www.amazon.co.jp/gp/product/B07J34K4DY"
+      },
+      "attributes": []
+     },
+     {
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "attribute-values": {},
+      "type": "purchase for mail-order",
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://www.cdjapan.co.jp/product/UCCJ-3038",
+       "id": "eeee8eaa-a4ef-4990-9022-29b861f81aae"
+      },
+      "attributes": []
+     }
+    ],
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "JP"
+       ],
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+       "sort-name": "Japan",
+       "name": "Japan",
+       "type-id": null,
+       "disambiguation": ""
+      },
+      "date": "2018-12-05"
+     }
+    ],
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "cover-art-archive": {
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "back": false,
+     "count": 1
+    },
+    "title": "Trilogy 2",
+    "barcode": "4988031309742",
+    "disambiguation": "",
+    "text-representation": {
+     "language": "eng",
+     "script": null
+    },
+    "status": "Official",
+    "country": "JP",
+    "artist-credit": [
+     {
+      "name": "Chick Corea",
+      "artist": {
+       "id": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+       "type": "Person",
+       "sort-name": "Corea, Chick",
+       "country": "US",
+       "name": "Chick Corea",
+       "disambiguation": "jazz pianist",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": ", "
+     },
+     {
+      "joinphrase": ", ",
+      "artist": {
+       "disambiguation": "American jazz bassist",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Christian McBride",
+       "sort-name": "McBride, Christian",
+       "country": "US",
+       "id": "6035000d-b53b-4b01-b5a0-a7572c34e806",
+       "type": "Person"
+      },
+      "name": "Christian McBride"
+     },
+     {
+      "joinphrase": "",
+      "artist": {
+       "sort-name": "Blade, Brian",
+       "country": "US",
+       "id": "4d54e19b-f78d-4d2b-bdcd-a8d0348d6e6f",
+       "type": "Person",
+       "disambiguation": "US jazz drummer, composer, and session musician",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Brian Blade"
+      },
+      "name": "Brian Blade"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "secondary-types": [
+      "Live"
+     ],
+     "artist-credit": [
+      {
+       "name": "Chick Corea",
+       "artist": {
+        "sort-name": "Corea, Chick",
+        "country": "US",
+        "id": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+        "type": "Person",
+        "disambiguation": "jazz pianist",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Chick Corea"
+       },
+       "joinphrase": ", "
+      },
+      {
+       "joinphrase": ", ",
+       "artist": {
+        "sort-name": "McBride, Christian",
+        "country": "US",
+        "id": "6035000d-b53b-4b01-b5a0-a7572c34e806",
+        "type": "Person",
+        "disambiguation": "American jazz bassist",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Christian McBride"
+       },
+       "name": "Christian McBride"
+      },
+      {
+       "name": "Brian Blade",
+       "artist": {
+        "type": "Person",
+        "id": "4d54e19b-f78d-4d2b-bdcd-a8d0348d6e6f",
+        "country": "US",
+        "sort-name": "Blade, Brian",
+        "name": "Brian Blade",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "US jazz drummer, composer, and session musician"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "e81026e1-99a1-4cb2-b729-7f0ee28fbad8",
+     "title": "Trilogy 2",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2018-12-05",
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ]
+    },
+    "label-info": [
+     {
+      "catalog-number": "UCCJ-3038",
+      "label": {
+       "disambiguation": "plain logo: “Universal Music”",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "name": "Universal Music",
+       "sort-name": "Universal Music",
+       "label-code": 1846,
+       "id": "13a464dc-b9fd-4d16-a4f4-d4316f6a46c7",
+       "type": "Imprint"
+      }
+     },
+     {
+      "catalog-number": "UCCJ-3039",
+      "label": {
+       "id": "13a464dc-b9fd-4d16-a4f4-d4316f6a46c7",
+       "type": "Imprint",
+       "label-code": 1846,
+       "sort-name": "Universal Music",
+       "name": "Universal Music",
+       "disambiguation": "plain logo: “Universal Music”",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      }
+     }
+    ],
+    "quality": "normal",
+    "id": "a0f7d182-6ad2-43fc-959f-6872b5d1cac6"
+   },
+   {
+    "relations": [
+     {
+      "url": {
+       "resource": "https://open.spotify.com/album/1CBNepTAgIWf8j2m4oifPB",
+       "id": "f9c24579-bfee-44a3-a85a-08ea2524f104"
+      },
+      "attributes": [],
+      "attribute-ids": {},
+      "type": "free streaming",
+      "attribute-values": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "target-credit": "",
+      "ended": false,
+      "source-credit": ""
+     },
+     {
+      "type": "free streaming",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "resource": "https://www.deezer.com/album/113016732",
+       "id": "cce497b3-533c-4a2a-a5f9-ef2e24f6c70f"
+      },
+      "end": null,
+      "attribute-values": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "direction": "forward",
+      "target-type": "url"
+     },
+     {
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "type": "purchase for download",
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://itunes.apple.com/us/album/id1477683289",
+       "id": "d6f29561-961d-41f1-9e1f-b08c0adafd91"
+      },
+      "attributes": []
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "begin": null,
+      "attributes": [],
+      "url": {
+       "resource": "https://tidal.com/album/119048445",
+       "id": "27179f19-b76d-4111-afc6-2d595b1236bf"
+      },
+      "attribute-ids": {},
+      "type": "streaming"
+     }
+    ],
+    "asin": null,
+    "packaging": "None",
+    "date": "2019-10-04",
+    "cover-art-archive": {
+     "artwork": true,
+     "darkened": false,
+     "front": true,
+     "count": 1,
+     "back": false
+    },
+    "title": "Trilogy 2",
+    "barcode": "00888072126824",
+    "release-events": [
+     {
+      "date": "2019-10-04",
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "United States",
+       "sort-name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ]
+      }
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "status": "Official",
+    "country": "US",
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "jazz pianist",
+       "name": "Chick Corea",
+       "country": "US",
+       "sort-name": "Corea, Chick",
+       "type": "Person",
+       "id": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2"
+      },
+      "joinphrase": ", ",
+      "name": "Chick Corea"
+     },
+     {
+      "joinphrase": ", ",
+      "artist": {
+       "name": "Christian McBride",
+       "disambiguation": "American jazz bassist",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "6035000d-b53b-4b01-b5a0-a7572c34e806",
+       "type": "Person",
+       "sort-name": "McBride, Christian",
+       "country": "US"
+      },
+      "name": "Christian McBride"
+     },
+     {
+      "artist": {
+       "type": "Person",
+       "id": "4d54e19b-f78d-4d2b-bdcd-a8d0348d6e6f",
+       "country": "US",
+       "sort-name": "Blade, Brian",
+       "name": "Brian Blade",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "US jazz drummer, composer, and session musician"
+      },
+      "joinphrase": "",
+      "name": "Brian Blade"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "disambiguation": "",
+    "text-representation": {
+     "language": null,
+     "script": null
+    },
+    "label-info": [],
+    "id": "bf7d7b7c-a1b6-40cc-b359-605684b44891",
+    "quality": "normal",
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Trilogy 2",
+     "id": "e81026e1-99a1-4cb2-b729-7f0ee28fbad8",
+     "primary-type": "Album",
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ],
+     "first-release-date": "2018-12-05",
+     "secondary-types": [
+      "Live"
+     ],
+     "artist-credit": [
+      {
+       "joinphrase": ", ",
+       "artist": {
+        "id": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+        "type": "Person",
+        "sort-name": "Corea, Chick",
+        "country": "US",
+        "name": "Chick Corea",
+        "disambiguation": "jazz pianist",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "name": "Chick Corea"
+      },
+      {
+       "joinphrase": ", ",
+       "artist": {
+        "country": "US",
+        "sort-name": "McBride, Christian",
+        "type": "Person",
+        "id": "6035000d-b53b-4b01-b5a0-a7572c34e806",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "American jazz bassist",
+        "name": "Christian McBride"
+       },
+       "name": "Christian McBride"
+      },
+      {
+       "joinphrase": "",
+       "artist": {
+        "id": "4d54e19b-f78d-4d2b-bdcd-a8d0348d6e6f",
+        "type": "Person",
+        "sort-name": "Blade, Brian",
+        "country": "US",
+        "name": "Brian Blade",
+        "disambiguation": "US jazz drummer, composer, and session musician",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "name": "Brian Blade"
+      }
+     ],
+     "disambiguation": ""
+    }
+   },
+   {
+    "disambiguation": "",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "country": "US",
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "name": "Chick Corea",
+      "artist": {
+       "name": "Chick Corea",
+       "disambiguation": "jazz pianist",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+       "type": "Person",
+       "sort-name": "Corea, Chick",
+       "country": "US"
+      },
+      "joinphrase": ", "
+     },
+     {
+      "name": "Christian McBride",
+      "artist": {
+       "disambiguation": "American jazz bassist",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Christian McBride",
+       "sort-name": "McBride, Christian",
+       "country": "US",
+       "id": "6035000d-b53b-4b01-b5a0-a7572c34e806",
+       "type": "Person"
+      },
+      "joinphrase": ", "
+     },
+     {
+      "name": "Brian Blade",
+      "artist": {
+       "name": "Brian Blade",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "US jazz drummer, composer, and session musician",
+       "type": "Person",
+       "id": "4d54e19b-f78d-4d2b-bdcd-a8d0348d6e6f",
+       "country": "US",
+       "sort-name": "Blade, Brian"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "release-group": {
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ],
+     "first-release-date": "2018-12-05",
+     "title": "Trilogy 2",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "primary-type": "Album",
+     "id": "e81026e1-99a1-4cb2-b729-7f0ee28fbad8",
+     "disambiguation": "",
+     "artist-credit": [
+      {
+       "name": "Chick Corea",
+       "artist": {
+        "type": "Person",
+        "id": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+        "country": "US",
+        "sort-name": "Corea, Chick",
+        "name": "Chick Corea",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "jazz pianist"
+       },
+       "joinphrase": ", "
+      },
+      {
+       "artist": {
+        "id": "6035000d-b53b-4b01-b5a0-a7572c34e806",
+        "type": "Person",
+        "sort-name": "McBride, Christian",
+        "country": "US",
+        "name": "Christian McBride",
+        "disambiguation": "American jazz bassist",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "joinphrase": ", ",
+       "name": "Christian McBride"
+      },
+      {
+       "name": "Brian Blade",
+       "artist": {
+        "type": "Person",
+        "id": "4d54e19b-f78d-4d2b-bdcd-a8d0348d6e6f",
+        "country": "US",
+        "sort-name": "Blade, Brian",
+        "name": "Brian Blade",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "US jazz drummer, composer, and session musician"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-types": [
+      "Live"
+     ]
+    },
+    "label-info": [
+     {
+      "label": {
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "",
+       "name": "Concord Jazz",
+       "label-code": 4643,
+       "sort-name": "Concord Jazz",
+       "type": "Original Production",
+       "id": "8ec4f16d-a43f-4e80-b3b0-935dbdbb598a"
+      },
+      "catalog-number": "CJA00183"
+     }
+    ],
+    "id": "d9650598-490b-4ea5-ac3f-ff1ffd9b9182",
+    "quality": "normal",
+    "asin": null,
+    "date": "2019",
+    "packaging": "Gatefold Cover",
+    "relations": [
+     {
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "attribute-values": {},
+      "type-id": "823656dd-0309-4247-b282-b92d287d59c5",
+      "type": "discography entry",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "id": "6d95c592-dae5-4277-b7da-376dc9877a6f",
+       "resource": "https://chickcorea.com/discography/trilogy-2/"
+      }
+     }
+    ],
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "United States",
+       "sort-name": "United States",
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98"
+      },
+      "date": "2019"
+     }
+    ],
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "title": "Trilogy 2",
+    "cover-art-archive": {
+     "artwork": true,
+     "darkened": false,
+     "front": true,
+     "count": 18,
+     "back": true
+    },
+    "barcode": "888072122130"
+   },
+   {
+    "disambiguation": "Deluxe Edition",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "country": null,
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "name": "Chick Corea",
+      "artist": {
+       "name": "Chick Corea",
+       "disambiguation": "jazz pianist",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+       "type": "Person",
+       "sort-name": "Corea, Chick",
+       "country": "US"
+      },
+      "joinphrase": ", "
+     },
+     {
+      "name": "Christian McBride",
+      "artist": {
+       "id": "6035000d-b53b-4b01-b5a0-a7572c34e806",
+       "type": "Person",
+       "sort-name": "McBride, Christian",
+       "country": "US",
+       "name": "Christian McBride",
+       "disambiguation": "American jazz bassist",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": ", "
+     },
+     {
+      "name": "Brian Blade",
+      "artist": {
+       "name": "Brian Blade",
+       "disambiguation": "US jazz drummer, composer, and session musician",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "4d54e19b-f78d-4d2b-bdcd-a8d0348d6e6f",
+       "type": "Person",
+       "sort-name": "Blade, Brian",
+       "country": "US"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "release-group": {
+     "disambiguation": "deluxe edition",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "artist-credit": [
+      {
+       "name": "Chick Corea",
+       "joinphrase": ", ",
+       "artist": {
+        "type": "Person",
+        "id": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+        "country": "US",
+        "sort-name": "Corea, Chick",
+        "name": "Chick Corea",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "jazz pianist"
+       }
+      },
+      {
+       "name": "Christian McBride",
+       "joinphrase": ", ",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "American jazz bassist",
+        "name": "Christian McBride",
+        "country": "US",
+        "sort-name": "McBride, Christian",
+        "type": "Person",
+        "id": "6035000d-b53b-4b01-b5a0-a7572c34e806"
+       }
+      },
+      {
+       "joinphrase": "",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "US jazz drummer, composer, and session musician",
+        "name": "Brian Blade",
+        "country": "US",
+        "sort-name": "Blade, Brian",
+        "type": "Person",
+        "id": "4d54e19b-f78d-4d2b-bdcd-a8d0348d6e6f"
+       },
+       "name": "Brian Blade"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "first-release-date": "2024-08-30",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Trilogy",
+     "id": "21b9bc99-865e-4612-9f5c-07e55160b662",
+     "primary-type": "Album"
+    },
+    "label-info": [
+     {
+      "label": {
+       "type": "Original Production",
+       "id": "c5f3bc66-5e1e-47bf-8737-46612304aca6",
+       "label-code": 15025,
+       "sort-name": "Concord Records",
+       "name": "Concord Records",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "imprint of Concord Records, Inc."
+      },
+      "catalog-number": null
+     }
+    ],
+    "id": "e5b41046-dc82-48c8-a425-41cbe25d91d5",
+    "quality": "normal",
+    "asin": null,
+    "packaging": "None",
+    "date": "2024-08-30",
+    "relations": [
+     {
+      "url": {
+       "resource": "https://music.apple.com/us/album/1746429299",
+       "id": "feace3a7-008d-4af1-83b7-262f271a3eb3"
+      },
+      "attributes": [],
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null
+     },
+     {
+      "direction": "forward",
+      "target-type": "url",
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "end": null,
+      "url": {
+       "resource": "https://www.qobuz.com/us-en/album/trilogy-chick-corea-christian-mcbride-brian-blade/byksummhjb4tb",
+       "id": "6aec0f87-ded8-471f-a94e-33709f62445c"
+      },
+      "attributes": [],
+      "attribute-ids": {},
+      "type": "purchase for download"
+     },
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url",
+      "type": "streaming",
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://music.apple.com/us/album/1746429299",
+       "id": "feace3a7-008d-4af1-83b7-262f271a3eb3"
+      },
+      "attributes": []
+     },
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-ids": {},
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "id": "bed0cf5d-1335-4b5c-816f-7ebc22d6710b",
+       "resource": "https://tidal.com/album/382891360"
+      }
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "type": "streaming",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "resource": "https://www.qobuz.com/us-en/album/trilogy-chick-corea-christian-mcbride-brian-blade/byksummhjb4tb",
+       "id": "6aec0f87-ded8-471f-a94e-33709f62445c"
+      }
+     }
+    ],
+    "release-events": [
+     {
+      "date": "2024-08-30",
+      "area": null
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "cover-art-archive": {
+     "artwork": true,
+     "darkened": false,
+     "front": true,
+     "count": 1,
+     "back": false
+    },
+    "title": "Trilogy",
+    "barcode": "0888072601307"
+   }
+  ],
+  "release-offset": 0
+ }
+}

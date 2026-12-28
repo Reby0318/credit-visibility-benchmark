@@ -1,0 +1,1575 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=7bc3d832-09fb-4e57-a266-fd8cfa15b6f3&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "release-count": 9,
+  "releases": [
+   {
+    "packaging": "None",
+    "barcode": "00602567420583",
+    "id": "27765091-94af-44e4-95e8-1856402b68b0",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Drake",
+      "artist": {
+       "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+       "disambiguation": "Canadian rapper",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Drake",
+       "type": "Person",
+       "sort-name": "Drake",
+       "country": "CA"
+      }
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "quality": "normal",
+    "relations": [
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "artist": {
+       "type": "Person",
+       "sort-name": "Athens, Chris",
+       "country": "US",
+       "id": "d621980a-19ca-4a0f-bb71-2d9a993ff8fe",
+       "disambiguation": "mastering",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Chris Athens"
+      },
+      "ended": false,
+      "target-type": "artist",
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "type": "mastering",
+      "end": null,
+      "direction": "backward",
+      "attributes": [],
+      "begin": null
+     },
+     {
+      "end": null,
+      "direction": "forward",
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "target-credit": "",
+      "url": {
+       "resource": "https://open.spotify.com/album/1r0DOIO0iC0bGpMtWRFdde",
+       "id": "6c5c0b82-959a-4118-8941-88082cb61057"
+      },
+      "ended": false,
+      "target-type": "url",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     }
+    ],
+    "release-group": {
+     "title": "Scary Hours",
+     "first-release-date": "2018-01-19",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "id": "4d87583a-1010-4f4a-a6d6-3bc0ed207f12",
+     "artist-credit": [
+      {
+       "artist": {
+        "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Drake",
+        "disambiguation": "Canadian rapper",
+        "sort-name": "Drake",
+        "type": "Person",
+        "country": "CA"
+       },
+       "name": "Drake",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [],
+     "disambiguation": "",
+     "secondary-types": [],
+     "primary-type": "Single"
+    },
+    "date": "2018-01-20",
+    "disambiguation": "explicit",
+    "release-events": [
+     {
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "disambiguation": "",
+       "type-id": null,
+       "name": "[Worldwide]",
+       "type": null,
+       "sort-name": "[Worldwide]"
+      },
+      "date": "2018-01-20"
+     }
+    ],
+    "asin": null,
+    "country": "XW",
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "darkened": false,
+     "artwork": true,
+     "count": 1
+    },
+    "status": "Official",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "",
+       "name": "Cash Money Records",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "cb5bbd34-2903-472c-94e9-16af03881423",
+       "type": "Original Production",
+       "sort-name": "Cash Money Records",
+       "label-code": null
+      }
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "title": "Scary Hours"
+   },
+   {
+    "release-events": [
+     {
+      "date": "2018-06-29",
+      "area": {
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type-id": null,
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "sort-name": "[Worldwide]",
+       "type": null
+      }
+     }
+    ],
+    "asin": null,
+    "date": "2018-06-29",
+    "disambiguation": "explicit",
+    "label-info": [
+     {
+      "label": {
+       "type": "Original Production",
+       "label-code": null,
+       "sort-name": "Cash Money Records",
+       "id": "cb5bbd34-2903-472c-94e9-16af03881423",
+       "disambiguation": "",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Cash Money Records"
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "sort-name": "Young Money Entertainment",
+       "label-code": null,
+       "type": "Original Production",
+       "name": "Young Money Entertainment",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "",
+       "id": "3f26faa5-8a92-46db-8940-86f58d8dd1d2"
+      },
+      "catalog-number": null
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "title": "Scorpion",
+    "country": "XW",
+    "status": "Official",
+    "cover-art-archive": {
+     "artwork": true,
+     "darkened": false,
+     "count": 1,
+     "front": true,
+     "back": false
+    },
+    "id": "4bb3a6b4-064d-4dd8-976b-30c19404972c",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Drake",
+      "artist": {
+       "disambiguation": "Canadian rapper",
+       "name": "Drake",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+       "country": "CA",
+       "type": "Person",
+       "sort-name": "Drake"
+      }
+     }
+    ],
+    "packaging": "None",
+    "barcode": "00602567892434",
+    "relations": [
+     {
+      "begin": null,
+      "attributes": [],
+      "end": null,
+      "direction": "backward",
+      "type": "design",
+      "target-type": "artist",
+      "type-id": "9c02ea37-7680-4fb5-8555-e330c7aa885b",
+      "ended": false,
+      "artist": {
+       "country": null,
+       "sort-name": "Consuegra, Julian",
+       "type": "Person",
+       "name": "Julian Consuegra",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "id": "eb709a41-24ea-4211-a444-c02c562dea01"
+      },
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "target-credit": ""
+     },
+     {
+      "direction": "backward",
+      "end": null,
+      "type": "mastering",
+      "attributes": [],
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "attribute-ids": {},
+      "source-credit": "",
+      "artist": {
+       "sort-name": "Athens, Chris",
+       "type": "Person",
+       "country": "US",
+       "id": "d621980a-19ca-4a0f-bb71-2d9a993ff8fe",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Chris Athens",
+       "disambiguation": "mastering"
+      },
+      "ended": false,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "target-type": "artist"
+     },
+     {
+      "ended": false,
+      "artist": {
+       "country": null,
+       "type": "Person",
+       "sort-name": "Castro, David \"DC\"",
+       "disambiguation": "mastering",
+       "name": "David \"DC\" Castro",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "c56e5c02-6d83-4b7d-83e1-dc8f9f116b0b"
+      },
+      "attribute-ids": {
+       "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+      },
+      "source-credit": "",
+      "attribute-values": {},
+      "target-credit": "",
+      "target-type": "artist",
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "attributes": [
+       "assistant"
+      ],
+      "end": null,
+      "direction": "backward",
+      "type": "mastering",
+      "begin": null
+     },
+     {
+      "begin": null,
+      "type": "misc",
+      "direction": "backward",
+      "end": null,
+      "attributes": [
+       "task"
+      ],
+      "type-id": "0b63af5e-85b2-4891-8234-bddab251399d",
+      "target-type": "artist",
+      "target-credit": "",
+      "attribute-values": {
+       "task": "Sample Clearence"
+      },
+      "source-credit": "",
+      "attribute-ids": {
+       "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+      },
+      "artist": {
+       "country": null,
+       "sort-name": "Mannis‐Gardner, Deborah",
+       "type": "Person",
+       "name": "Deborah Mannis‐Gardner",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "id": "4da02258-2552-41b8-b412-9175693bb796"
+      },
+      "ended": false
+     },
+     {
+      "type": "photography",
+      "direction": "backward",
+      "end": null,
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "ended": false,
+      "artist": {
+       "country": null,
+       "sort-name": "Wong, Norman",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Norman Wong",
+       "disambiguation": "",
+       "id": "53a6f681-2e9f-416a-a8bc-d5e4ee8d7403"
+      },
+      "target-type": "artist",
+      "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf"
+     },
+     {
+      "attributes": [],
+      "direction": "forward",
+      "end": null,
+      "type": "free streaming",
+      "begin": null,
+      "url": {
+       "id": "8db6925f-5719-4000-a66f-4d09f83f858b",
+       "resource": "https://open.spotify.com/album/1ATL5GLyefJaxhQzSPVrLX"
+      },
+      "ended": false,
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "target-credit": "",
+      "target-type": "url",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     }
+    ],
+    "release-group": {
+     "id": "857db798-5c31-4d5f-991a-6667f41d8899",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "Drake",
+       "artist": {
+        "sort-name": "Drake",
+        "type": "Person",
+        "country": "CA",
+        "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "Canadian rapper"
+       }
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type": "Album",
+     "secondary-types": [],
+     "disambiguation": "",
+     "title": "Scorpion",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2018-06-29"
+    },
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "quality": "normal",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   },
+   {
+    "artist-credit": [
+     {
+      "name": "Drake",
+      "artist": {
+       "type": "Person",
+       "sort-name": "Drake",
+       "country": "CA",
+       "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+       "disambiguation": "Canadian rapper",
+       "name": "Drake",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "id": "90d50f92-0d2e-49c8-a794-c7c38f6e5d3b",
+    "barcode": "00602567892410",
+    "packaging": "None",
+    "release-group": {
+     "secondary-type-ids": [],
+     "id": "857db798-5c31-4d5f-991a-6667f41d8899",
+     "artist-credit": [
+      {
+       "name": "Drake",
+       "artist": {
+        "type": "Person",
+        "sort-name": "Drake",
+        "country": "CA",
+        "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "disambiguation": "Canadian rapper",
+        "name": "Drake",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "secondary-types": [],
+     "title": "Scorpion",
+     "first-release-date": "2018-06-29",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "relations": [
+     {
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "end": null,
+      "direction": "forward",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-type": "url",
+      "ended": false,
+      "url": {
+       "resource": "https://www.deezer.com/album/69319552",
+       "id": "fe700254-353b-432d-b34a-02621f95285f"
+      },
+      "target-credit": "",
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {}
+     },
+     {
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "target-credit": "",
+      "url": {
+       "resource": "https://music.apple.com/us/album/1418213110",
+       "id": "116fc7f7-2f4a-4513-bb71-e50cfbce4d33"
+      },
+      "ended": false,
+      "target-type": "url",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "direction": "forward",
+      "type": "streaming",
+      "attributes": [],
+      "begin": null
+     },
+     {
+      "begin": null,
+      "attributes": [],
+      "end": null,
+      "direction": "forward",
+      "type": "streaming",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-type": "url",
+      "url": {
+       "id": "d882c5c7-3265-463d-8517-eaa10e87d2b4",
+       "resource": "https://tidal.com/album/92637568"
+      },
+      "ended": false,
+      "attribute-values": {},
+      "target-credit": "",
+      "attribute-ids": {},
+      "source-credit": ""
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "quality": "normal",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "asin": null,
+    "release-events": [
+     {
+      "date": "2018-06-29",
+      "area": {
+       "name": "[Worldwide]",
+       "type-id": null,
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "sort-name": "[Worldwide]",
+       "type": null
+      }
+     }
+    ],
+    "disambiguation": "explicit",
+    "date": "2018-06-29",
+    "title": "Scorpion",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "sort-name": "Cash Money Records",
+       "label-code": null,
+       "type": "Original Production",
+       "name": "Cash Money Records",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "",
+       "id": "cb5bbd34-2903-472c-94e9-16af03881423"
+      }
+     },
+     {
+      "label": {
+       "type": "Original Production",
+       "label-code": null,
+       "sort-name": "Young Money Entertainment",
+       "id": "3f26faa5-8a92-46db-8940-86f58d8dd1d2",
+       "disambiguation": "",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Young Money Entertainment"
+      },
+      "catalog-number": null
+     }
+    ],
+    "status": "Official",
+    "cover-art-archive": {
+     "count": 1,
+     "darkened": false,
+     "artwork": true,
+     "back": false,
+     "front": true
+    },
+    "country": "XW"
+   },
+   {
+    "id": "bc3d95fb-9e32-46d1-ab2c-81eec371458c",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type": "Person",
+       "sort-name": "Drake",
+       "country": "CA",
+       "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+       "disambiguation": "Canadian rapper",
+       "name": "Drake",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "name": "Drake"
+     }
+    ],
+    "packaging": "Jewel Case",
+    "barcode": "602567863182",
+    "relations": [
+     {
+      "target-type": "url",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "url": {
+       "resource": "https://www.discogs.com/release/12254843",
+       "id": "abfdf351-0cb8-4d21-8423-1e204cc02ad0"
+      },
+      "ended": false,
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "target-credit": "",
+      "begin": null,
+      "attributes": [],
+      "end": null,
+      "direction": "forward",
+      "type": "discogs"
+     }
+    ],
+    "release-group": {
+     "first-release-date": "2018-06-29",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Scorpion",
+     "disambiguation": "",
+     "primary-type": "Album",
+     "secondary-types": [],
+     "secondary-type-ids": [],
+     "id": "857db798-5c31-4d5f-991a-6667f41d8899",
+     "artist-credit": [
+      {
+       "name": "Drake",
+       "artist": {
+        "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Drake",
+        "disambiguation": "Canadian rapper",
+        "sort-name": "Drake",
+        "type": "Person",
+        "country": "CA"
+       },
+       "joinphrase": ""
+      }
+     ]
+    },
+    "text-representation": {
+     "language": "eng",
+     "script": "Thai"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "quality": "normal",
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "sort-name": "United States",
+       "disambiguation": "",
+       "name": "United States",
+       "type-id": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ]
+      },
+      "date": "2018-07-13"
+     }
+    ],
+    "asin": null,
+    "date": "2018-07-13",
+    "disambiguation": "",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "label-info": [
+     {
+      "label": {
+       "label-code": null,
+       "sort-name": "Cash Money Records",
+       "type": "Original Production",
+       "id": "cb5bbd34-2903-472c-94e9-16af03881423",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Cash Money Records",
+       "disambiguation": ""
+      },
+      "catalog-number": "B0028828-02"
+     },
+     {
+      "label": {
+       "sort-name": "Republic Records",
+       "label-code": 7552,
+       "type": "Original Production",
+       "name": "Republic Records",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "from 1994–2006 and since 2012, a division of UMG Recordings, Inc.",
+       "id": "e0ecd909-0477-485f-80dc-3c27ea4837ca"
+      },
+      "catalog-number": "B0028828-02"
+     },
+     {
+      "label": {
+       "disambiguation": "",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Young Money Entertainment",
+       "id": "3f26faa5-8a92-46db-8940-86f58d8dd1d2",
+       "type": "Original Production",
+       "label-code": null,
+       "sort-name": "Young Money Entertainment"
+      },
+      "catalog-number": "B0028828-02"
+     }
+    ],
+    "title": "Scorpion",
+    "country": "US",
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": true,
+     "count": 4,
+     "front": true,
+     "back": true
+    },
+    "status": "Official"
+   },
+   {
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "label-info": [
+     {
+      "label": {
+       "sort-name": "Cash Money Records",
+       "label-code": null,
+       "type": "Original Production",
+       "name": "Cash Money Records",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "",
+       "id": "cb5bbd34-2903-472c-94e9-16af03881423"
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "type": "Original Production",
+       "sort-name": "Young Money Entertainment",
+       "label-code": null,
+       "id": "3f26faa5-8a92-46db-8940-86f58d8dd1d2",
+       "disambiguation": "",
+       "name": "Young Money Entertainment",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d"
+      },
+      "catalog-number": null
+     }
+    ],
+    "title": "Scorpion",
+    "country": "XW",
+    "status": "Official",
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "darkened": false,
+     "artwork": true,
+     "count": 1
+    },
+    "release-events": [
+     {
+      "date": "2018-06-29",
+      "area": {
+       "type": null,
+       "sort-name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "type-id": null
+      }
+     }
+    ],
+    "asin": null,
+    "date": "2018-06-29",
+    "disambiguation": "explicit, hi-res",
+    "release-group": {
+     "first-release-date": "2018-06-29",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Scorpion",
+     "disambiguation": "",
+     "secondary-types": [],
+     "primary-type": "Album",
+     "artist-credit": [
+      {
+       "name": "Drake",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Drake",
+        "disambiguation": "Canadian rapper",
+        "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "country": "CA",
+        "sort-name": "Drake",
+        "type": "Person"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "id": "857db798-5c31-4d5f-991a-6667f41d8899",
+     "secondary-type-ids": []
+    },
+    "relations": [
+     {
+      "target-credit": "",
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "ended": false,
+      "url": {
+       "id": "051e6419-7606-493e-86b8-93b6cccb2d72",
+       "resource": "https://www.hdtracks.com/#/album/5dfb72da0a58de3182f04115"
+      },
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-type": "url",
+      "type": "purchase for download",
+      "direction": "forward",
+      "end": null,
+      "attributes": [],
+      "begin": null
+     },
+     {
+      "target-type": "url",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "url": {
+       "id": "0e1552e3-5c31-4b54-9e6e-5c05a9bc8233",
+       "resource": "https://tidal.com/album/92761283"
+      },
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "end": null,
+      "direction": "forward"
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "quality": "normal",
+    "id": "bc5bde08-db0a-4080-853d-c6db4455b572",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Drake",
+      "artist": {
+       "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Drake",
+       "disambiguation": "Canadian rapper",
+       "sort-name": "Drake",
+       "type": "Person",
+       "country": "CA"
+      }
+     }
+    ],
+    "packaging": "None",
+    "barcode": "00602567892441"
+   },
+   {
+    "status": "Official",
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": true,
+     "count": 1,
+     "front": true,
+     "back": false
+    },
+    "country": "US",
+    "title": "Scary Hours",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "label-info": [
+     {
+      "label": {
+       "name": "Cash Money Records",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "",
+       "id": "cb5bbd34-2903-472c-94e9-16af03881423",
+       "sort-name": "Cash Money Records",
+       "label-code": null,
+       "type": "Original Production"
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "id": "3f26faa5-8a92-46db-8940-86f58d8dd1d2",
+       "disambiguation": "",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Young Money Entertainment",
+       "type": "Original Production",
+       "label-code": null,
+       "sort-name": "Young Money Entertainment"
+      },
+      "catalog-number": null
+     }
+    ],
+    "disambiguation": "mastered for iTunes",
+    "date": "2018-01-19",
+    "asin": null,
+    "release-events": [
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type-id": null,
+       "name": "United States",
+       "disambiguation": "",
+       "sort-name": "United States",
+       "type": null
+      },
+      "date": "2018-01-19"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "quality": "normal",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "relations": [
+     {
+      "begin": null,
+      "type": "purchase for download",
+      "end": null,
+      "direction": "forward",
+      "attributes": [],
+      "target-type": "url",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "ended": true,
+      "url": {
+       "id": "6862eec0-619b-4994-8005-e42aba4d2b1b",
+       "resource": "https://itunes.apple.com/us/album/id1337998105"
+      }
+     }
+    ],
+    "release-group": {
+     "primary-type": "Single",
+     "secondary-types": [],
+     "disambiguation": "",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "name": "Drake",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "Canadian rapper",
+        "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "country": "CA",
+        "sort-name": "Drake",
+        "type": "Person"
+       },
+       "name": "Drake"
+      }
+     ],
+     "id": "4d87583a-1010-4f4a-a6d6-3bc0ed207f12",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "first-release-date": "2018-01-19",
+     "title": "Scary Hours"
+    },
+    "barcode": "602567420590",
+    "packaging": "None",
+    "id": "c649792a-f48e-4058-b3d3-e51a1cfb9fd2",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "sort-name": "Drake",
+       "type": "Person",
+       "country": "CA",
+       "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Drake",
+       "disambiguation": "Canadian rapper"
+      },
+      "name": "Drake"
+     }
+    ]
+   },
+   {
+    "asin": null,
+    "release-events": [
+     {
+      "date": "2018-06-29",
+      "area": {
+       "sort-name": "[Worldwide]",
+       "type": null,
+       "type-id": null,
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f"
+      }
+     }
+    ],
+    "disambiguation": "explicit",
+    "date": "2018-06-29",
+    "title": "Scorpion",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "label-info": [
+     {
+      "label": {
+       "id": "cb5bbd34-2903-472c-94e9-16af03881423",
+       "disambiguation": "",
+       "name": "Cash Money Records",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production",
+       "sort-name": "Cash Money Records",
+       "label-code": null
+      },
+      "catalog-number": null
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "id": "3f26faa5-8a92-46db-8940-86f58d8dd1d2",
+       "disambiguation": "",
+       "name": "Young Money Entertainment",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production",
+       "sort-name": "Young Money Entertainment",
+       "label-code": null
+      }
+     }
+    ],
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "darkened": false,
+     "artwork": true,
+     "count": 1
+    },
+    "status": "Withdrawn",
+    "country": "XW",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Drake",
+      "artist": {
+       "country": "CA",
+       "type": "Person",
+       "sort-name": "Drake",
+       "disambiguation": "Canadian rapper",
+       "name": "Drake",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f"
+      }
+     }
+    ],
+    "id": "d20f4815-cc49-4cdd-b168-306ea974cd5d",
+    "barcode": "00602567879121",
+    "packaging": "None",
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2018-06-29",
+     "title": "Scorpion",
+     "primary-type": "Album",
+     "secondary-types": [],
+     "disambiguation": "",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "Drake",
+       "artist": {
+        "sort-name": "Drake",
+        "type": "Person",
+        "country": "CA",
+        "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "name": "Drake",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "Canadian rapper"
+       }
+      }
+     ],
+     "id": "857db798-5c31-4d5f-991a-6667f41d8899"
+    },
+    "relations": [
+     {
+      "direction": "backward",
+      "end": null,
+      "type": "design",
+      "attributes": [],
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "attribute-ids": {},
+      "source-credit": "",
+      "artist": {
+       "id": "eb709a41-24ea-4211-a444-c02c562dea01",
+       "disambiguation": "",
+       "name": "Julian Consuegra",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "sort-name": "Consuegra, Julian",
+       "country": null
+      },
+      "ended": false,
+      "type-id": "9c02ea37-7680-4fb5-8555-e330c7aa885b",
+      "target-type": "artist"
+     },
+     {
+      "direction": "backward",
+      "end": null,
+      "type": "mastering",
+      "attributes": [],
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "attribute-ids": {},
+      "source-credit": "",
+      "artist": {
+       "name": "Chris Athens",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "mastering",
+       "id": "d621980a-19ca-4a0f-bb71-2d9a993ff8fe",
+       "country": "US",
+       "sort-name": "Athens, Chris",
+       "type": "Person"
+      },
+      "ended": false,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "target-type": "artist"
+     },
+     {
+      "type": "mastering",
+      "direction": "backward",
+      "end": null,
+      "attributes": [
+       "assistant"
+      ],
+      "begin": null,
+      "target-credit": "",
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {
+       "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+      },
+      "artist": {
+       "name": "David “D.C.” Castro",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "id": "7e839206-7489-42e9-aa4b-6c87a2ecce66",
+       "country": null,
+       "sort-name": "Castro, David “D.C.”",
+       "type": "Person"
+      },
+      "ended": false,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "target-type": "artist"
+     },
+     {
+      "begin": null,
+      "attributes": [],
+      "end": null,
+      "direction": "backward",
+      "type": "misc",
+      "type-id": "0b63af5e-85b2-4891-8234-bddab251399d",
+      "target-type": "artist",
+      "artist": {
+       "country": null,
+       "type": "Person",
+       "sort-name": "Mannis‐Gardner, Deborah",
+       "disambiguation": "",
+       "name": "Deborah Mannis‐Gardner",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "4da02258-2552-41b8-b412-9175693bb796"
+      },
+      "ended": false,
+      "attribute-values": {},
+      "target-credit": "",
+      "attribute-ids": {},
+      "source-credit": ""
+     },
+     {
+      "target-type": "artist",
+      "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "target-credit": "",
+      "ended": false,
+      "artist": {
+       "disambiguation": "",
+       "name": "Bolade Banjo",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "78017a8c-2c0e-49f7-9e1f-a479738c0e59",
+       "country": null,
+       "type": "Person",
+       "sort-name": "Banjo, Bolade"
+      },
+      "begin": null,
+      "direction": "backward",
+      "end": null,
+      "type": "photography",
+      "attributes": []
+     },
+     {
+      "attributes": [],
+      "direction": "backward",
+      "end": null,
+      "type": "photography",
+      "begin": null,
+      "ended": false,
+      "artist": {
+       "country": null,
+       "sort-name": "Wong, Norman",
+       "type": "Person",
+       "name": "Norman Wong",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "id": "53a6f681-2e9f-416a-a8bc-d5e4ee8d7403"
+      },
+      "attribute-values": {},
+      "target-credit": "",
+      "attribute-ids": {},
+      "source-credit": "",
+      "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf",
+      "target-type": "artist"
+     },
+     {
+      "begin": null,
+      "direction": "forward",
+      "end": "2020-10-12",
+      "type": "purchase for download",
+      "attributes": [],
+      "target-type": "url",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "target-credit": "",
+      "url": {
+       "id": "c0c6d15a-e47b-4201-b3c8-fbf015a79b79",
+       "resource": "https://play.google.com/store/music/album?id=Bsproazd5bjyriianjl5mzk7e7q"
+      },
+      "ended": true
+     },
+     {
+      "end": null,
+      "direction": "forward",
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "target-credit": "",
+      "url": {
+       "resource": "https://itunes.apple.com/fr/album/id1405365674",
+       "id": "f1e56e14-4ae4-445e-8935-66ab38f7f974"
+      },
+      "ended": true,
+      "target-type": "url",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     },
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {},
+      "ended": true,
+      "url": {
+       "id": "0a609bd3-9d24-46c7-b30f-d298b3de3291",
+       "resource": "https://itunes.apple.com/us/album/id1405365674"
+      },
+      "target-type": "url",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "type": "purchase for download",
+      "end": null,
+      "direction": "forward",
+      "attributes": [],
+      "begin": null
+     },
+     {
+      "url": {
+       "id": "1c1e1221-c662-4fd7-8732-da202b00ba12",
+       "resource": "https://www.7digital.com/artist/drake/release/scorpion-explicit-8031280"
+      },
+      "ended": true,
+      "attribute-values": {},
+      "target-credit": "",
+      "attribute-ids": {},
+      "source-credit": "",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-type": "url",
+      "attributes": [],
+      "end": null,
+      "direction": "forward",
+      "type": "purchase for download",
+      "begin": null
+     }
+    ],
+    "quality": "normal",
+    "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    }
+   },
+   {
+    "artist-credit": [
+     {
+      "artist": {
+       "country": "CA",
+       "sort-name": "Drake",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Drake",
+       "disambiguation": "Canadian rapper",
+       "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f"
+      },
+      "name": "Drake",
+      "joinphrase": ""
+     }
+    ],
+    "id": "d786d8cc-60ca-4175-80d1-a5067e56ac53",
+    "barcode": "602567874942",
+    "packaging": null,
+    "release-group": {
+     "disambiguation": "",
+     "primary-type": "Album",
+     "secondary-types": [],
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "name": "Drake",
+       "artist": {
+        "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Drake",
+        "disambiguation": "Canadian rapper",
+        "sort-name": "Drake",
+        "type": "Person",
+        "country": "CA"
+       }
+      }
+     ],
+     "id": "857db798-5c31-4d5f-991a-6667f41d8899",
+     "first-release-date": "2018-06-29",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Scorpion"
+    },
+    "relations": [
+     {
+      "begin": null,
+      "attributes": [],
+      "type": "discogs",
+      "direction": "forward",
+      "end": null,
+      "target-type": "url",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "ended": false,
+      "url": {
+       "resource": "https://www.discogs.com/release/12800480",
+       "id": "1f11bea4-7392-4033-8428-b23857ed23a9"
+      },
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-credit": "",
+      "attribute-values": {}
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "quality": "normal",
+    "text-representation": {
+     "script": null,
+     "language": null
+    },
+    "asin": null,
+    "release-events": [
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "type-id": null,
+       "name": "Europe",
+       "disambiguation": "",
+       "sort-name": "Europe",
+       "type": null
+      },
+      "date": "2018-11-16"
+     }
+    ],
+    "disambiguation": "",
+    "date": "2018-11-16",
+    "title": "Scorpion",
+    "packaging-id": null,
+    "label-info": [
+     {
+      "catalog-number": "00602567874942",
+      "label": {
+       "type": "Original Production",
+       "sort-name": "Cash Money Records",
+       "label-code": null,
+       "disambiguation": "",
+       "name": "Cash Money Records",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "cb5bbd34-2903-472c-94e9-16af03881423"
+      }
+     },
+     {
+      "label": {
+       "id": "e0ecd909-0477-485f-80dc-3c27ea4837ca",
+       "name": "Republic Records",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "from 1994–2006 and since 2012, a division of UMG Recordings, Inc.",
+       "sort-name": "Republic Records",
+       "label-code": 7552,
+       "type": "Original Production"
+      },
+      "catalog-number": "00602567874942"
+     },
+     {
+      "label": {
+       "type": "Original Production",
+       "label-code": null,
+       "sort-name": "Young Money Entertainment",
+       "id": "3f26faa5-8a92-46db-8940-86f58d8dd1d2",
+       "disambiguation": "",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Young Money Entertainment"
+      },
+      "catalog-number": "00602567874942"
+     }
+    ],
+    "status": "Official",
+    "cover-art-archive": {
+     "back": false,
+     "front": true,
+     "count": 5,
+     "artwork": true,
+     "darkened": false
+    },
+    "country": "XE"
+   },
+   {
+    "date": "2018-07-13",
+    "disambiguation": "",
+    "release-events": [
+     {
+      "date": "2018-07-13",
+      "area": {
+       "name": "Australia",
+       "type-id": null,
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "AU"
+       ],
+       "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+       "sort-name": "Australia",
+       "type": null
+      }
+     }
+    ],
+    "asin": null,
+    "country": "AU",
+    "status": "Official",
+    "cover-art-archive": {
+     "back": true,
+     "front": true,
+     "count": 7,
+     "darkened": false,
+     "artwork": true
+    },
+    "label-info": [
+     {
+      "catalog-number": "6786318",
+      "label": {
+       "id": "cb5bbd34-2903-472c-94e9-16af03881423",
+       "disambiguation": "",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Cash Money Records",
+       "type": "Original Production",
+       "label-code": null,
+       "sort-name": "Cash Money Records"
+      }
+     },
+     {
+      "label": {
+       "label-code": 7552,
+       "sort-name": "Republic Records",
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Republic Records",
+       "disambiguation": "from 1994–2006 and since 2012, a division of UMG Recordings, Inc.",
+       "id": "e0ecd909-0477-485f-80dc-3c27ea4837ca"
+      },
+      "catalog-number": "6786318"
+     },
+     {
+      "catalog-number": "6786318",
+      "label": {
+       "disambiguation": "",
+       "name": "Young Money Entertainment",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "3f26faa5-8a92-46db-8940-86f58d8dd1d2",
+       "type": "Original Production",
+       "sort-name": "Young Money Entertainment",
+       "label-code": null
+      }
+     }
+    ],
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "title": "Scorpion",
+    "packaging": "Jewel Case",
+    "barcode": "0602567863182",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+       "disambiguation": "Canadian rapper",
+       "name": "Drake",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "sort-name": "Drake",
+       "country": "CA"
+      },
+      "name": "Drake"
+     }
+    ],
+    "id": "ee6c6450-cd03-45d3-8c82-a0c131ca8098",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "quality": "normal",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Person",
+        "sort-name": "Drake",
+        "country": "CA",
+        "id": "9fff2f8a-21e6-47de-a2b8-7f449929d43f",
+        "disambiguation": "Canadian rapper",
+        "name": "Drake",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "name": "Drake",
+       "joinphrase": ""
+      }
+     ],
+     "id": "857db798-5c31-4d5f-991a-6667f41d8899",
+     "secondary-types": [],
+     "primary-type": "Album",
+     "disambiguation": "",
+     "title": "Scorpion",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2018-06-29"
+    },
+    "relations": [
+     {
+      "direction": "forward",
+      "end": null,
+      "type": "discogs",
+      "attributes": [],
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "target-credit": "",
+      "url": {
+       "resource": "https://www.discogs.com/release/12525321",
+       "id": "a1725729-003a-4c73-a2fc-ca897f69d877"
+      },
+      "ended": false,
+      "target-type": "url",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc"
+     }
+    ]
+   }
+  ],
+  "release-offset": 0
+ }
+}

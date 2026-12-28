@@ -1,0 +1,1183 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/c331d058-2b33-4c5d-9b66-82ae6cce9142?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "length": 332000,
+  "relations": [
+   {
+    "attribute-ids": {
+     "violin": "089f123c-0f7d-4105-a64e-49de81ca8fa4"
+    },
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "country": null,
+     "sort-name": "Bēkon",
+     "id": "2562d27a-a14f-436d-873e-709ed895eff8",
+     "name": "Bēkon",
+     "disambiguation": ""
+    },
+    "attribute-values": {},
+    "target-type": "artist",
+    "direction": "backward",
+    "attributes": [
+     "violin"
+    ],
+    "type": "instrument",
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-credits": {},
+    "end": null,
+    "begin": null
+   },
+   {
+    "end": null,
+    "begin": null,
+    "type": "instrument",
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "ended": false,
+    "attributes": [
+     "percussion"
+    ],
+    "target-credit": "",
+    "attribute-credits": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": null,
+     "sort-name": "Kosich, Johnny",
+     "name": "Johnny Kosich",
+     "id": "4dee5280-e4dc-4e6f-88b6-b93e371aba20",
+     "disambiguation": ""
+    },
+    "attribute-ids": {
+     "percussion": "8e9abdf1-0afc-4544-b201-c6fa768d01f4"
+    },
+    "target-type": "artist",
+    "direction": "backward"
+   },
+   {
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": null,
+     "sort-name": "Miller, Kyle",
+     "name": "Kyle Miller",
+     "id": "30b14f0e-95a8-41a5-b56b-e8879188b8be",
+     "disambiguation": "Cello"
+    },
+    "attribute-ids": {
+     "cello": "0db03a60-1142-4b25-ab1b-72027d0dc357"
+    },
+    "attribute-values": {},
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "begin": null,
+    "attributes": [
+     "cello"
+    ],
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "ended": false,
+    "type": "instrument",
+    "attribute-credits": {},
+    "source-credit": "",
+    "target-credit": ""
+   },
+   {
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-credits": {},
+    "attributes": [
+     "violin"
+    ],
+    "type": "instrument",
+    "ended": false,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "begin": null,
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "attribute-ids": {
+     "violin": "089f123c-0f7d-4105-a64e-49de81ca8fa4"
+    },
+    "artist": {
+     "name": "Kyle Miller",
+     "id": "30b14f0e-95a8-41a5-b56b-e8879188b8be",
+     "disambiguation": "Cello",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Miller, Kyle",
+     "country": null
+    },
+    "attribute-values": {}
+   },
+   {
+    "begin": null,
+    "end": null,
+    "target-credit": "",
+    "attribute-credits": {},
+    "source-credit": "",
+    "attributes": [
+     "tabla"
+    ],
+    "type": "instrument",
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "ended": false,
+    "target-type": "artist",
+    "direction": "backward",
+    "artist": {
+     "name": "Kaushlesh “Garry” Purohit",
+     "id": "c96723e8-bca8-460c-8d52-51cfce1c295a",
+     "disambiguation": "",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Purohit, Kaushlesh “Garry”",
+     "country": "US"
+    },
+    "attribute-ids": {
+     "tabla": "18e6998b-e53b-415b-b484-d3ac286da99d"
+    },
+    "attribute-values": {}
+   },
+   {
+    "end": null,
+    "begin": null,
+    "attributes": [
+     "bass"
+    ],
+    "ended": false,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "type": "instrument",
+    "source-credit": "",
+    "attribute-credits": {},
+    "target-credit": "",
+    "artist": {
+     "country": null,
+     "sort-name": "Schaeffer, Matt",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "disambiguation": "",
+     "id": "4929f1b6-f7a7-469a-98f0-f30ecf83463d",
+     "name": "Matt Schaeffer"
+    },
+    "attribute-ids": {
+     "bass": "6505f98c-f698-4406-8bf4-8ca43d05c36f"
+    },
+    "attribute-values": {},
+    "direction": "backward",
+    "target-type": "artist"
+   },
+   {
+    "end": null,
+    "begin": null,
+    "type": "instrument",
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "ended": false,
+    "attributes": [
+     "drums (drum set)"
+    ],
+    "target-credit": "",
+    "attribute-credits": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Schaeffer, Matt",
+     "country": null,
+     "id": "4929f1b6-f7a7-469a-98f0-f30ecf83463d",
+     "name": "Matt Schaeffer",
+     "disambiguation": ""
+    },
+    "attribute-ids": {
+     "drums (drum set)": "12092505-6ee1-46af-a15a-b5b468b6b155"
+    },
+    "target-type": "artist",
+    "direction": "backward"
+   },
+   {
+    "target-credit": "",
+    "attribute-credits": {},
+    "source-credit": "",
+    "attributes": [
+     "guitar"
+    ],
+    "type": "instrument",
+    "ended": false,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "begin": null,
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "country": null,
+     "sort-name": "Schaeffer, Matt",
+     "id": "4929f1b6-f7a7-469a-98f0-f30ecf83463d",
+     "name": "Matt Schaeffer",
+     "disambiguation": ""
+    },
+    "attribute-ids": {
+     "guitar": "63021302-86cd-4aee-80df-2270d54f4978"
+    },
+    "attribute-values": {}
+   },
+   {
+    "end": null,
+    "begin": null,
+    "type": "instrument",
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "ended": false,
+    "attributes": [
+     "mellotron"
+    ],
+    "target-credit": "",
+    "attribute-credits": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "attribute-ids": {
+     "mellotron": "3715ab17-124b-4011-b324-d2bb2cd46f6b"
+    },
+    "artist": {
+     "sort-name": "Schaeffer, Matt",
+     "country": null,
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "disambiguation": "",
+     "id": "4929f1b6-f7a7-469a-98f0-f30ecf83463d",
+     "name": "Matt Schaeffer"
+    },
+    "target-type": "artist",
+    "direction": "backward"
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "artist": {
+     "country": null,
+     "sort-name": "Schaeffer, Matt",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "disambiguation": "",
+     "id": "4929f1b6-f7a7-469a-98f0-f30ecf83463d",
+     "name": "Matt Schaeffer"
+    },
+    "attribute-ids": {
+     "Rhodes piano": "aa3b54ec-9cc8-409c-a2d9-f960e65bf5f5"
+    },
+    "attribute-values": {},
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-credits": {},
+    "attributes": [
+     "Rhodes piano"
+    ],
+    "type": "instrument",
+    "ended": false,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "begin": null,
+    "end": null
+   },
+   {
+    "end": null,
+    "begin": null,
+    "type": "mix",
+    "ended": false,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "attributes": [],
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-values": {},
+    "artist": {
+     "id": "dc022d9f-ea8b-40a5-bcd3-044b25fae5f8",
+     "name": "Beach Noise",
+     "disambiguation": "US production group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "type": "Group",
+     "country": "US",
+     "sort-name": "Beach Noise"
+    },
+    "attribute-ids": {},
+    "target-type": "artist",
+    "direction": "backward"
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "artist": {
+     "disambiguation": "US production group",
+     "id": "dc022d9f-ea8b-40a5-bcd3-044b25fae5f8",
+     "name": "Beach Noise",
+     "sort-name": "Beach Noise",
+     "country": "US",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "type": "Group"
+    },
+    "target-credit": "",
+    "source-credit": "",
+    "type": "producer",
+    "ended": false,
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "attributes": [],
+    "begin": null,
+    "end": null
+   },
+   {
+    "attribute-values": {},
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Bisel, Rob",
+     "country": null,
+     "id": "e01c14e7-ed28-401a-a2ae-8333e76a6a4b",
+     "name": "Rob Bisel",
+     "disambiguation": ""
+    },
+    "attribute-ids": {},
+    "target-type": "artist",
+    "direction": "backward",
+    "end": null,
+    "begin": null,
+    "type": "recording",
+    "ended": false,
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "attributes": [],
+    "target-credit": "",
+    "source-credit": ""
+   },
+   {
+    "attribute-values": {},
+    "attribute-ids": {},
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Brown, Ray Charles, Jr.",
+     "country": null,
+     "name": "Ray Charles Brown, Jr",
+     "id": "09b07c67-5e5c-4828-bef1-f302e3b7ea34",
+     "disambiguation": "sound engineer"
+    },
+    "target-type": "artist",
+    "direction": "backward",
+    "type": "recording",
+    "ended": false,
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "attributes": [],
+    "target-credit": "",
+    "source-credit": "",
+    "end": null,
+    "begin": null
+   },
+   {
+    "source-credit": "",
+    "target-credit": "",
+    "attributes": [
+     "assistant"
+    ],
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "ended": false,
+    "type": "recording",
+    "begin": null,
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "artist": {
+     "country": null,
+     "sort-name": "Echeverria, Marco",
+     "type-id": null,
+     "type": null,
+     "disambiguation": "",
+     "id": "3deee37c-88f3-44eb-ace6-41a0eae8ef51",
+     "name": "Marco Echeverria"
+    },
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "attribute-values": {}
+   },
+   {
+    "attribute-values": {},
+    "attribute-ids": {},
+    "artist": {
+     "country": "US",
+     "sort-name": "Hunt, James",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "engineer",
+     "name": "James Hunt",
+     "id": "111b2e62-3ab1-451f-82aa-ed94d6a0d0ea"
+    },
+    "target-type": "artist",
+    "direction": "backward",
+    "type": "recording",
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "ended": false,
+    "attributes": [],
+    "target-credit": "",
+    "source-credit": "",
+    "end": null,
+    "begin": null
+   },
+   {
+    "end": null,
+    "begin": null,
+    "attributes": [],
+    "type": "recording",
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "artist": {
+     "name": "Johnny Kosich",
+     "id": "4dee5280-e4dc-4e6f-88b6-b93e371aba20",
+     "disambiguation": "",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Kosich, Johnny",
+     "country": null
+    },
+    "attribute-ids": {},
+    "attribute-values": {},
+    "target-type": "artist",
+    "direction": "backward"
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "attribute-values": {},
+    "artist": {
+     "name": "Sedrick Moore II",
+     "id": "e12bffcc-73b8-4de9-81ce-d2a009bfcafe",
+     "disambiguation": "",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "US",
+     "sort-name": "Moore II, Sedrick"
+    },
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "begin": null,
+    "end": null,
+    "target-credit": "",
+    "source-credit": "",
+    "type": "recording",
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "ended": false,
+    "attributes": [
+     "assistant"
+    ]
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "attribute-values": {},
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "artist": {
+     "disambiguation": "",
+     "name": "Kaushlesh “Garry” Purohit",
+     "id": "c96723e8-bca8-460c-8d52-51cfce1c295a",
+     "sort-name": "Purohit, Kaushlesh “Garry”",
+     "country": "US",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "target-credit": "",
+    "source-credit": "",
+    "type": "recording",
+    "ended": false,
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "attributes": [
+     "assistant"
+    ],
+    "begin": null,
+    "end": null
+   },
+   {
+    "source-credit": "",
+    "target-credit": "",
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "ended": false,
+    "type": "recording",
+    "attributes": [],
+    "begin": null,
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "attribute-values": {},
+    "artist": {
+     "id": "4929f1b6-f7a7-469a-98f0-f30ecf83463d",
+     "name": "Matt Schaeffer",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "country": null,
+     "sort-name": "Schaeffer, Matt"
+    },
+    "attribute-ids": {}
+   },
+   {
+    "direction": "backward",
+    "target-type": "artist",
+    "attribute-values": {},
+    "artist": {
+     "name": "Johnathan Turner",
+     "id": "91ed3628-b4a9-45ce-a1d8-62a0ca726b88",
+     "disambiguation": "engineer",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": null,
+     "sort-name": "Turner, Johnathan"
+    },
+    "attribute-ids": {},
+    "begin": null,
+    "end": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "type": "recording",
+    "attributes": []
+   },
+   {
+    "type": "recording",
+    "ended": false,
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "attributes": [
+     "assistant"
+    ],
+    "target-credit": "",
+    "source-credit": "",
+    "end": null,
+    "begin": null,
+    "attribute-values": {},
+    "artist": {
+     "sort-name": "Warren, Thomas",
+     "country": null,
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Thomas Warren",
+     "id": "d5f3cc76-90f9-44e5-a236-6d5962a5bc84"
+    },
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "target-type": "artist",
+    "direction": "backward"
+   },
+   {
+    "attribute-values": {},
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Free, Dave",
+     "country": "US",
+     "name": "Dave Free",
+     "id": "3c4a98dd-7043-420e-8149-79631889ce30",
+     "disambiguation": ""
+    },
+    "attribute-ids": {},
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "begin": null,
+    "type-id": "578ee04d-3227-4335-ba2c-11e8ba420e0b",
+    "ended": false,
+    "type": "video director",
+    "attributes": [],
+    "source-credit": "",
+    "target-credit": ""
+   },
+   {
+    "target-credit": "",
+    "source-credit": "",
+    "attributes": [],
+    "type": "video director",
+    "type-id": "578ee04d-3227-4335-ba2c-11e8ba420e0b",
+    "ended": false,
+    "begin": null,
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "artist": {
+     "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+     "name": "Kendrick Lamar",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Lamar, Kendrick",
+     "country": "US"
+    },
+    "attribute-ids": {},
+    "attribute-values": {}
+   },
+   {
+    "end": null,
+    "begin": null,
+    "ended": false,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "type": "vocal",
+    "attributes": [],
+    "source-credit": "",
+    "target-credit": "",
+    "attribute-values": {},
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Lamar, Kendrick",
+     "country": "US",
+     "name": "Kendrick Lamar",
+     "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+     "disambiguation": ""
+    },
+    "attribute-ids": {},
+    "direction": "backward",
+    "target-type": "artist"
+   },
+   {
+    "url": {
+     "id": "8e050ce5-2d3b-4612-8a24-2f46c50f2c76",
+     "resource": "https://open.spotify.com/track/5MMW4CZsZiZt2iuqAXzzWC"
+    },
+    "attribute-values": {},
+    "attribute-ids": {},
+    "direction": "forward",
+    "target-type": "url",
+    "end": null,
+    "begin": null,
+    "ended": false,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "type": "free streaming",
+    "attributes": [],
+    "source-credit": "",
+    "target-credit": ""
+   },
+   {
+    "attribute-ids": {},
+    "attribute-values": {},
+    "direction": "forward",
+    "target-type": "url",
+    "url": {
+     "id": "af063750-f1b7-4285-ad17-399288e14671",
+     "resource": "https://www.deezer.com/track/1744890307"
+    },
+    "attributes": [],
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "ended": false,
+    "type": "free streaming",
+    "source-credit": "",
+    "target-credit": "",
+    "end": null,
+    "begin": null
+   },
+   {
+    "end": null,
+    "begin": null,
+    "attributes": [],
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "ended": false,
+    "type": "purchase for download",
+    "source-credit": "",
+    "target-credit": "",
+    "url": {
+     "id": "512c860a-8ee3-481b-84e3-bec77774bfd8",
+     "resource": "https://music.apple.com/us/song/1623071777"
+    },
+    "attribute-ids": {},
+    "attribute-values": {},
+    "direction": "forward",
+    "target-type": "url"
+   },
+   {
+    "attribute-ids": {},
+    "attribute-values": {},
+    "target-type": "url",
+    "direction": "forward",
+    "url": {
+     "id": "5747b283-7714-4f4e-8a33-07981975a4df",
+     "resource": "https://open.qobuz.com/track/157177637"
+    },
+    "attributes": [],
+    "type": "purchase for download",
+    "ended": false,
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "target-credit": "",
+    "source-credit": "",
+    "end": null,
+    "begin": null
+   },
+   {
+    "type": "purchase for download",
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "ended": false,
+    "attributes": [],
+    "target-credit": "",
+    "source-credit": "",
+    "end": null,
+    "begin": null,
+    "attribute-values": {},
+    "attribute-ids": {},
+    "target-type": "url",
+    "direction": "forward",
+    "url": {
+     "id": "21a130c0-1fea-4ac1-b97e-75098c502443",
+     "resource": "https://open.qobuz.com/track/157177639"
+    }
+   },
+   {
+    "begin": null,
+    "end": null,
+    "source-credit": "",
+    "target-credit": "",
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "ended": false,
+    "type": "streaming",
+    "attributes": [],
+    "url": {
+     "id": "512c860a-8ee3-481b-84e3-bec77774bfd8",
+     "resource": "https://music.apple.com/us/song/1623071777"
+    },
+    "direction": "forward",
+    "target-type": "url",
+    "attribute-values": {},
+    "attribute-ids": {}
+   },
+   {
+    "url": {
+     "id": "b8f5d640-2735-4687-9e77-5834913c0e6d",
+     "resource": "https://music.apple.com/us/song/1626196611"
+    },
+    "direction": "forward",
+    "target-type": "url",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "begin": null,
+    "end": null,
+    "source-credit": "",
+    "target-credit": "",
+    "attributes": [],
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "ended": false,
+    "type": "streaming"
+   },
+   {
+    "direction": "forward",
+    "target-type": "url",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "url": {
+     "resource": "https://open.qobuz.com/track/157177637",
+     "id": "5747b283-7714-4f4e-8a33-07981975a4df"
+    },
+    "source-credit": "",
+    "target-credit": "",
+    "attributes": [],
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "ended": false,
+    "type": "streaming",
+    "begin": null,
+    "end": null
+   },
+   {
+    "url": {
+     "resource": "https://open.qobuz.com/track/157177639",
+     "id": "21a130c0-1fea-4ac1-b97e-75098c502443"
+    },
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "begin": null,
+    "end": null,
+    "target-credit": "",
+    "source-credit": "",
+    "type": "streaming",
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "ended": false,
+    "attributes": []
+   },
+   {
+    "url": {
+     "id": "2eac921e-d806-45ed-9cad-707aae19535f",
+     "resource": "https://tidal.com/track/227992834"
+    },
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "begin": null,
+    "end": null,
+    "target-credit": "",
+    "source-credit": "",
+    "type": "streaming",
+    "ended": false,
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "attributes": []
+   },
+   {
+    "attributes": [],
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "ended": false,
+    "type": "streaming",
+    "source-credit": "",
+    "target-credit": "",
+    "end": null,
+    "begin": null,
+    "attribute-ids": {},
+    "attribute-values": {},
+    "direction": "forward",
+    "target-type": "url",
+    "url": {
+     "id": "ff93214d-e809-42aa-b855-3ea9351749e6",
+     "resource": "https://tidal.com/track/227993072"
+    }
+   },
+   {
+    "target-credit": "",
+    "source-credit": "",
+    "attributes": [],
+    "type": "streaming",
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "ended": false,
+    "begin": null,
+    "end": null,
+    "target-type": "url",
+    "direction": "forward",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "url": {
+     "id": "b1b53c78-35aa-41f9-9eeb-6b2865da550d",
+     "resource": "https://tidal.com/track/230909399"
+    }
+   },
+   {
+    "end": null,
+    "begin": null,
+    "type": "performance",
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "ended": false,
+    "attributes": [],
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "work": {
+     "id": "fa64cb5c-ec65-4683-b542-936668800215",
+     "iswcs": [],
+     "type": "Song",
+     "languages": [
+      "eng"
+     ],
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "language": "eng",
+     "attributes": [],
+     "title": "The Heart, Part 5",
+     "relations": [
+      {
+       "target-type": "artist",
+       "direction": "backward",
+       "artist": {
+        "disambiguation": "Jake The Snake",
+        "name": "Jake Kosich",
+        "id": "3c63968c-7a45-49f7-b099-a3ce7781df6a",
+        "country": null,
+        "sort-name": "Kosich, Jake",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "attribute-ids": {},
+       "attribute-values": {},
+       "target-credit": "",
+       "source-credit": "",
+       "attributes": [],
+       "type": "writer",
+       "ended": false,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "begin": null,
+       "end": null
+      },
+      {
+       "artist": {
+        "sort-name": "Kosich, Johnny",
+        "country": null,
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Johnny Kosich",
+        "id": "4dee5280-e4dc-4e6f-88b6-b93e371aba20"
+       },
+       "attribute-ids": {},
+       "attribute-values": {},
+       "target-type": "artist",
+       "direction": "backward",
+       "end": null,
+       "begin": null,
+       "attributes": [],
+       "type": "writer",
+       "ended": false,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "target-credit": "",
+       "source-credit": ""
+      },
+      {
+       "target-type": "artist",
+       "direction": "backward",
+       "attribute-values": {},
+       "artist": {
+        "sort-name": "Lamar, Kendrick",
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "disambiguation": "",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "name": "Kendrick Lamar"
+       },
+       "attribute-ids": {},
+       "begin": null,
+       "end": null,
+       "target-credit": "",
+       "source-credit": "",
+       "type": "writer",
+       "ended": false,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attributes": []
+      },
+      {
+       "target-type": "artist",
+       "direction": "backward",
+       "attribute-values": {},
+       "artist": {
+        "name": "Arthur “T‐Boy” Ross",
+        "id": "65b31de6-0017-4176-9910-89bf827848c0",
+        "disambiguation": "",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US",
+        "sort-name": "Ross, Arthur"
+       },
+       "attribute-ids": {},
+       "begin": null,
+       "end": null,
+       "target-credit": "Arthur Ross",
+       "source-credit": "",
+       "type": "writer",
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "ended": false,
+       "attributes": []
+      },
+      {
+       "begin": null,
+       "end": null,
+       "source-credit": "",
+       "target-credit": "",
+       "attributes": [],
+       "ended": false,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "type": "writer",
+       "direction": "backward",
+       "target-type": "artist",
+       "artist": {
+        "id": "4929f1b6-f7a7-469a-98f0-f30ecf83463d",
+        "name": "Matt Schaeffer",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "sort-name": "Schaeffer, Matt",
+        "country": null
+       },
+       "attribute-ids": {},
+       "attribute-values": {}
+      },
+      {
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US",
+        "sort-name": "Ware, Leon",
+        "name": "Leon Ware",
+        "id": "9b1f8808-6bdd-4d36-b619-ec5c7e6d0d7d",
+        "disambiguation": "US singer-songwriter, composer, pianist, keyboardist"
+       },
+       "attribute-ids": {},
+       "attribute-values": {},
+       "target-type": "artist",
+       "direction": "backward",
+       "end": null,
+       "begin": null,
+       "attributes": [],
+       "type": "writer",
+       "ended": false,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "target-credit": "",
+       "source-credit": ""
+      },
+      {
+       "attributes": [],
+       "ended": false,
+       "type-id": "c5decae0-535c-4730-aa5f-ab78eadd98ba",
+       "type": "musical quotation",
+       "source-credit": "",
+       "target-credit": "",
+       "end": null,
+       "begin": null,
+       "attribute-ids": {},
+       "attribute-values": {},
+       "direction": "forward",
+       "target-type": "work",
+       "work": {
+        "iswcs": [],
+        "id": "a61c30db-d254-37b3-b498-f4281d145e6d",
+        "disambiguation": "",
+        "title": "I Want You",
+        "attributes": [],
+        "language": null,
+        "languages": [],
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "type": "Song"
+       }
+      }
+     ],
+     "disambiguation": ""
+    },
+    "target-type": "work",
+    "direction": "forward"
+   }
+  ],
+  "disambiguation": "explicit",
+  "title": "The Heart, Part 5",
+  "aliases": [],
+  "first-release-date": "2022-05-09",
+  "video": false,
+  "artist-credit": [
+   {
+    "artist": {
+     "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+     "name": "Kendrick Lamar",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Lamar, Kendrick",
+     "country": "US",
+     "aliases": [
+      {
+       "begin": null,
+       "end": null,
+       "locale": null,
+       "primary": null,
+       "name": "K. Dot",
+       "sort-name": "K. Dot",
+       "ended": false,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "type": "Search hint"
+      },
+      {
+       "sort-name": "K. Duckworth",
+       "type": "Search hint",
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "ended": false,
+       "primary": null,
+       "locale": null,
+       "name": "K. Duckworth",
+       "end": null,
+       "begin": null
+      },
+      {
+       "name": "Kendrick Duckworth",
+       "primary": null,
+       "locale": null,
+       "type": "Search hint",
+       "ended": false,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "sort-name": "Kendrick Duckworth",
+       "begin": null,
+       "end": null
+      },
+      {
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "ended": false,
+       "type": "Legal name",
+       "sort-name": "Duckworth, Kendrick Lamar",
+       "name": "Kendrick Lamar Duckworth",
+       "locale": null,
+       "primary": null,
+       "end": null,
+       "begin": null
+      },
+      {
+       "begin": null,
+       "end": null,
+       "locale": null,
+       "primary": null,
+       "name": "Kendrick Lamar, SZA",
+       "sort-name": "Kendrick LAmar & SZA",
+       "type-id": null,
+       "ended": false,
+       "type": null
+      },
+      {
+       "end": null,
+       "begin": null,
+       "ended": false,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "type": "Artist name",
+       "sort-name": "K‐Dot",
+       "name": "K‐Dot",
+       "locale": null,
+       "primary": null
+      },
+      {
+       "name": "OKLAMA",
+       "primary": null,
+       "locale": null,
+       "type": "Search hint",
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "ended": false,
+       "sort-name": "OKLAMA",
+       "begin": null,
+       "end": null
+      },
+      {
+       "end": null,
+       "begin": null,
+       "sort-name": "ケンドリック・ラマー",
+       "ended": false,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "type": "Artist name",
+       "locale": "ja",
+       "primary": true,
+       "name": "ケンドリック・ラマー"
+      },
+      {
+       "sort-name": "켄드릭 라마",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "ended": false,
+       "type": "Artist name",
+       "locale": "ko",
+       "primary": true,
+       "name": "켄드릭 라마",
+       "end": null,
+       "begin": null
+      }
+     ]
+    },
+    "name": "Kendrick Lamar",
+    "joinphrase": ""
+   }
+  ],
+  "isrcs": [
+   "USUM72208318"
+  ],
+  "id": "c331d058-2b33-4c5d-9b66-82ae6cce9142"
+ }
+}

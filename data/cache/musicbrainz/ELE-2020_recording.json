@@ -1,0 +1,577 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/cd86979d-c387-4563-b827-838d5f821e1c?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-27",
+ "reply": {
+  "length": 316800,
+  "disambiguation": "",
+  "isrcs": [
+   "GBUM71807652"
+  ],
+  "artist-credit": [
+   {
+    "artist": {
+     "sort-name": "Chemical Brothers, The",
+     "type": "Group",
+     "id": "1946a82a-f927-40c2-8235-38d64f50d043",
+     "aliases": [
+      {
+       "locale": null,
+       "type": "Search hint",
+       "begin": null,
+       "ended": false,
+       "sort-name": "ChemBros",
+       "name": "ChemBros",
+       "primary": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "end": null
+      },
+      {
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "Chemical Brothers",
+       "primary": false,
+       "end": null,
+       "locale": "en",
+       "sort-name": "Chemical Brothers",
+       "ended": false,
+       "begin": null,
+       "type": "Artist name"
+      },
+      {
+       "sort-name": "Chemical Brothers, The",
+       "ended": false,
+       "begin": "1994",
+       "type": "Artist name",
+       "locale": "en",
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "The Chemical Brothers",
+       "primary": true
+      },
+      {
+       "locale": "en",
+       "ended": true,
+       "sort-name": "Dust Brothers, The",
+       "type": "Artist name",
+       "begin": "1992",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": false,
+       "name": "The Dust Brothers",
+       "end": "1994"
+      },
+      {
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": true,
+       "name": "ケミカル・ブラザーズ",
+       "ended": false,
+       "sort-name": "ケミカル・ブラザーズ",
+       "type": "Artist name",
+       "begin": null,
+       "locale": "ja"
+      }
+     ],
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "disambiguation": "British electronic music duo",
+     "name": "The Chemical Brothers",
+     "country": "GB"
+    },
+    "joinphrase": "",
+    "name": "The Chemical Brothers"
+   }
+  ],
+  "relations": [
+   {
+    "artist": {
+     "disambiguation": "UK producer Steve Dub",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Steve Jones",
+     "sort-name": "Jones, Steve",
+     "country": "GB",
+     "id": "576509d5-d441-40aa-a617-e4f76cb43faf",
+     "type": "Person"
+    },
+    "attributes": [],
+    "type": "engineer",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "begin": null,
+    "ended": false,
+    "target-credit": "Steve Dub Jones",
+    "source-credit": ""
+   },
+   {
+    "attribute-values": {},
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "artist": {
+     "type": "Person",
+     "id": "40a1354c-206c-40db-a599-cfb94a1db71a",
+     "country": "GB",
+     "sort-name": "Rowlands, Tom",
+     "name": "Tom Rowlands",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": ""
+    },
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "engineer"
+   },
+   {
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "mix",
+    "artist": {
+     "name": "Steve Jones",
+     "disambiguation": "UK producer Steve Dub",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "576509d5-d441-40aa-a617-e4f76cb43faf",
+     "type": "Person",
+     "sort-name": "Jones, Steve",
+     "country": "GB"
+    },
+    "direction": "backward",
+    "target-type": "artist",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "Steve Dub Jones",
+    "ended": false,
+    "attribute-values": {},
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "end": null
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "attribute-values": {},
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "end": null,
+    "attributes": [],
+    "type": "mix",
+    "attribute-ids": {},
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Tom Rowlands",
+     "country": "GB",
+     "sort-name": "Rowlands, Tom",
+     "type": "Person",
+     "id": "40a1354c-206c-40db-a599-cfb94a1db71a"
+    }
+   },
+   {
+    "artist": {
+     "disambiguation": "British electronic music duo",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "name": "The Chemical Brothers",
+     "sort-name": "Chemical Brothers, The",
+     "country": "GB",
+     "id": "1946a82a-f927-40c2-8235-38d64f50d043",
+     "type": "Group"
+    },
+    "attribute-ids": {},
+    "type": "producer",
+    "attributes": [],
+    "end": null,
+    "attribute-values": {},
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "begin": null,
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "direction": "backward",
+    "target-type": "artist"
+   },
+   {
+    "direction": "backward",
+    "target-type": "artist",
+    "ended": false,
+    "target-credit": "Steve Dub Jones",
+    "source-credit": "",
+    "begin": null,
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "attribute-values": {},
+    "end": null,
+    "attributes": [],
+    "type": "recording",
+    "attribute-ids": {},
+    "artist": {
+     "name": "Steve Jones",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "UK producer Steve Dub",
+     "type": "Person",
+     "id": "576509d5-d441-40aa-a617-e4f76cb43faf",
+     "country": "GB",
+     "sort-name": "Jones, Steve"
+    }
+   },
+   {
+    "attribute-ids": {},
+    "type": "recording",
+    "attributes": [],
+    "artist": {
+     "name": "Tom Rowlands",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "type": "Person",
+     "id": "40a1354c-206c-40db-a599-cfb94a1db71a",
+     "country": "GB",
+     "sort-name": "Rowlands, Tom"
+    },
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "begin": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "end": null,
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "attribute-values": {}
+   },
+   {
+    "type": "vocal",
+    "attribute-ids": {},
+    "attributes": [],
+    "artist": {
+     "type": "Person",
+     "id": "bca48ae3-dfa7-4ec0-b4d3-7422e4969f6e",
+     "country": null,
+     "sort-name": "Adlam, Richard",
+     "name": "Richard Adlam",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": ""
+    },
+    "begin": null,
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "target-type": "artist",
+    "direction": "backward",
+    "end": null,
+    "attribute-values": {},
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa"
+   },
+   {
+    "artist": {
+     "country": "GB",
+     "sort-name": "Celestine",
+     "type": "Person",
+     "id": "518a4ae0-34ca-437c-99bd-faa33d2d2884",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "Bristol, UK; female vocalist Celestine Walcott-Gordon",
+     "name": "Celestine"
+    },
+    "attributes": [],
+    "type": "vocal",
+    "attribute-ids": {},
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-values": {},
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "target-credit": "Celestine Walcott-Gordon",
+    "ended": false,
+    "source-credit": "",
+    "begin": null
+   },
+   {
+    "attributes": [
+     "background vocals"
+    ],
+    "attribute-credits": {
+     "background vocals": "backing vocals"
+    },
+    "type": "vocal",
+    "attribute-ids": {
+     "background vocals": "75052401-7340-4e5b-a71d-ea024a128849"
+    },
+    "artist": {
+     "country": "US",
+     "sort-name": "Dosen, Stephanie",
+     "type": "Person",
+     "id": "3993cf0d-0f71-43f3-a8e5-006f676c1d84",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Stephanie Dosen"
+    },
+    "target-type": "artist",
+    "direction": "backward",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "attribute-values": {},
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "end": null
+   },
+   {
+    "artist": {
+     "name": "Kayleigh Graham",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "type": "Person",
+     "id": "da77fde1-4553-40b6-958e-f5cedf7af80a",
+     "country": "GB",
+     "sort-name": "Graham, Kayleigh"
+    },
+    "attributes": [],
+    "type": "vocal",
+    "attribute-ids": {},
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-values": {},
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "begin": null
+   },
+   {
+    "end": null,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-values": {},
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "begin": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Vula Malinga",
+     "country": "GB",
+     "sort-name": "Malinga, Vula",
+     "type": "Person",
+     "id": "3e9e2298-a143-4751-afe4-4708ca379bad"
+    },
+    "type": "vocal",
+    "attribute-ids": {},
+    "attributes": []
+   },
+   {
+    "artist": {
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Hal Ritson",
+     "sort-name": "Ritson, Hal",
+     "country": "GB",
+     "id": "dfa2a142-b55c-4dd6-b15d-9759a1de5651",
+     "type": "Person"
+    },
+    "attribute-ids": {},
+    "type": "vocal",
+    "attributes": [],
+    "end": null,
+    "attribute-values": {},
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "direction": "backward",
+    "target-type": "artist"
+   },
+   {
+    "attributes": [],
+    "type": "vocal",
+    "attribute-ids": {},
+    "artist": {
+     "sort-name": "Stockley, Miriam",
+     "country": "GB",
+     "id": "79817d41-9e0e-4cc0-8074-93075c9b2786",
+     "type": "Person",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Miriam Stockley"
+    },
+    "direction": "backward",
+    "target-type": "artist",
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "attribute-values": {},
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "end": null
+   },
+   {
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "begin": null,
+    "target-type": "work",
+    "direction": "forward",
+    "end": null,
+    "work": {
+     "disambiguation": "",
+     "language": "eng",
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "relations": [
+      {
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "direction": "backward",
+       "target-type": "artist",
+       "begin": null,
+       "target-credit": "Peter H. Brown",
+       "source-credit": "",
+       "ended": false,
+       "artist": {
+        "sort-name": "Brown, Peter",
+        "country": "US",
+        "id": "4c2cafdf-4261-4b3d-9858-5d1319dad6d7",
+        "type": "Person",
+        "disambiguation": "70s/80s Miami disco artist/songwriter, “Do Ya Wanna Get Funky With Me”",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Peter Brown"
+       },
+       "attributes": [],
+       "attribute-ids": {},
+       "type": "writer"
+      },
+      {
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Rod McKuen",
+        "country": "US",
+        "sort-name": "McKuen, Rod",
+        "type": "Person",
+        "id": "a12980dd-8cf1-4802-84e3-32c08560cf49"
+       },
+       "attributes": [],
+       "attribute-ids": {},
+       "type": "writer",
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attribute-values": {},
+       "end": null,
+       "direction": "backward",
+       "target-type": "artist",
+       "target-credit": "",
+       "ended": false,
+       "source-credit": "",
+       "begin": null
+      },
+      {
+       "type": "writer",
+       "attribute-ids": {},
+       "attributes": [],
+       "artist": {
+        "id": "81f4a6ef-7b50-4761-9a9e-6a165d0526cc",
+        "type": "Person",
+        "sort-name": "Rans, Robert",
+        "country": "US",
+        "name": "Robert Rans",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "source-credit": "",
+       "target-credit": "Robert S. Rans",
+       "ended": false,
+       "begin": null,
+       "target-type": "artist",
+       "direction": "backward",
+       "end": null,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attribute-values": {}
+      },
+      {
+       "attributes": [],
+       "attribute-ids": {},
+       "type": "writer",
+       "artist": {
+        "sort-name": "Rowlands, Tom",
+        "country": "GB",
+        "id": "40a1354c-206c-40db-a599-cfb94a1db71a",
+        "type": "Person",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Tom Rowlands"
+       },
+       "direction": "backward",
+       "target-type": "artist",
+       "target-credit": "",
+       "source-credit": "",
+       "ended": false,
+       "begin": null,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attribute-values": {},
+       "end": null
+      },
+      {
+       "attribute-ids": {},
+       "type": "writer",
+       "attributes": [],
+       "artist": {
+        "type": "Person",
+        "id": "d4d395f7-33bf-4906-8b31-0868608f2330",
+        "country": "GB",
+        "sort-name": "Simons, Ed",
+        "name": "Ed Simons",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "UK producer, of Chemical Brothers"
+       },
+       "begin": null,
+       "source-credit": "",
+       "target-credit": "",
+       "ended": false,
+       "target-type": "artist",
+       "direction": "backward",
+       "end": null,
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68"
+      }
+     ],
+     "attributes": [],
+     "iswcs": [
+      "T-926.945.713-8"
+     ],
+     "id": "c125311f-5438-48fc-b16f-6088ce38e8a7",
+     "type": "Song",
+     "languages": [
+      "eng"
+     ],
+     "title": "Got to Keep On"
+    },
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "type": "performance",
+    "attributes": []
+   }
+  ],
+  "video": false,
+  "first-release-date": "2019-02-01",
+  "aliases": [
+   {
+    "locale": null,
+    "ended": false,
+    "sort-name": "Got To Keep On",
+    "type": null,
+    "begin": null,
+    "type-id": null,
+    "name": "Got To Keep On",
+    "primary": null,
+    "end": null
+   }
+  ],
+  "id": "cd86979d-c387-4563-b827-838d5f821e1c",
+  "title": "Got to Keep On"
+ }
+}

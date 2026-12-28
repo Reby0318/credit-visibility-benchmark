@@ -1,0 +1,184 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/57f1c843-1c14-4f35-b864-34115a4cd278?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-27",
+ "reply": {
+  "length": 575306,
+  "disambiguation": "",
+  "isrcs": [
+   "QZR8K2523002"
+  ],
+  "relations": [
+   {
+    "attribute-values": {},
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "work": {
+     "disambiguation": "",
+     "language": "zxx",
+     "type-id": null,
+     "relations": [
+      {
+       "attributes": [],
+       "attribute-ids": {},
+       "type": "composer",
+       "artist": {
+        "name": "Chick Corea",
+        "disambiguation": "jazz pianist",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+        "type": "Person",
+        "sort-name": "Corea, Chick",
+        "country": "US"
+       },
+       "target-type": "artist",
+       "direction": "backward",
+       "source-credit": "",
+       "target-credit": "",
+       "ended": false,
+       "begin": null,
+       "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+       "attribute-values": {},
+       "end": null
+      },
+      {
+       "type": "wikidata",
+       "attribute-ids": {},
+       "url": {
+        "resource": "https://www.wikidata.org/wiki/Q30601025",
+        "id": "9512cc1f-08d5-43c1-b08e-c2ee8e8c2578"
+       },
+       "attributes": [],
+       "target-credit": "",
+       "ended": false,
+       "source-credit": "",
+       "begin": null,
+       "direction": "backward",
+       "target-type": "url",
+       "end": null,
+       "type-id": "587fdd8f-080e-46a9-97af-6425ebbcb3a2",
+       "attribute-values": {}
+      }
+     ],
+     "attributes": [],
+     "languages": [
+      "zxx"
+     ],
+     "title": "Windows",
+     "iswcs": [
+      "T-904.321.382-7"
+     ],
+     "id": "d2382b9b-2838-384f-b18a-30d5e416b1e8",
+     "type": null
+    },
+    "end": null,
+    "direction": "forward",
+    "target-type": "work",
+    "begin": null,
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "attributes": [
+     "live"
+    ],
+    "type": "performance",
+    "attribute-ids": {
+     "live": "70007db6-a8bc-46d7-a770-80e6a0bb551a"
+    }
+   }
+  ],
+  "artist-credit": [
+   {
+    "name": "Chick Corea",
+    "artist": {
+     "type": "Person",
+     "aliases": [
+      {
+       "primary": null,
+       "name": "Armando Anthony Corea",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "end": null,
+       "locale": null,
+       "type": "Legal name",
+       "begin": null,
+       "ended": false,
+       "sort-name": "Corea, Armando Anthony"
+      },
+      {
+       "locale": null,
+       "sort-name": "Corea, C.",
+       "ended": false,
+       "begin": null,
+       "type": null,
+       "type-id": null,
+       "primary": null,
+       "name": "C. Corea",
+       "end": null
+      },
+      {
+       "sort-name": "チック・コリア",
+       "ended": false,
+       "begin": null,
+       "type": "Artist name",
+       "locale": "ja",
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "チック・コリア",
+       "primary": true
+      }
+     ],
+     "id": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+     "sort-name": "Corea, Chick",
+     "country": "US",
+     "name": "Chick Corea",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "jazz pianist"
+    },
+    "joinphrase": ", "
+   },
+   {
+    "joinphrase": " & ",
+    "artist": {
+     "sort-name": "Blade, Brian",
+     "type": "Person",
+     "aliases": [
+      {
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "ブライアン・ブレイド",
+       "primary": true,
+       "sort-name": "ブライアン・ブレイド",
+       "ended": false,
+       "begin": null,
+       "type": "Artist name",
+       "locale": "ja"
+      }
+     ],
+     "id": "4d54e19b-f78d-4d2b-bdcd-a8d0348d6e6f",
+     "country": "US",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "US jazz drummer, composer, and session musician",
+     "name": "Brian Blade"
+    },
+    "name": "Brian Blade"
+   },
+   {
+    "artist": {
+     "sort-name": "McBride, Christian",
+     "type": "Person",
+     "id": "6035000d-b53b-4b01-b5a0-a7572c34e806",
+     "aliases": [],
+     "country": "US",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "American jazz bassist",
+     "name": "Christian McBride"
+    },
+    "joinphrase": "",
+    "name": "Christian McBride"
+   }
+  ],
+  "video": false,
+  "first-release-date": "2025-02-28",
+  "id": "57f1c843-1c14-4f35-b864-34115a4cd278",
+  "aliases": [],
+  "title": "Windows"
+ }
+}

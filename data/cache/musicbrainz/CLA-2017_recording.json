@@ -1,0 +1,531 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/8e729000-162a-4a9e-994d-7cd1183c0a03?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "video": false,
+  "artist-credit": [
+   {
+    "joinphrase": ", ",
+    "artist": {
+     "country": "US",
+     "type": "Orchestra",
+     "sort-name": "Boston Symphony Orchestra",
+     "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+     "disambiguation": "",
+     "aliases": [
+      {
+       "locale": null,
+       "ended": false,
+       "name": "BSO",
+       "begin": null,
+       "type": "Search hint",
+       "primary": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "end": null,
+       "sort-name": "BSO"
+      },
+      {
+       "begin": null,
+       "primary": null,
+       "type": null,
+       "end": null,
+       "type-id": null,
+       "sort-name": "Boston S O",
+       "ended": false,
+       "locale": null,
+       "name": "Boston S O"
+      },
+      {
+       "ended": false,
+       "locale": "fr",
+       "name": "Orchestre Symphonique de Boston",
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "sort-name": "Orchestre Symphonique de Boston",
+       "begin": null,
+       "primary": false,
+       "type": "Artist name"
+      },
+      {
+       "sort-name": "ボストン交響楽団",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null,
+       "type": "Artist name",
+       "primary": false,
+       "begin": null,
+       "name": "ボストン交響楽団",
+       "locale": "ja",
+       "ended": false
+      }
+     ],
+     "name": "Boston Symphony Orchestra",
+     "id": "6ed6a493-0300-428d-82da-91c62b4d50aa"
+    },
+    "name": "Boston Symphony Orchestra"
+   },
+   {
+    "artist": {
+     "country": "LV",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Nelsons, Andris",
+     "disambiguation": "conductor",
+     "aliases": [
+      {
+       "begin": null,
+       "primary": false,
+       "type": "Artist name",
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "sort-name": "ネルソンス, アンドリス",
+       "ended": false,
+       "locale": "ja",
+       "name": "アンドリス・ネルソンス"
+      },
+      {
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "sort-name": "ネルソンス",
+       "begin": null,
+       "primary": false,
+       "type": "Artist name",
+       "ended": false,
+       "locale": "ja",
+       "name": "ネルソンス"
+      }
+     ],
+     "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+     "name": "Andris Nelsons"
+    },
+    "name": "Andris Nelsons",
+    "joinphrase": ""
+   }
+  ],
+  "relations": [
+   {
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-type": "artist",
+    "attribute-values": {},
+    "direction": "backward",
+    "type": "conductor",
+    "attributes": [],
+    "begin": "2015-10",
+    "ended": true,
+    "target-credit": "",
+    "artist": {
+     "country": "LV",
+     "type": "Person",
+     "sort-name": "Nelsons, Andris",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "conductor",
+     "name": "Andris Nelsons",
+     "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874"
+    },
+    "type-id": "234670ce-5f22-4fd0-921b-ef1662695c5d",
+    "end": "2015-10"
+   },
+   {
+    "target-credit": "",
+    "ended": false,
+    "artist": {
+     "id": "1a90880f-5e85-418b-82d2-d4b1db37e544",
+     "name": "Tim Martyn",
+     "disambiguation": "engineer",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Martyn, Tim",
+     "country": "US",
+     "type": "Person"
+    },
+    "end": null,
+    "type-id": "40dff87a-e475-4aa6-b615-9935b564d756",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-type": "artist",
+    "attributes": [],
+    "type": "editor",
+    "begin": null,
+    "direction": "backward"
+   },
+   {
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-type": "artist",
+    "attribute-values": {},
+    "direction": "backward",
+    "attributes": [],
+    "type": "editor",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "artist": {
+     "disambiguation": "engineer",
+     "id": "a7d9c042-6105-48c1-ae35-1a333c3b50ae",
+     "name": "Nick Squire",
+     "country": null,
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Squire, Nick"
+    },
+    "end": null,
+    "type-id": "40dff87a-e475-4aa6-b615-9935b564d756"
+   },
+   {
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-type": "artist",
+    "type": "editor",
+    "attributes": [],
+    "begin": null,
+    "direction": "backward",
+    "target-credit": "",
+    "ended": false,
+    "artist": {
+     "type": "Person",
+     "country": null,
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Wolff, Robert",
+     "disambiguation": "engineer",
+     "id": "c496ca8a-f4e9-4a55-80c0-e786cf38de8a",
+     "name": "Robert Wolff"
+    },
+    "type-id": "40dff87a-e475-4aa6-b615-9935b564d756",
+    "end": null
+   },
+   {
+    "target-credit": "",
+    "ended": true,
+    "artist": {
+     "id": "20c815ea-96f7-4a0e-853a-f08d0c23b69c",
+     "name": "Shawn Murphy",
+     "disambiguation": "producer/engineer",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Murphy, Shawn",
+     "type": "Person",
+     "country": "US"
+    },
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "end": "2015-10",
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-type": "artist",
+    "type": "engineer",
+    "attributes": [],
+    "begin": "2015-10",
+    "direction": "backward"
+   },
+   {
+    "ended": false,
+    "target-credit": "",
+    "end": null,
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "artist": {
+     "type": "Person",
+     "country": null,
+     "sort-name": "Morin, John",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "engineer",
+     "name": "John Morin",
+     "id": "2d59d4a0-fc8d-4c7f-a056-a44a8ebcdeda"
+    },
+    "target-type": "artist",
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "source-credit": "",
+    "attribute-values": {},
+    "direction": "backward",
+    "begin": null,
+    "attributes": [
+     "assistant"
+    ],
+    "type": "engineer"
+   },
+   {
+    "ended": false,
+    "target-credit": "",
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "end": null,
+    "artist": {
+     "type": "Person",
+     "country": null,
+     "sort-name": "Watts, Joel",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "engineer",
+     "name": "Joel Watts",
+     "id": "362a10eb-63d9-4cf6-9abd-564b966f35f6"
+    },
+    "target-type": "artist",
+    "source-credit": "",
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "attribute-values": {},
+    "direction": "backward",
+    "begin": null,
+    "type": "engineer",
+    "attributes": [
+     "assistant"
+    ]
+   },
+   {
+    "ended": true,
+    "target-credit": "",
+    "end": "2015-10",
+    "type-id": "3b6616c5-88ba-4341-b4ee-81ce1e6d7ebb",
+    "artist": {
+     "disambiguation": "",
+     "name": "Boston Symphony Orchestra",
+     "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+     "type": "Orchestra",
+     "country": "US",
+     "sort-name": "Boston Symphony Orchestra",
+     "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5"
+    },
+    "target-type": "artist",
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "direction": "backward",
+    "begin": "2015-10",
+    "attributes": [],
+    "type": "performing orchestra"
+   },
+   {
+    "target-credit": "",
+    "ended": false,
+    "end": null,
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "artist": {
+     "country": "US",
+     "type": "Person",
+     "sort-name": "Murphy, Shawn",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "producer/engineer",
+     "name": "Shawn Murphy",
+     "id": "20c815ea-96f7-4a0e-853a-f08d0c23b69c"
+    },
+    "attribute-values": {},
+    "target-type": "artist",
+    "attribute-ids": {},
+    "source-credit": "",
+    "begin": null,
+    "attributes": [],
+    "type": "producer",
+    "direction": "backward"
+   },
+   {
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-type": "artist",
+    "attribute-values": {},
+    "direction": "backward",
+    "type": "recording",
+    "attributes": [],
+    "begin": "2015-10",
+    "ended": true,
+    "target-credit": "",
+    "artist": {
+     "id": "a7d9c042-6105-48c1-ae35-1a333c3b50ae",
+     "name": "Nick Squire",
+     "disambiguation": "engineer",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Squire, Nick",
+     "country": null,
+     "type": "Person"
+    },
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "end": "2015-10"
+   },
+   {
+    "target-credit": "",
+    "ended": false,
+    "end": null,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "attribute-values": {},
+    "target-type": "url",
+    "attribute-ids": {},
+    "source-credit": "",
+    "begin": null,
+    "attributes": [],
+    "type": "free streaming",
+    "url": {
+     "id": "85178ebc-680c-4a26-b891-cfd04a193f26",
+     "resource": "https://www.deezer.com/track/125524290"
+    },
+    "direction": "forward"
+   },
+   {
+    "direction": "forward",
+    "url": {
+     "id": "3214c0a3-5273-4e87-a4dc-c2bc714f4514",
+     "resource": "https://open.qobuz.com/track/31767011"
+    },
+    "type": "purchase for download",
+    "attributes": [],
+    "begin": null,
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-type": "url",
+    "attribute-values": {},
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "end": null,
+    "ended": false,
+    "target-credit": ""
+   },
+   {
+    "url": {
+     "id": "a9c35b6d-e251-4c0b-93cc-73f4fad105f0",
+     "resource": "https://tidal.com/track/60712824"
+    },
+    "direction": "forward",
+    "begin": null,
+    "attributes": [],
+    "type": "streaming",
+    "target-type": "url",
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "end": null,
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "ended": false,
+    "target-credit": ""
+   },
+   {
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {
+     "live": "70007db6-a8bc-46d7-a770-80e6a0bb551a"
+    },
+    "target-type": "work",
+    "type": "performance",
+    "attributes": [
+     "live"
+    ],
+    "begin": "2015-10",
+    "direction": "forward",
+    "work": {
+     "relations": [
+      {
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Shostakovich, Dmitri Dmitrievich",
+        "type": "Person",
+        "country": "RU",
+        "id": "519dd32e-8f30-4380-8826-7aa99169e1bb",
+        "name": "Дмитрий Дмитриевич Шостакович",
+        "disambiguation": "composer"
+       },
+       "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+       "end": "1945",
+       "ended": true,
+       "target-credit": "",
+       "direction": "backward",
+       "type": "composer",
+       "attributes": [],
+       "begin": "1945",
+       "source-credit": "",
+       "attribute-ids": {},
+       "target-type": "artist",
+       "attribute-values": {}
+      },
+      {
+       "target-credit": "",
+       "ended": false,
+       "type-id": "51975ed8-bbfa-486b-9f28-5947f4370299",
+       "end": null,
+       "attribute-values": {},
+       "target-type": "work",
+       "source-credit": "",
+       "attribute-ids": {},
+       "begin": null,
+       "type": "arrangement",
+       "attributes": [],
+       "work": {
+        "type-id": null,
+        "languages": [],
+        "title": "Symphony no. 9 in E-flat major, op. 70: I. Allegro",
+        "language": null,
+        "iswcs": [],
+        "type": null,
+        "attributes": [],
+        "id": "010cee9f-7f90-40a9-8da1-bed39d6db6c3",
+        "disambiguation": "for piano four hands, Shostakovich"
+       },
+       "direction": "forward"
+      },
+      {
+       "target-type": "work",
+       "source-credit": "",
+       "attribute-ids": {
+        "movement": "1d05bc4b-9884-4c9f-9f69-616f119047f3"
+       },
+       "attribute-values": {},
+       "work": {
+        "id": "8ac3d5b7-1f13-45fb-a0e6-512a92292a21",
+        "disambiguation": "",
+        "type-id": "174314aa-0aa4-30cf-96a6-50b281d8d208",
+        "languages": [],
+        "language": null,
+        "title": "Symphony no. 9 in E-flat major, op. 70",
+        "iswcs": [],
+        "type": "Symphony",
+        "attributes": []
+       },
+       "direction": "backward",
+       "ordering-key": 1,
+       "begin": null,
+       "type": "parts",
+       "attributes": [
+        "movement"
+       ],
+       "ended": false,
+       "target-credit": "",
+       "type-id": "ca8d3642-ce5f-49f8-91f2-125d72524e6a",
+       "end": null
+      }
+     ],
+     "type-id": null,
+     "languages": [
+      "zxx"
+     ],
+     "type": null,
+     "attributes": [],
+     "title": "Symphony no. 9 in E-flat major, op. 70: I. Allegro",
+     "language": "zxx",
+     "iswcs": [],
+     "id": "0475b1d4-81bc-3863-952c-d5b7308aab4c",
+     "disambiguation": ""
+    },
+    "target-credit": "",
+    "ended": true,
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "end": "2015-10"
+   }
+  ],
+  "first-release-date": "2016-05-27",
+  "title": "Symphony no. 9 in E‐flat major, op. 70: I. Allegro",
+  "id": "8e729000-162a-4a9e-994d-7cd1183c0a03",
+  "length": 322000,
+  "isrcs": [
+   "DEN961501771"
+  ],
+  "aliases": [
+   {
+    "begin": null,
+    "type": null,
+    "primary": null,
+    "type-id": null,
+    "end": null,
+    "sort-name": "Symphony no. 9 in E-flat major, op. 70: I. Allegro",
+    "locale": null,
+    "ended": false,
+    "name": "Symphony no. 9 in E-flat major, op. 70: I. Allegro"
+   }
+  ],
+  "disambiguation": ""
+ }
+}

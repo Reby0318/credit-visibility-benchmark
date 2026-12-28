@@ -1,0 +1,159 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/7bc840ea-575d-4e03-843a-02f2813f3a8c?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "first-release-date": "2019-02-22",
+  "video": false,
+  "title": "Sozinho",
+  "id": "7bc840ea-575d-4e03-843a-02f2813f3a8c",
+  "aliases": [],
+  "isrcs": [],
+  "disambiguation": "",
+  "length": 442000,
+  "relations": [
+   {
+    "attributes": [
+     "flugelhorn"
+    ],
+    "type": "instrument",
+    "attribute-credits": {},
+    "attribute-ids": {
+     "flugelhorn": "fd016966-658e-40db-8fe1-f2235fe1e9a3"
+    },
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Randy Brecker",
+     "country": "US",
+     "sort-name": "Brecker, Randy",
+     "type": "Person",
+     "id": "4244b5b1-9528-4f20-94cf-f2134e09b068"
+    },
+    "direction": "backward",
+    "target-type": "artist",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "end": null
+   },
+   {
+    "artist": {
+     "type": "Person",
+     "id": "1cc34e3c-350e-4864-948e-7b6d18cd202e",
+     "country": "DE",
+     "sort-name": "Sendecki, Vladislav",
+     "name": "Vladislav Sendecki",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": ""
+    },
+    "attributes": [
+     "piano"
+    ],
+    "attribute-credits": {},
+    "type": "instrument",
+    "attribute-ids": {
+     "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+    },
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false
+   }
+  ],
+  "artist-credit": [
+   {
+    "artist": {
+     "sort-name": "Brecker, Randy",
+     "id": "4244b5b1-9528-4f20-94cf-f2134e09b068",
+     "aliases": [
+      {
+       "end": null,
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "primary": null,
+       "name": "Randal Edward Brecker",
+       "sort-name": "Brecker, Randal Edward",
+       "ended": false,
+       "begin": null,
+       "type": "Legal name",
+       "locale": null
+      },
+      {
+       "locale": null,
+       "sort-name": "Randy Bracker",
+       "ended": false,
+       "begin": null,
+       "type": null,
+       "type-id": null,
+       "name": "Randy Bracker",
+       "primary": null,
+       "end": null
+      },
+      {
+       "end": null,
+       "type-id": null,
+       "primary": null,
+       "name": "Ronald E. Brecker",
+       "sort-name": "Ronald E. Brecker",
+       "ended": false,
+       "begin": null,
+       "type": null,
+       "locale": null
+      },
+      {
+       "locale": "ja",
+       "begin": null,
+       "type": "Artist name",
+       "sort-name": "ランディ・ブレッカー",
+       "ended": false,
+       "primary": true,
+       "name": "ランディ・ブレッカー",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null
+      }
+     ],
+     "type": "Person",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Randy Brecker",
+     "country": "US"
+    },
+    "joinphrase": " & ",
+    "name": "Randy Brecker"
+   },
+   {
+    "name": "NDR Bigband",
+    "joinphrase": "",
+    "artist": {
+     "name": "NDR Bigband",
+     "disambiguation": "",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "country": "DE",
+     "aliases": [
+      {
+       "end": null,
+       "primary": null,
+       "name": "NDR Big Band",
+       "type-id": null,
+       "begin": null,
+       "type": null,
+       "sort-name": "NDR Big Band",
+       "ended": false,
+       "locale": null
+      }
+     ],
+     "id": "7aa055bc-cd8e-4381-b40f-29ec8d70774e",
+     "type": "Group",
+     "sort-name": "NDR Bigband"
+    }
+   }
+  ]
+ }
+}

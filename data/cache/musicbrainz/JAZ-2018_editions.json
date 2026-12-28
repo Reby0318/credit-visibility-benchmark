@@ -1,0 +1,129 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=bf145fbc-ce7d-4adf-b456-b39cbff33653&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "release-count": 1,
+  "release-offset": 0,
+  "releases": [
+   {
+    "release-events": [
+     {
+      "date": "2017",
+      "area": {
+       "sort-name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "type-id": null,
+       "name": "United States"
+      }
+     }
+    ],
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "cover-art-archive": {
+     "front": true,
+     "darkened": false,
+     "back": true,
+     "count": 4,
+     "artwork": true
+    },
+    "title": "Live @ Ronnie Scott's",
+    "barcode": "700261457000",
+    "asin": null,
+    "packaging": "Cardboard/Paper Sleeve",
+    "date": "2017",
+    "relations": [
+     {
+      "end": null,
+      "attribute-values": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "direction": "forward",
+      "target-type": "url",
+      "type": "discogs",
+      "attribute-ids": {},
+      "url": {
+       "id": "34493595-1f62-483c-8cad-a6482ef60f96",
+       "resource": "https://www.discogs.com/release/10816923"
+      },
+      "attributes": []
+     }
+    ],
+    "release-group": {
+     "first-release-date": "2017",
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ],
+     "id": "5da3258e-d05e-4728-a780-6e396cba6399",
+     "primary-type": "Album",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Live @ Ronnie Scott's",
+     "disambiguation": "",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "name": "John McLaughlin and the 4th Dimension",
+        "disambiguation": "",
+        "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+        "id": "f0ba8aac-bd00-455e-8a9a-bdca6da99a96",
+        "type": "Group",
+        "sort-name": "McLaughlin, John and The 4th Dimension",
+        "country": null
+       },
+       "name": "John McLaughlin and the 4th Dimension"
+      }
+     ],
+     "secondary-types": [
+      "Live"
+     ]
+    },
+    "label-info": [
+     {
+      "catalog-number": "ABLX 058",
+      "label": {
+       "type": null,
+       "id": "6c6c3bbb-76aa-4260-b842-f04936573c71",
+       "label-code": null,
+       "sort-name": "Abstract Logix",
+       "name": "Abstract Logix",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "quality": "normal",
+    "id": "3c300f3e-0337-4b0d-945e-ac54c90bc49e",
+    "disambiguation": "",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "country": "US",
+    "artist-credit": [
+     {
+      "name": "John McLaughlin and the 4th Dimension",
+      "artist": {
+       "sort-name": "McLaughlin, John and The 4th Dimension",
+       "country": null,
+       "id": "f0ba8aac-bd00-455e-8a9a-bdca6da99a96",
+       "type": "Group",
+       "disambiguation": "",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "John McLaughlin and the 4th Dimension"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   }
+  ]
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/b72a588a-c215-4551-998f-1fc931d6a0f7?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "artist-credit": [
+   {
+    "artist": {
+     "aliases": [],
+     "sort-name": "New York Youth Symphony",
+     "country": null,
+     "type": "Orchestra",
+     "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+     "disambiguation": "",
+     "name": "New York Youth Symphony",
+     "id": "c65eff51-6de6-415e-90d6-c0ceb6c38d52"
+    },
+    "name": "New York Youth Symphony",
+    "joinphrase": ", "
+   },
+   {
+    "name": "Michael Repper",
+    "joinphrase": "",
+    "artist": {
+     "aliases": [],
+     "country": "US",
+     "sort-name": "Repper, Michael",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "conductor",
+     "name": "Michael Repper",
+     "id": "32f7c5b4-ae2c-419d-b5ea-11c8f59663b5"
+    }
+   }
+  ],
+  "id": "b72a588a-c215-4551-998f-1fc931d6a0f7",
+  "isrcs": [],
+  "video": false,
+  "aliases": [],
+  "first-release-date": "2022-05",
+  "disambiguation": "",
+  "relations": [
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "attribute-values": {},
+    "artist": {
+     "name": "Michael Repper",
+     "id": "32f7c5b4-ae2c-419d-b5ea-11c8f59663b5",
+     "disambiguation": "conductor",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "US",
+     "sort-name": "Repper, Michael"
+    },
+    "attribute-ids": {},
+    "begin": "2020-11-15",
+    "end": "2020-11-18",
+    "target-credit": "",
+    "source-credit": "",
+    "type": "conductor",
+    "type-id": "234670ce-5f22-4fd0-921b-ef1662695c5d",
+    "ended": true,
+    "attributes": []
+   },
+   {
+    "attribute-values": {},
+    "artist": {
+     "country": null,
+     "sort-name": "New York Youth Symphony",
+     "type": "Orchestra",
+     "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+     "disambiguation": "",
+     "name": "New York Youth Symphony",
+     "id": "c65eff51-6de6-415e-90d6-c0ceb6c38d52"
+    },
+    "attribute-ids": {},
+    "direction": "backward",
+    "target-type": "artist",
+    "type-id": "3b6616c5-88ba-4341-b4ee-81ce1e6d7ebb",
+    "ended": true,
+    "type": "performing orchestra",
+    "attributes": [],
+    "source-credit": "",
+    "target-credit": "",
+    "end": "2020-11-18",
+    "begin": "2020-11-15"
+   },
+   {
+    "attributes": [],
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "ended": true,
+    "type": "performance",
+    "source-credit": "",
+    "target-credit": "",
+    "end": "2020-11-18",
+    "begin": "2020-11-15",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "direction": "forward",
+    "target-type": "work",
+    "work": {
+     "iswcs": [],
+     "id": "7f321e7c-c745-40a4-880d-551d1cf1adc1",
+     "attributes": [],
+     "language": "zxx",
+     "languages": [
+      "zxx"
+     ],
+     "type-id": null,
+     "type": null,
+     "disambiguation": "",
+     "relations": [
+      {
+       "type": "composer",
+       "ended": true,
+       "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+       "attributes": [],
+       "target-credit": "",
+       "source-credit": "",
+       "end": "1932",
+       "begin": "1932",
+       "attribute-values": {},
+       "attribute-ids": {},
+       "artist": {
+        "disambiguation": "American composer",
+        "name": "Florence Price",
+        "id": "b8f27069-283c-4a2d-979a-7ee9e0b49c75",
+        "country": "US",
+        "sort-name": "Price, Florence",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "target-type": "artist",
+       "direction": "backward"
+      },
+      {
+       "target-type": "work",
+       "direction": "backward",
+       "work": {
+        "disambiguation": "",
+        "title": "Ethiopia's Shadow in America",
+        "attributes": [],
+        "language": null,
+        "languages": [],
+        "type-id": null,
+        "type": null,
+        "iswcs": [],
+        "id": "8d96b789-6974-43e4-a8bf-2d5d90f1ffca"
+       },
+       "attribute-ids": {
+        "movement": "1d05bc4b-9884-4c9f-9f69-616f119047f3"
+       },
+       "attribute-values": {},
+       "ordering-key": 1,
+       "target-credit": "",
+       "source-credit": "",
+       "attributes": [
+        "movement"
+       ],
+       "type": "parts",
+       "type-id": "ca8d3642-ce5f-49f8-91f2-125d72524e6a",
+       "ended": false,
+       "begin": null,
+       "end": null
+      }
+     ],
+     "title": "Ethiopia's Shadow in America: I. The Arrival of the Negro in America when first brought here as a slave. Introduction and Allegretto"
+    }
+   }
+  ],
+  "title": "Ethiopia's Shadow in America: I. The Arrival of the Negro in America When First Brought Here as a Slave",
+  "length": 442000
+ }
+}

@@ -1,0 +1,7392 @@
+{
+ "url": "https://query.wikidata.org/sparql",
+ "fetched": "2026-12-27",
+ "reply": {
+  "head": {
+   "vars": [
+    "track",
+    "via",
+    "item",
+    "field",
+    "v",
+    "vLabel"
+   ]
+  },
+  "results": {
+   "bindings": [
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23013594"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q48774228"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Andrew Taggart"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23013594"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q48774228"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Andrew Taggart"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q29352319"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q65658838"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Asheton Hogan"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2026"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q135228091"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USUG12408493"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USUG12408493"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q139831467"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23215"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Adele"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q135327619"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USUM72403305"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USUM72403305"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q21062557"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Nineteen85"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q21062557"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Nineteen85"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q132535150"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q6397201"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kevin Parker"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q57531726"
+     },
+     "v": {
+      "type": "literal",
+      "value": "GBBKS1500214"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "GBBKS1500214"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131673045"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USSM12206234"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USSM12206234"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q29352319"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q61830903"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Anthony Tiffith"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q65658996"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USUM71703085"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USUM71703085"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q29352319"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q6849262"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Mike WiLL Made-It"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q65658996"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q6849262"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Mike WiLL Made-It"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q100890920"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Mitch Rowland"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q100890920"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Mitch Rowland"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q142441215"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USRC11901973"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USRC11901973"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q100891829"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USSM11912587"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USSM11912587"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q29352319"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q65658838"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Asheton Hogan"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2022"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q104774451"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q16733381"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Dan Nigro"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q139831467"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23215"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Adele"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23013594"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7721993"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "The Chainsmokers"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23013594"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7721993"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "The Chainsmokers"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125778683"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q61953712"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Sounwave"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125778683"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q61953712"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Sounwave"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q132535150"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q6397201"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kevin Parker"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q132535150"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3098765"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Gaspard Augé"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q57531726"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1544942"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Greg Kurstin"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125778683"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130798"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kendrick Lamar"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125778683"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130798"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kendrick Lamar"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q132535150"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3570835"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Xavier de Rosnay"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q89019004"
+     },
+     "v": {
+      "type": "literal",
+      "value": "QMCE32000097"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "QMCE32000097"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q100890920"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Mitch Rowland"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q100890920"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Mitch Rowland"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q21062557"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Nineteen85"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2022"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q139824580"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q63243883"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Olivia Rodrigo"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q112654939"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q36153"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "mul",
+      "type": "literal",
+      "value": "Beyoncé"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USCM51500238"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USCM51500238"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q112654939"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q36153"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "mul",
+      "type": "literal",
+      "value": "Beyoncé"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2026"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131340064"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q151304"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Jack Antonoff"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130541271"
+     },
+     "v": {
+      "type": "literal",
+      "value": "FR8EU2300010"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "FR8EU2300010"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q132535150"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3098765"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Gaspard Augé"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q132535150"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3570835"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Xavier de Rosnay"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2022"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q136328104"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USUM72116263"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USUM72116263"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q369470"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Timmy Thomas"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q29352319"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130798"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kendrick Lamar"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2026"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q135228091"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USUG12408493"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USUG12408493"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125450571"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USUM72403305"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USUM72403305"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q27765745"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q26923452"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "mul",
+      "type": "literal",
+      "value": "BloodPop"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q28132505"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1293563"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Steve Mac"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q28132505"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1293563"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Steve Mac"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131673045"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USSM12206234"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USSM12206234"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USCM51500238"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USCM51500238"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q65658996"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USUM71703085"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USUM71703085"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USCM51500238"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USCM51500238"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q21062557"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Nineteen85"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q100891829"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USSM11912587"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USSM11912587"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q29352319"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130798"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kendrick Lamar"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3626966"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Harry Styles"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3626966"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Harry Styles"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "JAZ-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q671197"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q206181"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Hank Williams"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q369470"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Timmy Thomas"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q369470"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Timmy Thomas"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q57531726"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1544942"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Greg Kurstin"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2024"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q115945493"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q4235"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Miley"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2024"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q115945493"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q4235"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Miley"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q28132505"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q47447"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ed Sheeran"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q28132505"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q47447"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ed Sheeran"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125450571"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USUM72403305"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USUM72403305"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q112654939"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q2026379"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Christopher Stewart"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q112654939"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q2026379"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Christopher Stewart"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23013594"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q26785344"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Scott Harris"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23013594"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q26785344"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Scott Harris"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2020"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q66126425"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q16232225"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Lizzo"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3626966"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Harry Styles"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3626966"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Harry Styles"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "JAZ-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q671197"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q206181"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Hank Williams"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q21062557"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Nineteen85"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q21062557"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Nineteen85"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q33240"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Drake"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q56570915"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q533781"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Diplo"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USCM51500238"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USCM51500238"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q56570915"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q533781"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Diplo"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23013594"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q22314878"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Emily Warren"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q30122141"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Tyler Johnson"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23013594"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q22314878"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Emily Warren"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q30122141"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Tyler Johnson"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q29352319"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q6849262"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Mike WiLL Made-It"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130541271"
+     },
+     "v": {
+      "type": "literal",
+      "value": "FR8EU2300010"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "FR8EU2300010"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125778683"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130530939"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Sean Momberger"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125778683"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130530939"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Sean Momberger"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131609881"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USSM12105970"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USSM12105970"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2022"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q136328104"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USUM72116263"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USUM72116263"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q369470"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Timmy Thomas"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q139831467"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1544942"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Greg Kurstin"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q47915404"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q2669601"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Boi-1da"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q30122141"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Tyler Johnson"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q30122141"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Tyler Johnson"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q29352319"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q6849262"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Mike WiLL Made-It"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q33240"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Drake"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q33240"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Drake"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q135327619"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USUM72403305"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USUM72403305"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q6404493"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kid Harpoon"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q6404493"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kid Harpoon"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q21062557"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Nineteen85"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q57531726"
+     },
+     "v": {
+      "type": "literal",
+      "value": "GBBKS1500214"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "GBBKS1500214"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2026"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131340064"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130798"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kendrick Lamar"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q112654939"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q351055"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "mul",
+      "type": "literal",
+      "value": "The-Dream"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q112654939"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q351055"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "mul",
+      "type": "literal",
+      "value": "The-Dream"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2022"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q139824580"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q16733381"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Dan Nigro"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125778683"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q15941115"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Mustard"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125778683"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q15941115"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Mustard"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q112654939"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q36153"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "mul",
+      "type": "literal",
+      "value": "Beyoncé"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q112654939"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q36153"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "mul",
+      "type": "literal",
+      "value": "Beyoncé"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q65658996"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q6849262"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Mike WiLL Made-It"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q139831467"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1544942"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Greg Kurstin"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108805763"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23215"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Adele"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108805763"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23215"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Adele"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q6404493"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kid Harpoon"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q6404493"
+     },
+     "field": {
+      "type": "literal",
+      "value": "composer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kid Harpoon"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q33240"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Drake"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q21062557"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Nineteen85"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131609881"
+     },
+     "v": {
+      "type": "literal",
+      "value": "USSM12105970"
+     },
+     "field": {
+      "type": "literal",
+      "value": "isrc"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "USSM12105970"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108805763"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1544942"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Greg Kurstin"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108805763"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1544942"
+     },
+     "field": {
+      "type": "literal",
+      "value": "producer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Greg Kurstin"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q29352319"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q61830903"
+     },
+     "field": {
+      "type": "literal",
+      "value": "lyricist"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Anthony Tiffith"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2020"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q66126425"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q151892"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ariana Grande"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q56570915"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q21914464"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "mul",
+      "type": "literal",
+      "value": "Dua Lipa"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q56570915"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q21914464"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "mul",
+      "type": "literal",
+      "value": "Dua Lipa"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q100891829"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3626966"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Harry Styles"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23013594"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q21005558"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Daya"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23013594"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q21005558"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Daya"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3626966"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Harry Styles"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3626966"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Harry Styles"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "JAZ-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q671197"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q206181"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Hank Williams"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q47482898"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q33240"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Drake"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q47915404"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q33240"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Drake"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2024"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q115945493"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q4235"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Miley"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2024"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q115945493"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q4235"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Miley"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q28132505"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q47447"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ed Sheeran"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q28132505"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q47447"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ed Sheeran"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q100892779"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3626966"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Harry Styles"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q135327619"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7396400"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Sabrina Carpenter"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131673045"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q36153"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "mul",
+      "type": "literal",
+      "value": "Beyoncé"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2020"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q66126425"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q16232225"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Lizzo"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2026"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q135228091"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130798"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kendrick Lamar"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q33240"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Drake"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2022"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q136328104"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q15935"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kanye West"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23013594"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7721993"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "The Chainsmokers"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23013594"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7721993"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "The Chainsmokers"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2026"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131340064"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131374668"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Lefty Gunplay"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q100891829"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3626966"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Harry Styles"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q56570915"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q56651581"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Silk City"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q33240"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Drake"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q56570915"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q56651581"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Silk City"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q33240"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Drake"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2026"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131340064"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130798"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kendrick Lamar"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q112654939"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q36153"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "mul",
+      "type": "literal",
+      "value": "Beyoncé"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q112654939"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q36153"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "mul",
+      "type": "literal",
+      "value": "Beyoncé"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q89019004"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q59268408"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Megan Thee Stallion"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108805763"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23215"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Adele"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108805763"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23215"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Adele"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131609881"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23215"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Adele"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q135327619"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7396400"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Sabrina Carpenter"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131673045"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q36153"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "mul",
+      "type": "literal",
+      "value": "Beyoncé"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130541271"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q9619"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Tame Impala"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q27765745"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19848"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "mul",
+      "type": "literal",
+      "value": "Lady Gaga"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2026"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q135228091"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130798"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kendrick Lamar"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q33240"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Drake"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2022"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q136328104"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q15935"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kanye West"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130541271"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q329178"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Justice"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2020"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q65034919"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q16232225"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Lizzo"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2020"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q65034919"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q16232225"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Lizzo"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q65658996"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130798"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kendrick Lamar"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q57531726"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23215"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Adele"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "JAZ-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q671197"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q65554675"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Hank Williams With His Drifting Cowboys"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q142441215"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q17153342"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kaytranada"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2026"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131562068"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q115869427"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "mul",
+      "type": "literal",
+      "value": "Lola Young"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q142441215"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19004484"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kali Uchis"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2022"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q104774451"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q63243883"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Olivia Rodrigo"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q111935328"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130798"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kendrick Lamar"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q65658961"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130798"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kendrick Lamar"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125450571"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7396400"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Sabrina Carpenter"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131609881"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23215"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Adele"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125778683"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130798"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kendrick Lamar"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125778683"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130798"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kendrick Lamar"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130541271"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q9619"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Tame Impala"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130541271"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q329178"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Justice"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q57836536"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23215"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Adele"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q29352319"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130798"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kendrick Lamar"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q65658996"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q130798"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kendrick Lamar"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125450571"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7396400"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Sabrina Carpenter"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q57531726"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23215"
+     },
+     "field": {
+      "type": "literal",
+      "value": "performer"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Adele"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q57836536"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2015-10-23T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2015-10-23T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q47915404"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1070152"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Young Money Entertainment"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2024"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q115945493"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q183387"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Columbia Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2024"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q115945493"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q183387"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Columbia Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125450571"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q155152"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Polydor Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125450571"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2024-04-11T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2024-04-11T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1047366"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Cash Money Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125450571"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q190585"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Island Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q56570915"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q183387"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Columbia Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q56570915"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q183387"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Columbia Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q112654939"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q183387"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Columbia Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q112654939"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q183387"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Columbia Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2020"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q65034919"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2017-01-01T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2017-01-01T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2020"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q65034919"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2017-01-01T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2017-01-01T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125778683"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2024-05-04T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2024-05-04T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125778683"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2024-05-04T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2024-05-04T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q47482898"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q16070339"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "OVO Sound"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q28132505"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2017-01-06T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2017-01-06T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P4404"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2015-07-31T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2015-07-31T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q28132505"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2017-01-06T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2017-01-06T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125778683"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q231694"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Interscope Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125778683"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q231694"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Interscope Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1047366"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Cash Money Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1047366"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Cash Money Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2020"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q66126425"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q202440"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Atlantic Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q89019004"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2020-04-07T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2020-04-07T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2026"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131562068"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q190585"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Island Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2026"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131562068"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2024-05-30T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2024-05-30T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q89019004"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q16206954"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "300 Entertainment"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2015-07-31T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2015-07-31T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2015-07-31T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2015-07-31T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q27765745"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q231694"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Interscope Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q112654939"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7138835"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Parkwood Entertainment"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q112654939"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7138835"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Parkwood Entertainment"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23013594"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q183387"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Columbia Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23013594"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q183387"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Columbia Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1047366"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Cash Money Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108805763"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q183387"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Columbia Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108805763"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q183387"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Columbia Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2019-11-17T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2019-11-17T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2019-11-17T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2019-11-17T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q183387"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Columbia Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q75219631"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q183387"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Columbia Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23013594"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2016-02-05T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2016-02-05T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q23013594"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2016-02-05T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2016-02-05T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2022"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q104774451"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q212699"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Geffen Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2020"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q66126425"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2016-01-01T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2016-01-01T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2022"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q104774451"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q231694"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Interscope Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q20992398"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2015-07-31T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2015-07-31T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q65658961"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2017-03-30T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2017-03-30T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q100892779"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2019-12-06T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2019-12-06T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q100892779"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q183387"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Columbia Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q47482898"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2018-01-19T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2018-01-19T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q47915404"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2018-01-19T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2018-01-19T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2024"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q115945493"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2023-01-12T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2023-01-12T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2024"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q115945493"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2023-01-12T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2023-01-12T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q56570915"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2018-01-01T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2018-01-01T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q56570915"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2018-01-01T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2018-01-01T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2020"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q65034919"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q202440"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Atlantic Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2020"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q65034919"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q202440"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Atlantic Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q111935328"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2022-05-08T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2022-05-08T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q142441215"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2019-01-01T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2019-01-01T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q112654939"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2022-06-21T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2022-06-21T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q112654939"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2022-06-21T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2022-06-21T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q29352319"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2017-03-30T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2017-03-30T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2022"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q104774451"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2021-01-08T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2021-01-08T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q28132505"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q202440"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Atlantic Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q28132505"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q202440"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Atlantic Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "JAZ-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q671197"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "1949-01-01T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "1949-01-01T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2017"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q57836536"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1123947"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "XL Recordings"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108805763"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2021-10-15T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2021-10-15T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2023"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108805763"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2021-10-15T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2021-10-15T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "HIP-2026"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q131340064"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2024-11-22T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2024-11-22T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2019"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q27765745"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2017-12-22T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2017-12-22T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125450571"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q155152"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Polydor Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125450571"
+     },
+     "v": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "type": "literal",
+      "value": "2024-04-11T00:00:00Z"
+     },
+     "field": {
+      "type": "literal",
+      "value": "date"
+     },
+     "vLabel": {
+      "type": "literal",
+      "value": "2024-04-11T00:00:00Z"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q28132505"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1998195"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Asylum Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2018"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P435"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q28132505"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1998195"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Asylum Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "POP-2025"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P436"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q125450571"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q190585"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Island Records"
+     }
+    },
+    {
+     "track": {
+      "type": "literal",
+      "value": "ELE-2021"
+     },
+     "via": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/prop/direct/P1243"
+     },
+     "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q142441215"
+     },
+     "v": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q202585"
+     },
+     "field": {
+      "type": "literal",
+      "value": "label"
+     },
+     "vLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "RCA Records"
+     }
+    }
+   ]
+  }
+ }
+}

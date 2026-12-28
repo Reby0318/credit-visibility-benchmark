@@ -1,0 +1,390 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/4d4219b0-cd63-4d14-80df-cf0404fdb9a7?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "relations": [
+   {
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "mix",
+    "artist": {
+     "type": "Person",
+     "id": "dd7d3ac3-3e51-44b6-8491-496d6c34fa7d",
+     "country": null,
+     "sort-name": "Chhim, Maddox",
+     "name": "Maddox Chhim",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": ""
+    },
+    "target-type": "artist",
+    "direction": "backward",
+    "target-credit": "Maddox “MaddMix” Chhim",
+    "source-credit": "",
+    "ended": false,
+    "begin": null,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "attribute-values": {},
+    "end": null
+   },
+   {
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "begin": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "end": null,
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "attribute-values": {},
+    "type": "producer",
+    "attribute-ids": {},
+    "attributes": [],
+    "artist": {
+     "id": "4e5017d4-874d-48ee-84f0-d535d17a010f",
+     "type": "Person",
+     "sort-name": "Dahi, DJ",
+     "country": "US",
+     "name": "DJ Dahi",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    }
+   },
+   {
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "begin": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "attribute-values": {},
+    "attribute-ids": {
+     "co": "ac6f6b4c-a4ec-4483-a04e-9f425a914573"
+    },
+    "type": "producer",
+    "attributes": [
+     "co"
+    ],
+    "artist": {
+     "id": "69d9745d-391f-474b-a2d3-9bfa571edb25",
+     "type": "Person",
+     "sort-name": "White, J",
+     "country": null,
+     "name": "J White",
+     "disambiguation": "producer",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    }
+   },
+   {
+    "artist": {
+     "id": "b57ffd7f-ac19-4be6-b57e-ea84e80b5f20",
+     "type": "Person",
+     "sort-name": "Attkisson, Mac",
+     "country": null,
+     "name": "Mac Attkisson",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "type": "recording",
+    "attribute-ids": {},
+    "attributes": [],
+    "end": null,
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "attribute-values": {},
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "begin": null,
+    "target-type": "artist",
+    "direction": "backward"
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "begin": null,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-values": {},
+    "end": null,
+    "attributes": [],
+    "type": "vocal",
+    "attribute-ids": {},
+    "artist": {
+     "country": "US",
+     "sort-name": "21 Savage",
+     "type": "Person",
+     "id": "37b2cb82-ef79-4d46-a184-a549450aa231",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "21 Savage"
+    }
+   },
+   {
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "US rapper & producer",
+     "name": "J. Cole",
+     "country": "US",
+     "sort-name": "Cole, J.",
+     "type": "Person",
+     "id": "875203e1-8e58-4b86-8dcb-7190faf411c5"
+    },
+    "type": "vocal",
+    "attribute-ids": {},
+    "attributes": [],
+    "end": null,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-values": {},
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "begin": null,
+    "direction": "backward",
+    "target-type": "artist"
+   },
+   {
+    "attribute-ids": {},
+    "type": "performance",
+    "attributes": [],
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "begin": null,
+    "target-type": "work",
+    "direction": "forward",
+    "end": null,
+    "work": {
+     "relations": [
+      {
+       "begin": null,
+       "target-credit": "Shayaa Joseph",
+       "ended": false,
+       "source-credit": "",
+       "target-type": "artist",
+       "direction": "backward",
+       "end": null,
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "type": "writer",
+       "attribute-ids": {},
+       "attributes": [],
+       "artist": {
+        "name": "21 Savage",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "37b2cb82-ef79-4d46-a184-a549450aa231",
+        "type": "Person",
+        "sort-name": "21 Savage",
+        "country": "US"
+       }
+      },
+      {
+       "artist": {
+        "name": "J. Cole",
+        "disambiguation": "US rapper & producer",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "875203e1-8e58-4b86-8dcb-7190faf411c5",
+        "type": "Person",
+        "sort-name": "Cole, J.",
+        "country": "US"
+       },
+       "attributes": [],
+       "type": "writer",
+       "attribute-ids": {},
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "direction": "backward",
+       "target-type": "artist",
+       "begin": null,
+       "target-credit": "Jermaine Cole",
+       "source-credit": "",
+       "ended": false
+      },
+      {
+       "artist": {
+        "sort-name": "Dahi, DJ",
+        "country": "US",
+        "id": "4e5017d4-874d-48ee-84f0-d535d17a010f",
+        "type": "Person",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "DJ Dahi"
+       },
+       "attributes": [],
+       "attribute-ids": {},
+       "type": "writer",
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "direction": "backward",
+       "target-type": "artist",
+       "begin": null,
+       "target-credit": "Dacoury Natche",
+       "ended": false,
+       "source-credit": ""
+      },
+      {
+       "end": null,
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "begin": null,
+       "ended": false,
+       "target-credit": "Anthony White",
+       "source-credit": "",
+       "target-type": "artist",
+       "direction": "backward",
+       "artist": {
+        "country": null,
+        "sort-name": "White, J",
+        "type": "Person",
+        "id": "69d9745d-391f-474b-a2d3-9bfa571edb25",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "producer",
+        "name": "J White"
+       },
+       "type": "writer",
+       "attribute-ids": {},
+       "attributes": []
+      },
+      {
+       "type": "writer",
+       "attribute-ids": {},
+       "attributes": [],
+       "artist": {
+        "id": "a5c1efa0-5a74-40f5-bce8-9792b9e04339",
+        "type": "Person",
+        "sort-name": "Young, Shelia",
+        "country": null,
+        "name": "Shelia Young",
+        "disambiguation": "songwriter",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "begin": null,
+       "target-credit": "",
+       "ended": false,
+       "source-credit": "",
+       "target-type": "artist",
+       "direction": "backward",
+       "end": null,
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68"
+      },
+      {
+       "attributes": [],
+       "attribute-ids": {},
+       "type": "lyrical quotation",
+       "work": {
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "language": null,
+        "disambiguation": "",
+        "attributes": [],
+        "title": "Shabang",
+        "languages": [],
+        "type": "Song",
+        "id": "d3910080-928a-4a9a-8a0e-839e22cdde4b",
+        "iswcs": []
+       },
+       "type-id": "c8283596-6f1f-42db-be9c-def66d387e78",
+       "attribute-values": {},
+       "end": null,
+       "direction": "backward",
+       "target-type": "work",
+       "target-credit": "",
+       "ended": false,
+       "source-credit": "",
+       "begin": null
+      }
+     ],
+     "disambiguation": "",
+     "language": "eng",
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "languages": [
+      "eng"
+     ],
+     "title": "a lot",
+     "id": "54ce5e07-2aca-4578-83d8-5a41a7b2f434",
+     "iswcs": [],
+     "type": "Song",
+     "attributes": []
+    },
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "attribute-values": {}
+   }
+  ],
+  "artist-credit": [
+   {
+    "joinphrase": "",
+    "artist": {
+     "type": "Person",
+     "id": "37b2cb82-ef79-4d46-a184-a549450aa231",
+     "aliases": [
+      {
+       "end": null,
+       "primary": null,
+       "name": "Shayaa Abraham‐Joseph",
+       "type-id": null,
+       "begin": null,
+       "type": null,
+       "sort-name": "Abraham‐Joseph, Shayaa",
+       "ended": false,
+       "locale": null
+      },
+      {
+       "sort-name": "Abraham‐Joseph, Shayaa Bin",
+       "ended": false,
+       "begin": null,
+       "type": null,
+       "locale": null,
+       "end": null,
+       "type-id": null,
+       "primary": null,
+       "name": "Shayaa Bin Abraham‐Joseph"
+      },
+      {
+       "type-id": null,
+       "primary": null,
+       "name": "Shéyaa Bin Abraham-Joseph",
+       "end": null,
+       "locale": null,
+       "sort-name": "Abraham-Joseph, Shéyaa Bin",
+       "ended": false,
+       "begin": null,
+       "type": null
+      },
+      {
+       "ended": false,
+       "sort-name": "Abraham‐Joseph, Shéyaa Bin",
+       "type": "Legal name",
+       "begin": null,
+       "locale": null,
+       "end": null,
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "primary": null,
+       "name": "Shéyaa Bin Abraham‐Joseph"
+      }
+     ],
+     "sort-name": "21 Savage",
+     "name": "21 Savage",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "country": "US"
+    },
+    "name": "21 Savage"
+   }
+  ],
+  "length": 288624,
+  "disambiguation": "explicit",
+  "isrcs": [
+   "QZ45A1700126"
+  ],
+  "title": "a lot",
+  "aliases": [],
+  "id": "4d4219b0-cd63-4d14-80df-cf0404fdb9a7",
+  "first-release-date": "2018-12-21",
+  "video": false
+ }
+}

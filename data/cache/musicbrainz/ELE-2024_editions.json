@@ -1,0 +1,5913 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=f68c991f-530b-467c-b417-f87143abaa7e&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-27",
+ "reply": {
+  "release-offset": 0,
+  "release-count": 34,
+  "releases": [
+   {
+    "cover-art-archive": {
+     "artwork": true,
+     "count": 2,
+     "front": true,
+     "back": false,
+     "darkened": false
+    },
+    "barcode": "",
+    "asin": null,
+    "title": "Mastermix: Pro Disc 272",
+    "status-id": "518ffc83-5cde-34df-8627-81bff5093d92",
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "type": "Other",
+        "country": null,
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "disambiguation": "add compilations to this artist",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "title": "Mastermix: Pro Disc 272",
+     "first-release-date": "2023",
+     "primary-type": "Album",
+     "id": "06b6a9b2-d311-4d37-a16d-3605e6bf5a18",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": ""
+    },
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "United Kingdom",
+       "name": "United Kingdom",
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "type-id": null,
+       "type": null,
+       "disambiguation": ""
+      },
+      "date": "2023"
+     }
+    ],
+    "status": "Promotion",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Other",
+       "country": null,
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "disambiguation": "add compilations to this artist",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists"
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "relations": [
+     {
+      "url": {
+       "id": "eba199bc-97ab-4311-b3ea-2845609f97c1",
+       "resource": "https://mastermixdj.com/product/pro-disc-272/"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "ended": false,
+      "target-credit": ""
+     }
+    ],
+    "date": "2023",
+    "label-info": [
+     {
+      "catalog-number": "CD1858",
+      "label": {
+       "type": "Reissue Production",
+       "disambiguation": "UK promotional remix service",
+       "sort-name": "Music Factory",
+       "name": "Music Factory",
+       "label-code": null,
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c",
+       "id": "8e0090e8-9081-4797-a386-990040f0accf"
+      }
+     }
+    ],
+    "quality": "normal",
+    "country": "GB",
+    "id": "10a793f6-d068-4627-8257-c7222955b577",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "packaging": "None",
+    "disambiguation": ""
+   },
+   {
+    "date": "2023-01-04",
+    "relations": [
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-credit": "",
+      "ended": false,
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "f9224aa4-233c-43ae-abea-4a707ca2e07f",
+       "resource": "https://tidal.com/album/270327382"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url"
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "country": "US",
+       "type": "Person",
+       "sort-name": "Skrillex",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Skrillex",
+       "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b"
+      },
+      "joinphrase": ", ",
+      "name": "Skrillex"
+     },
+     {
+      "name": "Fred again..",
+      "artist": {
+       "type": "Person",
+       "country": "GB",
+       "sort-name": "Fred again..",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+       "name": "Fred again..",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e"
+      },
+      "joinphrase": " & "
+     },
+     {
+      "artist": {
+       "country": "GB",
+       "type": "Person",
+       "sort-name": "Flowdan",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Flowdan",
+       "id": "58998667-6dba-4436-a94c-b3ca20cd4234"
+      },
+      "name": "Flowdan",
+      "joinphrase": ""
+     }
+    ],
+    "country": "XW",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "sort-name": "Atlantic",
+       "name": "Atlantic",
+       "label-code": 121,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "type": "Imprint",
+       "disambiguation": "Warner Music imprint"
+      }
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "type": "Original Production",
+       "disambiguation": "",
+       "label-code": null,
+       "name": "OWSLA",
+       "sort-name": "OWSLA",
+       "id": "f22210ca-3b01-48aa-815d-d7bae567d9d8",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d"
+      }
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "14b11d92-e805-41f2-b016-b64f8ab60201",
+    "disambiguation": "",
+    "packaging": "None",
+    "asin": null,
+    "barcode": "075679701114",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true
+    },
+    "release-group": {
+     "title": "Rumble",
+     "first-release-date": "2023-01-04",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "joinphrase": ", ",
+       "artist": {
+        "disambiguation": "",
+        "name": "Skrillex",
+        "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+        "country": "US",
+        "type": "Person",
+        "sort-name": "Skrillex",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "name": "Skrillex"
+      },
+      {
+       "artist": {
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+        "name": "Fred again..",
+        "type": "Person",
+        "country": "GB",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Fred again.."
+       },
+       "name": "Fred again..",
+       "joinphrase": " & "
+      },
+      {
+       "artist": {
+        "country": "GB",
+        "type": "Person",
+        "sort-name": "Flowdan",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Flowdan",
+        "id": "58998667-6dba-4436-a94c-b3ca20cd4234"
+       },
+       "name": "Flowdan",
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "disambiguation": "",
+     "secondary-types": [],
+     "id": "cc5a02cc-3697-4ccf-8f72-4ea904b8ae8b",
+     "primary-type": "Single"
+    },
+    "title": "Rumble",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2023-01-04"
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official"
+   },
+   {
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "name": "Atlantic",
+       "sort-name": "Atlantic",
+       "label-code": 121,
+       "disambiguation": "Warner Music imprint",
+       "type": "Imprint"
+      }
+     }
+    ],
+    "country": null,
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "Fred again..",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+       "sort-name": "Fred again..",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "GB",
+       "type": "Person"
+      },
+      "joinphrase": "",
+      "name": "Fred again.."
+     }
+    ],
+    "relations": [
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-credit": "",
+      "ended": false,
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "c4b64b4f-ef68-4651-a02e-db53818d7d5a",
+       "resource": "https://tidal.com/album/449599713"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url"
+     }
+    ],
+    "date": "2022-01-18",
+    "packaging": "None",
+    "disambiguation": "",
+    "id": "1c895d7d-dcc6-4bf8-8547-77a84d82d52b",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "title": "USB",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+        "name": "Fred again..",
+        "type": "Person",
+        "country": "GB",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Fred again.."
+       },
+       "joinphrase": "",
+       "name": "Fred again.."
+      }
+     ],
+     "first-release-date": "2022-01-18",
+     "title": "USB",
+     "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1",
+     "primary-type": "Album",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": ""
+    },
+    "cover-art-archive": {
+     "back": false,
+     "front": true,
+     "count": 1,
+     "artwork": true,
+     "darkened": false
+    },
+    "barcode": "5021732887962",
+    "asin": null,
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "release-events": [
+     {
+      "area": null,
+      "date": "2022-01-18"
+     }
+    ]
+   },
+   {
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "Warner Music imprint",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "sort-name": "Atlantic",
+       "name": "Atlantic",
+       "label-code": 121
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "country": null,
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "name": "Fred again..",
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Fred again..",
+       "type": "Person",
+       "country": "GB"
+      },
+      "name": "Fred again.."
+     }
+    ],
+    "relations": [
+     {
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "id": "9ecd1dea-4c63-4ef7-a760-9934de70af40",
+       "resource": "https://open.spotify.com/album/1Lhv9Fe2KRk0NW3I14HsVY"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "ended": false,
+      "target-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null
+     },
+     {
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "url": {
+       "resource": "https://www.deezer.com/album/873727102",
+       "id": "280476f3-4114-4c17-addd-dcf2f594eb3b"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {}
+     }
+    ],
+    "date": "2025-12-12",
+    "packaging": "None",
+    "disambiguation": "",
+    "id": "2375bb94-730d-4f69-a020-1f5f0310cead",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "USB",
+    "release-group": {
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1",
+     "primary-type": "Album",
+     "title": "USB",
+     "first-release-date": "2022-01-18",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+        "name": "Fred again..",
+        "type": "Person",
+        "country": "GB",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Fred again.."
+       },
+       "joinphrase": "",
+       "name": "Fred again.."
+      }
+     ]
+    },
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true
+    },
+    "barcode": "5026854314600",
+    "asin": null,
+    "status": "Official",
+    "text-representation": {
+     "language": null,
+     "script": "Latn"
+    },
+    "release-events": [
+     {
+      "area": null,
+      "date": "2025-12-12"
+     }
+    ]
+   },
+   {
+    "release-events": [
+     {
+      "area": null,
+      "date": "2022-01-18"
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": null
+    },
+    "status": "Official",
+    "asin": null,
+    "barcode": "5054197999826",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "count": 2,
+     "artwork": true
+    },
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "primary-type": "Album",
+     "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1",
+     "title": "USB",
+     "first-release-date": "2022-01-18",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "name": "Fred again..",
+       "artist": {
+        "sort-name": "Fred again..",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "GB",
+        "name": "Fred again..",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "title": "USB",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "29b14c79-369a-4a9f-bfc1-eabdda5be77a",
+    "disambiguation": "",
+    "packaging": "None",
+    "date": "2022-01-18",
+    "relations": [
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "discogs",
+      "url": {
+       "id": "b425804c-d57e-483f-9276-cbe9d33b0336",
+       "resource": "https://www.discogs.com/release/29986369"
+      },
+      "direction": "forward"
+     },
+     {
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://open.spotify.com/album/0tGmuvT0MWtLClym0ZM5lE",
+       "id": "4fd34d3b-7b32-45de-bc66-df79e72d6dcf"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "62fd663b-ce2d-4ac0-a794-e96ec58d048e",
+       "resource": "https://www.deezer.com/album/550320062"
+      },
+      "target-credit": "",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null
+     },
+     {
+      "target-credit": "",
+      "ended": true,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": "2024-10-16",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "url": {
+       "id": "c3460e3c-1704-4662-915e-cd80b4829503",
+       "resource": "https://www.e-onkyo.com/music/album/wnr5054197999826/"
+      },
+      "direction": "forward"
+     },
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "id": "13ff3abd-a504-4369-a227-65708a3c7e3c",
+       "resource": "https://mora.jp/package/43000008/A10302B0009849112N/"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {}
+     },
+     {
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "3680f650-6479-49c5-9ea6-4ca4e2a9039f",
+       "resource": "https://mora.jp/package/43000174/A10302B0009849112N_44/"
+      },
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for download",
+      "url": {
+       "id": "8d5080dd-a2b4-4ac3-ad73-5f767730f236",
+       "resource": "https://ototoy.jp/_/default/p/2019116"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     },
+     {
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://ototoy.jp/_/default/p/2019148",
+       "id": "02b52e0d-f0f4-4c60-9d10-6389bf2c38b4"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "58a83cd1-0a1f-443a-8c4f-7cc879824307",
+       "resource": "https://www.hdtracks.com/#/album/65de3b191eac550668216853"
+      },
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null
+     },
+     {
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.hdtracks.com/#/album/65de3b1a1eac550668216885",
+       "id": "80491551-134e-4feb-a938-b5311fc4059d"
+      },
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-credit": "",
+      "ended": false,
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.hdtracks.com/#/album/65de3b1a1eac5506682168b7",
+       "id": "c433d423-9bbb-498f-b77a-cd8b3331b174"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url"
+     },
+     {
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "b47dd01e-15ab-4e82-b5fe-8fb057e02418",
+       "resource": "https://www.prostudiomasters.com/album/page/238016"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "url": {
+       "resource": "https://www.qobuz.com/album/usb-fred-again/s95cz1ss85ahb",
+       "id": "6c4acf1a-5a94-4a51-8ec6-97d5d15c2c20"
+      },
+      "direction": "forward"
+     },
+     {
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "id": "6ab61a6e-27b8-4e1d-b1bb-2ca371111fc6",
+       "resource": "https://music.apple.com/gb/album/1732041920"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "ended": false,
+      "target-credit": "",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null
+     },
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "9438e23c-ebef-44b3-adf6-802ca9a7474e",
+       "resource": "https://open.qobuz.com/album/s95cz1ss85ahb"
+      },
+      "type": "streaming",
+      "attributes": [],
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "id": "4d7d2f61-6c47-4882-a499-75a75a5fa26f",
+       "resource": "https://play.qobuz.com/album/s95cz1ss85ahb"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "streaming"
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://tidal.com/album/346481333",
+       "id": "b1fc0e8c-d49f-41be-9bdb-a1a28d68c21d"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "streaming",
+      "attributes": []
+     },
+     {
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.qobuz.com/album/usb-fred-again/s95cz1ss85ahb",
+       "id": "6c4acf1a-5a94-4a51-8ec6-97d5d15c2c20"
+      },
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "target-credit": ""
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Fred again..",
+      "artist": {
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "name": "Fred again..",
+       "country": "GB",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Fred again.."
+      },
+      "joinphrase": ""
+     }
+    ],
+    "country": null,
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "sort-name": "Atlantic",
+       "name": "Atlantic",
+       "label-code": 121,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "type": "Imprint",
+       "disambiguation": "Warner Music imprint"
+      }
+     }
+    ]
+   },
+   {
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "2022-01-18",
+      "area": null
+     }
+    ],
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "primary-type": "Album",
+     "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1",
+     "first-release-date": "2022-01-18",
+     "title": "USB",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "name": "Fred again..",
+       "artist": {
+        "sort-name": "Fred again..",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "GB",
+        "name": "Fred again..",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "USB",
+    "asin": null,
+    "barcode": "5021732887962",
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "back": false,
+     "front": true,
+     "darkened": false
+    },
+    "disambiguation": "",
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "29feeb36-ee61-4be5-bba7-fac603bb9cdc",
+    "country": null,
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "type": "Imprint",
+       "disambiguation": "Warner Music imprint",
+       "name": "Atlantic",
+       "sort-name": "Atlantic",
+       "label-code": 121,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7"
+      },
+      "catalog-number": null
+     }
+    ],
+    "date": "2022-01-18",
+    "relations": [
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://open.spotify.com/album/1sSoDKCPSMPQ8CMAWYUabB",
+       "id": "c119f19b-6fc5-4273-a65b-8a58963fd061"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null
+     },
+     {
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-credit": "",
+      "ended": false,
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.deezer.com/album/792258751",
+       "id": "b37e7c91-5351-4849-aefd-6220c2aff707"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url"
+     },
+     {
+      "url": {
+       "resource": "https://www.qobuz.com/gb-en/album/usb-fred-again/vgkbu1aae9shc",
+       "id": "e5a876c4-8bbb-4f9b-8250-2732d8854bf0"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "id": "32aa006f-26ae-4d3b-9986-15fcfe90fc0d",
+       "resource": "https://open.qobuz.com/album/vgkbu1aae9shc"
+      },
+      "direction": "forward"
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Fred again..",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "GB",
+       "type": "Person",
+       "name": "Fred again..",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ"
+      },
+      "joinphrase": "",
+      "name": "Fred again.."
+     }
+    ]
+   },
+   {
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "2c2dfab9-b6d1-49a1-99df-dc02cc6edd2b",
+    "packaging": "None",
+    "disambiguation": "",
+    "relations": [
+     {
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://open.spotify.com/album/4NGzLSTgDOfMFPEQvB5MDc",
+       "id": "9134d0bb-16bd-41cf-b93c-596f72fb2d53"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "ended": false,
+      "target-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null
+     },
+     {
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "id": "b461a8a2-6cd2-4060-b1db-2fb786710de8",
+       "resource": "https://www.deezer.com/album/416321127"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {}
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for download",
+      "url": {
+       "resource": "https://www.qobuz.com/au-en/album/usb-fred-again/x207cxqb8xxva",
+       "id": "a1b12927-fca7-4a3e-a485-c5aca38d1043"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     },
+     {
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "id": "3e986763-82dc-4da7-8ed5-a3ff884243d5",
+       "resource": "https://www.qobuz.com/de-de/album/usb-fred-again/x207cxqb8xxva"
+      },
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {}
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "resource": "https://www.qobuz.com/gb-en/album/usb-fred-again/x207cxqb8xxva",
+       "id": "a76294e4-124b-45be-829e-875c8a3d49f1"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for download"
+     },
+     {
+      "direction": "forward",
+      "url": {
+       "id": "24d29091-dc28-4c76-adb1-c66697b76ef9",
+       "resource": "https://www.qobuz.com/us-en/album/usb-fred-again/x207cxqb8xxva"
+      },
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "type": "streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "5b554227-c55d-4bd3-8f06-6ef40118aa66",
+       "resource": "https://music.apple.com/us/album/1676669792"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "target-credit": "",
+      "ended": false
+     }
+    ],
+    "date": "2023-01-17",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "name": "Fred again..",
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Fred again..",
+       "country": "GB",
+       "type": "Person"
+      },
+      "name": "Fred again.."
+     }
+    ],
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "Warner Music imprint",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "name": "Atlantic",
+       "sort-name": "Atlantic",
+       "label-code": 121
+      }
+     }
+    ],
+    "quality": "normal",
+    "country": "XW",
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type": null,
+       "disambiguation": ""
+      },
+      "date": "2023-01-17"
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "asin": null,
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": true,
+     "count": 1,
+     "back": false,
+     "front": true
+    },
+    "barcode": "5054197615252",
+    "release-group": {
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "artist": {
+        "name": "Fred again..",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+        "sort-name": "Fred again..",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "GB",
+        "type": "Person"
+       },
+       "name": "Fred again..",
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "USB",
+     "first-release-date": "2022-01-18",
+     "primary-type": "Album",
+     "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ]
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "USB"
+   },
+   {
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "2023-12-08",
+      "area": {
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "type-id": null,
+       "sort-name": "United Kingdom",
+       "name": "United Kingdom",
+       "disambiguation": "",
+       "type": null
+      }
+     }
+    ],
+    "release-group": {
+     "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1",
+     "primary-type": "Album",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "type": "Person",
+        "country": "GB",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Fred again..",
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+        "name": "Fred again.."
+       },
+       "name": "Fred again.."
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "first-release-date": "2022-01-18",
+     "title": "USB"
+    },
+    "title": "USB",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "asin": null,
+    "barcode": null,
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": false,
+     "count": 0,
+     "back": false,
+     "front": false
+    },
+    "disambiguation": "Hi-Res 24-Bit/44.1 kHz",
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "2e8f0747-c0e3-49b8-bd6b-1031218386ea",
+    "country": "GB",
+    "label-info": [
+     {
+      "catalog-number": "[none]",
+      "label": {
+       "disambiguation": "Warner Music imprint",
+       "type": "Imprint",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 121,
+       "name": "Atlantic",
+       "sort-name": "Atlantic"
+      }
+     }
+    ],
+    "quality": "normal",
+    "date": "2023-12-08",
+    "relations": [
+     {
+      "begin": null,
+      "attributes": [],
+      "type": "discogs",
+      "url": {
+       "resource": "https://www.discogs.com/release/29167105",
+       "id": "8a0dffc0-87e1-42f2-a35d-d2c4d25e9d48"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "target-credit": "",
+      "ended": false
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Fred again..",
+      "artist": {
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "name": "Fred again..",
+       "type": "Person",
+       "country": "GB",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Fred again.."
+      },
+      "joinphrase": ""
+     }
+    ]
+   },
+   {
+    "date": "2023-02-17",
+    "relations": [
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "artist",
+      "attributes": [],
+      "type": "mastering",
+      "begin": null,
+      "direction": "backward",
+      "target-credit": "",
+      "ended": false,
+      "artist": {
+       "disambiguation": "",
+       "name": "Mike Bozzi",
+       "id": "8e914f69-4e1c-4c21-9e0a-651bd123f7ad",
+       "type": "Person",
+       "country": "US",
+       "sort-name": "Bozzi, Mike",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "end": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e"
+     },
+     {
+      "attribute-values": {},
+      "target-type": "artist",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "mastering",
+      "direction": "backward",
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "artist": {
+       "disambiguation": "",
+       "id": "d667a70b-dcf1-457a-9e88-aaa5714d5884",
+       "name": "Bernie Grundman",
+       "type": "Person",
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Grundman, Bernie"
+      }
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "artist": {
+       "disambiguation": "San Diego producer/dj",
+       "id": "8f9a7d46-778a-48b6-8b4c-0c0938a95053",
+       "name": "ISOxo",
+       "country": "US",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "ISOxo"
+      },
+      "target-type": "artist",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "direction": "backward",
+      "begin": null,
+      "attributes": [],
+      "type": "mastering"
+     },
+     {
+      "target-type": "artist",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "direction": "backward",
+      "begin": null,
+      "attributes": [],
+      "type": "mastering",
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "artist": {
+       "type": "Person",
+       "country": "GB",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Joker",
+       "disambiguation": "grime/dubstep producer",
+       "id": "4ec9883f-f359-4b41-bcf9-4d92e97f2f20",
+       "name": "Joker"
+      }
+     },
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "artist",
+      "attribute-values": {},
+      "direction": "backward",
+      "type": "mastering",
+      "attributes": [],
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "artist": {
+       "country": "GB",
+       "type": "Person",
+       "sort-name": "JOYRYDE",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "EDM DJ & producer Jon Ford",
+       "name": "JOYRYDE",
+       "id": "80cfcb89-1425-4ea3-8481-fa8479a18aa0"
+      },
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "end": null
+     },
+     {
+      "begin": null,
+      "type": "mastering",
+      "attributes": [],
+      "direction": "backward",
+      "attribute-values": {},
+      "target-type": "artist",
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "end": null,
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Pretolesi, Luca",
+       "country": "IT",
+       "type": "Person",
+       "id": "5419adf9-a417-41ae-beff-20162f7c7f68",
+       "name": "Luca Pretolesi",
+       "disambiguation": ""
+      },
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "artist",
+      "type": "mastering",
+      "attributes": [],
+      "begin": null,
+      "direction": "backward",
+      "target-credit": "",
+      "ended": false,
+      "artist": {
+       "disambiguation": "",
+       "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+       "name": "Skrillex",
+       "type": "Person",
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Skrillex"
+      },
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "end": null
+     },
+     {
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "id": "af1076b8-83a9-4168-9a26-8714cea998df",
+       "resource": "https://www.discogs.com/release/26119541"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "discogs",
+      "attributes": [],
+      "ended": false,
+      "target-credit": "",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://audiomack.com/skrillex/album/quest-for-fire",
+       "id": "2a346f31-7c6d-4f60-9396-9fb518c72983"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null
+     },
+     {
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://music.youtube.com/playlist?list=OLAK5uy_mgBd3umcqftnb57H2Ydmc5320xp83EBeQ",
+       "id": "c0dff275-387f-4073-9840-e0add8b6be0d"
+      },
+      "target-credit": "",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null
+     },
+     {
+      "direction": "forward",
+      "url": {
+       "resource": "https://open.spotify.com/album/7tWP3OG5dWphctKg4NMACt",
+       "id": "b377ac99-4b39-4ced-99f1-a3a61d235b4e"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "resource": "https://soundcloud.com/skrillex/sets/quest-for-fire",
+       "id": "dceb2c0f-944d-4769-81fe-29479c2edd6b"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.deezer.com/album/407710087",
+       "id": "ba4ba135-bd44-4970-bee1-0a1ab487f1e9"
+      },
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {}
+     },
+     {
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "url": {
+       "resource": "https://music.apple.com/us/album/1672154692",
+       "id": "27f78b11-3bd0-4c3c-937a-4ab6ee77d7ce"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "url": {
+       "id": "46565c35-f876-49c3-9461-937f45b1eb58",
+       "resource": "https://uk.7digital.com/artist/skrillex/release/quest-for-fire-explicit-27786233"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null
+     },
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "id": "8ef45876-27b0-48f3-b10a-44a57973517a",
+       "resource": "https://www.beatport.com/release/quest-for-fire/4029772"
+      },
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {}
+     },
+     {
+      "url": {
+       "id": "db3f435c-5aaa-4642-b407-707c8ea1d9dc",
+       "resource": "https://www.hdtracks.com/#/album/63ee50a8b1d884094967d617"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "url": {
+       "id": "695f4d61-c09d-44b1-9410-a6a74dca7038",
+       "resource": "https://www.qobuz.com/us-en/album/quest-for-fire-skrillex/ihax35ns2ujxc?qref=dpa"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {}
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "resource": "https://music.amazon.com/albums/B0BVTBGQCV",
+       "id": "163b5977-a079-44e4-b907-e37c5c219e57"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {}
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "resource": "https://music.apple.com/us/album/1672154692",
+       "id": "27f78b11-3bd0-4c3c-937a-4ab6ee77d7ce"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {}
+     },
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "url": {
+       "id": "b7bc232f-04ef-4b4c-803b-ca59e21d47c4",
+       "resource": "https://open.qobuz.com/album/ihax35ns2ujxc"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": ""
+     },
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-credit": "",
+      "ended": false,
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://tidal.com/album/276778735",
+       "id": "cd63db99-897f-4ca1-9531-5dc54ff6b0e5"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url"
+     },
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.beatport.com/release/quest-for-fire/4029772",
+       "id": "8ef45876-27b0-48f3-b10a-44a57973517a"
+      },
+      "type": "streaming",
+      "attributes": [],
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "Skrillex",
+       "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+       "disambiguation": "",
+       "sort-name": "Skrillex",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "US",
+       "type": "Person"
+      },
+      "joinphrase": "",
+      "name": "Skrillex"
+     }
+    ],
+    "country": "XW",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": "075679695239",
+      "label": {
+       "label-code": 121,
+       "name": "Atlantic",
+       "sort-name": "Atlantic",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "disambiguation": "Warner Music imprint"
+      }
+     },
+     {
+      "catalog-number": "075679695239",
+      "label": {
+       "name": "OWSLA",
+       "sort-name": "OWSLA",
+       "label-code": null,
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "f22210ca-3b01-48aa-815d-d7bae567d9d8",
+       "type": "Original Production",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "33b6aca9-8ee4-4a4e-bf4b-7f5e33505e89",
+    "disambiguation": "",
+    "packaging": "None",
+    "asin": null,
+    "barcode": "075679695239",
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true,
+     "darkened": false
+    },
+    "release-group": {
+     "title": "Quest for Fire",
+     "first-release-date": "2023-02-16",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "country": "US",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Skrillex",
+        "disambiguation": "",
+        "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+        "name": "Skrillex"
+       },
+       "name": "Skrillex",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [],
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "fa601528-2970-436a-8b57-6f6e05205964"
+    },
+    "title": "Quest for Fire",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type-id": null
+      },
+      "date": "2023-02-17"
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official"
+   },
+   {
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "Skrillex",
+       "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+       "disambiguation": "",
+       "sort-name": "Skrillex",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "country": "US"
+      },
+      "joinphrase": "",
+      "name": "Skrillex"
+     }
+    ],
+    "relations": [
+     {
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "type": "discogs",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "18b1766c-681e-471f-97cd-c28a91b6786d",
+       "resource": "https://www.discogs.com/release/27649320"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url"
+     }
+    ],
+    "date": "2023-07-07",
+    "label-info": [
+     {
+      "label": {
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 121,
+       "sort-name": "Atlantic",
+       "name": "Atlantic",
+       "disambiguation": "Warner Music imprint",
+       "type": "Imprint"
+      },
+      "catalog-number": "075678625282"
+     },
+     {
+      "catalog-number": "075678625282",
+      "label": {
+       "id": "f22210ca-3b01-48aa-815d-d7bae567d9d8",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "label-code": null,
+       "name": "OWSLA",
+       "sort-name": "OWSLA",
+       "disambiguation": "",
+       "type": "Original Production"
+      }
+     }
+    ],
+    "quality": "normal",
+    "country": "US",
+    "id": "4de8f90d-bfee-47d0-bfc5-344aabe88c3b",
+    "packaging-id": "c70b737a-0114-39a9-88f7-82843e54f906",
+    "packaging": "Cassette Case",
+    "disambiguation": "red",
+    "cover-art-archive": {
+     "back": false,
+     "front": false,
+     "artwork": false,
+     "count": 0,
+     "darkened": false
+    },
+    "barcode": "075678625282",
+    "asin": null,
+    "title": "Quest for Fire",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "primary-type": "Album",
+     "id": "fa601528-2970-436a-8b57-6f6e05205964",
+     "disambiguation": "",
+     "secondary-types": [],
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+        "name": "Skrillex",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Skrillex",
+        "country": "US",
+        "type": "Person"
+       },
+       "name": "Skrillex"
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Quest for Fire",
+     "first-release-date": "2023-02-16"
+    },
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "United States",
+       "name": "United States",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type": null,
+       "disambiguation": ""
+      },
+      "date": "2023-07-07"
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    }
+   },
+   {
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "Warner Music imprint",
+       "type": "Imprint",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 121,
+       "name": "Atlantic",
+       "sort-name": "Atlantic"
+      },
+      "catalog-number": null
+     }
+    ],
+    "country": null,
+    "relations": [
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "7d879829-bce4-47e2-8099-b99654dbac6a",
+       "resource": "https://music.apple.com/gb/album/1859959566"
+      },
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "id": "7d879829-bce4-47e2-8099-b99654dbac6a",
+       "resource": "https://music.apple.com/gb/album/1859959566"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {}
+     }
+    ],
+    "date": "2025-12-12",
+    "artist-credit": [
+     {
+      "artist": {
+       "country": "GB",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Fred again..",
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "name": "Fred again.."
+      },
+      "joinphrase": "",
+      "name": "Fred again.."
+     }
+    ],
+    "packaging": "None",
+    "disambiguation": "",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "4eb0beda-ee6b-41a3-a3fb-0470a05adc17",
+    "release-group": {
+     "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1",
+     "primary-type": "Album",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "artist": {
+        "country": "GB",
+        "type": "Person",
+        "sort-name": "Fred again..",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+        "name": "Fred again..",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e"
+       },
+       "joinphrase": "",
+       "name": "Fred again.."
+      }
+     ],
+     "title": "USB",
+     "first-release-date": "2022-01-18"
+    },
+    "title": "USB",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "asin": null,
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true,
+     "darkened": false
+    },
+    "barcode": "5026854314648",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "2025-12-12",
+      "area": null
+     }
+    ]
+   },
+   {
+    "release-group": {
+     "first-release-date": "2022-01-18",
+     "title": "USB",
+     "artist-credit": [
+      {
+       "name": "Fred again..",
+       "artist": {
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+        "name": "Fred again..",
+        "country": "GB",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Fred again.."
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "primary-type": "Album",
+     "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "USB",
+    "asin": null,
+    "barcode": "5021732988607",
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "front": true,
+     "back": false,
+     "darkened": false
+    },
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]"
+      },
+      "date": "2025-12-12"
+     }
+    ],
+    "country": "XW",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "type": "Imprint",
+       "disambiguation": "Warner Music imprint",
+       "sort-name": "Atlantic",
+       "name": "Atlantic",
+       "label-code": 121,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7"
+      },
+      "catalog-number": null
+     }
+    ],
+    "date": "2025-12-12",
+    "relations": [
+     {
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "280476f3-4114-4c17-addd-dcf2f594eb3b",
+       "resource": "https://www.deezer.com/album/873727102"
+      },
+      "target-credit": "",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "target-credit": "",
+      "ended": true,
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "id": "84e32107-7d98-425e-95f0-179f04fb89dd",
+       "resource": "https://music.apple.com/gb/album/1840941494"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {}
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Fred again..",
+      "artist": {
+       "name": "Fred again..",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+       "sort-name": "Fred again..",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "GB",
+       "type": "Person"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "disambiguation": "",
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "58916346-7f43-4804-8a14-471f25d06afe"
+   },
+   {
+    "barcode": "075679694676",
+    "cover-art-archive": {
+     "artwork": true,
+     "count": 1,
+     "front": true,
+     "back": false,
+     "darkened": false
+    },
+    "asin": null,
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Quest for Fire",
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [],
+     "primary-type": "Album",
+     "id": "fa601528-2970-436a-8b57-6f6e05205964",
+     "title": "Quest for Fire",
+     "first-release-date": "2023-02-16",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "name": "Skrillex",
+        "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+        "disambiguation": "",
+        "sort-name": "Skrillex",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US",
+        "type": "Person"
+       },
+       "name": "Skrillex"
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "release-events": [
+     {
+      "date": "2023-02-17",
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]"
+      }
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Skrillex",
+       "country": "US",
+       "type": "Person",
+       "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+       "name": "Skrillex",
+       "disambiguation": ""
+      },
+      "joinphrase": "",
+      "name": "Skrillex"
+     }
+    ],
+    "date": "2023-02-17",
+    "relations": [
+     {
+      "begin": null,
+      "type": "mastering",
+      "attributes": [],
+      "direction": "backward",
+      "attribute-values": {},
+      "target-type": "artist",
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "end": null,
+      "artist": {
+       "disambiguation": "",
+       "id": "8e914f69-4e1c-4c21-9e0a-651bd123f7ad",
+       "name": "Mike Bozzi",
+       "type": "Person",
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Bozzi, Mike"
+      },
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "attribute-values": {},
+      "target-type": "artist",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "mastering",
+      "attributes": [],
+      "direction": "backward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "end": null,
+      "artist": {
+       "country": "US",
+       "type": "Person",
+       "sort-name": "Grundman, Bernie",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Bernie Grundman",
+       "id": "d667a70b-dcf1-457a-9e88-aaa5714d5884"
+      }
+     },
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "artist",
+      "attribute-values": {},
+      "direction": "backward",
+      "type": "mastering",
+      "attributes": [],
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "artist": {
+       "sort-name": "ISOxo",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "US",
+       "type": "Person",
+       "name": "ISOxo",
+       "id": "8f9a7d46-778a-48b6-8b4c-0c0938a95053",
+       "disambiguation": "San Diego producer/dj"
+      },
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "end": null
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "artist": {
+       "country": "GB",
+       "type": "Person",
+       "sort-name": "Joker",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "grime/dubstep producer",
+       "name": "Joker",
+       "id": "4ec9883f-f359-4b41-bcf9-4d92e97f2f20"
+      },
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "end": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "artist",
+      "attribute-values": {},
+      "direction": "backward",
+      "type": "mastering",
+      "attributes": [],
+      "begin": null
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "artist": {
+       "type": "Person",
+       "country": "GB",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "JOYRYDE",
+       "disambiguation": "EDM DJ & producer Jon Ford",
+       "id": "80cfcb89-1425-4ea3-8481-fa8479a18aa0",
+       "name": "JOYRYDE"
+      },
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "end": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "artist",
+      "attribute-values": {},
+      "direction": "backward",
+      "type": "mastering",
+      "attributes": [],
+      "begin": null
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "end": null,
+      "artist": {
+       "disambiguation": "",
+       "id": "5419adf9-a417-41ae-beff-20162f7c7f68",
+       "name": "Luca Pretolesi",
+       "country": "IT",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Pretolesi, Luca"
+      },
+      "attribute-values": {},
+      "target-type": "artist",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "mastering",
+      "attributes": [],
+      "direction": "backward"
+     },
+     {
+      "end": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "artist": {
+       "type": "Person",
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Skrillex",
+       "disambiguation": "",
+       "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+       "name": "Skrillex"
+      },
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "attributes": [],
+      "type": "mastering",
+      "direction": "backward",
+      "attribute-values": {},
+      "target-type": "artist",
+      "attribute-ids": {},
+      "source-credit": ""
+     },
+     {
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://music.youtube.com/playlist?list=OLAK5uy_mgBd3umcqftnb57H2Ydmc5320xp83EBeQ",
+       "id": "c0dff275-387f-4073-9840-e0add8b6be0d"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "url": {
+       "id": "b377ac99-4b39-4ced-99f1-a3a61d235b4e",
+       "resource": "https://open.spotify.com/album/7tWP3OG5dWphctKg4NMACt"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": ""
+     },
+     {
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "url": {
+       "id": "dceb2c0f-944d-4769-81fe-29479c2edd6b",
+       "resource": "https://soundcloud.com/skrillex/sets/quest-for-fire"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "resource": "https://music.amazon.com/albums/B0BVTBGQCV",
+       "id": "163b5977-a079-44e4-b907-e37c5c219e57"
+      },
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {}
+     },
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "resource": "https://tidal.com/album/277224262",
+       "id": "60f20bad-82e8-490e-96ec-090fe46ac1e8"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {}
+     }
+    ],
+    "country": "XW",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "Warner Music imprint",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "sort-name": "Atlantic",
+       "name": "Atlantic",
+       "label-code": 121
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "id": "f22210ca-3b01-48aa-815d-d7bae567d9d8",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "label-code": null,
+       "sort-name": "OWSLA",
+       "name": "OWSLA",
+       "disambiguation": "",
+       "type": "Original Production"
+      },
+      "catalog-number": null
+     }
+    ],
+    "id": "59e71e99-79b8-4426-a1e4-46562cd7a06d",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "disambiguation": "",
+    "packaging": "None"
+   },
+   {
+    "disambiguation": "",
+    "packaging": "Jewel Case",
+    "id": "6235fd14-4d32-4d73-84de-f488e165ff5f",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "country": "GB",
+    "label-info": [
+     {
+      "label": {
+       "label-code": 542,
+       "name": "EMI",
+       "sort-name": "EMI",
+       "id": "c029628b-6633-439e-bcee-ed02e8a338f7",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production",
+       "disambiguation": "EMI Records, or EMI Music only if there is no other imprint"
+      },
+      "catalog-number": "0196588008429"
+     },
+     {
+      "catalog-number": "0196588008429",
+      "label": {
+       "id": "9e6b4d7f-4958-4db7-8504-d89e315836af",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 10746,
+       "name": "Sony Music",
+       "sort-name": "Sony Music",
+       "disambiguation": "global brand, excluding JP, owned by Sony Music Entertainment",
+       "type": "Imprint"
+      }
+     },
+     {
+      "catalog-number": "CDNOW114",
+      "label": null
+     }
+    ],
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "country": null,
+       "type": "Other",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists"
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "date": "2023-04-14",
+    "relations": [
+     {
+      "ended": false,
+      "target-credit": "",
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "end": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://nowmusic.com/products/now-thats-what-i-call-music-114",
+       "id": "14b5c8c8-e912-4d02-be41-fc0a887b2708"
+      },
+      "type": "purchase for mail-order",
+      "attributes": [],
+      "begin": null
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": null,
+     "language": "eng"
+    },
+    "release-events": [
+     {
+      "date": "2023-04-14",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "sort-name": "United Kingdom",
+       "name": "United Kingdom",
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "type-id": null
+      }
+     }
+    ],
+    "title": "Now That’s What I Call Music! 114",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "primary-type": "Album",
+     "id": "3433a9ce-4eaf-45d6-8c04-3178b47808e2",
+     "disambiguation": "UK",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "artist-credit": [
+      {
+       "artist": {
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "type": "Other",
+        "country": null,
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist"
+       },
+       "name": "Various Artists",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2023-04-14",
+     "title": "Now That’s What I Call Music! 114"
+    },
+    "barcode": "0196588008429",
+    "cover-art-archive": {
+     "back": true,
+     "front": true,
+     "count": 2,
+     "artwork": true,
+     "darkened": false
+    },
+    "asin": null
+   },
+   {
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "release-events": [
+     {
+      "area": {
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "type-id": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type": null,
+       "disambiguation": ""
+      },
+      "date": "2026-01-23"
+     }
+    ],
+    "title": "USB",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Person",
+        "country": "GB",
+        "sort-name": "Fred again..",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+        "name": "Fred again..",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e"
+       },
+       "joinphrase": "",
+       "name": "Fred again.."
+      }
+     ],
+     "first-release-date": "2022-01-18",
+     "title": "USB",
+     "primary-type": "Album",
+     "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": ""
+    },
+    "cover-art-archive": {
+     "back": false,
+     "front": true,
+     "count": 1,
+     "artwork": true,
+     "darkened": false
+    },
+    "barcode": "5026854385495",
+    "asin": null,
+    "packaging": "None",
+    "disambiguation": "",
+    "id": "6e5c9c9e-b5d0-4b6a-821c-2163026ec7d2",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": "[none]",
+      "label": {
+       "label-code": 121,
+       "sort-name": "Atlantic",
+       "name": "Atlantic",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "disambiguation": "Warner Music imprint"
+      }
+     }
+    ],
+    "country": "XW",
+    "artist-credit": [
+     {
+      "name": "Fred again..",
+      "artist": {
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+       "name": "Fred again..",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "type": "Person",
+       "country": "GB",
+       "sort-name": "Fred again..",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "relations": [
+     {
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-credit": "",
+      "ended": false,
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "014f7480-8d6e-49f6-92b7-2686bba23abe",
+       "resource": "https://music.apple.com/au/album/1862477466"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url"
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "resource": "https://music.apple.com/au/album/1862477466",
+       "id": "014f7480-8d6e-49f6-92b7-2686bba23abe"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null
+     }
+    ],
+    "date": "2026-01-23"
+   },
+   {
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "Warner Music imprint",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "name": "Atlantic",
+       "sort-name": "Atlantic",
+       "label-code": 121
+      },
+      "catalog-number": "075678625305"
+     },
+     {
+      "label": {
+       "disambiguation": "",
+       "type": "Original Production",
+       "id": "f22210ca-3b01-48aa-815d-d7bae567d9d8",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "label-code": null,
+       "sort-name": "OWSLA",
+       "name": "OWSLA"
+      },
+      "catalog-number": "075678625305"
+     }
+    ],
+    "country": "US",
+    "relations": [
+     {
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "discogs",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.discogs.com/release/27144204",
+       "id": "820f8efd-b469-4d29-ba1e-03b0774f62cc"
+      },
+      "target-credit": "",
+      "ended": false,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "end": null,
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "id": "9c88bff3-6a9c-4249-800b-de401e14843f",
+       "resource": "https://store.warnermusic.com/en/warner-music-store/quest-for-fire-cd/075678625305.html"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "purchase for mail-order",
+      "attributes": []
+     }
+    ],
+    "date": "2023-03-17",
+    "artist-credit": [
+     {
+      "artist": {
+       "country": "US",
+       "type": "Person",
+       "sort-name": "Skrillex",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Skrillex",
+       "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b"
+      },
+      "joinphrase": "",
+      "name": "Skrillex"
+     }
+    ],
+    "packaging": "Jewel Case",
+    "disambiguation": "",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "id": "7033dfa3-0d39-4d3f-9378-01a95a37f32e",
+    "release-group": {
+     "primary-type": "Album",
+     "id": "fa601528-2970-436a-8b57-6f6e05205964",
+     "disambiguation": "",
+     "secondary-types": [],
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "name": "Skrillex",
+       "artist": {
+        "country": "US",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Skrillex",
+        "disambiguation": "",
+        "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+        "name": "Skrillex"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2023-02-16",
+     "title": "Quest for Fire"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Quest for Fire",
+    "asin": null,
+    "cover-art-archive": {
+     "back": false,
+     "front": true,
+     "count": 2,
+     "artwork": true,
+     "darkened": false
+    },
+    "barcode": "075678625305",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type-id": null,
+       "name": "United States",
+       "sort-name": "United States"
+      },
+      "date": "2023-03-17"
+     }
+    ]
+   },
+   {
+    "status": "Withdrawn",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "release-events": [
+     {
+      "area": null,
+      "date": "2023-04-14"
+     }
+    ],
+    "title": "NOW That's What I Call Music! 114",
+    "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "artist": {
+        "disambiguation": "add compilations to this artist",
+        "name": "Various Artists",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "country": null,
+        "type": "Other",
+        "sort-name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "first-release-date": "2023-04-14",
+     "title": "Now That’s What I Call Music! 114",
+     "id": "3433a9ce-4eaf-45d6-8c04-3178b47808e2",
+     "primary-type": "Album",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "UK"
+    },
+    "cover-art-archive": {
+     "darkened": false,
+     "count": 1,
+     "artwork": true,
+     "back": false,
+     "front": true
+    },
+    "barcode": "196589799708",
+    "asin": null,
+    "packaging": "None",
+    "disambiguation": "",
+    "id": "7b4af4d1-2f5d-406e-9f75-6ea8a3a2b448",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "",
+       "type": "Imprint",
+       "id": "b31a4320-580c-4c4a-bb2f-6b89f031215b",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 48653,
+       "sort-name": "Now! Music",
+       "name": "Now! Music"
+      }
+     }
+    ],
+    "country": null,
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "type": "Other",
+       "country": null,
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists"
+      },
+      "joinphrase": "",
+      "name": "Various Artists"
+     }
+    ],
+    "relations": [
+     {
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "resource": "https://open.spotify.com/album/2VkXWw8ErwSFEg2AYkoIpx",
+       "id": "62fc65cc-0cb4-4f7e-8179-28c18b1ac86c"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     }
+    ],
+    "date": "2023-04-14"
+   },
+   {
+    "country": "XW",
+    "label-info": [
+     {
+      "catalog-number": "5021732843401",
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "sort-name": "Atlantic",
+       "name": "Atlantic",
+       "label-code": 121,
+       "disambiguation": "Warner Music imprint",
+       "type": "Imprint"
+      }
+     }
+    ],
+    "quality": "normal",
+    "date": "2025-07-23",
+    "relations": [],
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "name": "Fred again..",
+       "country": "GB",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Fred again.."
+      },
+      "joinphrase": "",
+      "name": "Fred again.."
+     }
+    ],
+    "disambiguation": "",
+    "packaging": null,
+    "packaging-id": null,
+    "id": "8b9e7a04-6589-485a-8395-f4df72002086",
+    "release-group": {
+     "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1",
+     "primary-type": "Album",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "country": "GB",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Fred again..",
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+        "name": "Fred again.."
+       },
+       "name": "Fred again.."
+      }
+     ],
+     "title": "USB",
+     "first-release-date": "2022-01-18"
+    },
+    "title": "USB",
+    "status-id": null,
+    "asin": null,
+    "barcode": "5021732843401",
+    "cover-art-archive": {
+     "darkened": false,
+     "back": false,
+     "front": true,
+     "count": 1,
+     "artwork": true
+    },
+    "text-representation": {
+     "script": null,
+     "language": null
+    },
+    "status": null,
+    "release-events": [
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type-id": null,
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2025-07-23"
+     }
+    ]
+   },
+   {
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "release-events": [
+     {
+      "date": "2023-02-17",
+      "area": {
+       "type-id": null,
+       "id": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+       "iso-3166-1-codes": [
+        "CA"
+       ],
+       "sort-name": "Canada",
+       "name": "Canada",
+       "disambiguation": "",
+       "type": null
+      }
+     },
+     {
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "United States",
+       "sort-name": "United States",
+       "type-id": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ]
+      },
+      "date": "2023-02-17"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Quest for Fire",
+    "release-group": {
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "",
+        "name": "Skrillex",
+        "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+        "country": "US",
+        "type": "Person",
+        "sort-name": "Skrillex",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "name": "Skrillex",
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2023-02-16",
+     "title": "Quest for Fire",
+     "primary-type": "Album",
+     "id": "fa601528-2970-436a-8b57-6f6e05205964",
+     "disambiguation": "",
+     "secondary-types": []
+    },
+    "cover-art-archive": {
+     "back": false,
+     "front": false,
+     "artwork": true,
+     "count": 5,
+     "darkened": false
+    },
+    "barcode": "075678625244",
+    "asin": null,
+    "packaging": "Cardboard/Paper Sleeve",
+    "disambiguation": "red translucent",
+    "id": "90b5e81e-0388-4f0d-8b62-5a0b91fdfd32",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "label-info": [
+     {
+      "label": {
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 121,
+       "sort-name": "Atlantic",
+       "name": "Atlantic",
+       "disambiguation": "Warner Music imprint",
+       "type": "Imprint"
+      },
+      "catalog-number": "075678625244"
+     },
+     {
+      "catalog-number": "075678625244",
+      "label": {
+       "name": "OWSLA",
+       "sort-name": "OWSLA",
+       "label-code": null,
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "f22210ca-3b01-48aa-815d-d7bae567d9d8",
+       "type": "Original Production",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "quality": "normal",
+    "country": "CA",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "",
+       "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+       "name": "Skrillex",
+       "type": "Person",
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Skrillex"
+      },
+      "name": "Skrillex"
+     }
+    ],
+    "relations": [
+     {
+      "url": {
+       "id": "6b7110fb-41b9-4e11-b822-611f5e5eb01c",
+       "resource": "https://www.discogs.com/release/27812061"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "discogs",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "ended": false,
+      "target-credit": ""
+     }
+    ],
+    "date": "2023-02-17"
+   },
+   {
+    "release-group": {
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "name": "Fred again..",
+       "artist": {
+        "name": "Fred again..",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+        "sort-name": "Fred again..",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "GB"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2022-01-18",
+     "title": "USB",
+     "primary-type": "Album",
+     "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ]
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "USB",
+    "asin": null,
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "artwork": true,
+     "count": 1,
+     "darkened": false
+    },
+    "barcode": "5021732843401",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "area": null,
+      "date": "2025-06-17"
+     }
+    ],
+    "label-info": [
+     {
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "sort-name": "Atlantic",
+       "name": "Atlantic",
+       "label-code": 121,
+       "disambiguation": "Warner Music imprint",
+       "type": "Imprint"
+      },
+      "catalog-number": "5021732843401"
+     }
+    ],
+    "quality": "normal",
+    "country": null,
+    "relations": [
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "78e743dd-d9bb-4953-8b0e-901e4c186e37",
+       "resource": "https://open.spotify.com/album/0KtLq4mTF0Qoz4rVTcHeg7"
+      },
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null
+     },
+     {
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "720eaa14-5d3f-4895-8369-0f03922b13cf",
+       "resource": "https://www.deezer.com/album/772246711"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "1d87ceaa-e287-422f-9ec0-0172681569b6",
+       "resource": "https://www.beatport.com/release/usb/5133178"
+      },
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     },
+     {
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for download",
+      "url": {
+       "resource": "https://www.qobuz.com/us-en/album/usb-fred-again/rtonf73jq8r2b",
+       "id": "24297f97-26f2-40a5-9e7c-23d4ce02d686"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-credit": "",
+      "ended": true
+     },
+     {
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "1d87ceaa-e287-422f-9ec0-0172681569b6",
+       "resource": "https://www.beatport.com/release/usb/5133178"
+      },
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb"
+     },
+     {
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "url": {
+       "resource": "https://tidal.com/album/441756241",
+       "id": "a18f7e2c-9176-46d4-a454-bda964508af8"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-credit": "",
+      "ended": true
+     }
+    ],
+    "date": "2025-06-17",
+    "artist-credit": [
+     {
+      "name": "Fred again..",
+      "artist": {
+       "type": "Person",
+       "country": "GB",
+       "sort-name": "Fred again..",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+       "name": "Fred again..",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "packaging": "None",
+    "disambiguation": "",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "9437157e-e033-4662-852b-513d805c6188"
+   },
+   {
+    "packaging": "Cardboard/Paper Sleeve",
+    "disambiguation": "hand numbered",
+    "id": "9d922973-3cdd-4252-8144-708af9c6231a",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "label-code": null,
+       "sort-name": "[no label]",
+       "name": "[no label]",
+       "id": "157afde4-4bf5-4039-8ad2-5a15acc85176",
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678",
+       "type": "Production",
+       "disambiguation": "Special purpose label – white labels, self-published releases and other “no label” releases"
+      },
+      "catalog-number": "[none]"
+     }
+    ],
+    "country": "US",
+    "artist-credit": [
+     {
+      "name": "Skrillex",
+      "artist": {
+       "sort-name": "Skrillex",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "country": "US",
+       "name": "Skrillex",
+       "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+       "disambiguation": ""
+      },
+      "joinphrase": ""
+     }
+    ],
+    "relations": [
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "612ce248-f2d0-4658-b689-2871ba9eebd6",
+       "resource": "https://www.discogs.com/release/26130401"
+      },
+      "type": "discogs",
+      "attributes": [],
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null
+     }
+    ],
+    "date": "2023-02-16",
+    "status": "Promotion",
+    "text-representation": {
+     "script": null,
+     "language": null
+    },
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type-id": null,
+       "name": "United States",
+       "sort-name": "United States"
+      },
+      "date": "2023-02-16"
+     }
+    ],
+    "status-id": "518ffc83-5cde-34df-8627-81bff5093d92",
+    "title": "Quest for Fire",
+    "release-group": {
+     "id": "fa601528-2970-436a-8b57-6f6e05205964",
+     "primary-type": "Album",
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "name": "Skrillex",
+        "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+        "disambiguation": "",
+        "sort-name": "Skrillex",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US",
+        "type": "Person"
+       },
+       "name": "Skrillex",
+       "joinphrase": ""
+      }
+     ],
+     "title": "Quest for Fire",
+     "first-release-date": "2023-02-16"
+    },
+    "cover-art-archive": {
+     "darkened": false,
+     "front": false,
+     "back": false,
+     "count": 1,
+     "artwork": true
+    },
+    "barcode": "",
+    "asin": null
+   },
+   {
+    "disambiguation": "",
+    "packaging": "None",
+    "id": "a5b7b4f6-1a9d-4beb-ae28-5dad8eeebc0d",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "country": "XW",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "Warner Music imprint",
+       "type": "Imprint",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 121,
+       "name": "Atlantic",
+       "sort-name": "Atlantic"
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "sort-name": "Fred again..",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "GB",
+       "type": "Person",
+       "name": "Fred again..",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ"
+      },
+      "name": "Fred again.."
+     }
+    ],
+    "date": "2024-06-14",
+    "relations": [
+     {
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "d4c0efb6-69a8-4a49-a471-34903c44c8a5",
+       "resource": "https://open.spotify.com/album/6CNWkUVb8kLkM3B464RMTx"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "url": {
+       "resource": "https://www.deezer.com/album/635137271",
+       "id": "b9a841b3-80ef-4b1a-8488-2ded177b7b20"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "release-events": [
+     {
+      "date": "2024-06-14",
+      "area": {
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "type": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "title": "USB",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "primary-type": "Album",
+     "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "artist-credit": [
+      {
+       "name": "Fred again..",
+       "artist": {
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+        "name": "Fred again..",
+        "country": "GB",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Fred again.."
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2022-01-18",
+     "title": "USB"
+    },
+    "barcode": "5021732467935",
+    "cover-art-archive": {
+     "darkened": false,
+     "back": false,
+     "front": true,
+     "count": 1,
+     "artwork": true
+    },
+    "asin": null
+   },
+   {
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": "075678621871",
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "sort-name": "Atlantic",
+       "name": "Atlantic",
+       "label-code": 121,
+       "disambiguation": "Warner Music imprint",
+       "type": "Imprint"
+      }
+     },
+     {
+      "catalog-number": "075678621871",
+      "label": {
+       "type": "Original Production",
+       "disambiguation": "",
+       "name": "OWSLA",
+       "sort-name": "OWSLA",
+       "label-code": null,
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "f22210ca-3b01-48aa-815d-d7bae567d9d8"
+      }
+     }
+    ],
+    "country": "XW",
+    "artist-credit": [
+     {
+      "name": "Skrillex",
+      "artist": {
+       "disambiguation": "",
+       "name": "Skrillex",
+       "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+       "type": "Person",
+       "country": "US",
+       "sort-name": "Skrillex",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "relations": [],
+    "date": "2023",
+    "packaging": "Jewel Case",
+    "disambiguation": "",
+    "id": "b52c6e44-9a83-4f1b-8ac6-7b62abdd6c0d",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Quest for Fire",
+    "release-group": {
+     "secondary-types": [],
+     "disambiguation": "",
+     "id": "fa601528-2970-436a-8b57-6f6e05205964",
+     "primary-type": "Album",
+     "first-release-date": "2023-02-16",
+     "title": "Quest for Fire",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "type": "Person",
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Skrillex",
+        "disambiguation": "",
+        "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+        "name": "Skrillex"
+       },
+       "name": "Skrillex"
+      }
+     ]
+    },
+    "cover-art-archive": {
+     "darkened": false,
+     "count": 3,
+     "artwork": true,
+     "front": true,
+     "back": true
+    },
+    "barcode": "075678621871",
+    "asin": null,
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "release-events": [
+     {
+      "date": "2023",
+      "area": {
+       "type-id": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "disambiguation": "",
+       "type": null
+      }
+     }
+    ]
+   },
+   {
+    "date": "2023",
+    "relations": [],
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "type": "Other",
+       "country": null,
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86"
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "country": null,
+    "quality": "normal",
+    "label-info": [],
+    "packaging-id": null,
+    "id": "bbdd29ec-dff6-437b-9af1-8dbac268eb03",
+    "disambiguation": "",
+    "packaging": null,
+    "asin": null,
+    "barcode": null,
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "back": false,
+     "front": true,
+     "darkened": false
+    },
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "add compilations to this artist",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "type": "Other",
+        "country": null,
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists"
+       },
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+      "0c60f497-ff81-3818-befd-abfc84a4858b",
+      "0d47f47a-3fe5-3d69-ac9d-d566c23968bf"
+     ],
+     "title": "Ministry of Sound: Dance Nation 2023",
+     "first-release-date": "2023",
+     "id": "14986ab9-05aa-4d13-ad0f-f02ee9283841",
+     "primary-type": "Album",
+     "secondary-types": [
+      "Compilation",
+      "Remix",
+      "DJ-mix"
+     ],
+     "disambiguation": ""
+    },
+    "title": "Ministry of Sound: Dance Nation 2023",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "area": null,
+      "date": "2023"
+     }
+    ],
+    "text-representation": {
+     "language": null,
+     "script": null
+    },
+    "status": "Official"
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "type-id": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type": null,
+       "disambiguation": ""
+      },
+      "date": "2025-12-12"
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "back": false,
+     "front": true,
+     "darkened": false
+    },
+    "barcode": "5021732988584",
+    "asin": null,
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "USB",
+    "release-group": {
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+        "name": "Fred again..",
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Fred again..",
+        "country": "GB",
+        "type": "Person"
+       },
+       "name": "Fred again.."
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "USB",
+     "first-release-date": "2022-01-18",
+     "primary-type": "Album",
+     "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ]
+    },
+    "id": "be7a0ec6-d8ec-4c14-afc3-83b985559779",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "packaging": "None",
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "sort-name": "Fred again..",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "country": "GB",
+       "name": "Fred again..",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ"
+      },
+      "name": "Fred again.."
+     }
+    ],
+    "relations": [
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://open.spotify.com/album/78nW71ZkQKcrARIkTbLJp9",
+       "id": "e0451224-6195-4636-adf4-a75d01067c98"
+      }
+     }
+    ],
+    "date": "2025-12-12",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "Warner Music imprint",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "name": "Atlantic",
+       "sort-name": "Atlantic",
+       "label-code": 121
+      }
+     }
+    ],
+    "country": "XW"
+   },
+   {
+    "release-group": {
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1",
+     "primary-type": "Album",
+     "title": "USB",
+     "first-release-date": "2022-01-18",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "country": "GB",
+        "type": "Person",
+        "sort-name": "Fred again..",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+        "name": "Fred again..",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e"
+       },
+       "joinphrase": "",
+       "name": "Fred again.."
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ]
+    },
+    "title": "USB",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "asin": null,
+    "barcode": "5026854879598",
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": true,
+     "count": 1,
+     "front": true,
+     "back": false
+    },
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "area": null,
+      "date": "2026-03-06"
+     }
+    ],
+    "country": null,
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type": "Imprint",
+       "disambiguation": "Warner Music imprint",
+       "label-code": 121,
+       "name": "Atlantic",
+       "sort-name": "Atlantic",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      }
+     }
+    ],
+    "date": "2026-03-06",
+    "relations": [
+     {
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "id": "cc682891-0173-47be-88f1-dee865093ff5",
+       "resource": "https://open.spotify.com/album/2ClZ9xWAYg1BH8zkR96dJo"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {}
+     },
+     {
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "resource": "https://www.deezer.com/album/937072471",
+       "id": "9c5ba4c5-cc3c-4fc6-a944-551402ee2b83"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {}
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://tidal.com/album/505982494",
+       "id": "1682d10c-135b-4df1-8027-3af79e6e25b3"
+      }
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Fred again..",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "country": "GB",
+       "name": "Fred again..",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ"
+      },
+      "name": "Fred again..",
+      "joinphrase": ""
+     }
+    ],
+    "disambiguation": "2026 Update, 45 tracks",
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "cbb8f718-61c8-4400-9bab-933278d5aa8f"
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "type-id": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ]
+      },
+      "date": "2023-01-04"
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "asin": null,
+    "barcode": "075679702593",
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true,
+     "darkened": false
+    },
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [],
+     "primary-type": "Single",
+     "id": "cc5a02cc-3697-4ccf-8f72-4ea904b8ae8b",
+     "first-release-date": "2023-01-04",
+     "title": "Rumble",
+     "artist-credit": [
+      {
+       "joinphrase": ", ",
+       "artist": {
+        "disambiguation": "",
+        "name": "Skrillex",
+        "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+        "type": "Person",
+        "country": "US",
+        "sort-name": "Skrillex",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "name": "Skrillex"
+      },
+      {
+       "artist": {
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+        "name": "Fred again..",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+        "country": "GB",
+        "type": "Person",
+        "sort-name": "Fred again..",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "joinphrase": " & ",
+       "name": "Fred again.."
+      },
+      {
+       "artist": {
+        "name": "Flowdan",
+        "id": "58998667-6dba-4436-a94c-b3ca20cd4234",
+        "disambiguation": "",
+        "sort-name": "Flowdan",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "GB"
+       },
+       "name": "Flowdan",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Rumble",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "d3b6e0e4-0f87-49c5-a203-cb58950abc20",
+    "disambiguation": "",
+    "packaging": "None",
+    "date": "2023-01-04",
+    "relations": [
+     {
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "resource": "https://music.youtube.com/watch?v=TU3dMFiNZNc",
+       "id": "f1edcb0a-2e4d-425b-b7df-0c812cf97ca4"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "free streaming",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {}
+     },
+     {
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "resource": "https://open.spotify.com/album/6YVJQPJNzHbqgBblpMSPUi",
+       "id": "fd6095ee-cba7-432f-b498-031bc1c164e9"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {}
+     },
+     {
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "78e342ba-d13e-48bc-bf89-6d395f1f6575",
+       "resource": "https://www.deezer.com/album/388420157"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "resource": "https://music.amazon.com/albums/B0BQL9BL1D",
+       "id": "9a6fbaea-9be4-4895-8a55-cc8ab1003355"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "id": "4faa64eb-9951-4e8f-ad63-9e431f3c55c9",
+       "resource": "https://music.apple.com/gb/album/1660687514"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "resource": "https://tidal.com/album/267614327",
+       "id": "c9c12f6e-e763-40e5-8880-41838f6e89ec"
+      },
+      "type": "streaming",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {}
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Skrillex",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "country": "US",
+       "name": "Skrillex",
+       "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+       "disambiguation": ""
+      },
+      "joinphrase": ", ",
+      "name": "Skrillex"
+     },
+     {
+      "name": "Fred again..",
+      "artist": {
+       "sort-name": "Fred again..",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "GB",
+       "type": "Person",
+       "name": "Fred again..",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ"
+      },
+      "joinphrase": " & "
+     },
+     {
+      "artist": {
+       "type": "Person",
+       "country": "GB",
+       "sort-name": "Flowdan",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Flowdan",
+       "id": "58998667-6dba-4436-a94c-b3ca20cd4234"
+      },
+      "joinphrase": "",
+      "name": "Flowdan"
+     }
+    ],
+    "country": "XW",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "label-code": 121,
+       "sort-name": "Atlantic",
+       "name": "Atlantic",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "disambiguation": "Warner Music imprint"
+      }
+     },
+     {
+      "label": {
+       "type": "Original Production",
+       "disambiguation": "",
+       "sort-name": "OWSLA",
+       "name": "OWSLA",
+       "label-code": null,
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "f22210ca-3b01-48aa-815d-d7bae567d9d8"
+      },
+      "catalog-number": null
+     }
+    ]
+   },
+   {
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "Skrillex",
+       "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+       "disambiguation": "",
+       "sort-name": "Skrillex",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "US",
+       "type": "Person"
+      },
+      "name": "Skrillex",
+      "joinphrase": ""
+     }
+    ],
+    "date": "2023-02-17",
+    "relations": [],
+    "country": "XW",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type": "Imprint",
+       "disambiguation": "Warner Music imprint",
+       "label-code": 121,
+       "name": "Atlantic",
+       "sort-name": "Atlantic",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      }
+     },
+     {
+      "label": {
+       "label-code": null,
+       "name": "OWSLA",
+       "sort-name": "OWSLA",
+       "id": "f22210ca-3b01-48aa-815d-d7bae567d9d8",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production",
+       "disambiguation": ""
+      },
+      "catalog-number": null
+     }
+    ],
+    "id": "d69e10c5-2ec2-4d70-8c52-d361433ff2ce",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "disambiguation": "track 12 demo",
+    "packaging": "None",
+    "barcode": "075679695239",
+    "cover-art-archive": {
+     "darkened": false,
+     "count": 1,
+     "artwork": true,
+     "back": false,
+     "front": true
+    },
+    "asin": null,
+    "title": "Quest for Fire",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "fa601528-2970-436a-8b57-6f6e05205964",
+     "title": "Quest for Fire",
+     "first-release-date": "2023-02-16",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+        "name": "Skrillex",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Skrillex",
+        "country": "US",
+        "type": "Person"
+       },
+       "name": "Skrillex",
+       "joinphrase": ""
+      }
+     ]
+    },
+    "release-events": [
+     {
+      "date": "2023-02-17",
+      "area": {
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type-id": null,
+       "type": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": null,
+     "language": null
+    }
+   },
+   {
+    "release-events": [
+     {
+      "date": "2024-04-09",
+      "area": {
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "type": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "asin": null,
+    "barcode": "5021732263988",
+    "cover-art-archive": {
+     "front": true,
+     "back": false,
+     "artwork": true,
+     "count": 1,
+     "darkened": false
+    },
+    "release-group": {
+     "title": "USB",
+     "first-release-date": "2022-01-18",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "country": "GB",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Fred again..",
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+        "name": "Fred again.."
+       },
+       "name": "Fred again.."
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "USB",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "e301be01-d0da-4f75-9a4a-4e695c1b8ae3",
+    "disambiguation": "",
+    "packaging": "None",
+    "date": "2024-04-09",
+    "relations": [
+     {
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "ba50c025-1122-49fb-b42d-a346c16020ef",
+       "resource": "https://fredagainagain.bandcamp.com/album/usb-volume-1"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://open.spotify.com/album/6ZnRegEJuZRhLGrOKh0Y7n",
+       "id": "220b46d9-b366-40bf-bcdb-ab685ae123d7"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.deezer.com/album/562406031",
+       "id": "f249099c-24ce-4688-8b6d-6fe08521639e"
+      },
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {}
+     },
+     {
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://fredagainagain.bandcamp.com/album/usb-volume-1",
+       "id": "ba50c025-1122-49fb-b42d-a346c16020ef"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for download",
+      "url": {
+       "resource": "https://www.beatport.com/release/usb/4527847",
+       "id": "08d4b035-e17a-499a-8994-f43e0659e24e"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://music.apple.com/gb/album/1736844044",
+       "id": "45f2e9a9-6ee2-422a-9d4f-49c233cd3e69"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "streaming",
+      "attributes": []
+     }
+    ],
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Fred again..",
+       "country": "GB",
+       "type": "Person",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "name": "Fred again..",
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ"
+      },
+      "name": "Fred again.."
+     }
+    ],
+    "country": "XW",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "name": "Atlantic",
+       "sort-name": "Atlantic",
+       "label-code": 121,
+       "disambiguation": "Warner Music imprint",
+       "type": "Imprint"
+      },
+      "catalog-number": "5021732263988"
+     }
+    ]
+   },
+   {
+    "date": "2026-02-13",
+    "relations": [
+     {
+      "target-type": "artist",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "direction": "backward",
+      "begin": null,
+      "attributes": [],
+      "type": "mastering",
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Bozzi, Mike",
+       "type": "Person",
+       "country": "US",
+       "id": "8e914f69-4e1c-4c21-9e0a-651bd123f7ad",
+       "name": "Mike Bozzi",
+       "disambiguation": ""
+      }
+     },
+     {
+      "begin": null,
+      "type": "mastering",
+      "attributes": [],
+      "direction": "backward",
+      "attribute-values": {},
+      "target-type": "artist",
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "end": null,
+      "artist": {
+       "disambiguation": "UK mastering engineer",
+       "id": "63d1c844-d886-47f3-942c-9325fe8a3341",
+       "name": "Matt Colton",
+       "type": "Person",
+       "country": "GB",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Colton, Matt"
+      },
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "target-credit": "Fred Gibson",
+      "ended": false,
+      "artist": {
+       "sort-name": "Fred again..",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "GB",
+       "type": "Person",
+       "name": "Fred again..",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ"
+      },
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "end": null,
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "artist",
+      "type": "mastering",
+      "attributes": [],
+      "begin": null,
+      "direction": "backward"
+     },
+     {
+      "artist": {
+       "type": "Person",
+       "country": "GB",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Orbison, Joy",
+       "disambiguation": "",
+       "id": "8542f9a4-bd91-4066-91cf-359d2d9950db",
+       "name": "Joy Orbison"
+      },
+      "end": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "ended": false,
+      "target-credit": "",
+      "direction": "backward",
+      "attributes": [],
+      "type": "mastering",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "artist",
+      "attribute-values": {}
+     },
+     {
+      "direction": "backward",
+      "begin": null,
+      "attributes": [],
+      "type": "mastering",
+      "target-type": "artist",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "artist": {
+       "disambiguation": "",
+       "id": "56263187-608d-43dc-8782-a417b492d418",
+       "name": "Pearson Sound",
+       "type": "Person",
+       "country": "GB",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Pearson Sound"
+      },
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "artist": {
+       "country": "IT",
+       "type": "Person",
+       "sort-name": "Pretolesi, Luca",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Luca Pretolesi",
+       "id": "5419adf9-a417-41ae-beff-20162f7c7f68"
+      },
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "type": "mastering",
+      "attributes": [],
+      "begin": null,
+      "direction": "backward",
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "artist"
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "artist": {
+       "disambiguation": "engineer",
+       "name": "Jay Reynolds",
+       "id": "284f4313-29c5-40bb-9a26-ffdbfe0217de",
+       "type": "Person",
+       "country": "GB",
+       "sort-name": "Reynolds, Jay",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "attribute-values": {},
+      "target-type": "artist",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "mastering",
+      "direction": "backward"
+     },
+     {
+      "attribute-values": {},
+      "target-type": "artist",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "mastering",
+      "direction": "backward",
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "artist": {
+       "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+       "name": "Skrillex",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Skrillex",
+       "country": "US",
+       "type": "Person"
+      }
+     },
+     {
+      "end": "2025",
+      "type-id": "01d3488d-8d2a-4cff-9226-5250404db4dc",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Fred again..",
+       "type": "Person",
+       "country": "GB",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "name": "Fred again..",
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ"
+      },
+      "ended": true,
+      "target-credit": "Fred Gibson",
+      "direction": "backward",
+      "begin": "2025",
+      "attributes": [],
+      "type": "phonographic copyright",
+      "target-type": "artist",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {}
+     },
+     {
+      "begin": null,
+      "attributes": [],
+      "type": "free streaming",
+      "url": {
+       "id": "9b54f55c-409b-4a65-bca6-788e040e93e7",
+       "resource": "https://open.spotify.com/album/17Y0WRHJehin8BUG2n9jkM"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.deezer.com/album/912514741",
+       "id": "bb7a93b6-2f4b-44b9-997f-01bf5d1af0a9"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": true,
+      "target-credit": ""
+     },
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://tidal.com/album/496206064",
+       "id": "58d80607-6c9f-4664-a0e3-0e845fee127f"
+      },
+      "target-credit": "",
+      "ended": true,
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb"
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Fred again..",
+      "artist": {
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+       "name": "Fred again..",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "country": "GB",
+       "type": "Person",
+       "sort-name": "Fred again..",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "country": null,
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "Warner Music imprint",
+       "type": "Imprint",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 121,
+       "sort-name": "Atlantic",
+       "name": "Atlantic"
+      },
+      "catalog-number": "5026854435435"
+     }
+    ],
+    "quality": "normal",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "e4ab2bc8-39ef-4bf2-a873-6aebd7f61be3",
+    "disambiguation": "",
+    "packaging": "None",
+    "asin": null,
+    "barcode": "5026854435435",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true
+    },
+    "release-group": {
+     "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1",
+     "primary-type": "Album",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Fred again..",
+        "type": "Person",
+        "country": "GB",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+        "name": "Fred again..",
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ"
+       },
+       "name": "Fred again.."
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "title": "USB",
+     "first-release-date": "2022-01-18"
+    },
+    "title": "USB",
+    "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
+    "release-events": [
+     {
+      "area": null,
+      "date": "2026-02-13"
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Withdrawn"
+   },
+   {
+    "relations": [
+     {
+      "direction": "forward",
+      "url": {
+       "id": "b4a0dfc2-3b99-4e5a-ba00-f1732fda76f7",
+       "resource": "https://open.spotify.com/album/7ibCW271bXBi24a6YGfsDz"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": true,
+      "target-credit": ""
+     },
+     {
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.deezer.com/album/626606221",
+       "id": "ed03b845-f52b-4af0-ac5b-f9f1a1f1e397"
+      },
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "ended": true,
+      "target-credit": ""
+     },
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "ended": true,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.beatport.com/release/usb/4687453",
+       "id": "078e064f-0e72-4a3c-bb9a-3bcb78708b01"
+      },
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {}
+     },
+     {
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "78fb9f11-fe03-473f-946b-bb13711f72f3",
+       "resource": "https://www.qobuz.com/us-en/album/usb-fred-again/wy08ejili0imc"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "target-credit": "",
+      "ended": true
+     }
+    ],
+    "date": "2022-01-18",
+    "artist-credit": [
+     {
+      "name": "Fred again..",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Fred again..",
+       "country": "GB",
+       "type": "Person",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "name": "Fred again..",
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "label-info": [
+     {
+      "label": {
+       "type": "Imprint",
+       "disambiguation": "Warner Music imprint",
+       "label-code": 121,
+       "name": "Atlantic",
+       "sort-name": "Atlantic",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      },
+      "catalog-number": "5021732462107"
+     }
+    ],
+    "quality": "normal",
+    "country": null,
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "f312b536-f06c-4fb5-933f-034e8d6b8662",
+    "packaging": "None",
+    "disambiguation": "",
+    "asin": null,
+    "cover-art-archive": {
+     "artwork": true,
+     "count": 1,
+     "front": true,
+     "back": false,
+     "darkened": false
+    },
+    "barcode": "5021732462107",
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "artist-credit": [
+      {
+       "artist": {
+        "name": "Fred again..",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+        "sort-name": "Fred again..",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "GB"
+       },
+       "joinphrase": "",
+       "name": "Fred again.."
+      }
+     ],
+     "first-release-date": "2022-01-18",
+     "title": "USB",
+     "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1",
+     "primary-type": "Album",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": ""
+    },
+    "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
+    "title": "USB",
+    "release-events": [
+     {
+      "date": "2022-01-18",
+      "area": null
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Withdrawn"
+   },
+   {
+    "asin": null,
+    "cover-art-archive": {
+     "back": true,
+     "front": true,
+     "artwork": true,
+     "count": 11,
+     "darkened": false
+    },
+    "barcode": "5054197957161",
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "name": "Fred again..",
+       "artist": {
+        "country": "GB",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Fred again..",
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+        "name": "Fred again.."
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "title": "USB",
+     "first-release-date": "2022-01-18",
+     "primary-type": "Album",
+     "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": ""
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "USB",
+    "release-events": [
+     {
+      "date": "2024-06-14",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "sort-name": "United Kingdom",
+       "name": "United Kingdom",
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "type-id": null
+      }
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "relations": [
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "discogs",
+      "attributes": [],
+      "url": {
+       "id": "0d4872e1-5a06-4c7a-bb00-dcad79cd9fda",
+       "resource": "https://www.discogs.com/release/30946948"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null
+     }
+    ],
+    "date": "2024-06-14",
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+       "name": "Fred again..",
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Fred again..",
+       "country": "GB",
+       "type": "Person"
+      },
+      "name": "Fred again..",
+      "joinphrase": ""
+     }
+    ],
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "name": "Atlantic",
+       "sort-name": "Atlantic",
+       "label-code": 121,
+       "disambiguation": "Warner Music imprint",
+       "type": "Imprint"
+      },
+      "catalog-number": "5054197595547"
+     },
+     {
+      "catalog-number": "5054197595547",
+      "label": {
+       "type": "Imprint",
+       "disambiguation": "global imprint of Warner Music Group, ‘W’ logo either with “Warner Music” or no text",
+       "sort-name": "Warner Music",
+       "name": "Warner Music",
+       "label-code": null,
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "3730c0ea-3dc2-45c3-ac5c-9d482921ea51"
+      }
+     }
+    ],
+    "country": "GB",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "id": "f666ba5f-b812-4139-b772-e3da3ac9ce49",
+    "packaging": "Gatefold Cover",
+    "disambiguation": ""
+   },
+   {
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "f7eb79e0-3e22-4afd-8fc2-68a73f2ade91",
+    "packaging": "None",
+    "disambiguation": "",
+    "relations": [
+     {
+      "url": {
+       "resource": "https://music.apple.com/gb/album/1677821320",
+       "id": "ae5bd6c8-9e3a-4ed6-819a-38fd3ee4d677"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "streaming",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "ended": true,
+      "target-credit": ""
+     }
+    ],
+    "date": "2023-04-14",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "type": "Other",
+       "country": null
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "label-info": [],
+    "quality": "normal",
+    "country": "GB",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "name": "United Kingdom",
+       "sort-name": "United Kingdom"
+      },
+      "date": "2023-04-14"
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Withdrawn",
+    "asin": null,
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "count": 1,
+     "artwork": true
+    },
+    "barcode": "196589799838",
+    "release-group": {
+     "disambiguation": "UK",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "primary-type": "Album",
+     "id": "3433a9ce-4eaf-45d6-8c04-3178b47808e2",
+     "first-release-date": "2023-04-14",
+     "title": "Now That’s What I Call Music! 114",
+     "artist-credit": [
+      {
+       "artist": {
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "sort-name": "Various Artists",
+        "type": "Other",
+        "country": null,
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist"
+       },
+       "joinphrase": "",
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "title": "Now That’s What I Call Music! 114",
+    "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b"
+   },
+   {
+    "id": "fd000aa6-427b-4b2a-9d8a-365c747e2ff9",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "disambiguation": "",
+    "packaging": "None",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "country": "GB",
+       "type": "Person",
+       "sort-name": "Fred again..",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ",
+       "name": "Fred again..",
+       "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e"
+      },
+      "name": "Fred again.."
+     }
+    ],
+    "date": "2026-02-13",
+    "relations": [
+     {
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for download",
+      "url": {
+       "resource": "https://music.apple.com/us/album/1874906191",
+       "id": "af40df8b-f2bc-416f-bfec-c2ce77be8a22"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "af40df8b-f2bc-416f-bfec-c2ce77be8a22",
+       "resource": "https://music.apple.com/us/album/1874906191"
+      },
+      "attributes": [],
+      "type": "streaming",
+      "begin": null
+     }
+    ],
+    "country": null,
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "Warner Music imprint",
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "50c384a2-0b44-401b-b893-8181173339c7",
+       "name": "Atlantic",
+       "sort-name": "Atlantic",
+       "label-code": 121
+      },
+      "catalog-number": "5026854435411"
+     }
+    ],
+    "quality": "normal",
+    "release-events": [
+     {
+      "date": "2026-02-13",
+      "area": null
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "barcode": "5026854435411",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "back": false,
+     "artwork": true,
+     "count": 1
+    },
+    "asin": null,
+    "title": "USB",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "id": "0d223bf8-1096-4cc5-adb5-df6123f676d1",
+     "primary-type": "Album",
+     "title": "USB",
+     "first-release-date": "2022-01-18",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Fred again..",
+        "type": "Person",
+        "country": "GB",
+        "id": "bca46a0c-25c9-42ca-98c2-e64c8a5e337e",
+        "name": "Fred again..",
+        "disambiguation": "UK producer, songwriter, multi-instrumentalist and DJ"
+       },
+       "name": "Fred again.."
+      }
+     ],
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ]
+    }
+   }
+  ]
+ }
+}

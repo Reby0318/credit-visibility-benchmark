@@ -1,0 +1,416 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=621bc93a-2b08-43f6-89ef-79eb1803eebe&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "releases": [
+   {
+    "relations": [
+     {
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "attribute-ids": {},
+      "direction": "forward",
+      "ended": false,
+      "type": "free streaming",
+      "target-credit": "",
+      "target-type": "url",
+      "source-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "url": {
+       "resource": "https://open.spotify.com/album/7mL2VhLxtdi8vDuznvnG1j",
+       "id": "2dfded3a-7510-4b3a-8eea-039f330fcab8"
+      },
+      "begin": null
+     },
+     {
+      "direction": "forward",
+      "attribute-ids": {},
+      "attributes": [],
+      "attribute-values": {},
+      "end": null,
+      "url": {
+       "resource": "https://www.deezer.com/album/168875262",
+       "id": "6a3e225a-4fdf-44d7-b8f7-3b76331d679c"
+      },
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "target-type": "url",
+      "type": "free streaming",
+      "ended": false
+     },
+     {
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "attribute-ids": {},
+      "direction": "forward",
+      "ended": false,
+      "type": "purchase for download",
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "url": {
+       "id": "75b20e45-59bd-4442-b03c-9f0b907ca134",
+       "resource": "https://www.qobuz.com/us-en/album/charles-ives-complete-symphonies-los-angeles-philharmonic-gustavo-dudamel/l5el02za6whac"
+      },
+      "begin": null
+     },
+     {
+      "target-credit": "",
+      "target-type": "url",
+      "source-credit": "",
+      "ended": false,
+      "type": "streaming",
+      "url": {
+       "resource": "https://tidal.com/album/152658025",
+       "id": "c47fc23c-ae7d-4cdc-9b12-0671e6fc4bd5"
+      },
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "begin": null,
+      "attribute-values": {},
+      "attributes": [],
+      "end": null,
+      "direction": "forward",
+      "attribute-ids": {}
+     }
+    ],
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "id": "5a584032-dcef-41bb-9f8b-19540116fb1c",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "",
+       "name": "Deutsche Grammophon",
+       "sort-name": "Deutsche Grammophon",
+       "label-code": 173,
+       "type": "Imprint"
+      }
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "barcode": "00028948395057",
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "back": false
+    },
+    "release-events": [
+     {
+      "date": "2020-08-28",
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "sort-name": "[Worldwide]",
+       "type": null,
+       "disambiguation": "",
+       "name": "[Worldwide]"
+      }
+     }
+    ],
+    "country": "XW",
+    "title": "Complete Symphonies",
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "first-release-date": "2020-08-28",
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "title": "Complete Symphonies",
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "id": "b1cb9a8f-d4c6-4874-8624-10e28d63fcd6",
+     "artist-credit": [
+      {
+       "artist": {
+        "id": "eb87b85e-857d-4c11-8aa9-4c55f3b54880",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US",
+        "sort-name": "Ives, Charles",
+        "type": "Person",
+        "disambiguation": "American composer",
+        "name": "Charles Ives"
+       },
+       "joinphrase": "; ",
+       "name": "Charles Ives"
+      },
+      {
+       "name": "Los Angeles Philharmonic",
+       "artist": {
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+        "id": "98e4313e-dfb0-4084-805c-3e42ef9301d0",
+        "country": "US",
+        "type": "Orchestra",
+        "sort-name": "Los Angeles Philharmonic",
+        "name": "Los Angeles Philharmonic",
+        "disambiguation": ""
+       },
+       "joinphrase": ", "
+      },
+      {
+       "name": "Gustavo Dudamel",
+       "artist": {
+        "id": "4c8702d6-86f9-4ef0-a9ee-08042481c542",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "VE",
+        "type": "Person",
+        "sort-name": "Dudamel, Gustavo",
+        "name": "Gustavo Dudamel",
+        "disambiguation": "conductor and violinist"
+       },
+       "joinphrase": ""
+      }
+     ]
+    },
+    "disambiguation": "",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "packaging": "None",
+    "asin": null,
+    "artist-credit": [
+     {
+      "name": "Charles Ives",
+      "joinphrase": "; ",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "eb87b85e-857d-4c11-8aa9-4c55f3b54880",
+       "country": "US",
+       "sort-name": "Ives, Charles",
+       "type": "Person",
+       "disambiguation": "American composer",
+       "name": "Charles Ives"
+      }
+     },
+     {
+      "artist": {
+       "type": "Orchestra",
+       "sort-name": "Los Angeles Philharmonic",
+       "name": "Los Angeles Philharmonic",
+       "disambiguation": "",
+       "id": "98e4313e-dfb0-4084-805c-3e42ef9301d0",
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "country": "US"
+      },
+      "joinphrase": " & ",
+      "name": "Los Angeles Philharmonic"
+     },
+     {
+      "joinphrase": "",
+      "artist": {
+       "id": "4c8702d6-86f9-4ef0-a9ee-08042481c542",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "VE",
+       "sort-name": "Dudamel, Gustavo",
+       "type": "Person",
+       "disambiguation": "conductor and violinist",
+       "name": "Gustavo Dudamel"
+      },
+      "name": "Gustavo Dudamel"
+     }
+    ],
+    "id": "acb0c584-7f7b-46be-aa1a-000bff1ecd9c",
+    "quality": "normal",
+    "date": "2020-08-28"
+   },
+   {
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Complete Symphonies",
+    "status": "Official",
+    "packaging": "Jewel Case",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "release-group": {
+     "id": "b1cb9a8f-d4c6-4874-8624-10e28d63fcd6",
+     "artist-credit": [
+      {
+       "name": "Charles Ives",
+       "artist": {
+        "country": "US",
+        "id": "eb87b85e-857d-4c11-8aa9-4c55f3b54880",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Charles Ives",
+        "disambiguation": "American composer",
+        "type": "Person",
+        "sort-name": "Ives, Charles"
+       },
+       "joinphrase": "; "
+      },
+      {
+       "joinphrase": ", ",
+       "artist": {
+        "country": "US",
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+        "id": "98e4313e-dfb0-4084-805c-3e42ef9301d0",
+        "disambiguation": "",
+        "name": "Los Angeles Philharmonic",
+        "sort-name": "Los Angeles Philharmonic",
+        "type": "Orchestra"
+       },
+       "name": "Los Angeles Philharmonic"
+      },
+      {
+       "joinphrase": "",
+       "artist": {
+        "type": "Person",
+        "sort-name": "Dudamel, Gustavo",
+        "name": "Gustavo Dudamel",
+        "disambiguation": "conductor and violinist",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "4c8702d6-86f9-4ef0-a9ee-08042481c542",
+        "country": "VE"
+       },
+       "name": "Gustavo Dudamel"
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "primary-type": "Album",
+     "title": "Complete Symphonies",
+     "first-release-date": "2020-08-28",
+     "secondary-types": [],
+     "disambiguation": ""
+    },
+    "disambiguation": "",
+    "quality": "normal",
+    "asin": "B08PJM9Q1L",
+    "artist-credit": [
+     {
+      "name": "Charles Ives",
+      "artist": {
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "eb87b85e-857d-4c11-8aa9-4c55f3b54880",
+       "name": "Charles Ives",
+       "disambiguation": "American composer",
+       "type": "Person",
+       "sort-name": "Ives, Charles"
+      },
+      "joinphrase": "; "
+     },
+     {
+      "name": "Los Angeles Philharmonic",
+      "joinphrase": ", ",
+      "artist": {
+       "id": "98e4313e-dfb0-4084-805c-3e42ef9301d0",
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "country": "US",
+       "sort-name": "Los Angeles Philharmonic",
+       "type": "Orchestra",
+       "disambiguation": "",
+       "name": "Los Angeles Philharmonic"
+      }
+     },
+     {
+      "name": "Gustavo Dudamel",
+      "joinphrase": "",
+      "artist": {
+       "type": "Person",
+       "sort-name": "Dudamel, Gustavo",
+       "name": "Gustavo Dudamel",
+       "disambiguation": "conductor and violinist",
+       "id": "4c8702d6-86f9-4ef0-a9ee-08042481c542",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "VE"
+      }
+     }
+    ],
+    "id": "b9598b26-a52d-4ea2-94a4-387e2392ad8f",
+    "date": "2021-01-29",
+    "relations": [
+     {
+      "attribute-ids": {},
+      "direction": "forward",
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "begin": null,
+      "url": {
+       "id": "da4f5d1a-f5b1-48d2-99fb-5b7e4511f5a5",
+       "resource": "https://www.amazon.fr/gp/product/B08PJM9Q1L"
+      },
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "ended": false,
+      "type": "amazon asin",
+      "target-credit": "",
+      "target-type": "url",
+      "source-credit": ""
+     },
+     {
+      "url": {
+       "id": "1d04066f-ef0c-400b-a065-1db1035e4e00",
+       "resource": "https://www.discogs.com/release/18524341"
+      },
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "begin": null,
+      "type": "discogs",
+      "ended": false,
+      "source-credit": "",
+      "target-type": "url",
+      "target-credit": "",
+      "attribute-ids": {},
+      "direction": "forward",
+      "end": null,
+      "attributes": [],
+      "attribute-values": {}
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "label-info": [
+     {
+      "label": {
+       "id": "5a584032-dcef-41bb-9f8b-19540116fb1c",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "sort-name": "Deutsche Grammophon",
+       "label-code": 173,
+       "name": "Deutsche Grammophon",
+       "disambiguation": ""
+      },
+      "catalog-number": "483 9502"
+     }
+    ],
+    "barcode": "028948395026",
+    "cover-art-archive": {
+     "count": 2,
+     "artwork": true,
+     "darkened": false,
+     "front": true,
+     "back": true
+    },
+    "release-events": [
+     {
+      "area": {
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "type-id": null,
+       "type": null,
+       "sort-name": "Europe",
+       "name": "Europe",
+       "disambiguation": ""
+      },
+      "date": "2021-01-29"
+     }
+    ],
+    "country": "XE"
+   }
+  ],
+  "release-offset": 0,
+  "release-count": 2
+ }
+}

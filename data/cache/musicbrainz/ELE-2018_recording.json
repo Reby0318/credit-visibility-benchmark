@@ -1,0 +1,395 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/bcd98960-9c26-4d53-97d7-592c57d713a6?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-27",
+ "reply": {
+  "first-release-date": "2017-08-16",
+  "video": false,
+  "title": "Tonite",
+  "id": "bcd98960-9c26-4d53-97d7-592c57d713a6",
+  "aliases": [
+   {
+    "locale": null,
+    "begin": null,
+    "type": null,
+    "sort-name": "tonite",
+    "ended": false,
+    "name": "tonite",
+    "primary": null,
+    "type-id": null,
+    "end": null
+   }
+  ],
+  "isrcs": [
+   "USSM11704964"
+  ],
+  "length": 347346,
+  "disambiguation": "",
+  "artist-credit": [
+   {
+    "artist": {
+     "country": "US",
+     "name": "LCD Soundsystem",
+     "disambiguation": "",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "aliases": [
+      {
+       "primary": null,
+       "name": "LCD sound system",
+       "type-id": null,
+       "end": null,
+       "locale": null,
+       "type": null,
+       "begin": null,
+       "ended": false,
+       "sort-name": "LCD sound system"
+      }
+     ],
+     "id": "2aaf7396-6ab8-40f3-9776-a41c42c8e26b",
+     "type": "Group",
+     "sort-name": "LCD Soundsystem"
+    },
+    "joinphrase": "",
+    "name": "LCD Soundsystem"
+   }
+  ],
+  "relations": [
+   {
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Korey Richey",
+     "country": "US",
+     "sort-name": "Richey, Korey",
+     "type": "Person",
+     "id": "bd256540-3fc2-4061-9cc5-e375586c9399"
+    },
+    "type": "engineer",
+    "attribute-ids": {},
+    "attributes": [],
+    "end": null,
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "attribute-values": {},
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "begin": null,
+    "target-type": "artist",
+    "direction": "backward"
+   },
+   {
+    "attribute-ids": {
+     "analog synthesizer": "b975e1d8-8508-436b-a5ac-9c4116fd195d"
+    },
+    "type": "instrument",
+    "attribute-credits": {
+     "analog synthesizer": "Roland SH-5"
+    },
+    "attributes": [
+     "analog synthesizer"
+    ],
+    "artist": {
+     "id": "c928568a-a888-497f-92ef-2fbb01003551",
+     "type": "Person",
+     "sort-name": "Doyle, Al",
+     "country": "GB",
+     "name": "Al Doyle",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "begin": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "end": null,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attribute-values": {}
+   },
+   {
+    "begin": null,
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attribute-ids": {
+     "electronic drum set": "174d408c-2e3c-4dd6-aeee-3583ea9b206e"
+    },
+    "attribute-credits": {
+     "electronic drum set": "Synare"
+    },
+    "type": "instrument",
+    "attributes": [
+     "electronic drum set"
+    ],
+    "artist": {
+     "country": "GB",
+     "sort-name": "Doyle, Al",
+     "type": "Person",
+     "id": "c928568a-a888-497f-92ef-2fbb01003551",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Al Doyle"
+    }
+   },
+   {
+    "artist": {
+     "name": "Al Doyle",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "c928568a-a888-497f-92ef-2fbb01003551",
+     "type": "Person",
+     "sort-name": "Doyle, Al",
+     "country": "GB"
+    },
+    "attributes": [
+     "vocoder"
+    ],
+    "attribute-ids": {
+     "vocoder": "1d04494c-a06b-409e-9a95-bde7a94860dd"
+    },
+    "type": "instrument",
+    "attribute-credits": {
+     "vocoder": "vocoder controller"
+    },
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attribute-values": {},
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "begin": null
+   },
+   {
+    "artist": {
+     "country": "US",
+     "sort-name": "Murphy, James",
+     "type": "Person",
+     "id": "6b70c46c-5c83-4cc7-99c1-e76b68919c6a",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "DFA, LCD Soundsystem",
+     "name": "James Murphy"
+    },
+    "attribute-credits": {
+     "analog synthesizer": "EMS Synthi AKS"
+    },
+    "type": "instrument",
+    "attribute-ids": {
+     "analog synthesizer": "b975e1d8-8508-436b-a5ac-9c4116fd195d"
+    },
+    "attributes": [
+     "analog synthesizer"
+    ],
+    "end": null,
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "target-type": "artist",
+    "direction": "backward"
+   },
+   {
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attribute-ids": {
+     "analog synthesizer": "b975e1d8-8508-436b-a5ac-9c4116fd195d"
+    },
+    "type": "instrument",
+    "attribute-credits": {
+     "analog synthesizer": "Jupiter 4"
+    },
+    "attributes": [
+     "analog synthesizer"
+    ],
+    "artist": {
+     "name": "James Murphy",
+     "disambiguation": "DFA, LCD Soundsystem",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "6b70c46c-5c83-4cc7-99c1-e76b68919c6a",
+     "type": "Person",
+     "sort-name": "Murphy, James",
+     "country": "US"
+    }
+   },
+   {
+    "attributes": [
+     "analog synthesizer"
+    ],
+    "attribute-ids": {
+     "analog synthesizer": "b975e1d8-8508-436b-a5ac-9c4116fd195d"
+    },
+    "type": "instrument",
+    "attribute-credits": {
+     "analog synthesizer": "Roland SH-5"
+    },
+    "artist": {
+     "disambiguation": "DFA, LCD Soundsystem",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "James Murphy",
+     "sort-name": "Murphy, James",
+     "country": "US",
+     "id": "6b70c46c-5c83-4cc7-99c1-e76b68919c6a",
+     "type": "Person"
+    },
+    "target-type": "artist",
+    "direction": "backward",
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "end": null
+   },
+   {
+    "artist": {
+     "sort-name": "Murphy, James",
+     "country": "US",
+     "id": "6b70c46c-5c83-4cc7-99c1-e76b68919c6a",
+     "type": "Person",
+     "disambiguation": "DFA, LCD Soundsystem",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "James Murphy"
+    },
+    "attributes": [
+     "bass synthesizer"
+    ],
+    "type": "instrument",
+    "attribute-credits": {
+     "bass synthesizer": "ARP Odyssey Synth Bass"
+    },
+    "attribute-ids": {
+     "bass synthesizer": "e6571d23-5d79-4216-99d6-06e14e737da1"
+    },
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "end": null,
+    "attributes": [
+     "drums (drum set)"
+    ],
+    "type": "instrument",
+    "attribute-credits": {
+     "drums (drum set)": "drums"
+    },
+    "attribute-ids": {
+     "drums (drum set)": "12092505-6ee1-46af-a15a-b5b468b6b155"
+    },
+    "artist": {
+     "type": "Person",
+     "id": "6b70c46c-5c83-4cc7-99c1-e76b68919c6a",
+     "country": "US",
+     "sort-name": "Murphy, James",
+     "name": "James Murphy",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "DFA, LCD Soundsystem"
+    }
+   },
+   {
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "artist": {
+     "disambiguation": "DFA, LCD Soundsystem",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "James Murphy",
+     "sort-name": "Murphy, James",
+     "country": "US",
+     "id": "6b70c46c-5c83-4cc7-99c1-e76b68919c6a",
+     "type": "Person"
+    },
+    "attributes": [
+     "percussion"
+    ],
+    "attribute-ids": {
+     "percussion": "8e9abdf1-0afc-4544-b201-c6fa768d01f4"
+    },
+    "type": "instrument",
+    "attribute-credits": {}
+   },
+   {
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "DFA, LCD Soundsystem",
+     "name": "James Murphy",
+     "country": "US",
+     "sort-name": "Murphy, James",
+     "type": "Person",
+     "id": "6b70c46c-5c83-4cc7-99c1-e76b68919c6a"
+    },
+    "attributes": [],
+    "type": "mix",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "begin": null,
+    "ended": false,
+    "target-credit": "JM",
+    "source-credit": ""
+   },
+   {
+    "attribute-ids": {},
+    "type": "vocal",
+    "attributes": [],
+    "artist": {
+     "country": "US",
+     "sort-name": "Murphy, James",
+     "type": "Person",
+     "id": "6b70c46c-5c83-4cc7-99c1-e76b68919c6a",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "DFA, LCD Soundsystem",
+     "name": "James Murphy"
+    },
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "begin": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "end": null,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-values": {}
+   }
+  ]
+ }
+}

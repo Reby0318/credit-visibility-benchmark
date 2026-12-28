@@ -1,0 +1,755 @@
+{
+ "url": "https://musicbrainz.org/ws/2/artist?query=arid%3A%28f3036e90-3c61-4245-8c86-60bda0a61407+OR+f3cb8d71-8d6a-4ed2-86a3-7532a875bfce+OR+f563a1a9-069b-41ed-8b3b-e1b1a6f5b34b+OR+f667be45-0082-415d-8ce8-9f8b7dce0bbe+OR+f7a15fb6-058a-4dc6-95b0-c86142bf9050+OR+f80d1f12-d1a4-4aff-8bfe-9b1032e0d91b+OR+f82bcf78-5b69-4622-a5ef-73800768d9ac+OR+f9dbc073-21a9-4ad2-b19d-891e9a01dc1c+OR+f9ea4ae7-c83a-4229-847e-2fa913e792b8+OR+fbace042-3d32-481a-bc1a-e1fed15195d5+OR+fbd5d7fa-ec53-4dc4-bef2-34bd046f2c45+OR+fbfa7ffc-fe87-47d8-93b8-8cb3ba85e8cd+OR+fcbc2086-5863-4659-b03d-44be704697d2+OR+ff3fcff7-6c85-49d6-b954-ed7011a44e5a%29&limit=100&fmt=json",
+ "fetched": "2026-12-27",
+ "reply": {
+  "created": "2026-12-27T18:34:13.949Z",
+  "count": 14,
+  "offset": 0,
+  "artists": [
+   {
+    "id": "f82bcf78-5b69-4622-a5ef-73800768d9ac",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 100,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "JAŸ-Z",
+    "sort-name": "Jay-Z",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "a71b0d32-7752-49e9-8594-2247ad6ac12c",
+     "type": "District",
+     "type-id": "84039871-5e47-38ca-a66a-45e512c8290f",
+     "name": "Brooklyn",
+     "sort-name": "Brooklyn",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "US rapper",
+    "ipis": [
+     "00240089393",
+     "00240089491",
+     "00240089589"
+    ],
+    "isnis": [
+     "0000000118335528",
+     "0000000368615389"
+    ],
+    "life-span": {
+     "begin": "1969-12-04",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "JAŸ‐Z",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "JAŸ‐Z",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": "2026-03",
+      "end-date": null
+     },
+     {
+      "sort-name": "JAY‐Z",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "JAY‐Z",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": "2017",
+      "end-date": "2026-03"
+     },
+     {
+      "sort-name": "Carter, Shawn",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "jay z",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Jay‐Z",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Jay‐Z",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": "1997",
+      "end-date": "2013"
+     },
+     {
+      "sort-name": "Jaÿ‐Z",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Jaÿ‐Z",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": "1996",
+      "end-date": "1996"
+     },
+     {
+      "sort-name": "JAY:Z",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "JAY:Z",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": "2017",
+      "end-date": "2017"
+     },
+     {
+      "sort-name": "JAY Z",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "JAY Z",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": "2013",
+      "end-date": "2017"
+     },
+     {
+      "sort-name": "Carter, Shawn C",
+      "name": "Shawn C Carter",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Carter, Shawn",
+      "name": "Shawn Carter",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Carter, S.",
+      "name": "S. Carter",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Carter, Shawn Corey",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Shawn Corey Carter",
+      "locale": "en",
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Jayz",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Jayz",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Hova",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Hova",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Jay-Hova",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Jay-Hova",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Jigga",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Jigga",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Jay Z",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "Jay Z",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Jay - Z",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "Jay - Z",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Hova da God",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Hova da God",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "ff3fcff7-6c85-49d6-b954-ed7011a44e5a",
+    "type": "Orchestra",
+    "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+    "score": 98,
+    "name": "The Philadelphia Orchestra",
+    "sort-name": "Philadelphia Orchestra, The",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "0eeb01c2-6e31-46ad-96b8-319749f731d2",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Philadelphia",
+     "sort-name": "Philadelphia",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "isnis": [
+     "0000000110164752"
+    ],
+    "life-span": {
+     "begin": "1900",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Members of the Philadelphia Orchestra",
+      "name": "Members of the Philadelphia Orchestra",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Philadelphia Orchestra, The",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "The Philadelphia Orchestra",
+      "locale": "en",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Filadelfia, Orquesta de",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Orquesta de Filadelfia",
+      "locale": "es",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Philadelphia Symphony Orchestra",
+      "name": "Philadelphia Symphony Orchestra",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "フィラデルフィアかんげんがくだん",
+      "name": "フィラデルフィア管弦楽団",
+      "locale": "ja",
+      "type": null,
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "fcbc2086-5863-4659-b03d-44be704697d2",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 92,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "John McLaughlin",
+    "sort-name": "McLaughlin, John",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "edf8fd76-564a-4745-9805-7a92dd887cea",
+     "type": "Subdivision",
+     "type-id": "fd3d44c5-80a1-3842-9745-2c4972d35afa",
+     "name": "Doncaster",
+     "sort-name": "Doncaster",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "guitarist",
+    "ipis": [
+     "00055709859",
+     "00228403389",
+     "00228403487"
+    ],
+    "isnis": [
+     "0000000004833078",
+     "0000000120331091"
+    ],
+    "life-span": {
+     "begin": "1942-01-04",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "ジョン・マクラフリン",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "ジョン・マクラフリン",
+      "locale": "ja",
+      "type": "Artist name",
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "John Mc Laughlin",
+      "name": "John Mc Laughlin",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Mahavishnu John McLaughlin",
+      "name": "Mahavishnu John McLaughlin",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "f563a1a9-069b-41ed-8b3b-e1b1a6f5b34b",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 82,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "André 3000",
+    "sort-name": "André 3000",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "26e0e534-19ea-4645-bfb3-1aa4e83a4046",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Atlanta",
+     "sort-name": "Atlanta",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "ipis": [
+     "00643684034"
+    ],
+    "isnis": [
+     "0000000078493387"
+    ],
+    "life-span": {
+     "begin": "1975-05-27",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Andre 3000",
+      "name": "Andre 3000",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "f9dbc073-21a9-4ad2-b19d-891e9a01dc1c",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "88‐Keys",
+    "sort-name": "88‐Keys",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "dce45ea2-f0be-4568-82a6-072837b54cf1",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Long Island City",
+     "sort-name": "Long Island City",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "US producer/rapper Charles M. Njapa",
+    "ipis": [
+     "00340414700",
+     "00598157596"
+    ],
+    "life-span": {
+     "begin": "1976-03-03",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Njapa, Charles M.",
+      "name": "Charles M. Njapa",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Njapa, Charles Misodi",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Charles Misodi Njapa",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "88 Keys",
+      "name": "88 Keys",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "88Keys",
+      "name": "88Keys",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "f80d1f12-d1a4-4aff-8bfe-9b1032e0d91b",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 72,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Miles Mosley",
+    "sort-name": "Mosley, Miles",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "96bbe327-f9cd-42e0-a689-eb9febe1693f",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Hollywood",
+     "sort-name": "Hollywood",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "US jazz/soul musician",
+    "isnis": [
+     "0000000451230017"
+    ],
+    "life-span": {
+     "begin": "1980",
+     "ended": null
+    }
+   },
+   {
+    "id": "f3cb8d71-8d6a-4ed2-86a3-7532a875bfce",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 70,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Caleb Curry",
+    "sort-name": "Curry, Caleb",
+    "gender": "male",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "fbace042-3d32-481a-bc1a-e1fed15195d5",
+    "type": "Other",
+    "type-id": "ac897045-5043-3294-969b-187360e45d86",
+    "score": 70,
+    "name": "Sussman & Associates",
+    "sort-name": "Sussman & Associates",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "business management",
+    "life-span": {
+     "begin": "1994",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Charles Sussman & Associates",
+      "name": "Charles Sussman & Associates",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Sussman and Associates",
+      "name": "Sussman and Associates",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Sussman Associates",
+      "name": "Sussman Associates",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "f3036e90-3c61-4245-8c86-60bda0a61407",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 70,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Doug Showalter",
+    "sort-name": "Showalter, Doug",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Showalter, Douglas Charles",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Douglas Charles Showalter",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "fbfa7ffc-fe87-47d8-93b8-8cb3ba85e8cd",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 70,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Felix Schoen",
+    "sort-name": "Schoen, Felix",
+    "gender": "male",
+    "disambiguation": "liner notes translator",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "fbd5d7fa-ec53-4dc4-bef2-34bd046f2c45",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 70,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Dick Beetham",
+    "sort-name": "Beetham, Dick",
+    "gender": "male",
+    "country": "GB",
+    "area": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United Kingdom",
+     "sort-name": "United Kingdom",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Dick Beethan",
+      "name": "Dick Beethan",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "f9ea4ae7-c83a-4229-847e-2fa913e792b8",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 70,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Ethan Shumaker",
+    "sort-name": "Shumaker, Ethan",
+    "gender": "male",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "f7a15fb6-058a-4dc6-95b0-c86142bf9050",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 70,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Adel “Future” Nur",
+    "sort-name": "Nur, Adel “Future”",
+    "gender": "male",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "f667be45-0082-415d-8ce8-9f8b7dce0bbe",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 70,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Lindsay Warnner",
+    "sort-name": "Warnner, Lindsay",
+    "gender": "male",
+    "life-span": {
+     "ended": null
+    }
+   }
+  ]
+ }
+}

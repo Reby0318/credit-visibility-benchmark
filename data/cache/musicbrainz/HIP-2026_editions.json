@@ -1,0 +1,3067 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=639da52f-d42c-431f-9a4c-6cc4f589754d&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "releases": [
+   {
+    "date": "2025-02-07",
+    "relations": [
+     {
+      "direction": "forward",
+      "url": {
+       "id": "22cafc12-f6a1-497e-ab53-1ac38e8ace50",
+       "resource": "https://www.discogs.com/release/33070389"
+      },
+      "type": "discogs",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "ended": false,
+      "target-credit": ""
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Kendrick Lamar",
+      "artist": {
+       "sort-name": "Lamar, Kendrick",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "US",
+       "type": "Person",
+       "name": "Kendrick Lamar",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "disambiguation": ""
+      },
+      "joinphrase": ""
+     }
+    ],
+    "country": "XE",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "part of UMG Recordings, Inc.",
+       "type": "Original Production",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "sort-name": "Interscope Records",
+       "name": "Interscope Records",
+       "label-code": 6406
+      },
+      "catalog-number": "00602475686767"
+     },
+     {
+      "catalog-number": "00602475686767",
+      "label": {
+       "type": null,
+       "disambiguation": "",
+       "label-code": null,
+       "sort-name": "pgLang",
+       "name": "pgLang",
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "type-id": null
+      }
+     }
+    ],
+    "quality": "normal",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "id": "0fb7ad5a-af1c-44cf-8e91-0cc007909ad0",
+    "disambiguation": "",
+    "packaging": "Jewel Case",
+    "asin": null,
+    "barcode": "602475686767",
+    "cover-art-archive": {
+     "darkened": false,
+     "back": true,
+     "front": true,
+     "count": 2,
+     "artwork": true
+    },
+    "release-group": {
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "32cb822c-a14e-49ce-a169-f209c5f31e0f",
+     "first-release-date": "2024-11-22",
+     "title": "GNX",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "name": "Kendrick Lamar",
+       "artist": {
+        "sort-name": "Lamar, Kendrick",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "US",
+        "name": "Kendrick Lamar",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "disambiguation": ""
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": []
+    },
+    "title": "GNX",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "date": "2025-02-07",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "Europe",
+       "sort-name": "Europe",
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "type-id": null
+      }
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official"
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "sort-name": "Argentina",
+       "name": "Argentina",
+       "id": "0df04709-c7d8-3b55-a6ea-f3e5069a947b",
+       "iso-3166-1-codes": [
+        "AR"
+       ],
+       "type-id": null
+      },
+      "date": "2025-02-07"
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "cover-art-archive": {
+     "front": true,
+     "back": true,
+     "count": 3,
+     "artwork": true,
+     "darkened": false
+    },
+    "barcode": "602475686767",
+    "asin": null,
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "GNX",
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [],
+     "id": "32cb822c-a14e-49ce-a169-f209c5f31e0f",
+     "primary-type": "Album",
+     "title": "GNX",
+     "first-release-date": "2024-11-22",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "name": "Kendrick Lamar",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "disambiguation": "",
+        "sort-name": "Lamar, Kendrick",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "US"
+       },
+       "joinphrase": "",
+       "name": "Kendrick Lamar"
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "id": "13acfa3a-e73f-43aa-a109-e3216cb6b1b3",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "packaging": "Jewel Case",
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "name": "Kendrick Lamar",
+      "artist": {
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "name": "Kendrick Lamar",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Lamar, Kendrick",
+       "type": "Person",
+       "country": "US"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "relations": [
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.discogs.com/release/34577683",
+       "id": "48f3e5c0-6af1-4cbe-90f6-58551f6caaf7"
+      },
+      "attributes": [],
+      "type": "discogs",
+      "begin": null
+     }
+    ],
+    "date": "2025-02-07",
+    "label-info": [
+     {
+      "catalog-number": "060247568676",
+      "label": {
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "name": "Interscope Records",
+       "sort-name": "Interscope Records",
+       "label-code": 6406,
+       "disambiguation": "part of UMG Recordings, Inc.",
+       "type": "Original Production"
+      }
+     },
+     {
+      "catalog-number": "060247568676",
+      "label": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "name": "pgLang",
+       "sort-name": "pgLang",
+       "label-code": null
+      }
+     }
+    ],
+    "quality": "normal",
+    "country": "AR"
+   },
+   {
+    "id": "166af3eb-4569-43e7-bbb4-051ed497c74c",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "disambiguation": "",
+    "packaging": "Cardboard/Paper Sleeve",
+    "artist-credit": [
+     {
+      "name": "Kendrick Lamar",
+      "artist": {
+       "disambiguation": "",
+       "name": "Kendrick Lamar",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "country": "US",
+       "type": "Person",
+       "sort-name": "Lamar, Kendrick",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "date": "2025-02-07",
+    "relations": [
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.discogs.com/release/33102840",
+       "id": "2198cb42-3e73-4b84-9d31-5fefc2cc413d"
+      },
+      "type": "discogs",
+      "attributes": [],
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null
+     }
+    ],
+    "country": "XE",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": "00602475686750",
+      "label": {
+       "label-code": 6406,
+       "sort-name": "Interscope Records",
+       "name": "Interscope Records",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production",
+       "disambiguation": "part of UMG Recordings, Inc."
+      }
+     },
+     {
+      "label": {
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "type-id": null,
+       "label-code": null,
+       "name": "pgLang",
+       "sort-name": "pgLang",
+       "disambiguation": "",
+       "type": null
+      },
+      "catalog-number": "00602475686750"
+     }
+    ],
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "Europe",
+       "name": "Europe",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "type": null,
+       "disambiguation": ""
+      },
+      "date": "2025-02-07"
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "barcode": "602475686750",
+    "cover-art-archive": {
+     "count": 0,
+     "artwork": false,
+     "front": false,
+     "back": false,
+     "darkened": false
+    },
+    "asin": null,
+    "title": "GNX",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "primary-type": "Album",
+     "id": "32cb822c-a14e-49ce-a169-f209c5f31e0f",
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "name": "Kendrick Lamar",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Lamar, Kendrick",
+        "country": "US",
+        "type": "Person"
+       },
+       "joinphrase": "",
+       "name": "Kendrick Lamar"
+      }
+     ],
+     "secondary-type-ids": [],
+     "first-release-date": "2024-11-22",
+     "title": "GNX"
+    }
+   },
+   {
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "GNX",
+    "release-group": {
+     "title": "GNX",
+     "first-release-date": "2024-11-22",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "name": "Kendrick Lamar",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "disambiguation": "",
+        "sort-name": "Lamar, Kendrick",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "US"
+       },
+       "name": "Kendrick Lamar"
+      }
+     ],
+     "secondary-type-ids": [],
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "32cb822c-a14e-49ce-a169-f209c5f31e0f"
+    },
+    "cover-art-archive": {
+     "darkened": false,
+     "count": 1,
+     "artwork": true,
+     "back": false,
+     "front": true
+    },
+    "barcode": "00602475681113",
+    "asin": null,
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "release-events": [
+     {
+      "date": "2024-11-22",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null
+      }
+     }
+    ],
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type": "Original Production",
+       "disambiguation": "part of UMG Recordings, Inc.",
+       "sort-name": "Interscope Records",
+       "name": "Interscope Records",
+       "label-code": 6406,
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2"
+      }
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "name": "pgLang",
+       "sort-name": "pgLang",
+       "label-code": null
+      }
+     }
+    ],
+    "quality": "normal",
+    "country": "XW",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "name": "Kendrick Lamar",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Lamar, Kendrick",
+       "country": "US",
+       "type": "Person"
+      },
+      "name": "Kendrick Lamar"
+     }
+    ],
+    "relations": [
+     {
+      "target-type": "artist",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "direction": "backward",
+      "begin": null,
+      "attributes": [],
+      "type": "mastering",
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "artist": {
+       "disambiguation": "",
+       "name": "Ruairi O’Flaherty",
+       "id": "9d249659-cff1-4203-a456-e57d54c84702",
+       "type": "Person",
+       "country": null,
+       "sort-name": "O’Flaherty, Ruairi",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      }
+     },
+     {
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://www.discogs.com/release/32370027",
+       "id": "5dc3dd25-31a0-4ba8-aa9e-d34173e5ba89"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "discogs",
+      "attributes": [],
+      "ended": false,
+      "target-credit": "",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "free streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "194d7483-bc04-4be2-8e90-996f4643dc32",
+       "resource": "https://www.deezer.com/album/673968231"
+      }
+     },
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "url": {
+       "resource": "https://mora.jp/package/43000006/00602475681113/",
+       "id": "19d028e5-32a6-4fce-8267-ae73f0f1c1c8"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {}
+     },
+     {
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://mora.jp/package/43000006/00602475681113_L/",
+       "id": "c8822ac1-4ee2-4548-a228-95cae7686829"
+      },
+      "target-credit": "",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null
+     },
+     {
+      "url": {
+       "id": "7cf555c0-a8dd-4724-a623-e346116d170d",
+       "resource": "https://shop.my-gnx.com/products/gnx-digital-album"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-credit": "",
+      "ended": false,
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "0b1cfa00-5051-4270-8fa8-a0803bad89b6",
+       "resource": "https://www.beatport.com/release/gnx/5199762"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url"
+     },
+     {
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "id": "c58b1759-35eb-4497-878b-19b226d8460a",
+       "resource": "https://www.qobuz.com/us-en/album/gnx-kendrick-lamar/yo6nak5tcusfc"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for download",
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "url": {
+       "id": "1b74fc97-d81f-4669-a0a1-454706b2312f",
+       "resource": "https://tidal.com/album/401321688"
+      },
+      "direction": "forward"
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "type": "streaming",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.beatport.com/release/gnx/5199762",
+       "id": "0b1cfa00-5051-4270-8fa8-a0803bad89b6"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url"
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "streaming",
+      "url": {
+       "id": "c58b1759-35eb-4497-878b-19b226d8460a",
+       "resource": "https://www.qobuz.com/us-en/album/gnx-kendrick-lamar/yo6nak5tcusfc"
+      },
+      "direction": "forward"
+     }
+    ],
+    "date": "2024-11-22",
+    "packaging": "None",
+    "disambiguation": "explicit",
+    "id": "28478f83-bb11-4b92-ade8-c5e105e31b5f",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b"
+   },
+   {
+    "cover-art-archive": {
+     "darkened": false,
+     "count": 6,
+     "artwork": true,
+     "back": true,
+     "front": true
+    },
+    "barcode": "602475686774",
+    "asin": null,
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "GNX",
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [],
+     "id": "32cb822c-a14e-49ce-a169-f209c5f31e0f",
+     "primary-type": "Album",
+     "first-release-date": "2024-11-22",
+     "title": "GNX",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "name": "Kendrick Lamar",
+       "artist": {
+        "disambiguation": "",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "name": "Kendrick Lamar",
+        "country": "US",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Lamar, Kendrick"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "release-events": [
+     {
+      "area": {
+       "name": "United States",
+       "sort-name": "United States",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type-id": null,
+       "type": null,
+       "disambiguation": ""
+      },
+      "date": "2025-02-07"
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "artist-credit": [
+     {
+      "name": "Kendrick Lamar",
+      "artist": {
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "name": "Kendrick Lamar",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Lamar, Kendrick",
+       "type": "Person",
+       "country": "US"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "relations": [
+     {
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "type": "discogs",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "e3bb8b52-12b0-446e-905e-f85dc60759bd",
+       "resource": "https://www.discogs.com/release/33071652"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url"
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for mail-order",
+      "url": {
+       "resource": "https://shop.my-gnx.com/products/gnx-cassette",
+       "id": "0af3ee09-e4d6-4f56-8a80-28ed64584200"
+      },
+      "direction": "forward"
+     }
+    ],
+    "date": "2025-02-07",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": "00602475686774",
+      "label": {
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "label-code": 6406,
+       "sort-name": "Interscope Records",
+       "name": "Interscope Records",
+       "disambiguation": "part of UMG Recordings, Inc.",
+       "type": "Original Production"
+      }
+     },
+     {
+      "label": {
+       "type-id": null,
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "name": "pgLang",
+       "sort-name": "pgLang",
+       "label-code": null,
+       "disambiguation": "",
+       "type": null
+      },
+      "catalog-number": "00602475686774"
+     }
+    ],
+    "country": "US",
+    "id": "35f84a80-41fb-4a6b-a2b8-b287544114c9",
+    "packaging-id": "c70b737a-0114-39a9-88f7-82843e54f906",
+    "packaging": "Cassette Case",
+    "disambiguation": ""
+   },
+   {
+    "artist-credit": [
+     {
+      "artist": {
+       "country": "US",
+       "type": "Person",
+       "sort-name": "Lamar, Kendrick",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Kendrick Lamar",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077"
+      },
+      "joinphrase": "",
+      "name": "Kendrick Lamar"
+     }
+    ],
+    "date": "2025-02-07",
+    "relations": [
+     {
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "attributes": [],
+      "type": "discogs",
+      "url": {
+       "id": "8aad650e-c1d9-4677-b75d-deadccfe20fa",
+       "resource": "https://www.discogs.com/release/33083766"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": ""
+     },
+     {
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://shop.my-gnx.com/products/gnx-cd",
+       "id": "2c08a9bc-8dee-4ae4-83a3-8c3f5ed8b761"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "purchase for mail-order",
+      "attributes": [],
+      "ended": false,
+      "target-credit": "",
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "end": null
+     }
+    ],
+    "country": "US",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "label-code": 6406,
+       "sort-name": "Interscope Records",
+       "name": "Interscope Records",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production",
+       "disambiguation": "part of UMG Recordings, Inc."
+      },
+      "catalog-number": "602475686767"
+     },
+     {
+      "catalog-number": "602475686767",
+      "label": {
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "type-id": null,
+       "label-code": null,
+       "name": "pgLang",
+       "sort-name": "pgLang",
+       "disambiguation": "",
+       "type": null
+      }
+     }
+    ],
+    "id": "45bbde2e-bfc1-48c6-8b58-491348cd5459",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "disambiguation": "",
+    "packaging": "Jewel Case",
+    "barcode": "602475686767",
+    "cover-art-archive": {
+     "darkened": false,
+     "back": true,
+     "front": true,
+     "artwork": true,
+     "count": 15
+    },
+    "asin": null,
+    "title": "GNX",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Person",
+        "country": "US",
+        "sort-name": "Lamar, Kendrick",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Kendrick Lamar",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077"
+       },
+       "joinphrase": "",
+       "name": "Kendrick Lamar"
+      }
+     ],
+     "title": "GNX",
+     "first-release-date": "2024-11-22",
+     "primary-type": "Album",
+     "id": "32cb822c-a14e-49ce-a169-f209c5f31e0f",
+     "secondary-types": [],
+     "disambiguation": ""
+    },
+    "release-events": [
+     {
+      "date": "2025-02-07",
+      "area": {
+       "type-id": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "name": "United States",
+       "sort-name": "United States",
+       "disambiguation": "",
+       "type": null
+      }
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    }
+   },
+   {
+    "country": "JP",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "name": "Interscope Records",
+       "sort-name": "Interscope Records",
+       "label-code": 6406,
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "type": "Original Production",
+       "disambiguation": "part of UMG Recordings, Inc."
+      },
+      "catalog-number": "UICS-1412"
+     },
+     {
+      "label": {
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "type-id": null,
+       "label-code": null,
+       "name": "pgLang",
+       "sort-name": "pgLang",
+       "disambiguation": "",
+       "type": null
+      },
+      "catalog-number": "UICS-1412"
+     }
+    ],
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "name": "Kendrick Lamar",
+       "type": "Person",
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Lamar, Kendrick"
+      },
+      "name": "ケンドリック・ラマー"
+     }
+    ],
+    "date": "2025-04-11",
+    "relations": [
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "discography entry",
+      "attributes": [],
+      "url": {
+       "resource": "https://www.universal-music.co.jp/kendrick-lamar/products/uics-1412/",
+       "id": "5e668146-0ff7-4a9a-9d6f-03b1dd184223"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "823656dd-0309-4247-b282-b92d287d59c5",
+      "end": null
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "discogs",
+      "attributes": [],
+      "url": {
+       "resource": "https://www.discogs.com/release/34263712",
+       "id": "9d2025be-be39-4d0c-9d54-8d9e2e3a3e07"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for mail-order",
+      "url": {
+       "id": "c4c1a32c-7e9f-4978-8af0-81496758bea3",
+       "resource": "https://store.universal-music.co.jp/products/uics1412"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7"
+     }
+    ],
+    "disambiguation": "",
+    "packaging": "Jewel Case",
+    "id": "5ffb6f96-65dc-417d-b2b3-22bb8b1c53b1",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "GNX",
+    "release-group": {
+     "primary-type": "Album",
+     "id": "32cb822c-a14e-49ce-a169-f209c5f31e0f",
+     "disambiguation": "",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Person",
+        "country": "US",
+        "sort-name": "Lamar, Kendrick",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Kendrick Lamar",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077"
+       },
+       "name": "Kendrick Lamar",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "GNX",
+     "first-release-date": "2024-11-22"
+    },
+    "barcode": "4988031753996",
+    "cover-art-archive": {
+     "darkened": false,
+     "back": true,
+     "front": true,
+     "artwork": true,
+     "count": 2
+    },
+    "asin": null,
+    "status": "Official",
+    "text-representation": {
+     "script": "Kana",
+     "language": "eng"
+    },
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "Japan",
+       "name": "Japan",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "JP"
+       ],
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+       "type": null,
+       "disambiguation": ""
+      },
+      "date": "2025-04-11"
+     }
+    ]
+   },
+   {
+    "packaging": "Jewel Case",
+    "disambiguation": "",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "id": "60e2fd66-dde0-449e-ba5a-d57c0d28af88",
+    "label-info": [
+     {
+      "label": {
+       "label-code": 6406,
+       "sort-name": "Interscope Records",
+       "name": "Interscope Records",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production",
+       "disambiguation": "part of UMG Recordings, Inc."
+      },
+      "catalog-number": "602475686767"
+     },
+     {
+      "catalog-number": "602475686767",
+      "label": {
+       "label-code": null,
+       "name": "pgLang",
+       "sort-name": "pgLang",
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "type-id": null,
+       "type": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "quality": "normal",
+    "country": "AU",
+    "relations": [
+     {
+      "type": "purchase for mail-order",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "ef79d170-6aae-4624-91fd-0a04b21b66f9",
+       "resource": "https://shop.umusic.com.au/products/kendrick-lamar-gnx-cd"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "end": null,
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "purchase for mail-order",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "705fd21c-5634-45cb-af8d-9f1715320d68",
+       "resource": "https://www.jbhifi.co.nz/products/cd-lamar-kendrick-gnx-cd"
+      },
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7"
+     }
+    ],
+    "date": "2025-02-07",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "name": "Kendrick Lamar",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "disambiguation": "",
+       "sort-name": "Lamar, Kendrick",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "country": "US"
+      },
+      "name": "Kendrick Lamar"
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+       "iso-3166-1-codes": [
+        "AU"
+       ],
+       "sort-name": "Australia",
+       "name": "Australia"
+      },
+      "date": "2025-02-07"
+     },
+     {
+      "date": "2025-02-07",
+      "area": {
+       "sort-name": "New Zealand",
+       "name": "New Zealand",
+       "type-id": null,
+       "id": "8524c7d9-f472-3890-a458-f28d5081d9c4",
+       "iso-3166-1-codes": [
+        "NZ"
+       ],
+       "type": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "country": "US",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Lamar, Kendrick",
+        "disambiguation": "",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "name": "Kendrick Lamar"
+       },
+       "name": "Kendrick Lamar",
+       "joinphrase": ""
+      }
+     ],
+     "first-release-date": "2024-11-22",
+     "title": "GNX",
+     "primary-type": "Album",
+     "id": "32cb822c-a14e-49ce-a169-f209c5f31e0f",
+     "secondary-types": [],
+     "disambiguation": ""
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "GNX",
+    "asin": null,
+    "cover-art-archive": {
+     "darkened": false,
+     "artwork": true,
+     "count": 2,
+     "back": true,
+     "front": true
+    },
+    "barcode": "602475686767"
+   },
+   {
+    "relations": [
+     {
+      "begin": null,
+      "attributes": [],
+      "type": "discogs",
+      "url": {
+       "id": "b9616723-fc22-413d-bb24-5af75a225f11",
+       "resource": "https://www.discogs.com/release/33072486"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "target-credit": "",
+      "ended": false
+     }
+    ],
+    "date": "2025-02-07",
+    "artist-credit": [
+     {
+      "name": "Kendrick Lamar",
+      "artist": {
+       "type": "Person",
+       "country": "US",
+       "sort-name": "Lamar, Kendrick",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Kendrick Lamar",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "label-info": [
+     {
+      "label": {
+       "label-code": 6406,
+       "sort-name": "Interscope Records",
+       "name": "Interscope Records",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production",
+       "disambiguation": "part of UMG Recordings, Inc."
+      },
+      "catalog-number": "602475686750"
+     },
+     {
+      "catalog-number": "602475686750",
+      "label": {
+       "label-code": null,
+       "name": "pgLang",
+       "sort-name": "pgLang",
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "type-id": null,
+       "type": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "quality": "normal",
+    "country": "US",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "id": "6ad88b16-8393-4ad3-944d-a2156dffe75c",
+    "packaging": "Cardboard/Paper Sleeve",
+    "disambiguation": "Target exclusive",
+    "asin": null,
+    "cover-art-archive": {
+     "back": false,
+     "front": false,
+     "count": 0,
+     "artwork": false,
+     "darkened": false
+    },
+    "barcode": "602475687597",
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Lamar, Kendrick",
+        "country": "US",
+        "type": "Person",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "name": "Kendrick Lamar",
+        "disambiguation": ""
+       },
+       "name": "Kendrick Lamar",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [],
+     "first-release-date": "2024-11-22",
+     "title": "GNX",
+     "primary-type": "Album",
+     "id": "32cb822c-a14e-49ce-a169-f209c5f31e0f",
+     "secondary-types": [],
+     "disambiguation": ""
+    },
+    "title": "GNX",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "date": "2025-02-07",
+      "area": {
+       "sort-name": "United States",
+       "name": "United States",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type": null,
+       "disambiguation": ""
+      }
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official"
+   },
+   {
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "id": "70a67d55-ac79-4a69-97b8-3307d70b9427",
+    "packaging": "Jewel Case",
+    "disambiguation": "",
+    "relations": [
+     {
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "id": "ef36dbec-c831-4467-8895-50fdb42e6401",
+       "resource": "https://www.discogs.com/release/35749234"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "discogs",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {}
+     }
+    ],
+    "date": "2025-04-11",
+    "artist-credit": [
+     {
+      "name": "ケンドリック・ラマー",
+      "artist": {
+       "type": "Person",
+       "country": "US",
+       "sort-name": "Lamar, Kendrick",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Kendrick Lamar",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "part of UMG Recordings, Inc.",
+       "type": "Original Production",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "label-code": 6406,
+       "sort-name": "Interscope Records",
+       "name": "Interscope Records"
+      },
+      "catalog-number": "UICS-1412"
+     },
+     {
+      "label": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "name": "pgLang",
+       "sort-name": "pgLang",
+       "label-code": null
+      },
+      "catalog-number": "UICS-1412"
+     }
+    ],
+    "country": "JP",
+    "release-events": [
+     {
+      "date": "2025-04-11",
+      "area": {
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+       "iso-3166-1-codes": [
+        "JP"
+       ],
+       "type-id": null,
+       "name": "Japan",
+       "sort-name": "Japan",
+       "disambiguation": "",
+       "type": null
+      }
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Kana"
+    },
+    "status": "Promotion",
+    "asin": null,
+    "cover-art-archive": {
+     "front": true,
+     "back": true,
+     "artwork": true,
+     "count": 2,
+     "darkened": false
+    },
+    "barcode": "4988031753996",
+    "release-group": {
+     "id": "32cb822c-a14e-49ce-a169-f209c5f31e0f",
+     "primary-type": "Album",
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "country": "US",
+        "type": "Person",
+        "sort-name": "Lamar, Kendrick",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Kendrick Lamar",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077"
+       },
+       "name": "Kendrick Lamar"
+      }
+     ],
+     "title": "GNX",
+     "first-release-date": "2024-11-22"
+    },
+    "status-id": "518ffc83-5cde-34df-8627-81bff5093d92",
+    "title": "GNX"
+   },
+   {
+    "disambiguation": "180g",
+    "packaging": "Cardboard/Paper Sleeve",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "id": "8212dcab-ade2-4c61-b825-7519aae2ecb6",
+    "country": "US",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": "602475686750",
+      "label": {
+       "sort-name": "Interscope Records",
+       "name": "Interscope Records",
+       "label-code": 6406,
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "type": "Original Production",
+       "disambiguation": "part of UMG Recordings, Inc."
+      }
+     },
+     {
+      "catalog-number": "602475686750",
+      "label": {
+       "type-id": null,
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "sort-name": "pgLang",
+       "name": "pgLang",
+       "label-code": null,
+       "disambiguation": "",
+       "type": null
+      }
+     }
+    ],
+    "date": "2025-02-07",
+    "relations": [
+     {
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "target-credit": "",
+      "ended": false,
+      "type": "discogs",
+      "attributes": [],
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "7d2804b2-9f6f-4112-a91c-fc9cd8749907",
+       "resource": "https://www.discogs.com/release/33066882"
+      },
+      "attribute-values": {},
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url"
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "resource": "https://shop.my-gnx.com/products/gnx-exclusive-180g-vinyl",
+       "id": "505f300b-670c-4ec9-b206-a7ae5a62d584"
+      },
+      "attributes": [],
+      "type": "purchase for mail-order",
+      "begin": null
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "country": "US",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Lamar, Kendrick",
+       "disambiguation": "",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "name": "Kendrick Lamar"
+      },
+      "name": "Kendrick Lamar",
+      "joinphrase": ""
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "2025-02-07",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "United States",
+       "sort-name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type-id": null
+      }
+     }
+    ],
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [],
+     "id": "32cb822c-a14e-49ce-a169-f209c5f31e0f",
+     "primary-type": "Album",
+     "first-release-date": "2024-11-22",
+     "title": "GNX",
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "",
+        "name": "Kendrick Lamar",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "country": "US",
+        "type": "Person",
+        "sort-name": "Lamar, Kendrick",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "joinphrase": "",
+       "name": "Kendrick Lamar"
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "GNX",
+    "asin": null,
+    "barcode": "602475687573",
+    "cover-art-archive": {
+     "darkened": false,
+     "back": false,
+     "front": true,
+     "count": 1,
+     "artwork": true
+    }
+   },
+   {
+    "disambiguation": "retail exclusive",
+    "packaging": "Cardboard/Paper Sleeve",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "id": "8b954a24-4a9f-40c1-be9e-5554b1dbdd02",
+    "country": "AU",
+    "label-info": [
+     {
+      "label": {
+       "type": "Original Production",
+       "disambiguation": "part of UMG Recordings, Inc.",
+       "label-code": 6406,
+       "sort-name": "Interscope Records",
+       "name": "Interscope Records",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d"
+      },
+      "catalog-number": "00602475686750"
+     },
+     {
+      "catalog-number": "00602475686750",
+      "label": {
+       "label-code": null,
+       "name": "pgLang",
+       "sort-name": "pgLang",
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "type-id": null,
+       "type": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "catalog-number": "00602475691259",
+      "label": {
+       "type": "Original Production",
+       "disambiguation": "part of UMG Recordings, Inc.",
+       "name": "Interscope Records",
+       "sort-name": "Interscope Records",
+       "label-code": 6406,
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2"
+      }
+     },
+     {
+      "label": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "name": "pgLang",
+       "sort-name": "pgLang",
+       "label-code": null
+      },
+      "catalog-number": "00602475691259"
+     }
+    ],
+    "quality": "normal",
+    "date": "2025-02-07",
+    "relations": [
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "discogs",
+      "url": {
+       "resource": "https://www.discogs.com/release/33067563",
+       "id": "478a6cd1-a485-488b-baf8-f4c87ce23621"
+      },
+      "direction": "forward"
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Kendrick Lamar",
+      "artist": {
+       "sort-name": "Lamar, Kendrick",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "country": "US",
+       "name": "Kendrick Lamar",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "disambiguation": ""
+      },
+      "joinphrase": ""
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "sort-name": "Australia",
+       "name": "Australia",
+       "type-id": null,
+       "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+       "iso-3166-1-codes": [
+        "AU"
+       ]
+      },
+      "date": "2025-02-07"
+     },
+     {
+      "area": {
+       "name": "Europe",
+       "sort-name": "Europe",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "type": null,
+       "disambiguation": ""
+      },
+      "date": "2025-02-07"
+     }
+    ],
+    "release-group": {
+     "id": "32cb822c-a14e-49ce-a169-f209c5f31e0f",
+     "primary-type": "Album",
+     "disambiguation": "",
+     "secondary-types": [],
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "type": "Person",
+        "country": "US",
+        "sort-name": "Lamar, Kendrick",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Kendrick Lamar",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077"
+       },
+       "name": "Kendrick Lamar"
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "GNX",
+     "first-release-date": "2024-11-22"
+    },
+    "title": "GNX",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "asin": null,
+    "barcode": "602475691259",
+    "cover-art-archive": {
+     "back": false,
+     "front": false,
+     "artwork": false,
+     "count": 0,
+     "darkened": false
+    }
+   },
+   {
+    "release-events": [
+     {
+      "date": "2025-02-07",
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "sort-name": "United States",
+       "name": "United States",
+       "disambiguation": "",
+       "type": null
+      }
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "asin": null,
+    "barcode": "602475687603",
+    "cover-art-archive": {
+     "back": false,
+     "front": false,
+     "count": 0,
+     "artwork": false,
+     "darkened": false
+    },
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "name": "Kendrick Lamar",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Lamar, Kendrick",
+        "type": "Person",
+        "country": "US"
+       },
+       "name": "Kendrick Lamar"
+      }
+     ],
+     "first-release-date": "2024-11-22",
+     "title": "GNX",
+     "primary-type": "Album",
+     "id": "32cb822c-a14e-49ce-a169-f209c5f31e0f",
+     "secondary-types": [],
+     "disambiguation": ""
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "GNX",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "id": "a0d881c4-7ba9-4978-a747-cae91203c3d4",
+    "disambiguation": "indies exclusive",
+    "packaging": "Cardboard/Paper Sleeve",
+    "date": "2025-02-07",
+    "relations": [
+     {
+      "target-credit": "",
+      "ended": false,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "discogs",
+      "attributes": [],
+      "url": {
+       "id": "fcfce511-4ae5-497f-982e-95654a42ad7d",
+       "resource": "https://www.discogs.com/release/33075429"
+      },
+      "direction": "forward"
+     },
+     {
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "resource": "https://lunchboxrecords.com/collections/preorders/products/kendrick-lamar-gnx-indie-exclusive-blue-vinyl-lp-br-preorder",
+       "id": "d0f7caea-1e8d-4a98-832b-94de3d66d932"
+      },
+      "type": "purchase for mail-order",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {}
+     }
+    ],
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "name": "Kendrick Lamar",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Lamar, Kendrick",
+       "type": "Person",
+       "country": "US"
+      },
+      "name": "Kendrick Lamar"
+     }
+    ],
+    "country": "US",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "part of UMG Recordings, Inc.",
+       "type": "Original Production",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "label-code": 6406,
+       "name": "Interscope Records",
+       "sort-name": "Interscope Records"
+      },
+      "catalog-number": "602475686750"
+     },
+     {
+      "catalog-number": "602475686750",
+      "label": {
+       "type": null,
+       "disambiguation": "",
+       "sort-name": "pgLang",
+       "name": "pgLang",
+       "label-code": null,
+       "type-id": null,
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb"
+      }
+     },
+     {
+      "label": {
+       "name": "Interscope Records",
+       "sort-name": "Interscope Records",
+       "label-code": 6406,
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "type": "Original Production",
+       "disambiguation": "part of UMG Recordings, Inc."
+      },
+      "catalog-number": "602475687603-2"
+     },
+     {
+      "catalog-number": "602475687603-2",
+      "label": {
+       "type": null,
+       "disambiguation": "",
+       "label-code": null,
+       "name": "pgLang",
+       "sort-name": "pgLang",
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "type-id": null
+      }
+     }
+    ]
+   },
+   {
+    "country": "XW",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "part of UMG Recordings, Inc.",
+       "type": "Original Production",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "label-code": 6406,
+       "sort-name": "Interscope Records",
+       "name": "Interscope Records"
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "name": "pgLang",
+       "sort-name": "pgLang",
+       "label-code": null,
+       "type-id": null,
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "type": null,
+       "disambiguation": ""
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "name": "Kendrick Lamar",
+      "artist": {
+       "type": "Person",
+       "country": "US",
+       "sort-name": "Lamar, Kendrick",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Kendrick Lamar",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "date": "2024-11-22",
+    "relations": [
+     {
+      "direction": "forward",
+      "url": {
+       "resource": "https://open.spotify.com/album/0hvT3yIEysuuvkK73vgdcW",
+       "id": "fe9510cd-2c1a-4417-a4ea-53415d5c1e89"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "target-credit": ""
+     }
+    ],
+    "disambiguation": "explicit",
+    "packaging": "None",
+    "id": "ab97a501-5505-427a-b9cd-81e3e6c1085c",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "title": "GNX",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "id": "32cb822c-a14e-49ce-a169-f209c5f31e0f",
+     "primary-type": "Album",
+     "disambiguation": "",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Person",
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Lamar, Kendrick",
+        "disambiguation": "",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "name": "Kendrick Lamar"
+       },
+       "name": "Kendrick Lamar",
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "GNX",
+     "first-release-date": "2024-11-22"
+    },
+    "barcode": "00602475681120",
+    "cover-art-archive": {
+     "artwork": true,
+     "count": 1,
+     "front": true,
+     "back": false,
+     "darkened": false
+    },
+    "asin": null,
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "release-events": [
+     {
+      "date": "2024-11-22",
+      "area": {
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type": null,
+       "disambiguation": ""
+      }
+     }
+    ]
+   },
+   {
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "sort-name": "Interscope Records",
+       "name": "Interscope Records",
+       "label-code": 6406,
+       "disambiguation": "part of UMG Recordings, Inc.",
+       "type": "Original Production"
+      },
+      "catalog-number": "602475686750"
+     },
+     {
+      "catalog-number": "602475686750",
+      "label": {
+       "type-id": null,
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "name": "pgLang",
+       "sort-name": "pgLang",
+       "label-code": null,
+       "disambiguation": "",
+       "type": null
+      }
+     }
+    ],
+    "country": "US",
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Person",
+       "country": "US",
+       "sort-name": "Lamar, Kendrick",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Kendrick Lamar",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077"
+      },
+      "joinphrase": "",
+      "name": "Kendrick Lamar"
+     }
+    ],
+    "relations": [
+     {
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "target-credit": "",
+      "ended": false,
+      "attributes": [],
+      "type": "discogs",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "ddbd6f7a-7f73-4b85-8092-e4bc9a99a0c1",
+       "resource": "https://www.discogs.com/release/33058524"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url"
+     },
+     {
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "7b88c2ac-a8c0-427a-aae1-44a0f5c2de7e",
+       "resource": "https://shop.my-gnx.com/products/gnx-vinyl"
+      },
+      "type": "purchase for mail-order",
+      "attributes": [],
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "end": null
+     }
+    ],
+    "date": "2025-02-07",
+    "packaging": null,
+    "disambiguation": "",
+    "id": "bb158150-d5de-4df0-9810-ffa1f0d391be",
+    "packaging-id": null,
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "GNX",
+    "release-group": {
+     "primary-type": "Album",
+     "id": "32cb822c-a14e-49ce-a169-f209c5f31e0f",
+     "disambiguation": "",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "",
+        "name": "Kendrick Lamar",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "country": "US",
+        "type": "Person",
+        "sort-name": "Lamar, Kendrick",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "joinphrase": "",
+       "name": "Kendrick Lamar"
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2024-11-22",
+     "title": "GNX"
+    },
+    "cover-art-archive": {
+     "count": 6,
+     "artwork": true,
+     "front": true,
+     "back": true,
+     "darkened": false
+    },
+    "barcode": "602475686750",
+    "asin": null,
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "release-events": [
+     {
+      "date": "2025-02-07",
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "United States",
+       "sort-name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type-id": null
+      }
+     }
+    ]
+   },
+   {
+    "id": "cfcb60a5-ecd4-45ce-8fdc-0fa9d69a157b",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "packaging": "Cardboard/Paper Sleeve",
+    "disambiguation": "indies exclusive",
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Lamar, Kendrick",
+       "type": "Person",
+       "country": "US",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "name": "Kendrick Lamar",
+       "disambiguation": ""
+      },
+      "joinphrase": "",
+      "name": "Kendrick Lamar"
+     }
+    ],
+    "relations": [
+     {
+      "url": {
+       "id": "66099566-133f-4f6e-8147-382634a11b08",
+       "resource": "https://www.discogs.com/release/33052227"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "discogs",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "ended": false,
+      "target-credit": ""
+     }
+    ],
+    "date": "2025-02-07",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "name": "Interscope Records",
+       "sort-name": "Interscope Records",
+       "label-code": 6406,
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "type": "Original Production",
+       "disambiguation": "part of UMG Recordings, Inc."
+      },
+      "catalog-number": "00602475686750"
+     },
+     {
+      "catalog-number": "00602475686750",
+      "label": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "name": "pgLang",
+       "sort-name": "pgLang",
+       "label-code": null
+      }
+     }
+    ],
+    "country": "XE",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "type-id": null,
+       "sort-name": "Europe",
+       "name": "Europe"
+      },
+      "date": "2025-02-07"
+     }
+    ],
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "cover-art-archive": {
+     "artwork": false,
+     "count": 0,
+     "front": false,
+     "back": false,
+     "darkened": false
+    },
+    "barcode": "602475687603",
+    "asin": null,
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "GNX",
+    "release-group": {
+     "primary-type": "Album",
+     "id": "32cb822c-a14e-49ce-a169-f209c5f31e0f",
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "name": "Kendrick Lamar",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "disambiguation": "",
+        "sort-name": "Lamar, Kendrick",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "country": "US"
+       },
+       "name": "Kendrick Lamar",
+       "joinphrase": ""
+      }
+     ],
+     "title": "GNX",
+     "first-release-date": "2024-11-22"
+    }
+   },
+   {
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "id": "e2294650-047d-4fbf-9997-5f480a41f202",
+    "disambiguation": "white",
+    "packaging": "Cardboard/Paper Sleeve",
+    "date": "2025-02-07",
+    "relations": [
+     {
+      "begin": null,
+      "type": "discogs",
+      "attributes": [],
+      "url": {
+       "resource": "https://www.discogs.com/release/33072321",
+       "id": "cc30c879-fd79-411b-b8ca-4cab47c7e05f"
+      },
+      "direction": "forward",
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "3ee51e05-a06a-415e-b40c-b3f740dedfd7",
+      "attribute-values": {},
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for mail-order",
+      "url": {
+       "id": "1407944f-5475-414a-8e7f-0e72e963c917",
+       "resource": "https://shop.my-gnx.com/products/gnx-exclusive-white-vinyl"
+      },
+      "direction": "forward"
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "name": "Kendrick Lamar",
+       "type": "Person",
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Lamar, Kendrick"
+      },
+      "name": "Kendrick Lamar",
+      "joinphrase": ""
+     }
+    ],
+    "country": "US",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "name": "Interscope Records",
+       "sort-name": "Interscope Records",
+       "label-code": 6406,
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "type": "Original Production",
+       "disambiguation": "part of UMG Recordings, Inc."
+      },
+      "catalog-number": "602475687580"
+     },
+     {
+      "label": {
+       "label-code": null,
+       "sort-name": "pgLang",
+       "name": "pgLang",
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "type-id": null,
+       "type": null,
+       "disambiguation": ""
+      },
+      "catalog-number": "602475687580"
+     }
+    ],
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "sort-name": "United States",
+       "name": "United States",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "2025-02-07"
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "asin": null,
+    "barcode": "602475687580",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": false,
+     "back": false,
+     "count": 0,
+     "artwork": false
+    },
+    "release-group": {
+     "title": "GNX",
+     "first-release-date": "2024-11-22",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "country": "US",
+        "type": "Person",
+        "sort-name": "Lamar, Kendrick",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Kendrick Lamar",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077"
+       },
+       "name": "Kendrick Lamar"
+      }
+     ],
+     "secondary-type-ids": [],
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "32cb822c-a14e-49ce-a169-f209c5f31e0f"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "GNX"
+   },
+   {
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "id": "e3ae6fb7-d657-456f-ba81-0d17a65b8474",
+    "disambiguation": "explicit",
+    "packaging": "None",
+    "date": "2024-11-22",
+    "relations": [
+     {
+      "begin": null,
+      "type": "mastering",
+      "attributes": [],
+      "direction": "backward",
+      "attribute-values": {},
+      "target-type": "artist",
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "end": null,
+      "artist": {
+       "disambiguation": "",
+       "name": "Ruairi O’Flaherty",
+       "id": "9d249659-cff1-4203-a456-e57d54c84702",
+       "type": "Person",
+       "country": null,
+       "sort-name": "O’Flaherty, Ruairi",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "url": {
+       "resource": "https://mora.jp/package/43000006/00602475681137/",
+       "id": "65f52b36-bddc-4965-94a7-41c0b4a768af"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {}
+     },
+     {
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-credit": "",
+      "ended": false,
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "resource": "https://music.apple.com/us/album/1781270319",
+       "id": "01b043dd-6aa7-4a8e-aef9-a157bafc6263"
+      },
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url"
+     },
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "id": "0e0c19c8-2dfc-46dd-be9c-bc1726c075cf",
+       "resource": "https://mysound.jp/album/888782/"
+      },
+      "type": "purchase for download",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {}
+     },
+     {
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://ototoy.jp/_/default/p/2451426",
+       "id": "802364b5-3277-46e6-acca-2254a562e870"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "ended": false,
+      "target-credit": "",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null
+     },
+     {
+      "url": {
+       "id": "84bce3c1-ce70-4c52-999c-f39833c5f0b3",
+       "resource": "https://ototoy.jp/_/default/p/2451427"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "purchase for download",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "attribute-values": {},
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "url": {
+       "resource": "https://www.hdtracks.com/#/album/67447bf8ba4dd91d4ed6cda7",
+       "id": "03e03a53-7931-4164-89f0-18e7a2eb6021"
+      },
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null
+     },
+     {
+      "direction": "forward",
+      "url": {
+       "id": "8d5f3d88-858b-447e-9df7-10ab1db22a1e",
+       "resource": "https://www.prostudiomasters.com/album/page/315319"
+      },
+      "attributes": [],
+      "type": "purchase for download",
+      "begin": null,
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "ended": false,
+      "target-credit": ""
+     },
+     {
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://www.qobuz.com/us-en/album/gnx-kendrick-lamar/n9dqr0t48rj3b",
+       "id": "89d3d07a-ade7-4e37-bc36-9156bcd75b92"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "purchase for download",
+      "attributes": [],
+      "ended": false,
+      "target-credit": "",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null
+     },
+     {
+      "attribute-values": {},
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "type": "streaming",
+      "begin": null,
+      "direction": "forward",
+      "url": {
+       "id": "01b043dd-6aa7-4a8e-aef9-a157bafc6263",
+       "resource": "https://music.apple.com/us/album/1781270319"
+      },
+      "target-credit": "",
+      "ended": false,
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb"
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "resource": "https://music.line.me/webapp/album/mb0000000004023dd0",
+       "id": "f63b9fb9-92db-41f2-a4c2-1bae07d2ce3b"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "streaming"
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "resource": "https://tidal.com/album/401317276",
+       "id": "b8b6deae-5498-480c-b25b-e35fe4a4b45f"
+      },
+      "type": "streaming",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {}
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "target-type": "url",
+      "source-credit": "",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "url": {
+       "resource": "https://www.qobuz.com/us-en/album/gnx-kendrick-lamar/n9dqr0t48rj3b",
+       "id": "89d3d07a-ade7-4e37-bc36-9156bcd75b92"
+      },
+      "direction": "forward",
+      "begin": null,
+      "type": "streaming",
+      "attributes": []
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "name": "Kendrick Lamar",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Lamar, Kendrick",
+       "type": "Person",
+       "country": "US"
+      },
+      "name": "Kendrick Lamar",
+      "joinphrase": ""
+     }
+    ],
+    "country": "XW",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type": "Original Production",
+       "disambiguation": "part of UMG Recordings, Inc.",
+       "label-code": 6406,
+       "sort-name": "Interscope Records",
+       "name": "Interscope Records",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d"
+      }
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "sort-name": "pgLang",
+       "name": "pgLang",
+       "label-code": null
+      }
+     }
+    ],
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]"
+      },
+      "date": "2024-11-22"
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "asin": null,
+    "barcode": "00602475681137",
+    "cover-art-archive": {
+     "darkened": false,
+     "back": false,
+     "front": true,
+     "artwork": true,
+     "count": 1
+    },
+    "release-group": {
+     "title": "GNX",
+     "first-release-date": "2024-11-22",
+     "artist-credit": [
+      {
+       "name": "Kendrick Lamar",
+       "artist": {
+        "country": "US",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Lamar, Kendrick",
+        "disambiguation": "",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "name": "Kendrick Lamar"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "disambiguation": "",
+     "secondary-types": [],
+     "primary-type": "Album",
+     "id": "32cb822c-a14e-49ce-a169-f209c5f31e0f"
+    },
+    "title": "GNX",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   },
+   {
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "id": "e65a8476-b2cd-4cb8-9d56-aa9ad9fada8c",
+    "packaging": "Cardboard/Paper Sleeve",
+    "disambiguation": "white",
+    "relations": [
+     {
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "direction": "forward",
+      "url": {
+       "resource": "https://www.discogs.com/release/33073998",
+       "id": "3b7f4be7-6526-4dc8-a028-452565383f25"
+      },
+      "type": "discogs",
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "attribute-ids": {},
+      "target-type": "url",
+      "attribute-values": {}
+     }
+    ],
+    "date": "2025-02-07",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Lamar, Kendrick",
+       "type": "Person",
+       "country": "US",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "name": "Kendrick Lamar",
+       "disambiguation": ""
+      },
+      "name": "Kendrick Lamar"
+     }
+    ],
+    "label-info": [
+     {
+      "label": {
+       "label-code": 6406,
+       "sort-name": "Interscope Records",
+       "name": "Interscope Records",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "type": "Original Production",
+       "disambiguation": "part of UMG Recordings, Inc."
+      },
+      "catalog-number": "00602475686750"
+     },
+     {
+      "label": {
+       "sort-name": "pgLang",
+       "name": "pgLang",
+       "label-code": null,
+       "type-id": null,
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "type": null,
+       "disambiguation": ""
+      },
+      "catalog-number": "00602475686750"
+     }
+    ],
+    "quality": "normal",
+    "country": "XE",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "type": null,
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "sort-name": "Europe",
+       "name": "Europe"
+      },
+      "date": "2025-02-07"
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "asin": null,
+    "cover-art-archive": {
+     "back": false,
+     "front": false,
+     "artwork": false,
+     "count": 0,
+     "darkened": false
+    },
+    "barcode": "602475687580",
+    "release-group": {
+     "title": "GNX",
+     "first-release-date": "2024-11-22",
+     "artist-credit": [
+      {
+       "name": "Kendrick Lamar",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Lamar, Kendrick",
+        "type": "Person",
+        "country": "US",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "name": "Kendrick Lamar",
+        "disambiguation": ""
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-type-ids": [],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "disambiguation": "",
+     "secondary-types": [],
+     "primary-type": "Album",
+     "id": "32cb822c-a14e-49ce-a169-f209c5f31e0f"
+    },
+    "title": "GNX",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   }
+  ],
+  "release-offset": 0,
+  "release-count": 19
+ }
+}

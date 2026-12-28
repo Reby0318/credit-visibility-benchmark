@@ -1,0 +1,187 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/621bc93a-2b08-43f6-89ef-79eb1803eebe?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "aliases": [],
+  "isrcs": [
+   "DEN962000821"
+  ],
+  "disambiguation": "",
+  "id": "621bc93a-2b08-43f6-89ef-79eb1803eebe",
+  "length": 728000,
+  "first-release-date": "2020-08-28",
+  "title": "Symphony No. 1: Allegro Con Moto",
+  "video": false,
+  "artist-credit": [
+   {
+    "joinphrase": "",
+    "artist": {
+     "name": "Charles Ives",
+     "id": "eb87b85e-857d-4c11-8aa9-4c55f3b54880",
+     "aliases": [
+      {
+       "locale": "ja",
+       "ended": false,
+       "name": "アイヴズ",
+       "begin": null,
+       "type": "Artist name",
+       "primary": false,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null,
+       "sort-name": "アイヴズ"
+      },
+      {
+       "begin": null,
+       "primary": false,
+       "type": "Artist name",
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "sort-name": "アイヴズ, チャールズ",
+       "ended": false,
+       "locale": "ja",
+       "name": "チャールズ・アイヴズ"
+      }
+     ],
+     "disambiguation": "American composer",
+     "sort-name": "Ives, Charles",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "US",
+     "type": "Person"
+    },
+    "name": "Charles Ives"
+   }
+  ],
+  "relations": [
+   {
+    "attribute-values": {},
+    "target-type": "url",
+    "source-credit": "",
+    "attribute-ids": {},
+    "begin": null,
+    "type": "free streaming",
+    "attributes": [],
+    "url": {
+     "resource": "https://www.deezer.com/track/1059246812",
+     "id": "8c94641b-4b56-458b-a7e4-9386ab5e262b"
+    },
+    "direction": "forward",
+    "target-credit": "",
+    "ended": false,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "end": null
+   },
+   {
+    "begin": null,
+    "type": "purchase for download",
+    "attributes": [],
+    "url": {
+     "id": "83d4dddb-1e3d-489b-b044-0ab9bff1e5c5",
+     "resource": "https://open.qobuz.com/track/99199498"
+    },
+    "direction": "forward",
+    "attribute-values": {},
+    "target-type": "url",
+    "source-credit": "",
+    "attribute-ids": {},
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "end": null,
+    "target-credit": "",
+    "ended": false
+   },
+   {
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "end": null,
+    "target-credit": "",
+    "ended": false,
+    "begin": null,
+    "type": "streaming",
+    "attributes": [],
+    "url": {
+     "resource": "https://tidal.com/track/152658125",
+     "id": "155946d8-826a-4487-8540-e0d34fde8c52"
+    },
+    "direction": "forward",
+    "attribute-values": {},
+    "target-type": "url",
+    "source-credit": "",
+    "attribute-ids": {}
+   },
+   {
+    "attributes": [],
+    "type": "performance",
+    "begin": null,
+    "direction": "forward",
+    "work": {
+     "type-id": null,
+     "languages": [],
+     "relations": [
+      {
+       "target-type": "artist",
+       "source-credit": "",
+       "attribute-ids": {},
+       "attribute-values": {},
+       "direction": "backward",
+       "begin": "1898",
+       "type": "composer",
+       "attributes": [],
+       "ended": true,
+       "target-credit": "",
+       "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+       "end": "1901",
+       "artist": {
+        "disambiguation": "American composer",
+        "id": "eb87b85e-857d-4c11-8aa9-4c55f3b54880",
+        "name": "Charles Ives",
+        "country": "US",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Ives, Charles"
+       }
+      },
+      {
+       "target-type": "work",
+       "source-credit": "",
+       "attribute-ids": {},
+       "attribute-values": {},
+       "work": {
+        "attributes": [],
+        "type": "Symphony",
+        "iswcs": [],
+        "title": "Symphony no. 1, S. 1",
+        "language": null,
+        "languages": [],
+        "type-id": "174314aa-0aa4-30cf-96a6-50b281d8d208",
+        "disambiguation": "",
+        "id": "0e6338a1-8647-4bca-aad5-726fb285540f"
+       },
+       "direction": "backward",
+       "ordering-key": 1,
+       "begin": null,
+       "type": "parts",
+       "attributes": [],
+       "ended": false,
+       "target-credit": "",
+       "type-id": "ca8d3642-ce5f-49f8-91f2-125d72524e6a",
+       "end": null
+      }
+     ],
+     "title": "Symphony no. 1, S. 1: I. Allegro",
+     "language": null,
+     "iswcs": [],
+     "type": null,
+     "attributes": [],
+     "id": "b51b3af1-1338-4c2b-b8d2-3614c91c6160",
+     "disambiguation": ""
+    },
+    "attribute-values": {},
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-type": "work",
+    "end": null,
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "target-credit": "",
+    "ended": false
+   }
+  ]
+ }
+}

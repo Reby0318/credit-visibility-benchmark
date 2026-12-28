@@ -1,0 +1,737 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=4d4219b0-cd63-4d14-80df-cf0404fdb9a7&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "release-count": 5,
+  "releases": [
+   {
+    "relations": [
+     {
+      "attributes": [],
+      "url": {
+       "id": "6c167255-b105-4502-af40-f09030bebc48",
+       "resource": "https://www.discogs.com/release/12960692"
+      },
+      "type": "discogs",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false
+     }
+    ],
+    "asin": null,
+    "packaging": "None",
+    "date": "2018-12-21",
+    "cover-art-archive": {
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "count": 8,
+     "back": true
+    },
+    "title": "i am > i was",
+    "barcode": "190759221228",
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "Canada",
+       "id": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+       "type": null,
+       "iso-3166-1-codes": [
+        "CA"
+       ],
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Canada"
+      },
+      "date": "2018-12-21"
+     },
+     {
+      "date": "2018-12-21",
+      "area": {
+       "sort-name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "disambiguation": "",
+       "type-id": null,
+       "name": "United States"
+      }
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "status": "Official",
+    "country": "CA",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "name": "21 Savage",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "37b2cb82-ef79-4d46-a184-a549450aa231",
+       "type": "Person",
+       "sort-name": "21 Savage",
+       "country": "US"
+      },
+      "name": "21 Savage"
+     }
+    ],
+    "disambiguation": "",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "sort-name": "Slaughter Gang",
+       "label-code": null,
+       "type": "Imprint",
+       "id": "cc7db348-f4b9-4bdf-b0a1-1debc7ad196f",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "",
+       "name": "Slaughter Gang"
+      }
+     }
+    ],
+    "quality": "normal",
+    "id": "1fedf6e5-ae2a-4d42-b274-3a3f6bff35ee",
+    "release-group": {
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "name": "21 Savage",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "type": "Person",
+        "id": "37b2cb82-ef79-4d46-a184-a549450aa231",
+        "country": "US",
+        "sort-name": "21 Savage"
+       },
+       "name": "21 Savage"
+      }
+     ],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "i am > i was",
+     "id": "f56fbad2-66bc-4c51-b744-1349835e7a7c",
+     "primary-type": "Album",
+     "secondary-type-ids": [],
+     "first-release-date": "2018-12-21"
+    }
+   },
+   {
+    "release-group": {
+     "first-release-date": "2018-12-21",
+     "secondary-type-ids": [],
+     "id": "f56fbad2-66bc-4c51-b744-1349835e7a7c",
+     "primary-type": "Album",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "i am > i was",
+     "disambiguation": "",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "name": "21 Savage",
+       "artist": {
+        "id": "37b2cb82-ef79-4d46-a184-a549450aa231",
+        "type": "Person",
+        "sort-name": "21 Savage",
+        "country": "US",
+        "name": "21 Savage",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "joinphrase": ""
+      }
+     ]
+    },
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "sort-name": "Epic",
+       "label-code": 199,
+       "id": "8f638ddb-131a-4cc3-b3d4-7ebdac201b55",
+       "type": "Imprint",
+       "disambiguation": "US label founded by CBS in 1953, now owned by Sony",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "name": "Epic"
+      }
+     },
+     {
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "",
+       "name": "Slaughter Gang",
+       "label-code": null,
+       "sort-name": "Slaughter Gang",
+       "type": "Imprint",
+       "id": "cc7db348-f4b9-4bdf-b0a1-1debc7ad196f"
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "id": "26fe890e-cd54-45b2-bb5f-da7cfcf35d57",
+    "disambiguation": "deluxe, explicit",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "country": "XW",
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "21 Savage",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "37b2cb82-ef79-4d46-a184-a549450aa231",
+       "type": "Person",
+       "sort-name": "21 Savage",
+       "country": "US"
+      },
+      "joinphrase": "",
+      "name": "21 Savage"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "type-id": null,
+       "name": "[Worldwide]"
+      },
+      "date": "2018-12-21"
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "cover-art-archive": {
+     "artwork": true,
+     "darkened": false,
+     "front": true,
+     "count": 1,
+     "back": false
+    },
+    "title": "i am > i was",
+    "barcode": "886447502792",
+    "asin": null,
+    "packaging": "None",
+    "date": "2018-12-21",
+    "relations": [
+     {
+      "end": null,
+      "attribute-values": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "target-type": "url",
+      "direction": "forward",
+      "type": "free streaming",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "resource": "https://open.spotify.com/album/6guJZpZ52v4MrJKIH7tASl",
+       "id": "e6ad878c-b46a-4499-9152-891842607247"
+      }
+     },
+     {
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "type": "free streaming",
+      "attributes": [],
+      "url": {
+       "id": "5bc597a9-ffb2-4105-9470-c85c1e54b4ef",
+       "resource": "https://www.deezer.com/album/82679822"
+      }
+     },
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "url": {
+       "resource": "https://music.apple.com/gb/album/1447717361",
+       "id": "ab39478e-ba3e-4532-a094-c92ec4cb9512"
+      },
+      "attributes": [],
+      "type": "purchase for download",
+      "attribute-ids": {}
+     },
+     {
+      "attributes": [],
+      "url": {
+       "id": "6d155689-10a4-4726-b44b-11a3dee58523",
+       "resource": "https://itunes.apple.com/us/album/id1447717361"
+      },
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": true
+     },
+     {
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "attribute-values": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "attributes": [],
+      "url": {
+       "id": "ab39478e-ba3e-4532-a094-c92ec4cb9512",
+       "resource": "https://music.apple.com/gb/album/1447717361"
+      },
+      "attribute-ids": {},
+      "type": "streaming"
+     }
+    ]
+   },
+   {
+    "relations": [
+     {
+      "attributes": [],
+      "type": "mastering",
+      "attribute-ids": {},
+      "artist": {
+       "type": "Person",
+       "id": "dd11c749-4ef1-4e0c-a527-efe9e6f6c0c8",
+       "country": "US",
+       "sort-name": "Leonard, Colin",
+       "name": "Colin Leonard",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "mastering engineer"
+      },
+      "direction": "backward",
+      "target-type": "artist",
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "begin": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "attribute-values": {},
+      "end": null
+     },
+     {
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "url": {
+       "resource": "https://open.spotify.com/album/007DWn799UWvfY1wwZeENR",
+       "id": "65a895d6-44b4-46b1-b620-a14f01797f18"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "attribute-ids": {}
+     },
+     {
+      "type": "free streaming",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "id": "a0c5d9c1-bf0c-4a00-bb6f-05f84af4621f",
+       "resource": "https://www.deezer.com/album/82411002"
+      },
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "attribute-values": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     },
+     {
+      "url": {
+       "id": "4b6ec148-6393-4b2f-8470-59c2c68f1838",
+       "resource": "https://itunes.apple.com/us/album/id1446918493"
+      },
+      "attributes": [],
+      "type": "purchase for download",
+      "attribute-ids": {},
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null
+     }
+    ],
+    "asin": null,
+    "date": "2018-12-21",
+    "packaging": "None",
+    "title": "i am > i was",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "count": 1,
+     "back": false,
+     "artwork": true
+    },
+    "barcode": "886447489512",
+    "release-events": [
+     {
+      "date": "2018-12-21",
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "type-id": null
+      }
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "country": "XW",
+    "status": "Official",
+    "artist-credit": [
+     {
+      "name": "21 Savage",
+      "artist": {
+       "name": "21 Savage",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "37b2cb82-ef79-4d46-a184-a549450aa231",
+       "type": "Person",
+       "sort-name": "21 Savage",
+       "country": "US"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "disambiguation": "explicit",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "label-info": [
+     {
+      "label": {
+       "id": "8f638ddb-131a-4cc3-b3d4-7ebdac201b55",
+       "type": "Imprint",
+       "sort-name": "Epic",
+       "label-code": 199,
+       "name": "Epic",
+       "disambiguation": "US label founded by CBS in 1953, now owned by Sony",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      },
+      "catalog-number": null
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "label-code": null,
+       "sort-name": "Slaughter Gang",
+       "type": "Imprint",
+       "id": "cc7db348-f4b9-4bdf-b0a1-1debc7ad196f",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "",
+       "name": "Slaughter Gang"
+      }
+     }
+    ],
+    "id": "3a1355ba-0fdb-406a-90f3-d7c41d1c3747",
+    "quality": "normal",
+    "release-group": {
+     "artist-credit": [
+      {
+       "artist": {
+        "id": "37b2cb82-ef79-4d46-a184-a549450aa231",
+        "type": "Person",
+        "sort-name": "21 Savage",
+        "country": "US",
+        "name": "21 Savage",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "joinphrase": "",
+       "name": "21 Savage"
+      }
+     ],
+     "secondary-types": [],
+     "disambiguation": "",
+     "title": "i am > i was",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "primary-type": "Album",
+     "id": "f56fbad2-66bc-4c51-b744-1349835e7a7c",
+     "secondary-type-ids": [],
+     "first-release-date": "2018-12-21"
+    }
+   },
+   {
+    "country": "XW",
+    "status": "Official",
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "21 Savage",
+       "country": "US",
+       "sort-name": "21 Savage",
+       "type": "Person",
+       "id": "37b2cb82-ef79-4d46-a184-a549450aa231"
+      },
+      "joinphrase": "",
+      "name": "21 Savage"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "disambiguation": "",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "name": "Epic",
+       "disambiguation": "US label founded by CBS in 1953, now owned by Sony",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "8f638ddb-131a-4cc3-b3d4-7ebdac201b55",
+       "type": "Imprint",
+       "sort-name": "Epic",
+       "label-code": 199
+      }
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "name": "Slaughter Gang",
+       "sort-name": "Slaughter Gang",
+       "label-code": null,
+       "id": "cc7db348-f4b9-4bdf-b0a1-1debc7ad196f",
+       "type": "Imprint"
+      }
+     }
+    ],
+    "id": "7361958c-ee6c-4e1a-968e-6b4de8f1db08",
+    "quality": "normal",
+    "release-group": {
+     "id": "322a96c0-06c2-4558-a2f0-67406faa0abd",
+     "primary-type": "Single",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "title": "a lot",
+     "first-release-date": "2019-01",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "name": "21 Savage",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "type": "Person",
+        "id": "37b2cb82-ef79-4d46-a184-a549450aa231",
+        "country": "US",
+        "sort-name": "21 Savage"
+       },
+       "name": "21 Savage"
+      }
+     ],
+     "secondary-types": [],
+     "disambiguation": ""
+    },
+    "relations": [],
+    "asin": null,
+    "date": "2019-01",
+    "packaging": "None",
+    "title": "a lot",
+    "cover-art-archive": {
+     "artwork": false,
+     "front": false,
+     "darkened": false,
+     "back": false,
+     "count": 0
+    },
+    "barcode": null,
+    "release-events": [
+     {
+      "date": "2019-01",
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type": null,
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "type-id": null
+      }
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b"
+   },
+   {
+    "text-representation": {
+     "script": null,
+     "language": null
+    },
+    "disambiguation": "",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "sort-name": "21 Savage",
+       "country": "US",
+       "id": "37b2cb82-ef79-4d46-a184-a549450aa231",
+       "type": "Person",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "21 Savage"
+      },
+      "name": "21 Savage"
+     }
+    ],
+    "country": null,
+    "status": "Official",
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "i am > i was",
+     "id": "f56fbad2-66bc-4c51-b744-1349835e7a7c",
+     "primary-type": "Album",
+     "secondary-type-ids": [],
+     "first-release-date": "2018-12-21",
+     "artist-credit": [
+      {
+       "name": "21 Savage",
+       "artist": {
+        "name": "21 Savage",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "type": "Person",
+        "id": "37b2cb82-ef79-4d46-a184-a549450aa231",
+        "country": "US",
+        "sort-name": "21 Savage"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-types": [],
+     "disambiguation": ""
+    },
+    "id": "f67cd8b2-1ac6-4e21-8451-4d6a58eb0ee5",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": "[none]",
+      "label": {
+       "sort-name": "Slaughter Gang",
+       "label-code": null,
+       "type": "Imprint",
+       "id": "cc7db348-f4b9-4bdf-b0a1-1debc7ad196f",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "",
+       "name": "Slaughter Gang"
+      }
+     }
+    ],
+    "date": "2018-12-21",
+    "packaging": null,
+    "asin": null,
+    "relations": [
+     {
+      "target-type": "url",
+      "direction": "forward",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "attribute-values": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "end": null,
+      "attributes": [],
+      "url": {
+       "id": "999c2b18-2cdb-4f8b-9a60-88ddd4feaefd",
+       "resource": "https://www.discogs.com/release/12980772"
+      },
+      "attribute-ids": {},
+      "type": "discogs"
+     }
+    ],
+    "packaging-id": null,
+    "release-events": [
+     {
+      "date": "2018-12-21",
+      "area": null
+     }
+    ],
+    "barcode": null,
+    "title": "i am > i was",
+    "cover-art-archive": {
+     "count": 0,
+     "back": false,
+     "darkened": false,
+     "front": false,
+     "artwork": false
+    }
+   }
+  ],
+  "release-offset": 0
+ }
+}

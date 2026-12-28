@@ -1,0 +1,463 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=b39cc76d-0994-4486-b188-f4828cc588c0&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "releases": [
+   {
+    "packaging": "None",
+    "label-info": [
+     {
+      "label": {
+       "name": "impulse!",
+       "sort-name": "impulse!",
+       "label-code": 236,
+       "type": "Original Production",
+       "disambiguation": "jazz label active during the 60s–70s, now property of Universal Music Group, mainly used as a reissue label",
+       "id": "93c3b044-2b4e-4239-a73b-8fb76f3e6ca9",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d"
+      },
+      "catalog-number": null
+     }
+    ],
+    "asin": null,
+    "release-group": {
+     "artist-credit": [
+      {
+       "name": "John Scofield",
+       "joinphrase": "",
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "US guitarist/composer",
+        "name": "John Scofield",
+        "country": "US",
+        "id": "cbfd7f01-87c3-44bf-a3a2-fe4dbff20ad2",
+        "sort-name": "Scofield, John"
+       }
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Country for Old Men",
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "eeb0a28c-b441-4e2e-90af-38a387a3b2ef",
+     "first-release-date": "2016-09-23",
+     "secondary-types": [],
+     "secondary-type-ids": []
+    },
+    "disambiguation": "",
+    "status": "Official",
+    "quality": "normal",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "cover-art-archive": {
+     "artwork": true,
+     "back": false,
+     "count": 2,
+     "front": true,
+     "darkened": false
+    },
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "US guitarist/composer",
+       "name": "John Scofield",
+       "id": "cbfd7f01-87c3-44bf-a3a2-fe4dbff20ad2",
+       "country": "US",
+       "sort-name": "Scofield, John"
+      },
+      "name": "John Scofield",
+      "joinphrase": ""
+     }
+    ],
+    "country": "XE",
+    "release-events": [
+     {
+      "area": {
+       "name": "Europe",
+       "disambiguation": "",
+       "sort-name": "Europe",
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "type-id": null
+      },
+      "date": "2016-09-23"
+     },
+     {
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "sort-name": "United States",
+       "disambiguation": "",
+       "name": "United States"
+      },
+      "date": "2016-09-23"
+     }
+    ],
+    "id": "4e23fbd3-e841-4045-9982-c413f5205326",
+    "barcode": "602557088649",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "relations": [
+     {
+      "target-type": "url",
+      "attributes": [],
+      "attribute-values": {},
+      "begin": null,
+      "target-credit": "",
+      "direction": "forward",
+      "ended": false,
+      "end": null,
+      "attribute-ids": {},
+      "type-id": "823656dd-0309-4247-b282-b92d287d59c5",
+      "url": {
+       "resource": "http://www.johnscofield.com/country-old-men/",
+       "id": "332039b5-e1d4-4643-978e-365f73862b5d"
+      },
+      "type": "discography entry",
+      "source-credit": ""
+     },
+     {
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "ended": false,
+      "end": null,
+      "direction": "forward",
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "source-credit": "",
+      "url": {
+       "id": "34533de0-b9aa-4502-a826-67af395efc59",
+       "resource": "https://www.highresaudio.com/de/album/view/85kewc/john-scofield-country-for-old-men"
+      }
+     },
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "source-credit": "",
+      "url": {
+       "id": "495dfc90-4d24-40bc-b789-f65821ab50d5",
+       "resource": "https://www.qobuz.com/de-de/album/country-for-old-men-john-scofield/0060255709298"
+      },
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "end": null,
+      "ended": false,
+      "direction": "forward"
+     },
+     {
+      "source-credit": "",
+      "type": "streaming",
+      "url": {
+       "id": "35ca82aa-52ad-4390-b504-1c0cce2567ec",
+       "resource": "https://music.apple.com/de/album/1440867136"
+      },
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-ids": {},
+      "ended": false,
+      "end": null,
+      "direction": "forward",
+      "target-credit": "",
+      "begin": null,
+      "attribute-values": {},
+      "target-type": "url",
+      "attributes": []
+     }
+    ],
+    "title": "Country for Old Men",
+    "date": "2016-09-23"
+   },
+   {
+    "asin": "B01IQ8IGQM",
+    "label-info": [
+     {
+      "catalog-number": "B0025610-02",
+      "label": {
+       "sort-name": "impulse!",
+       "name": "impulse!",
+       "type": "Original Production",
+       "label-code": 236,
+       "id": "93c3b044-2b4e-4239-a73b-8fb76f3e6ca9",
+       "disambiguation": "jazz label active during the 60s–70s, now property of Universal Music Group, mainly used as a reissue label",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d"
+      }
+     }
+    ],
+    "packaging": "Jewel Case",
+    "release-group": {
+     "primary-type": "Album",
+     "disambiguation": "",
+     "first-release-date": "2016-09-23",
+     "id": "eeb0a28c-b441-4e2e-90af-38a387a3b2ef",
+     "secondary-types": [],
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "John Scofield",
+        "disambiguation": "US guitarist/composer",
+        "sort-name": "Scofield, John",
+        "country": "US",
+        "id": "cbfd7f01-87c3-44bf-a3a2-fe4dbff20ad2"
+       },
+       "name": "John Scofield",
+       "joinphrase": ""
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Country for Old Men"
+    },
+    "disambiguation": "",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "quality": "normal",
+    "status": "Official",
+    "country": "US",
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "John Scofield",
+       "disambiguation": "US guitarist/composer",
+       "sort-name": "Scofield, John",
+       "id": "cbfd7f01-87c3-44bf-a3a2-fe4dbff20ad2",
+       "country": "US"
+      },
+      "joinphrase": "",
+      "name": "John Scofield"
+     }
+    ],
+    "cover-art-archive": {
+     "artwork": true,
+     "back": true,
+     "count": 10,
+     "front": true,
+     "darkened": false
+    },
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "sort-name": "United States",
+       "type": null,
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "US"
+       ]
+      },
+      "date": "2016-09-23"
+     }
+    ],
+    "id": "6c5a66e6-ae33-460c-a40a-c56c1a38b423",
+    "relations": [
+     {
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "attribute-ids": {},
+      "type": "mastering",
+      "source-credit": "",
+      "attribute-values": {},
+      "begin": null,
+      "artist": {
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "US recording/mastering engineer",
+       "name": "Mark Wilder",
+       "id": "edde585e-5e21-4b98-bd63-68e477c39d75",
+       "country": "US",
+       "sort-name": "Wilder, Mark"
+      },
+      "target-credit": "",
+      "attributes": [],
+      "target-type": "artist",
+      "ended": false,
+      "end": null,
+      "direction": "backward"
+     },
+     {
+      "attribute-ids": {},
+      "type-id": "90ff18ad-3e9d-4472-a3d1-71d4df7e8484",
+      "url": {
+       "resource": "https://www.allmusic.com/album/release/mr0004607032",
+       "id": "ec303c10-d669-4c19-be7b-bc635f05a411"
+      },
+      "type": "allmusic",
+      "source-credit": "",
+      "attributes": [],
+      "target-type": "url",
+      "attribute-values": {},
+      "begin": null,
+      "target-credit": "",
+      "direction": "forward",
+      "end": null,
+      "ended": false
+     },
+     {
+      "url": {
+       "id": "33365914-56e1-4e6f-94ce-6f426fe87b98",
+       "resource": "https://www.amazon.com/gp/product/B01IQ8IGQM"
+      },
+      "type": "amazon asin",
+      "source-credit": "",
+      "attribute-ids": {},
+      "type-id": "4f2e710d-166c-480c-a293-2e2c8d658d87",
+      "direction": "forward",
+      "end": null,
+      "ended": false,
+      "target-type": "url",
+      "attributes": [],
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": ""
+     },
+     {
+      "attribute-values": {},
+      "begin": null,
+      "target-credit": "",
+      "target-type": "url",
+      "attributes": [],
+      "ended": false,
+      "end": null,
+      "direction": "forward",
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-ids": {},
+      "type": "discogs",
+      "source-credit": "",
+      "url": {
+       "resource": "https://www.discogs.com/release/10538229",
+       "id": "3023a71d-b5f9-4644-9ec3-196d5513db24"
+      }
+     }
+    ],
+    "title": "Country for Old Men",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "barcode": "602557088106",
+    "date": "2016-09-23"
+   },
+   {
+    "quality": "normal",
+    "status": "Official",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "cover-art-archive": {
+     "front": true,
+     "count": 13,
+     "darkened": false,
+     "back": true,
+     "artwork": true
+    },
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "John Scofield",
+       "disambiguation": "US guitarist/composer",
+       "sort-name": "Scofield, John",
+       "country": "US",
+       "id": "cbfd7f01-87c3-44bf-a3a2-fe4dbff20ad2",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": "",
+      "name": "John Scofield"
+     }
+    ],
+    "country": "XE",
+    "label-info": [
+     {
+      "label": {
+       "name": "impulse!",
+       "sort-name": "impulse!",
+       "type": "Original Production",
+       "label-code": 236,
+       "disambiguation": "jazz label active during the 60s–70s, now property of Universal Music Group, mainly used as a reissue label",
+       "id": "93c3b044-2b4e-4239-a73b-8fb76f3e6ca9",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d"
+      },
+      "catalog-number": "0602557088106"
+     }
+    ],
+    "packaging": "Jewel Case",
+    "asin": null,
+    "disambiguation": "",
+    "release-group": {
+     "title": "Country for Old Men",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "sort-name": "Scofield, John",
+        "country": "US",
+        "id": "cbfd7f01-87c3-44bf-a3a2-fe4dbff20ad2",
+        "name": "John Scofield",
+        "disambiguation": "US guitarist/composer",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person"
+       },
+       "joinphrase": "",
+       "name": "John Scofield"
+      }
+     ],
+     "secondary-type-ids": [],
+     "secondary-types": [],
+     "id": "eeb0a28c-b441-4e2e-90af-38a387a3b2ef",
+     "first-release-date": "2016-09-23",
+     "disambiguation": "",
+     "primary-type": "Album"
+    },
+    "barcode": "602557088106",
+    "title": "Country for Old Men",
+    "relations": [],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "date": "2016",
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "disambiguation": "",
+       "name": "Europe",
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "sort-name": "Europe"
+      },
+      "date": "2016"
+     }
+    ],
+    "id": "c24f13f2-5ff7-446e-b091-3d3f371ea676"
+   }
+  ],
+  "release-offset": 0,
+  "release-count": 3
+ }
+}

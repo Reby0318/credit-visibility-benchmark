@@ -1,0 +1,273 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=b72a588a-c215-4551-998f-1fc931d6a0f7&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "releases": [
+   {
+    "asin": null,
+    "cover-art-archive": {
+     "front": true,
+     "back": true,
+     "artwork": true,
+     "count": 2,
+     "darkened": false
+    },
+    "barcode": "822252250329",
+    "release-group": {
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "099da59e-7240-4562-88f4-b60b5f8644eb",
+     "title": "New York Youth Symphony",
+     "first-release-date": "2022-05",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [],
+     "artist-credit": [
+      {
+       "joinphrase": ", ",
+       "artist": {
+        "name": "Florence Price",
+        "id": "b8f27069-283c-4a2d-979a-7ee9e0b49c75",
+        "disambiguation": "American composer",
+        "sort-name": "Price, Florence",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "US",
+        "type": "Person"
+       },
+       "name": "Florence Price"
+      },
+      {
+       "artist": {
+        "id": "d182e627-d112-49de-addb-41d672eae49f",
+        "name": "Valerie Coleman",
+        "disambiguation": "composer and flautist",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Coleman, Valerie",
+        "type": "Person",
+        "country": "US"
+       },
+       "joinphrase": ", ",
+       "name": "Valerie Coleman"
+      },
+      {
+       "artist": {
+        "country": "US",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Montgomery, Jessie",
+        "disambiguation": "US composer and violinist",
+        "id": "ffbbaad9-8468-4191-a292-c0152543f8d5",
+        "name": "Jessie Montgomery"
+       },
+       "joinphrase": "; ",
+       "name": "Jessie Montgomery"
+      },
+      {
+       "artist": {
+        "disambiguation": "",
+        "id": "c65eff51-6de6-415e-90d6-c0ceb6c38d52",
+        "name": "New York Youth Symphony",
+        "country": null,
+        "type": "Orchestra",
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+        "sort-name": "New York Youth Symphony"
+       },
+       "joinphrase": ", ",
+       "name": "New York Youth Symphony"
+      },
+      {
+       "name": "Michelle Cann",
+       "artist": {
+        "disambiguation": "pianist",
+        "id": "aaba4b1d-d1f3-4153-9a28-caf6e883b2ee",
+        "name": "Michelle Cann",
+        "type": "Person",
+        "country": "US",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Cann, Michelle"
+       },
+       "joinphrase": ", "
+      },
+      {
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Repper, Michael",
+        "type": "Person",
+        "country": "US",
+        "id": "32f7c5b4-ae2c-419d-b5ea-11c8f59663b5",
+        "name": "Michael Repper",
+        "disambiguation": "conductor"
+       },
+       "joinphrase": "",
+       "name": "Michael Repper"
+      }
+     ]
+    },
+    "title": "New York Youth Symphony",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "disambiguation": "",
+       "name": "Europe",
+       "sort-name": "Europe",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a"
+      },
+      "date": "2022-05"
+     }
+    ],
+    "text-representation": {
+     "language": null,
+     "script": null
+    },
+    "status": "Official",
+    "relations": [
+     {
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "823656dd-0309-4247-b282-b92d287d59c5",
+      "target-type": "url",
+      "attribute-ids": {},
+      "source-credit": "",
+      "attribute-values": {},
+      "url": {
+       "id": "a722476a-10b6-4b56-9410-06bef47e6262",
+       "resource": "https://laboiteamusique.eu/product/works-by-florence-price-valerie-coleman-jessie-montgomery-new-york-youth-symphony/"
+      },
+      "direction": "forward",
+      "begin": null,
+      "attributes": [],
+      "type": "discography entry"
+     },
+     {
+      "attribute-ids": {},
+      "source-credit": "",
+      "target-type": "url",
+      "attribute-values": {},
+      "direction": "forward",
+      "url": {
+       "id": "3e44d734-b0a0-438b-adb6-01ef96311d26",
+       "resource": "https://www.discogs.com/release/26026210"
+      },
+      "attributes": [],
+      "type": "discogs",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc"
+     }
+    ],
+    "date": "2022-05",
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "American composer",
+       "id": "b8f27069-283c-4a2d-979a-7ee9e0b49c75",
+       "name": "Florence Price",
+       "country": "US",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Price, Florence"
+      },
+      "name": "Florence Price",
+      "joinphrase": ", "
+     },
+     {
+      "name": "Valerie Coleman",
+      "artist": {
+       "id": "d182e627-d112-49de-addb-41d672eae49f",
+       "name": "Valerie Coleman",
+       "disambiguation": "composer and flautist",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Coleman, Valerie",
+       "country": "US",
+       "type": "Person"
+      },
+      "joinphrase": ", "
+     },
+     {
+      "name": "Jessie Montgomery",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Montgomery, Jessie",
+       "type": "Person",
+       "country": "US",
+       "id": "ffbbaad9-8468-4191-a292-c0152543f8d5",
+       "name": "Jessie Montgomery",
+       "disambiguation": "US composer and violinist"
+      },
+      "joinphrase": "; "
+     },
+     {
+      "name": "New York Youth Symphony",
+      "artist": {
+       "country": null,
+       "type": "Orchestra",
+       "sort-name": "New York Youth Symphony",
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "disambiguation": "",
+       "name": "New York Youth Symphony",
+       "id": "c65eff51-6de6-415e-90d6-c0ceb6c38d52"
+      },
+      "joinphrase": ", "
+     },
+     {
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Cann, Michelle",
+       "country": "US",
+       "type": "Person",
+       "id": "aaba4b1d-d1f3-4153-9a28-caf6e883b2ee",
+       "name": "Michelle Cann",
+       "disambiguation": "pianist"
+      },
+      "joinphrase": ", ",
+      "name": "Michelle Cann"
+     },
+     {
+      "artist": {
+       "disambiguation": "conductor",
+       "id": "32f7c5b4-ae2c-419d-b5ea-11c8f59663b5",
+       "name": "Michael Repper",
+       "country": "US",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "sort-name": "Repper, Michael"
+      },
+      "joinphrase": "",
+      "name": "Michael Repper"
+     }
+    ],
+    "label-info": [
+     {
+      "label": {
+       "label-code": 11982,
+       "name": "Avie Records",
+       "sort-name": "Avie Records",
+       "id": "93b25780-1fc3-4cb0-8df3-323235e553af",
+       "type-id": "a2426aab-2dd4-339c-b47d-b4923a241678",
+       "type": "Production",
+       "disambiguation": "independent classical label"
+      },
+      "catalog-number": "AV2503"
+     }
+    ],
+    "quality": "normal",
+    "country": "XE",
+    "packaging-id": null,
+    "id": "3e3b1fed-b188-4945-90cb-1a1cb64ef1c6",
+    "packaging": null,
+    "disambiguation": ""
+   }
+  ],
+  "release-offset": 0,
+  "release-count": 1
+ }
+}

@@ -1,0 +1,284 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/8279478c-7fd6-4b1a-8412-6edc54af2e21?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "video": false,
+  "artist-credit": [
+   {
+    "joinphrase": ", ",
+    "artist": {
+     "aliases": [
+      {
+       "begin": null,
+       "primary": null,
+       "type": null,
+       "end": null,
+       "type-id": null,
+       "sort-name": "Members of the Philadelphia Orchestra",
+       "ended": false,
+       "locale": null,
+       "name": "Members of the Philadelphia Orchestra"
+      },
+      {
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "sort-name": "Filadelfia, Orquesta de",
+       "begin": null,
+       "primary": false,
+       "type": "Artist name",
+       "ended": false,
+       "locale": "es",
+       "name": "Orquesta de Filadelfia"
+      },
+      {
+       "primary": null,
+       "type": null,
+       "begin": null,
+       "sort-name": "Philadelphia Symphony Orchestra",
+       "end": null,
+       "type-id": null,
+       "name": "Philadelphia Symphony Orchestra",
+       "ended": false,
+       "locale": null
+      },
+      {
+       "name": "The Philadelphia Orchestra",
+       "locale": "en",
+       "ended": false,
+       "sort-name": "Philadelphia Orchestra, The",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null,
+       "type": "Artist name",
+       "primary": true,
+       "begin": null
+      },
+      {
+       "locale": "ja",
+       "ended": false,
+       "name": "フィラデルフィア管弦楽団",
+       "type-id": null,
+       "end": null,
+       "sort-name": "フィラデルフィアかんげんがくだん",
+       "begin": null,
+       "type": null,
+       "primary": true
+      }
+     ],
+     "disambiguation": "",
+     "name": "The Philadelphia Orchestra",
+     "id": "ff3fcff7-6c85-49d6-b954-ed7011a44e5a",
+     "country": "US",
+     "type": "Orchestra",
+     "sort-name": "Philadelphia Orchestra, The",
+     "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5"
+    },
+    "name": "The Philadelphia Orchestra"
+   },
+   {
+    "joinphrase": "",
+    "artist": {
+     "country": "CA",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Nézet‐Séguin, Yannick",
+     "aliases": [
+      {
+       "begin": null,
+       "primary": null,
+       "type": null,
+       "end": null,
+       "type-id": null,
+       "sort-name": "Yannick Nezet‐Seguin",
+       "ended": false,
+       "locale": null,
+       "name": "Yannick Nezet‐Seguin"
+      },
+      {
+       "end": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "sort-name": "Yannick Nézet-Séguin",
+       "begin": null,
+       "primary": null,
+       "type": "Search hint",
+       "ended": false,
+       "locale": null,
+       "name": "Yannick Nézet-Séguin"
+      },
+      {
+       "begin": null,
+       "primary": null,
+       "type": null,
+       "end": null,
+       "type-id": null,
+       "sort-name": "Yannick Séguin",
+       "ended": false,
+       "locale": null,
+       "name": "Yannick Séguin"
+      },
+      {
+       "sort-name": "ネゼ＝セガン",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null,
+       "type": "Artist name",
+       "primary": false,
+       "begin": null,
+       "name": "ネゼ＝セガン",
+       "locale": "ja",
+       "ended": false
+      },
+      {
+       "name": "ヤニック・ネゼ＝セガン",
+       "locale": "ja",
+       "ended": false,
+       "type": "Artist name",
+       "primary": true,
+       "begin": null,
+       "sort-name": "ヤニック・ネゼ＝セガン",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null
+      }
+     ],
+     "disambiguation": "Canadian conductor",
+     "id": "84c4f3ea-1897-4649-befb-ccbc013910ed",
+     "name": "Yannick Nézet‐Séguin"
+    },
+    "name": "Yannick Nézet‐Séguin"
+   }
+  ],
+  "relations": [
+   {
+    "direction": "backward",
+    "attributes": [],
+    "type": "conductor",
+    "begin": null,
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-type": "artist",
+    "attribute-values": {},
+    "artist": {
+     "disambiguation": "Canadian conductor",
+     "name": "Yannick Nézet‐Séguin",
+     "id": "84c4f3ea-1897-4649-befb-ccbc013910ed",
+     "country": "CA",
+     "type": "Person",
+     "sort-name": "Nézet‐Séguin, Yannick",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "end": null,
+    "type-id": "234670ce-5f22-4fd0-921b-ef1662695c5d",
+    "ended": false,
+    "target-credit": ""
+   },
+   {
+    "attribute-values": {},
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-type": "artist",
+    "attributes": [],
+    "type": "performing orchestra",
+    "begin": null,
+    "direction": "backward",
+    "target-credit": "",
+    "ended": false,
+    "artist": {
+     "disambiguation": "",
+     "id": "ff3fcff7-6c85-49d6-b954-ed7011a44e5a",
+     "name": "The Philadelphia Orchestra",
+     "type": "Orchestra",
+     "country": "US",
+     "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+     "sort-name": "Philadelphia Orchestra, The"
+    },
+    "end": null,
+    "type-id": "3b6616c5-88ba-4341-b4ee-81ce1e6d7ebb"
+   },
+   {
+    "end": null,
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "ended": false,
+    "target-credit": "",
+    "direction": "forward",
+    "work": {
+     "type-id": null,
+     "languages": [
+      "zxx"
+     ],
+     "relations": [
+      {
+       "direction": "backward",
+       "begin": "1931-01",
+       "type": "composer",
+       "attributes": [],
+       "target-type": "artist",
+       "source-credit": "",
+       "attribute-ids": {},
+       "attribute-values": {},
+       "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+       "end": "1932",
+       "artist": {
+        "disambiguation": "American composer",
+        "name": "Florence Price",
+        "id": "b8f27069-283c-4a2d-979a-7ee9e0b49c75",
+        "country": "US",
+        "type": "Person",
+        "sort-name": "Price, Florence",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "ended": true,
+       "target-credit": ""
+      },
+      {
+       "type": "parts",
+       "attributes": [],
+       "begin": null,
+       "direction": "backward",
+       "ordering-key": 1,
+       "work": {
+        "id": "4f121a5a-6fe9-425a-8ade-1fc9682e5255",
+        "disambiguation": "",
+        "type-id": "174314aa-0aa4-30cf-96a6-50b281d8d208",
+        "languages": [],
+        "title": "Symphony in E minor",
+        "language": null,
+        "iswcs": [],
+        "type": "Symphony",
+        "attributes": []
+       },
+       "attribute-values": {},
+       "source-credit": "",
+       "attribute-ids": {},
+       "target-type": "work",
+       "type-id": "ca8d3642-ce5f-49f8-91f2-125d72524e6a",
+       "end": null,
+       "target-credit": "",
+       "ended": false
+      }
+     ],
+     "language": "zxx",
+     "title": "Symphony no. 1 in E minor: I.",
+     "iswcs": [],
+     "type": null,
+     "attributes": [],
+     "id": "68985bed-99f7-40ea-a279-f713a91f0e99",
+     "disambiguation": ""
+    },
+    "attributes": [],
+    "type": "performance",
+    "begin": null,
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-type": "work",
+    "attribute-values": {}
+   }
+  ],
+  "title": "Symphony no. 1 in E minor: I. Allegro ma non troppo",
+  "first-release-date": "2021-09-24",
+  "id": "8279478c-7fd6-4b1a-8412-6edc54af2e21",
+  "length": 1091813,
+  "aliases": [],
+  "isrcs": [
+   "DEN962101731"
+  ],
+  "disambiguation": ""
+ }
+}

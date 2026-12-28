@@ -1,0 +1,125 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=5743a28c-b5ae-4b68-b1e7-7ba876e5a18b&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "release-count": 1,
+  "releases": [
+   {
+    "release-group": {
+     "artist-credit": [
+      {
+       "name": "Samara Joy",
+       "artist": {
+        "type": "Person",
+        "id": "bf9bd7ab-57f1-426e-bf4f-2da6103b9c17",
+        "country": "US",
+        "sort-name": "Joy, Samara",
+        "name": "Samara Joy",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": ""
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-types": [],
+     "disambiguation": "",
+     "id": "dbb70704-7054-4214-a9fc-0f7b415ae825",
+     "primary-type": "Single",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "title": "Tight",
+     "first-release-date": "2023-09-08",
+     "secondary-type-ids": []
+    },
+    "label-info": [
+     {
+      "label": {
+       "label-code": 383,
+       "sort-name": "Verve",
+       "type": "Original Production",
+       "id": "99a24d71-54c1-4d3f-88cc-00fbcc4fce83",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "jazz label, aka “Verve Records”, use this for release labels",
+       "name": "Verve"
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "id": "ac9e93d5-a7d9-41b4-8a20-30ecba60fa7f",
+    "disambiguation": "",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "country": "US",
+    "status": "Official",
+    "artist-credit": [
+     {
+      "artist": {
+       "country": "US",
+       "sort-name": "Joy, Samara",
+       "type": "Person",
+       "id": "bf9bd7ab-57f1-426e-bf4f-2da6103b9c17",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Samara Joy"
+      },
+      "joinphrase": "",
+      "name": "Samara Joy"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "United States",
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "United States"
+      },
+      "date": "2023-09-08"
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "title": "Tight",
+    "cover-art-archive": {
+     "artwork": true,
+     "back": false,
+     "count": 1,
+     "front": true,
+     "darkened": false
+    },
+    "barcode": null,
+    "asin": null,
+    "date": "2023-09-08",
+    "packaging": "None",
+    "relations": [
+     {
+      "attribute-ids": {},
+      "type": "streaming",
+      "url": {
+       "id": "2e12d866-27ee-49eb-ac39-16fcb7dd2f05",
+       "resource": "https://music.apple.com/us/album/1703882042"
+      },
+      "attributes": [],
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {}
+     }
+    ]
+   }
+  ],
+  "release-offset": 0
+ }
+}

@@ -1,0 +1,1332 @@
+{
+ "DSP_DISCOVERY_STRATEGY_DECK.md": {
+  "cells": [
+   {
+    "key": "gap|Pop|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B17",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "gap|Pop|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C17",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "gap|Pop|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D17",
+    "as": "num",
+    "shown": "0"
+   },
+   {
+    "key": "gap|Hip-Hop|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B18",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "gap|Hip-Hop|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C18",
+    "as": "pct",
+    "shown": "93%"
+   },
+   {
+    "key": "gap|Hip-Hop|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D18",
+    "as": "num",
+    "shown": "7"
+   },
+   {
+    "key": "gap|Classical|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B19",
+    "as": "pct",
+    "shown": "95%"
+   },
+   {
+    "key": "gap|Classical|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C19",
+    "as": "pct",
+    "shown": "50%"
+   },
+   {
+    "key": "gap|Classical|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D19",
+    "as": "num",
+    "shown": "45"
+   },
+   {
+    "key": "gap|Jazz|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B20",
+    "as": "pct",
+    "shown": "80%"
+   },
+   {
+    "key": "gap|Jazz|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C20",
+    "as": "pct",
+    "shown": "33%"
+   },
+   {
+    "key": "gap|Jazz|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D20",
+    "as": "num",
+    "shown": "47"
+   },
+   {
+    "key": "gap|Electronic|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B21",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "gap|Electronic|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C21",
+    "as": "pct",
+    "shown": "80%"
+   },
+   {
+    "key": "gap|Electronic|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D21",
+    "as": "num",
+    "shown": "20"
+   },
+   {
+    "key": "gap|All 50|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B22",
+    "as": "pct",
+    "shown": "95%"
+   },
+   {
+    "key": "gap|All 50|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C22",
+    "as": "pct",
+    "shown": "71%"
+   },
+   {
+    "key": "gap|All 50|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D22",
+    "as": "num",
+    "shown": "24"
+   },
+   {
+    "key": "any|Songwriters/Composers|Pop",
+    "sheet": "Executive Scorecard",
+    "cell": "B8",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "any|Songwriters/Composers|Hip-Hop",
+    "sheet": "Executive Scorecard",
+    "cell": "C8",
+    "as": "pct",
+    "shown": "90%"
+   },
+   {
+    "key": "any|Songwriters/Composers|Classical",
+    "sheet": "Executive Scorecard",
+    "cell": "D8",
+    "as": "pct",
+    "shown": "90%"
+   },
+   {
+    "key": "any|Songwriters/Composers|Jazz",
+    "sheet": "Executive Scorecard",
+    "cell": "E8",
+    "as": "pct",
+    "shown": "40%"
+   },
+   {
+    "key": "any|Songwriters/Composers|Electronic",
+    "sheet": "Executive Scorecard",
+    "cell": "F8",
+    "as": "pct",
+    "shown": "80%"
+   },
+   {
+    "key": "any|Songwriters/Composers|All",
+    "sheet": "Executive Scorecard",
+    "cell": "G8",
+    "as": "pct",
+    "shown": "80%"
+   },
+   {
+    "key": "any|Songwriters/Composers|low",
+    "sheet": "Executive Scorecard",
+    "cell": "H8",
+    "as": "pct",
+    "shown": "67%"
+   },
+   {
+    "key": "any|Songwriters/Composers|high",
+    "sheet": "Executive Scorecard",
+    "cell": "I8",
+    "as": "pct",
+    "shown": "89%"
+   },
+   {
+    "key": "any|Producers|Pop",
+    "sheet": "Executive Scorecard",
+    "cell": "B9",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "any|Producers|Hip-Hop",
+    "sheet": "Executive Scorecard",
+    "cell": "C9",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "any|Producers|Classical",
+    "sheet": "Executive Scorecard",
+    "cell": "D9",
+    "as": "pct",
+    "shown": "30%"
+   },
+   {
+    "key": "any|Producers|Jazz",
+    "sheet": "Executive Scorecard",
+    "cell": "E9",
+    "as": "pct",
+    "shown": "30%"
+   },
+   {
+    "key": "any|Producers|Electronic",
+    "sheet": "Executive Scorecard",
+    "cell": "F9",
+    "as": "pct",
+    "shown": "80%"
+   },
+   {
+    "key": "any|Producers|All",
+    "sheet": "Executive Scorecard",
+    "cell": "G9",
+    "as": "pct",
+    "shown": "68%"
+   },
+   {
+    "key": "any|Producers|low",
+    "sheet": "Executive Scorecard",
+    "cell": "H9",
+    "as": "pct",
+    "shown": "54%"
+   },
+   {
+    "key": "any|Producers|high",
+    "sheet": "Executive Scorecard",
+    "cell": "I9",
+    "as": "pct",
+    "shown": "79%"
+   },
+   {
+    "key": "any|Mix/Mastering Engineers|Pop",
+    "sheet": "Executive Scorecard",
+    "cell": "B10",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "any|Mix/Mastering Engineers|Hip-Hop",
+    "sheet": "Executive Scorecard",
+    "cell": "C10",
+    "as": "pct",
+    "shown": "90%"
+   },
+   {
+    "key": "any|Mix/Mastering Engineers|Classical",
+    "sheet": "Executive Scorecard",
+    "cell": "D10",
+    "as": "pct",
+    "shown": "30%"
+   },
+   {
+    "key": "any|Mix/Mastering Engineers|Jazz",
+    "sheet": "Executive Scorecard",
+    "cell": "E10",
+    "as": "pct",
+    "shown": "30%"
+   },
+   {
+    "key": "any|Mix/Mastering Engineers|Electronic",
+    "sheet": "Executive Scorecard",
+    "cell": "F10",
+    "as": "pct",
+    "shown": "80%"
+   },
+   {
+    "key": "any|Mix/Mastering Engineers|All",
+    "sheet": "Executive Scorecard",
+    "cell": "G10",
+    "as": "pct",
+    "shown": "66%"
+   },
+   {
+    "key": "any|Mix/Mastering Engineers|low",
+    "sheet": "Executive Scorecard",
+    "cell": "H10",
+    "as": "pct",
+    "shown": "52%"
+   },
+   {
+    "key": "any|Mix/Mastering Engineers|high",
+    "sheet": "Executive Scorecard",
+    "cell": "I10",
+    "as": "pct",
+    "shown": "78%"
+   },
+   {
+    "key": "search|writer|n",
+    "sheet": "Executive Scorecard",
+    "cell": "B38",
+    "as": "num",
+    "shown": "44"
+   },
+   {
+    "key": "search|writer|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C38",
+    "as": "pct",
+    "shown": "30%"
+   },
+   {
+    "key": "search|writer|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D38",
+    "as": "pct",
+    "shown": "75%"
+   },
+   {
+    "key": "search|writer|linked",
+    "sheet": "Executive Scorecard",
+    "cell": "E38",
+    "as": "pct",
+    "shown": "75%"
+   },
+   {
+    "key": "search|producer|n",
+    "sheet": "Executive Scorecard",
+    "cell": "B39",
+    "as": "num",
+    "shown": "20"
+   },
+   {
+    "key": "search|producer|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C39",
+    "as": "pct",
+    "shown": "50%"
+   },
+   {
+    "key": "search|producer|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D39",
+    "as": "pct",
+    "shown": "60%"
+   },
+   {
+    "key": "search|producer|linked",
+    "sheet": "Executive Scorecard",
+    "cell": "E39",
+    "as": "pct",
+    "shown": "75%"
+   },
+   {
+    "key": "search|mixer|n",
+    "sheet": "Executive Scorecard",
+    "cell": "B40",
+    "as": "num",
+    "shown": "14"
+   },
+   {
+    "key": "search|mixer|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C40",
+    "as": "pct",
+    "shown": "50%"
+   },
+   {
+    "key": "search|mixer|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D40",
+    "as": "pct",
+    "shown": "57%"
+   },
+   {
+    "key": "search|mixer|linked",
+    "sheet": "Executive Scorecard",
+    "cell": "E40",
+    "as": "pct",
+    "shown": "79%"
+   },
+   {
+    "key": "search|composer|n",
+    "sheet": "Executive Scorecard",
+    "cell": "B41",
+    "as": "num",
+    "shown": "7"
+   },
+   {
+    "key": "search|composer|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C41",
+    "as": "pct",
+    "shown": "71%"
+   },
+   {
+    "key": "search|composer|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D41",
+    "as": "pct",
+    "shown": "86%"
+   },
+   {
+    "key": "search|composer|linked",
+    "sheet": "Executive Scorecard",
+    "cell": "E41",
+    "as": "pct",
+    "shown": "86%"
+   },
+   {
+    "key": "search|conductor|n",
+    "sheet": "Executive Scorecard",
+    "cell": "B42",
+    "as": "num",
+    "shown": "5"
+   },
+   {
+    "key": "search|conductor|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C42",
+    "as": "pct",
+    "shown": "80%"
+   },
+   {
+    "key": "search|conductor|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D42",
+    "as": "pct",
+    "shown": "80%"
+   },
+   {
+    "key": "search|conductor|linked",
+    "sheet": "Executive Scorecard",
+    "cell": "E42",
+    "as": "pct",
+    "shown": "80%"
+   },
+   {
+    "key": "search|all|n",
+    "sheet": "Executive Scorecard",
+    "cell": "B43",
+    "as": "num",
+    "shown": "90"
+   },
+   {
+    "key": "search|all|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C43",
+    "as": "pct",
+    "shown": "43%"
+   },
+   {
+    "key": "search|all|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D43",
+    "as": "pct",
+    "shown": "70%"
+   },
+   {
+    "key": "search|all|linked",
+    "sheet": "Executive Scorecard",
+    "cell": "E43",
+    "as": "pct",
+    "shown": "77%"
+   },
+   {
+    "key": "ux|TIDAL|score",
+    "sheet": "Product UX & Search Rubric",
+    "cell": "E13",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "ux|TIDAL|max",
+    "sheet": "Product UX & Search Rubric",
+    "cell": "E14",
+    "as": "num",
+    "shown": "12"
+   },
+   {
+    "key": "ux|Spotify|score",
+    "sheet": "Product UX & Search Rubric",
+    "cell": "C13",
+    "as": "pct",
+    "shown": "69%"
+   },
+   {
+    "key": "ux|Spotify|max",
+    "sheet": "Product UX & Search Rubric",
+    "cell": "C14",
+    "as": "num",
+    "shown": "16"
+   },
+   {
+    "key": "ux|Apple Music|score",
+    "sheet": "Product UX & Search Rubric",
+    "cell": "D13",
+    "as": "pct",
+    "shown": "71%"
+   },
+   {
+    "key": "ux|Apple Music|max",
+    "sheet": "Product UX & Search Rubric",
+    "cell": "D14",
+    "as": "num",
+    "shown": "14"
+   },
+   {
+    "key": "ux|YouTube Music|score",
+    "sheet": "Product UX & Search Rubric",
+    "cell": "F13",
+    "as": "pct",
+    "shown": "50%"
+   },
+   {
+    "key": "ux|YouTube Music|max",
+    "sheet": "Product UX & Search Rubric",
+    "cell": "F14",
+    "as": "num",
+    "shown": "12"
+   },
+   {
+    "key": "gap|All 50|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B22",
+    "as": "pct",
+    "shown": "95%"
+   },
+   {
+    "key": "gap|All 50|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C22",
+    "as": "pct",
+    "shown": "71%"
+   },
+   {
+    "key": "gap|Classical|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D19",
+    "as": "num",
+    "shown": "45"
+   },
+   {
+    "key": "gap|Jazz|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D20",
+    "as": "num",
+    "shown": "47"
+   },
+   {
+    "key": "gap|Hip-Hop|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D18",
+    "as": "num",
+    "shown": "7"
+   },
+   {
+    "key": "search|all|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C43",
+    "as": "pct",
+    "shown": "43%"
+   },
+   {
+    "key": "search|all|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D43",
+    "as": "pct",
+    "shown": "70%"
+   },
+   {
+    "key": "search|all|n",
+    "sheet": "Executive Scorecard",
+    "cell": "B43",
+    "as": "num",
+    "shown": "90"
+   },
+   {
+    "key": "pie|Missing|n",
+    "sheet": "Executive Scorecard",
+    "cell": "B50",
+    "as": "num",
+    "shown": "43"
+   },
+   {
+    "key": "pie|Found on album only|n",
+    "sheet": "Executive Scorecard",
+    "cell": "B49",
+    "as": "num",
+    "shown": "6"
+   },
+   {
+    "key": "search|all|n",
+    "sheet": "Executive Scorecard",
+    "cell": "B43",
+    "as": "num",
+    "shown": "90"
+   },
+   {
+    "key": "search|writer|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C38",
+    "as": "pct",
+    "shown": "30%"
+   },
+   {
+    "key": "search|writer|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D38",
+    "as": "pct",
+    "shown": "75%"
+   },
+   {
+    "key": "search|all|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C43",
+    "as": "pct",
+    "shown": "43%"
+   },
+   {
+    "key": "search|all|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D43",
+    "as": "pct",
+    "shown": "70%"
+   },
+   {
+    "key": "any|Producers|Classical",
+    "sheet": "Executive Scorecard",
+    "cell": "D9",
+    "as": "pct",
+    "shown": "30%"
+   },
+   {
+    "key": "any|Producers|Jazz",
+    "sheet": "Executive Scorecard",
+    "cell": "E9",
+    "as": "pct",
+    "shown": "30%"
+   },
+   {
+    "key": "pie|Found on album only|n",
+    "sheet": "Executive Scorecard",
+    "cell": "B49",
+    "as": "num",
+    "shown": "6"
+   }
+  ],
+  "external": [
+   "20%"
+  ]
+ },
+ "CREDIT_VISIBILITY_BRIEF.html": {
+  "cells": [
+   {
+    "key": "gap|Jazz|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D20",
+    "as": "num",
+    "shown": "47"
+   },
+   {
+    "key": "gap|Classical|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D19",
+    "as": "num",
+    "shown": "45"
+   },
+   {
+    "key": "gap|Electronic|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D21",
+    "as": "num",
+    "shown": "20"
+   },
+   {
+    "key": "gap|Hip-Hop|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D18",
+    "as": "num",
+    "shown": "7"
+   },
+   {
+    "key": "gap|Pop|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D17",
+    "as": "num",
+    "shown": "0"
+   },
+   {
+    "key": "gap|Jazz|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B20",
+    "as": "pct",
+    "shown": "80%"
+   },
+   {
+    "key": "gap|Jazz|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B20",
+    "as": "pct",
+    "shown": "80%"
+   },
+   {
+    "key": "gap|Jazz|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C20",
+    "as": "pct",
+    "shown": "33%"
+   },
+   {
+    "key": "gap|Jazz|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C20",
+    "as": "pct",
+    "shown": "33%"
+   },
+   {
+    "key": "gap|Classical|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B19",
+    "as": "pct",
+    "shown": "95%"
+   },
+   {
+    "key": "gap|Classical|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B19",
+    "as": "pct",
+    "shown": "95%"
+   },
+   {
+    "key": "gap|Classical|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C19",
+    "as": "pct",
+    "shown": "50%"
+   },
+   {
+    "key": "gap|Classical|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C19",
+    "as": "pct",
+    "shown": "50%"
+   },
+   {
+    "key": "gap|Electronic|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B21",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "gap|Electronic|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B21",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "gap|Electronic|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C21",
+    "as": "pct",
+    "shown": "80%"
+   },
+   {
+    "key": "gap|Electronic|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C21",
+    "as": "pct",
+    "shown": "80%"
+   },
+   {
+    "key": "gap|Hip-Hop|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B18",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "gap|Hip-Hop|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B18",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "gap|Hip-Hop|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C18",
+    "as": "pct",
+    "shown": "93%"
+   },
+   {
+    "key": "gap|Hip-Hop|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C18",
+    "as": "pct",
+    "shown": "93%"
+   },
+   {
+    "key": "gap|Pop|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B17",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "gap|Pop|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B17",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "gap|Pop|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C17",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "gap|Pop|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C17",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "search|writer|n",
+    "sheet": "Executive Scorecard",
+    "cell": "B38",
+    "as": "num",
+    "shown": "44"
+   },
+   {
+    "key": "search|producer|n",
+    "sheet": "Executive Scorecard",
+    "cell": "B39",
+    "as": "num",
+    "shown": "20"
+   },
+   {
+    "key": "search|mixer|n",
+    "sheet": "Executive Scorecard",
+    "cell": "B40",
+    "as": "num",
+    "shown": "14"
+   },
+   {
+    "key": "search|composer|n",
+    "sheet": "Executive Scorecard",
+    "cell": "B41",
+    "as": "num",
+    "shown": "7"
+   },
+   {
+    "key": "search|conductor|n",
+    "sheet": "Executive Scorecard",
+    "cell": "B42",
+    "as": "num",
+    "shown": "5"
+   },
+   {
+    "key": "search|all|n",
+    "sheet": "Executive Scorecard",
+    "cell": "B43",
+    "as": "num",
+    "shown": "90"
+   },
+   {
+    "key": "search|writer|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C38",
+    "as": "pct",
+    "shown": "30%"
+   },
+   {
+    "key": "search|writer|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C38",
+    "as": "pct",
+    "shown": "30%"
+   },
+   {
+    "key": "search|writer|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D38",
+    "as": "pct",
+    "shown": "75%"
+   },
+   {
+    "key": "search|writer|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D38",
+    "as": "pct",
+    "shown": "75%"
+   },
+   {
+    "key": "search|producer|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C39",
+    "as": "pct",
+    "shown": "50%"
+   },
+   {
+    "key": "search|producer|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C39",
+    "as": "pct",
+    "shown": "50%"
+   },
+   {
+    "key": "search|producer|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D39",
+    "as": "pct",
+    "shown": "60%"
+   },
+   {
+    "key": "search|producer|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D39",
+    "as": "pct",
+    "shown": "60%"
+   },
+   {
+    "key": "search|mixer|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C40",
+    "as": "pct",
+    "shown": "50%"
+   },
+   {
+    "key": "search|mixer|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C40",
+    "as": "pct",
+    "shown": "50%"
+   },
+   {
+    "key": "search|mixer|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D40",
+    "as": "pct",
+    "shown": "57%"
+   },
+   {
+    "key": "search|mixer|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D40",
+    "as": "pct",
+    "shown": "57%"
+   },
+   {
+    "key": "search|composer|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C41",
+    "as": "pct",
+    "shown": "71%"
+   },
+   {
+    "key": "search|composer|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C41",
+    "as": "pct",
+    "shown": "71%"
+   },
+   {
+    "key": "search|composer|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D41",
+    "as": "pct",
+    "shown": "86%"
+   },
+   {
+    "key": "search|composer|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D41",
+    "as": "pct",
+    "shown": "86%"
+   },
+   {
+    "key": "search|conductor|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C42",
+    "as": "pct",
+    "shown": "80%"
+   },
+   {
+    "key": "search|conductor|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C42",
+    "as": "pct",
+    "shown": "80%"
+   },
+   {
+    "key": "search|conductor|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D42",
+    "as": "pct",
+    "shown": "80%"
+   },
+   {
+    "key": "search|conductor|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D42",
+    "as": "pct",
+    "shown": "80%"
+   },
+   {
+    "key": "search|all|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C43",
+    "as": "pct",
+    "shown": "43%"
+   },
+   {
+    "key": "search|all|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C43",
+    "as": "pct",
+    "shown": "43%"
+   },
+   {
+    "key": "search|all|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D43",
+    "as": "pct",
+    "shown": "70%"
+   },
+   {
+    "key": "search|all|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D43",
+    "as": "pct",
+    "shown": "70%"
+   },
+   {
+    "key": "gap|All 50|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B22",
+    "as": "pct",
+    "shown": "95%"
+   },
+   {
+    "key": "gap|All 50|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C22",
+    "as": "pct",
+    "shown": "71%"
+   },
+   {
+    "key": "any|Songwriters/Composers|Classical",
+    "sheet": "Executive Scorecard",
+    "cell": "D8",
+    "as": "pct",
+    "shown": "90%"
+   },
+   {
+    "key": "any|Producers|Classical",
+    "sheet": "Executive Scorecard",
+    "cell": "D9",
+    "as": "pct",
+    "shown": "30%"
+   },
+   {
+    "key": "search|all|n",
+    "sheet": "Executive Scorecard",
+    "cell": "B43",
+    "as": "num",
+    "shown": "90"
+   },
+   {
+    "key": "search|all|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C43",
+    "as": "pct",
+    "shown": "43%"
+   },
+   {
+    "key": "search|all|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D43",
+    "as": "pct",
+    "shown": "70%"
+   },
+   {
+    "key": "search|all|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C43",
+    "as": "pct",
+    "shown": "43%"
+   },
+   {
+    "key": "search|all|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D43",
+    "as": "pct",
+    "shown": "70%"
+   },
+   {
+    "key": "any|Producers|Classical",
+    "sheet": "Executive Scorecard",
+    "cell": "D9",
+    "as": "pct",
+    "shown": "30%"
+   },
+   {
+    "key": "any|Producers|Jazz",
+    "sheet": "Executive Scorecard",
+    "cell": "E9",
+    "as": "pct",
+    "shown": "30%"
+   }
+  ],
+  "external": [
+   "20%"
+  ]
+ },
+ "INTERVIEW_OUTLINE.md": {
+  "cells": [
+   {
+    "key": "gap|Jazz|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B20",
+    "as": "pct",
+    "shown": "80%"
+   },
+   {
+    "key": "gap|Jazz|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C20",
+    "as": "pct",
+    "shown": "33%"
+   },
+   {
+    "key": "gap|Jazz|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D20",
+    "as": "num",
+    "shown": "47"
+   },
+   {
+    "key": "gap|Classical|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B19",
+    "as": "pct",
+    "shown": "95%"
+   },
+   {
+    "key": "gap|Classical|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C19",
+    "as": "pct",
+    "shown": "50%"
+   },
+   {
+    "key": "gap|Classical|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D19",
+    "as": "num",
+    "shown": "45"
+   },
+   {
+    "key": "gap|Electronic|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B21",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "gap|Electronic|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C21",
+    "as": "pct",
+    "shown": "80%"
+   },
+   {
+    "key": "gap|Electronic|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D21",
+    "as": "num",
+    "shown": "20"
+   },
+   {
+    "key": "gap|Hip-Hop|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B18",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "gap|Hip-Hop|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C18",
+    "as": "pct",
+    "shown": "93%"
+   },
+   {
+    "key": "gap|Hip-Hop|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D18",
+    "as": "num",
+    "shown": "7"
+   },
+   {
+    "key": "gap|Pop|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B17",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "gap|Pop|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C17",
+    "as": "pct",
+    "shown": "100%"
+   },
+   {
+    "key": "gap|Pop|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D17",
+    "as": "num",
+    "shown": "0"
+   },
+   {
+    "key": "gap|All 50|commercial",
+    "sheet": "Executive Scorecard",
+    "cell": "B22",
+    "as": "pct",
+    "shown": "95%"
+   },
+   {
+    "key": "gap|All 50|creator",
+    "sheet": "Executive Scorecard",
+    "cell": "C22",
+    "as": "pct",
+    "shown": "71%"
+   },
+   {
+    "key": "search|all|n",
+    "sheet": "Executive Scorecard",
+    "cell": "B43",
+    "as": "num",
+    "shown": "90"
+   },
+   {
+    "key": "gap|Jazz|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D20",
+    "as": "num",
+    "shown": "47"
+   },
+   {
+    "key": "gap|Classical|gap",
+    "sheet": "Executive Scorecard",
+    "cell": "D19",
+    "as": "num",
+    "shown": "45"
+   },
+   {
+    "key": "any|Producers|Classical",
+    "sheet": "Executive Scorecard",
+    "cell": "D9",
+    "as": "pct",
+    "shown": "30%"
+   },
+   {
+    "key": "search|all|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C43",
+    "as": "pct",
+    "shown": "43%"
+   },
+   {
+    "key": "search|all|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D43",
+    "as": "pct",
+    "shown": "70%"
+   },
+   {
+    "key": "search|writer|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C38",
+    "as": "pct",
+    "shown": "30%"
+   },
+   {
+    "key": "search|writer|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D38",
+    "as": "pct",
+    "shown": "75%"
+   },
+   {
+    "key": "search|all|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C43",
+    "as": "pct",
+    "shown": "43%"
+   },
+   {
+    "key": "search|all|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D43",
+    "as": "pct",
+    "shown": "70%"
+   },
+   {
+    "key": "search|all|exact",
+    "sheet": "Executive Scorecard",
+    "cell": "C43",
+    "as": "pct",
+    "shown": "43%"
+   },
+   {
+    "key": "search|all|alias",
+    "sheet": "Executive Scorecard",
+    "cell": "D43",
+    "as": "pct",
+    "shown": "70%"
+   }
+  ],
+  "external": [
+   "20%"
+  ]
+ }
+}

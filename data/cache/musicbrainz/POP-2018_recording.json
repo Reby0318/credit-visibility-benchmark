@@ -1,0 +1,1014 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/d7500dd6-b815-4299-88c6-3fbda358f1fc?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "artist-credit": [
+   {
+    "artist": {
+     "country": "GB",
+     "sort-name": "Sheeran, Ed",
+     "disambiguation": "UK singer‐songwriter",
+     "name": "Ed Sheeran",
+     "aliases": [
+      {
+       "end": null,
+       "primary": null,
+       "locale": null,
+       "ended": false,
+       "sort-name": "Sheeran, Edward Christopher",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "type": "Legal name",
+       "name": "Edward Christopher Sheeran",
+       "begin": null
+      },
+      {
+       "begin": null,
+       "name": "에드 시런",
+       "type": "Search hint",
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "sort-name": "에드 시런",
+       "primary": null,
+       "locale": null,
+       "ended": false,
+       "end": null
+      }
+     ],
+     "type": "Person",
+     "id": "b8a7c51f-362c-4dcb-a259-bc6e0095f0a6",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "name": "Ed Sheeran",
+    "joinphrase": ""
+   }
+  ],
+  "id": "d7500dd6-b815-4299-88c6-3fbda358f1fc",
+  "relations": [
+   {
+    "artist": {
+     "name": "Chris Laws",
+     "type": "Person",
+     "id": "2ddbcd6b-3443-42f5-9cc4-c6f71480ecbe",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "GB",
+     "sort-name": "Laws, Chris",
+     "disambiguation": "engineer, keyboardist & songwriter"
+    },
+    "direction": "backward",
+    "source-credit": "",
+    "target-credit": "",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "ended": false,
+    "end": null,
+    "begin": null,
+    "target-type": "artist",
+    "type": "engineer",
+    "attributes": [],
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907"
+   },
+   {
+    "artist": {
+     "disambiguation": "British audio engineer, associated with Steve Mac",
+     "sort-name": "Pursey, Daniel",
+     "country": "GB",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "16211b23-df2f-4566-9da0-db2e42b0b094",
+     "type": "Person",
+     "name": "Daniel Pursey"
+    },
+    "direction": "backward",
+    "source-credit": "",
+    "target-credit": "Dann Pursey",
+    "end": null,
+    "ended": false,
+    "attribute-ids": {},
+    "attribute-values": {},
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "type": "engineer",
+    "attributes": [],
+    "target-type": "artist",
+    "begin": null
+   },
+   {
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "backward",
+    "artist": {
+     "name": "Joe Rubel",
+     "type": "Person",
+     "id": "51c22690-ed11-4a41-9a96-35a38845f067",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": null,
+     "sort-name": "Rubel, Joe",
+     "disambiguation": "songwriter and producer"
+    },
+    "type": "engineer",
+    "attributes": [],
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "begin": null,
+    "target-type": "artist",
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "attribute-ids": {}
+   },
+   {
+    "attribute-values": {},
+    "attribute-ids": {
+     "drums (drum set)": "12092505-6ee1-46af-a15a-b5b468b6b155"
+    },
+    "ended": false,
+    "end": null,
+    "begin": null,
+    "target-type": "artist",
+    "type": "instrument",
+    "attributes": [
+     "drums (drum set)"
+    ],
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attribute-credits": {},
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "2ddbcd6b-3443-42f5-9cc4-c6f71480ecbe",
+     "name": "Chris Laws",
+     "disambiguation": "engineer, keyboardist & songwriter",
+     "country": "GB",
+     "sort-name": "Laws, Chris"
+    },
+    "source-credit": "",
+    "target-credit": "",
+    "direction": "backward"
+   },
+   {
+    "artist": {
+     "disambiguation": "British pop producer/songwriter Steve McCutcheon",
+     "country": "GB",
+     "sort-name": "Mac, Steve",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "84580595-7fe2-4a6e-975c-066cb7cdb187",
+     "name": "Steve Mac"
+    },
+    "attribute-credits": {},
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "backward",
+    "end": null,
+    "ended": false,
+    "attribute-ids": {
+     "keyboard": "95b0c3d2-9606-4ef5-a019-9b7437f3adda"
+    },
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "type": "instrument",
+    "attributes": [
+     "keyboard"
+    ],
+    "target-type": "artist",
+    "begin": null
+   },
+   {
+    "attribute-ids": {
+     "guitar": "63021302-86cd-4aee-80df-2270d54f4978"
+    },
+    "attribute-values": {},
+    "end": null,
+    "ended": false,
+    "target-type": "artist",
+    "begin": null,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attributes": [
+     "guitar"
+    ],
+    "type": "instrument",
+    "attribute-credits": {},
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "b8a7c51f-362c-4dcb-a259-bc6e0095f0a6",
+     "name": "Ed Sheeran",
+     "disambiguation": "UK singer‐songwriter",
+     "country": "GB",
+     "sort-name": "Sheeran, Ed"
+    },
+    "source-credit": "",
+    "target-credit": "",
+    "direction": "backward"
+   },
+   {
+    "type": "instrument",
+    "attributes": [
+     "percussion"
+    ],
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "begin": null,
+    "target-type": "artist",
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "attribute-ids": {
+     "percussion": "8e9abdf1-0afc-4544-b201-c6fa768d01f4"
+    },
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "backward",
+    "artist": {
+     "id": "b8a7c51f-362c-4dcb-a259-bc6e0095f0a6",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "name": "Ed Sheeran",
+     "disambiguation": "UK singer‐songwriter",
+     "sort-name": "Sheeran, Ed",
+     "country": "GB"
+    },
+    "attribute-credits": {}
+   },
+   {
+    "target-type": "artist",
+    "begin": null,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "attributes": [
+     "assistant"
+    ],
+    "type": "mix",
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "attribute-values": {},
+    "end": null,
+    "ended": false,
+    "direction": "backward",
+    "target-credit": "",
+    "source-credit": "",
+    "artist": {
+     "country": null,
+     "sort-name": "Freeman, Michael",
+     "disambiguation": "UK engineer and recording professional",
+     "name": "Michael Freeman",
+     "type": "Person",
+     "id": "14fbc915-5c01-4dfc-a5bc-43e5b4776207",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    }
+   },
+   {
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "attribute-ids": {},
+    "type": "mix",
+    "attributes": [],
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "begin": null,
+    "target-type": "artist",
+    "artist": {
+     "disambiguation": "producer, engineer",
+     "sort-name": "Stent, Mark “Spike”",
+     "country": "GB",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "141ec521-1e17-4807-9eec-a6f3c9f6f5bd",
+     "type": "Person",
+     "name": "Mark “Spike” Stent"
+    },
+    "direction": "backward",
+    "target-credit": "",
+    "source-credit": ""
+   },
+   {
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "attributes": [
+     "assistant"
+    ],
+    "type": "mix",
+    "target-type": "artist",
+    "begin": null,
+    "end": null,
+    "ended": false,
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "attribute-values": {},
+    "source-credit": "",
+    "target-credit": "",
+    "direction": "backward",
+    "artist": {
+     "disambiguation": "",
+     "country": "GB",
+     "sort-name": "Swan, Geoff",
+     "type": "Person",
+     "id": "430c1e5b-6aef-4040-b551-ccda4d0400c3",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Geoff Swan"
+    }
+   },
+   {
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "attribute-ids": {},
+    "attributes": [],
+    "type": "producer",
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "begin": null,
+    "target-type": "artist",
+    "artist": {
+     "country": "GB",
+     "sort-name": "Mac, Steve",
+     "disambiguation": "British pop producer/songwriter Steve McCutcheon",
+     "name": "Steve Mac",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "84580595-7fe2-4a6e-975c-066cb7cdb187"
+    },
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "backward"
+   },
+   {
+    "artist": {
+     "disambiguation": "UK singer‐songwriter",
+     "sort-name": "Sheeran, Ed",
+     "country": "GB",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "b8a7c51f-362c-4dcb-a259-bc6e0095f0a6",
+     "type": "Person",
+     "name": "Ed Sheeran"
+    },
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "backward",
+    "attribute-values": {},
+    "attribute-ids": {
+     "co": "ac6f6b4c-a4ec-4483-a04e-9f425a914573"
+    },
+    "ended": false,
+    "end": null,
+    "begin": null,
+    "target-type": "artist",
+    "attributes": [
+     "co"
+    ],
+    "type": "producer",
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0"
+   },
+   {
+    "target-credit": "Travis Cole",
+    "source-credit": "",
+    "direction": "backward",
+    "attribute-credits": {},
+    "artist": {
+     "sort-name": "Cole, Tjae",
+     "country": "GB",
+     "disambiguation": "",
+     "name": "Tjae Cole",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "2b8a9d88-361b-433b-8d2a-4557a931e824",
+     "type": "Person"
+    },
+    "begin": null,
+    "target-type": "artist",
+    "type": "vocal",
+    "attributes": [
+     "background vocals"
+    ],
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-values": {},
+    "attribute-ids": {
+     "background vocals": "75052401-7340-4e5b-a71d-ea024a128849"
+    },
+    "ended": false,
+    "end": null
+   },
+   {
+    "begin": null,
+    "target-type": "artist",
+    "attributes": [
+     "background vocals"
+    ],
+    "type": "vocal",
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-values": {},
+    "attribute-ids": {
+     "background vocals": "75052401-7340-4e5b-a71d-ea024a128849"
+    },
+    "ended": false,
+    "end": null,
+    "direction": "backward",
+    "source-credit": "",
+    "target-credit": "",
+    "attribute-credits": {},
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "a0bd8333-e0de-46fa-9213-65a8b843f8dd",
+     "name": "Geo Gabriel",
+     "disambiguation": "",
+     "country": null,
+     "sort-name": "Gabriel, Geo"
+    }
+   },
+   {
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "backward",
+    "attribute-credits": {},
+    "artist": {
+     "disambiguation": "UK vocalist",
+     "sort-name": "Hernandez, Wayne",
+     "country": "GB",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "52aa82ad-75dd-4d69-8f57-da7c0fabce3d",
+     "type": "Person",
+     "name": "Wayne Hernandez"
+    },
+    "target-type": "artist",
+    "begin": null,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attributes": [
+     "background vocals"
+    ],
+    "type": "vocal",
+    "attribute-ids": {
+     "background vocals": "75052401-7340-4e5b-a71d-ea024a128849"
+    },
+    "attribute-values": {},
+    "end": null,
+    "ended": false
+   },
+   {
+    "direction": "backward",
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-credits": {},
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "b8a7c51f-362c-4dcb-a259-bc6e0095f0a6",
+     "name": "Ed Sheeran",
+     "disambiguation": "UK singer‐songwriter",
+     "country": "GB",
+     "sort-name": "Sheeran, Ed"
+    },
+    "target-type": "artist",
+    "begin": null,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attributes": [
+     "lead vocals"
+    ],
+    "type": "vocal",
+    "attribute-ids": {
+     "lead vocals": "8e2a3255-87c2-4809-a174-98cb3704f1a5"
+    },
+    "attribute-values": {},
+    "end": null,
+    "ended": false
+   },
+   {
+    "attribute-values": {},
+    "attribute-ids": {
+     "background vocals": "75052401-7340-4e5b-a71d-ea024a128849"
+    },
+    "ended": false,
+    "end": null,
+    "begin": null,
+    "target-type": "artist",
+    "attributes": [
+     "background vocals"
+    ],
+    "type": "vocal",
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-credits": {},
+    "artist": {
+     "country": "GB",
+     "sort-name": "Sheeran, Ed",
+     "disambiguation": "UK singer‐songwriter",
+     "name": "Ed Sheeran",
+     "type": "Person",
+     "id": "b8a7c51f-362c-4dcb-a259-bc6e0095f0a6",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "source-credit": "",
+    "target-credit": "",
+    "direction": "backward"
+   },
+   {
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "forward",
+    "type": "free streaming",
+    "attributes": [],
+    "url": {
+     "id": "6a536438-f15c-4671-8a7f-a0be400e5470",
+     "resource": "https://music.youtube.com/watch?v=xTvyyoF_LZY"
+    },
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "begin": null,
+    "target-type": "url",
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "attribute-ids": {}
+   },
+   {
+    "direction": "forward",
+    "source-credit": "",
+    "target-credit": "",
+    "end": null,
+    "ended": false,
+    "attribute-ids": {},
+    "attribute-values": {},
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "url": {
+     "id": "3284f746-f4f0-44c9-afce-106c55862f66",
+     "resource": "https://open.spotify.com/track/0FE9t6xYkqWXU2ahLh6D8X"
+    },
+    "attributes": [],
+    "type": "free streaming",
+    "target-type": "url",
+    "begin": null
+   },
+   {
+    "end": null,
+    "ended": false,
+    "attribute-ids": {},
+    "attribute-values": {},
+    "url": {
+     "id": "3f1d6e49-a945-43f2-b2ef-beb790d2d359",
+     "resource": "https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3"
+    },
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "type": "free streaming",
+    "attributes": [],
+    "target-type": "url",
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "forward"
+   },
+   {
+    "end": null,
+    "ended": false,
+    "attribute-ids": {},
+    "attribute-values": {},
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "url": {
+     "resource": "https://www.deezer.com/track/142986204",
+     "id": "76bdd76e-9ecd-485c-924e-75e4d08c6d38"
+    },
+    "type": "free streaming",
+    "attributes": [],
+    "target-type": "url",
+    "begin": null,
+    "direction": "forward",
+    "source-credit": "",
+    "target-credit": ""
+   },
+   {
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "url": {
+     "resource": "https://tidal.com/track/70891470",
+     "id": "06999356-b291-41b0-8e7b-f19b74c1e464"
+    },
+    "attributes": [],
+    "type": "streaming",
+    "target-type": "url",
+    "begin": null,
+    "end": null,
+    "ended": false,
+    "attribute-ids": {},
+    "attribute-values": {},
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "forward"
+   },
+   {
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "attribute-ids": {},
+    "type": "streaming",
+    "attributes": [],
+    "url": {
+     "resource": "https://tidal.com/track/70973229",
+     "id": "b3df734d-00f8-4dc0-bc7f-240fefb6f717"
+    },
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "begin": null,
+    "target-type": "url",
+    "direction": "forward",
+    "target-credit": "",
+    "source-credit": ""
+   },
+   {
+    "source-credit": "",
+    "target-credit": "",
+    "direction": "forward",
+    "work": {
+     "disambiguation": "",
+     "languages": [
+      "eng"
+     ],
+     "title": "Shape of You",
+     "iswcs": [
+      "T-920.464.955-8",
+      "T-925.843.995-1"
+     ],
+     "id": "a0824059-160a-4b4f-a8bb-83d216aeb0a9",
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "type": "Song",
+     "attributes": [],
+     "relations": [
+      {
+       "target-type": "artist",
+       "begin": null,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attributes": [
+        "additional"
+       ],
+       "type": "writer",
+       "attribute-ids": {
+        "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+       },
+       "attribute-values": {},
+       "end": null,
+       "ended": false,
+       "target-credit": "",
+       "source-credit": "",
+       "direction": "backward",
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "785a76e3-02db-4a36-bc13-9369d53be151",
+        "name": "Kevin “She’kspere” Briggs",
+        "disambiguation": "",
+        "country": "US",
+        "sort-name": "Briggs, Kevin “She’kspere”"
+       }
+      },
+      {
+       "direction": "backward",
+       "target-credit": "",
+       "source-credit": "",
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "e90b2067-fa0e-4fa1-b20d-6fb9bace77ca",
+        "name": "Tameka “Tiny” Cottle",
+        "disambiguation": "",
+        "country": "US",
+        "sort-name": "Cottle, Tameka “Tiny”"
+       },
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attributes": [
+        "additional"
+       ],
+       "type": "writer",
+       "target-type": "artist",
+       "begin": null,
+       "end": null,
+       "ended": false,
+       "attribute-ids": {
+        "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+       },
+       "attribute-values": {}
+      },
+      {
+       "artist": {
+        "disambiguation": "US R&B singer-songwriter, actress & record producer Kandi Burruss",
+        "sort-name": "Kandi",
+        "country": "US",
+        "id": "888f7e18-2a96-4f2e-8320-08ff4330b442",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "name": "Kandi"
+       },
+       "target-credit": "",
+       "source-credit": "",
+       "direction": "backward",
+       "end": null,
+       "ended": false,
+       "attribute-ids": {
+        "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+       },
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "type": "writer",
+       "attributes": [
+        "additional"
+       ],
+       "target-type": "artist",
+       "begin": null
+      },
+      {
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "84580595-7fe2-4a6e-975c-066cb7cdb187",
+        "type": "Person",
+        "name": "Steve Mac",
+        "disambiguation": "British pop producer/songwriter Steve McCutcheon",
+        "sort-name": "Mac, Steve",
+        "country": "GB"
+       },
+       "direction": "backward",
+       "target-credit": "",
+       "source-credit": "",
+       "attribute-ids": {},
+       "attribute-values": {},
+       "end": null,
+       "ended": false,
+       "target-type": "artist",
+       "begin": null,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "type": "writer",
+       "attributes": []
+      },
+      {
+       "direction": "backward",
+       "source-credit": "",
+       "target-credit": "",
+       "artist": {
+        "name": "Johnny McDaid",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "7c9c8018-bae6-4d06-b201-643f5eb1c39f",
+        "country": "US",
+        "sort-name": "McDaid, Johnny",
+        "disambiguation": ""
+       },
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "type": "writer",
+       "attributes": [],
+       "target-type": "artist",
+       "begin": null,
+       "end": null,
+       "ended": false,
+       "attribute-ids": {},
+       "attribute-values": {}
+      },
+      {
+       "artist": {
+        "country": "GB",
+        "sort-name": "Sheeran, Ed",
+        "disambiguation": "UK singer‐songwriter",
+        "name": "Ed Sheeran",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "b8a7c51f-362c-4dcb-a259-bc6e0095f0a6"
+       },
+       "direction": "backward",
+       "source-credit": "",
+       "target-credit": "",
+       "ended": false,
+       "end": null,
+       "attribute-values": {},
+       "attribute-ids": {},
+       "type": "writer",
+       "attributes": [],
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "begin": null,
+       "target-type": "artist"
+      },
+      {
+       "attribute-ids": {},
+       "attribute-values": {},
+       "end": null,
+       "ended": false,
+       "target-type": "url",
+       "begin": null,
+       "url": {
+        "resource": "https://genius.com/Ed-sheeran-shape-of-you-lyrics",
+        "id": "0ef2e231-860d-4d9c-aff4-0691d231479b"
+       },
+       "type-id": "e38e65aa-75e0-42ba-ace0-072aeb91a538",
+       "type": "lyrics",
+       "attributes": [],
+       "direction": "backward",
+       "source-credit": "",
+       "target-credit": ""
+      },
+      {
+       "target-credit": "",
+       "source-credit": "",
+       "direction": "backward",
+       "end": null,
+       "ended": false,
+       "attribute-ids": {},
+       "attribute-values": {},
+       "type-id": "b80dff64-9560-445a-b824-c8b432d77a52",
+       "url": {
+        "id": "47d295cb-b9a0-4a53-8187-da5ecb9f10f0",
+        "resource": "https://secondhandsongs.com/work/160235"
+       },
+       "type": "secondhandsongs",
+       "attributes": [],
+       "target-type": "url",
+       "begin": null
+      },
+      {
+       "direction": "backward",
+       "target-credit": "",
+       "source-credit": "",
+       "ended": false,
+       "end": null,
+       "attribute-values": {},
+       "attribute-ids": {},
+       "type": "wikidata",
+       "attributes": [],
+       "type-id": "587fdd8f-080e-46a9-97af-6425ebbcb3a2",
+       "url": {
+        "id": "b08c4c54-ad2b-4b94-886a-23d68eef763c",
+        "resource": "https://www.wikidata.org/wiki/Q28132505"
+       },
+       "begin": null,
+       "target-type": "url"
+      },
+      {
+       "end": null,
+       "ended": false,
+       "attribute-ids": {},
+       "attribute-values": {},
+       "type-id": "6bb1df6b-57f3-434d-8a39-5dc363d2eb78",
+       "attributes": [],
+       "type": "based on",
+       "target-type": "work",
+       "begin": null,
+       "work": {
+        "disambiguation": "",
+        "iswcs": [],
+        "title": "No Scrubs",
+        "languages": [],
+        "type": "Song",
+        "attributes": [],
+        "id": "6170f68f-f992-3d53-8732-f00a3e0ae3d6",
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "language": null
+       },
+       "direction": "backward",
+       "target-credit": "",
+       "source-credit": ""
+      },
+      {
+       "work": {
+        "id": "6603b8b5-12b1-4705-a445-9227a27d997f",
+        "type-id": null,
+        "attributes": [],
+        "type": null,
+        "language": null,
+        "disambiguation": "",
+        "iswcs": [],
+        "languages": [],
+        "title": "Polkamania!"
+       },
+       "ordering-key": 8,
+       "source-credit": "",
+       "target-credit": "",
+       "direction": "backward",
+       "ended": false,
+       "end": null,
+       "attribute-values": {},
+       "attribute-ids": {},
+       "attributes": [],
+       "type": "medley",
+       "type-id": "c1dca2cd-194c-36dd-93f8-6a359167e992",
+       "begin": null,
+       "target-type": "work"
+      },
+      {
+       "work": {
+        "disambiguation": "",
+        "title": "Gradually Watermelon",
+        "languages": [],
+        "iswcs": [],
+        "type": "Song",
+        "attributes": [],
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "id": "7fc7ab59-b615-47ed-a565-404193e492ca",
+        "language": null
+       },
+       "target-credit": "",
+       "source-credit": "",
+       "direction": "forward",
+       "end": null,
+       "ended": false,
+       "attribute-ids": {
+        "translated": "ed11fcb1-5a18-4e1d-b12c-633ed19c8ee1",
+        "parody": "d73de9d3-934b-419c-8c83-2e48a5773b14"
+       },
+       "attribute-values": {},
+       "type-id": "7440b539-19ab-4243-8c03-4f5942ca2218",
+       "type": "other version",
+       "attributes": [
+        "parody",
+        "translated"
+       ],
+       "target-type": "work",
+       "begin": null
+      },
+      {
+       "direction": "forward",
+       "target-credit": "",
+       "source-credit": "",
+       "work": {
+        "iswcs": [],
+        "title": "The Molecular Shape of You",
+        "languages": [],
+        "disambiguation": "",
+        "language": null,
+        "id": "5ea42805-4be5-44c7-b2b6-66e7667d2873",
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "attributes": [],
+        "type": "Song"
+       },
+       "type": "other version",
+       "attributes": [
+        "parody"
+       ],
+       "type-id": "7440b539-19ab-4243-8c03-4f5942ca2218",
+       "begin": null,
+       "target-type": "work",
+       "ended": false,
+       "end": null,
+       "attribute-values": {},
+       "attribute-ids": {
+        "parody": "d73de9d3-934b-419c-8c83-2e48a5773b14"
+       }
+      },
+      {
+       "begin": null,
+       "target-type": "work",
+       "attributes": [
+        "parody"
+       ],
+       "type": "other version",
+       "type-id": "7440b539-19ab-4243-8c03-4f5942ca2218",
+       "attribute-values": {},
+       "attribute-ids": {
+        "parody": "d73de9d3-934b-419c-8c83-2e48a5773b14"
+       },
+       "ended": false,
+       "end": null,
+       "direction": "forward",
+       "target-credit": "",
+       "source-credit": "",
+       "work": {
+        "language": null,
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "id": "7250cc17-6484-478e-9d49-4be017bb6964",
+        "type": "Song",
+        "attributes": [],
+        "iswcs": [],
+        "languages": [],
+        "title": "Shape of Troons",
+        "disambiguation": ""
+       }
+      }
+     ],
+     "language": "eng"
+    },
+    "target-type": "work",
+    "begin": null,
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "type": "performance",
+    "attributes": [],
+    "attribute-ids": {},
+    "attribute-values": {},
+    "end": null,
+    "ended": false
+   }
+  ],
+  "length": 233713,
+  "aliases": [
+   {
+    "sort-name": "Shape Of You",
+    "end": null,
+    "primary": null,
+    "locale": null,
+    "ended": false,
+    "begin": null,
+    "name": "Shape Of You",
+    "type-id": null,
+    "type": null
+   },
+   {
+    "name": "shape of you",
+    "begin": null,
+    "type-id": null,
+    "type": null,
+    "sort-name": "shape of you",
+    "end": null,
+    "primary": null,
+    "locale": null,
+    "ended": false
+   }
+  ],
+  "disambiguation": "",
+  "isrcs": [
+   "GBAHS1600463",
+   "GBAHS1700003",
+   "GBAHS1700050"
+  ],
+  "first-release-date": "2017-01-06",
+  "title": "Shape of You",
+  "video": false
+ }
+}

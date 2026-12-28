@@ -1,0 +1,1804 @@
+{
+ "url": "https://musicbrainz.org/ws/2/artist?query=arid%3A%28d621980a-19ca-4a0f-bb71-2d9a993ff8fe+OR+d667a70b-dcf1-457a-9e88-aaa5714d5884+OR+d6f3c7d7-3c95-4bf6-8647-0efeec36d704+OR+d7fa307a-e19c-49bc-86d2-d487f1e7f72a+OR+d80c5e58-fb30-4a56-9138-e08f776788bb+OR+d8d77f4c-72cf-4c2e-a3da-da64f5d91f46+OR+d92ddca2-ca5e-450b-92c2-a89903e77c52+OR+d94cd4f9-3178-4cc5-9e96-c9306385ffb0+OR+da59ecd8-4de4-4a22-a400-6aee682cfc4c+OR+da77fde1-4553-40b6-958e-f5cedf7af80a+OR+dc022d9f-ea8b-40a5-bcd3-044b25fae5f8+OR+dcb2d629-e9c1-47c5-8a9d-7855077f453e+OR+dcd0bb08-f1ae-4116-8403-fcb2a24d1cef+OR+dd11c749-4ef1-4e0c-a527-efe9e6f6c0c8+OR+dd7d3ac3-3e51-44b6-8491-496d6c34fa7d+OR+de7efde3-b5db-456a-903a-df145c8b3fbd+OR+df5fc94a-c6bc-4bfb-aad1-f1a09894b1eb+OR+dfa2a142-b55c-4dd6-b15d-9759a1de5651+OR+e01c14e7-ed28-401a-a2ae-8333e76a6a4b+OR+e12bffcc-73b8-4de9-81ce-d2a009bfcafe+OR+e15e084e-fa51-4432-916f-42efebf433e4+OR+e1e050c2-8f1d-4f0c-8665-330c6cc96336+OR+e30acb2c-cb87-4fdb-aa77-bcc658b79e6e+OR+e3177bc2-e581-41ba-be2c-f62763c0af19+OR+e3effba9-581c-4765-a507-2b4c25ea9ab7+OR+e555f45f-bee9-4200-b02e-b76a806d3674+OR+e56aee57-d90e-40cf-a70d-beb70f6f3c69+OR+e6e49237-c318-4c47-8508-af20db272fef+OR+e6fed543-5e04-4689-b180-4972ecfa182e+OR+e7f9ba51-b91f-4a9a-b2ce-27162db369fa+OR+e90b2067-fa0e-4fa1-b20d-6fb9bace77ca+OR+e96e4293-5ca6-4411-a3b0-c77e8a23cac4+OR+ea21f05f-b245-40da-9def-16dc9d23f5a0+OR+ea4eea8a-1023-4967-8d10-924fc00af37e+OR+ea9aa6dd-35a0-4558-8fe1-e1f3f3132920+OR+ead18ab2-410b-4778-960d-f417f3bb2a40+OR+eae4045a-c2dc-4cf7-be06-6dec0c708c3e+OR+eb709a41-24ea-4211-a444-c02c562dea01+OR+eb87b85e-857d-4c11-8aa9-4c55f3b54880+OR+ed3638eb-8097-4561-973b-dd8e971680eb+OR+edde585e-5e21-4b98-bd63-68e477c39d75+OR+ee27b2d8-648c-4a9d-a68c-e55066959975+OR+ef2a8c11-a35a-4c61-b750-5cb29c1223f4+OR+efc84232-36b5-4483-8a1d-6949ea6ebf91+OR+f0de4a6b-4319-42d3-ab78-a409bcc40210+OR+f123bfb1-3aa1-4b45-8a8e-344aba9afdfc+OR+f1488c11-4acc-484a-b45e-53fbb4d05cca+OR+f17024ce-2cd2-4294-bfcb-4d6b26169fb4+OR+f2288742-fcde-4f09-969b-1246cdb8612f+OR+f2a05562-2554-4ac7-ba19-5ccaceb33869%29&limit=100&fmt=json",
+ "fetched": "2026-12-27",
+ "reply": {
+  "created": "2026-12-27T18:33:55.992Z",
+  "count": 50,
+  "offset": 0,
+  "artists": [
+   {
+    "id": "eb87b85e-857d-4c11-8aa9-4c55f3b54880",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 100,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Charles Ives",
+    "sort-name": "Ives, Charles",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "b5744390-4b68-4304-8fe4-2ea56ec22ef7",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Danbury",
+     "sort-name": "Danbury",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "end-area": {
+     "id": "74e50e58-5deb-4b99-93a2-decbb365c07f",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "New York",
+     "sort-name": "New York",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "American composer",
+    "ipis": [
+     "00040165323"
+    ],
+    "isnis": [
+     "0000000121291220"
+    ],
+    "life-span": {
+     "begin": "1874-10-20",
+     "end": "1954-05-19",
+     "ended": true
+    },
+    "aliases": [
+     {
+      "sort-name": "アイヴズ",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "アイヴズ",
+      "locale": "ja",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "アイヴズ, チャールズ",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "チャールズ・アイヴズ",
+      "locale": "ja",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "ee27b2d8-648c-4a9d-a68c-e55066959975",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 95,
+    "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+    "name": "Megan Thee Stallion",
+    "sort-name": "Megan Thee Stallion",
+    "gender": "female",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "a6f7157a-bfab-49e8-a22b-240ade4552ca",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "San Antonio",
+     "sort-name": "San Antonio",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "ipis": [
+     "00805076650",
+     "00805076748"
+    ],
+    "isnis": [
+     "0000000467361636"
+    ],
+    "life-span": {
+     "begin": "1995-02-15",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Меган Ті Сталліон",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Меган Ті Сталліон",
+      "locale": "uk",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "メーガン・ザ・スタリオン",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "メーガン・ザ・スタリオン",
+      "locale": "ja",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Megan Thee Stallion",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Megan Thee Stallion",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Snow, Tina",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Tina Snow",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Megan Pete",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Megan Pete",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Pete, Megan Jovon Ruth",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Megan Jovon Ruth Pete",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Hot Girl Meg",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Hot Girl Meg",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "H-town Hottie",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "H-town Hottie",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Thee Stallion",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Thee Stallion",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "d94cd4f9-3178-4cc5-9e96-c9306385ffb0",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 94,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Steve Swallow",
+    "sort-name": "Swallow, Steve",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "b0dbb510-ec38-42d0-984a-f4ac74501ce6",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Fair Lawn",
+     "sort-name": "Fair Lawn",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "ipis": [
+     "00269879488"
+    ],
+    "isnis": [
+     "0000000114426465"
+    ],
+    "life-span": {
+     "begin": "1940-10-04",
+     "ended": null
+    }
+   },
+   {
+    "id": "e56aee57-d90e-40cf-a70d-beb70f6f3c69",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 91,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "KAYTRANADA",
+    "sort-name": "KAYTRANADA",
+    "gender": "male",
+    "country": "CA",
+    "area": {
+     "id": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "Canada",
+     "sort-name": "Canada",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "3c620ce0-11e1-4dfc-b510-4143b165258f",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Port-au-Prince",
+     "sort-name": "Port-au-Prince",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "ipis": [
+     "00700744867"
+    ],
+    "isnis": [
+     "0000000462809585"
+    ],
+    "life-span": {
+     "begin": "1992-08-25",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Kaytranada",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Kaytranada",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Celestin, Kevin",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Kevin Celestin",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Kaytradamus",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Kaytradamus",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Celestin, Louis Kevin",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Louis Kevin Celestin",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "de7efde3-b5db-456a-903a-df145c8b3fbd",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 86,
+    "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+    "name": "Elley Duhé",
+    "sort-name": "Duhé, Elley",
+    "gender": "female",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "39d41edd-5b4e-496e-a080-077283989dd0",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Mobile",
+     "sort-name": "Mobile",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "life-span": {
+     "begin": "1992-02-14",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Duhé, Elley Frances",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Elley Frances Duhé",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "edde585e-5e21-4b98-bd63-68e477c39d75",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 80,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Mark Wilder",
+    "sort-name": "Wilder, Mark",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "US recording/mastering engineer",
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Wilder, M.G.",
+      "name": "M.G. Wilder",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Wildman, Mark",
+      "name": "Mark Wildman",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "מארק וויילדר",
+      "name": "מארק וויילדר",
+      "locale": "he",
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "マーク・ワイルダー",
+      "name": "マーク・ワイルダー",
+      "locale": "ja",
+      "type": null,
+      "primary": true,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Wilder, Mark G.",
+      "name": "Mark G. Wilder",
+      "locale": "en",
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "efc84232-36b5-4483-8a1d-6949ea6ebf91",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 78,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "DJ White Shadow",
+    "sort-name": "White Shadow, DJ",
+    "gender": "male",
+    "ipis": [
+     "00643556927"
+    ],
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "DJWS",
+      "name": "DJWS",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Paul Blair",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Paul Blair",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "ef2a8c11-a35a-4c61-b750-5cb29c1223f4",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 76,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Greg Kurstin",
+    "sort-name": "Kurstin, Greg",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Los Angeles",
+     "sort-name": "Los Angeles",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "songwriter, multi-instrumentalist and engineer",
+    "ipis": [
+     "00122619891",
+     "00197310952"
+    ],
+    "isnis": [
+     "0000000055523344"
+    ],
+    "life-span": {
+     "begin": "1969-05-14",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Greg Kurtsin",
+      "name": "Greg Kurtsin",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Kurstin, Gregory Allen",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Gregory Allen Kurstin",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "d6f3c7d7-3c95-4bf6-8647-0efeec36d704",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 76,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Emile Haynie",
+    "sort-name": "Haynie, Emile",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "7e5e7fd7-c1eb-4cb8-87e2-fb1c0eda9e48",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Buffalo",
+     "sort-name": "Buffalo",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "hip hop producer, aka \"Emile\"",
+    "ipis": [
+     "00447812246"
+    ],
+    "life-span": {
+     "begin": "1980-07-13",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "E. Haynie",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "E. Haynie",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Emile",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Emile",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "eb709a41-24ea-4211-a444-c02c562dea01",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "name": "Julian Consuegra",
+    "sort-name": "Consuegra, Julian",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "e96e4293-5ca6-4411-a3b0-c77e8a23cac4",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "name": "Robbie Meza",
+    "sort-name": "Meza, Robbie",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "df5fc94a-c6bc-4bfb-aad1-f1a09894b1eb",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+    "name": "Steph Jones",
+    "sort-name": "Jones, Steph",
+    "gender": "female",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "US country/pop-rock songwriter",
+    "ipis": [
+     "00562788409",
+     "00597545592"
+    ],
+    "life-span": {
+     "begin": "1987-09-06",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Jones, Stephenie Nicole",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Stephenie Nicole Jones",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "dfa2a142-b55c-4dd6-b15d-9759a1de5651",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Hal Ritson",
+    "sort-name": "Ritson, Hal",
+    "gender": "male",
+    "country": "GB",
+    "area": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United Kingdom",
+     "sort-name": "United Kingdom",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "isnis": [
+     "0000000372815172"
+    ],
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "f2288742-fcde-4f09-969b-1246cdb8612f",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Matthew Scatchell",
+    "sort-name": "Scatchell, Matthew",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Scatchell, Matt",
+      "name": "Matt Scatchell",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Scatchell, Matthew",
+      "name": "Matthew Scatchell",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "da77fde1-4553-40b6-958e-f5cedf7af80a",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+    "name": "Kayleigh Graham",
+    "sort-name": "Graham, Kayleigh",
+    "gender": "female",
+    "country": "GB",
+    "area": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United Kingdom",
+     "sort-name": "United Kingdom",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "e7f9ba51-b91f-4a9a-b2ce-27162db369fa",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Harlow Robinson",
+    "sort-name": "Robinson, Harlow",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "e3effba9-581c-4765-a507-2b4c25ea9ab7",
+    "score": 75,
+    "name": "Jordan Douglas",
+    "sort-name": "Douglas, Jordan",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "f2a05562-2554-4ac7-ba19-5ccaceb33869",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Tommy Bruce",
+    "sort-name": "Bruce, Tommy",
+    "gender": "male",
+    "disambiguation": "manager",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "e6e49237-c318-4c47-8508-af20db272fef",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Dan Viafore",
+    "sort-name": "Viafore, Dan",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "d8d77f4c-72cf-4c2e-a3da-da64f5d91f46",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "name": "Ronald Moonoo",
+    "sort-name": "Moonoo, Ronald",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "e12bffcc-73b8-4de9-81ce-d2a009bfcafe",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Sedrick Moore II",
+    "sort-name": "Moore II, Sedrick",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "e6fed543-5e04-4689-b180-4972ecfa182e",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Bradley Pinkerton",
+    "sort-name": "Pinkerton, Bradley",
+    "gender": "male",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "e555f45f-bee9-4200-b02e-b76a806d3674",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Drew Gold",
+    "sort-name": "Gold, Drew",
+    "gender": "male",
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Team EZY",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Team EZY",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": "2015-12-02",
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "d92ddca2-ca5e-450b-92c2-a89903e77c52",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+    "name": "Raven B. Varona",
+    "sort-name": "Varona, Raven",
+    "gender": "female",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "ed3638eb-8097-4561-973b-dd8e971680eb",
+    "score": 75,
+    "name": "Project Pa$$ion",
+    "sort-name": "Pa$$ion, Project",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "f0de4a6b-4319-42d3-ab78-a409bcc40210",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+    "name": "Jasmine Patton",
+    "sort-name": "Patton, Jasmine",
+    "gender": "female",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "da59ecd8-4de4-4a22-a400-6aee682cfc4c",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "name": "Porcha Clay",
+    "sort-name": "Clay, Porcha",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "e1e050c2-8f1d-4f0c-8665-330c6cc96336",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "name": "Conor Dickinson",
+    "sort-name": "Dickinson, Conor",
+    "ipis": [
+     "01053120222"
+    ],
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "f17024ce-2cd2-4294-bfcb-4d6b26169fb4",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+    "name": "Savannah Ioakimedes",
+    "sort-name": "Ioakimedes, Savannah",
+    "gender": "female",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "e15e084e-fa51-4432-916f-42efebf433e4",
+    "score": 75,
+    "name": "Selim Bouab",
+    "sort-name": "Bouab, Selim",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "e30acb2c-cb87-4fdb-aa77-bcc658b79e6e",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Josh Gudwin",
+    "sort-name": "Gudwin, Josh",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "ipis": [
+     "00538615436"
+    ],
+    "isnis": [
+     "0000000406942605"
+    ],
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Gudwin, Joshua Ian",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Joshua Ian Gudwin",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "ea4eea8a-1023-4967-8d10-924fc00af37e",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Phil Lee",
+    "sort-name": "Lee, Phil",
+    "gender": "male",
+    "country": "GB",
+    "area": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United Kingdom",
+     "sort-name": "United Kingdom",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "art director, designer and photographer at XL Recordings",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "ea21f05f-b245-40da-9def-16dc9d23f5a0",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Steve Churchyard",
+    "sort-name": "Churchyard, Steve",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United Kingdom",
+     "sort-name": "United Kingdom",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Churchyard, Steven",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Steven Churchyard",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "dd11c749-4ef1-4e0c-a527-efe9e6f6c0c8",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Colin Leonard",
+    "sort-name": "Leonard, Colin",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "mastering engineer",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "eae4045a-c2dc-4cf7-be06-6dec0c708c3e",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+    "name": "Michelle Mancini",
+    "sort-name": "Mancini, Michelle",
+    "gender": "female",
+    "area": {
+     "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Los Angeles",
+     "sort-name": "Los Angeles",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "f1488c11-4acc-484a-b45e-53fbb4d05cca",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Peter Jacobson",
+    "sort-name": "Jacobson, Peter",
+    "gender": "male",
+    "disambiguation": "cellist, producer, songwriter-singer, chamber musician, teacher and music selector",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "dcb2d629-e9c1-47c5-8a9d-7855077f453e",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Robert Kirzinger",
+    "sort-name": "Kirzinger, Robert",
+    "gender": "male",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "e3177bc2-e581-41ba-be2c-f62763c0af19",
+    "score": 75,
+    "name": "Daniel Fesquet",
+    "sort-name": "Fesquet, Daniel",
+    "disambiguation": "liner notes translator",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "dd7d3ac3-3e51-44b6-8491-496d6c34fa7d",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Maddox Chhim",
+    "sort-name": "Chhim, Maddox",
+    "gender": "male",
+    "begin-area": {
+     "id": "50dd961d-c011-4c1b-829b-f706768e516d",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Spartanburg",
+     "sort-name": "Spartanburg",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Chhim, Chanbuny Maddox",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Chanbuny Maddox Chhim",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Maddmix",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Maddmix",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "d7fa307a-e19c-49bc-86d2-d487f1e7f72a",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Peter Vickers",
+    "sort-name": "Vickers, Peter",
+    "gender": "male",
+    "life-span": {
+     "ended": null
+    }
+   },
+   {
+    "id": "e90b2067-fa0e-4fa1-b20d-6fb9bace77ca",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 75,
+    "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+    "name": "Tameka “Tiny” Cottle",
+    "sort-name": "Cottle, Tameka “Tiny”",
+    "gender": "female",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "01c9ca07-7077-4365-ab49-a0cbaa4c9465",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Jonesboro",
+     "sort-name": "Jonesboro",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "ipis": [
+     "00338239158"
+    ],
+    "isnis": [
+     "0000000406934816"
+    ],
+    "life-span": {
+     "begin": "1975-07-14",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Cottle-Harris, Tameka",
+      "name": "Tameka Cottle-Harris",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Tiny",
+      "name": "Tiny",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Harris, Tameka Dianne",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Tameka Dianne Harris",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": "2010-07-30",
+      "end-date": null
+     },
+     {
+      "sort-name": "Cottle, Tameka D",
+      "name": "Tameka D Cottle",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Harris, Tiny",
+      "name": "Tiny Harris",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "ea9aa6dd-35a0-4558-8fe1-e1f3f3132920",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 74,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Tyler Johnson",
+    "sort-name": "Johnson, Tyler",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "US producer and songwriter",
+    "ipis": [
+     "00537698009",
+     "00713349259"
+    ],
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Johnson, Tyler Samuel",
+      "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+      "name": "Tyler Samuel Johnson",
+      "locale": null,
+      "type": "Legal name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Johnson, Tyler Sam",
+      "name": "Tyler Sam Johnson",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "d80c5e58-fb30-4a56-9138-e08f776788bb",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 74,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Alasdair McLellan",
+    "sort-name": "McLellan, Alasdair",
+    "gender": "male",
+    "country": "GB",
+    "area": {
+     "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United Kingdom",
+     "sort-name": "United Kingdom",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "fashion photographer",
+    "life-span": {
+     "begin": "1974",
+     "ended": null
+    }
+   },
+   {
+    "id": "dc022d9f-ea8b-40a5-bcd3-044b25fae5f8",
+    "type": "Group",
+    "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+    "score": 74,
+    "name": "Beach Noise",
+    "sort-name": "Beach Noise",
+    "area": {
+     "id": "1f40c6e1-47ba-4e35-996f-fe6ee5840e62",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Los Angeles",
+     "sort-name": "Los Angeles",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "dbacf2e3-7e3e-4cee-8804-999b109285fa",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Santa Monica",
+     "sort-name": "Santa Monica",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "US production group",
+    "life-span": {
+     "begin": "2010",
+     "ended": null
+    }
+   },
+   {
+    "id": "e01c14e7-ed28-401a-a2ae-8333e76a6a4b",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 74,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Rob Bisel",
+    "sort-name": "Bisel, Rob",
+    "gender": "male",
+    "ipis": [
+     "00391470453"
+    ],
+    "life-span": {
+     "begin": "1992",
+     "ended": null
+    }
+   },
+   {
+    "id": "ead18ab2-410b-4778-960d-f417f3bb2a40",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 74,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Jaycen Joshua",
+    "sort-name": "Joshua, Jaycen",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "isnis": [
+     "0000000513045352"
+    ],
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Joshua, Jason",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Jason Joshua",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Fowler, Jaycen",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Jaycen Fowler",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Fowler, Jaycen-Joshua",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Jaycen-Joshua Fowler",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Joshua, Jaysen",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Jaysen Joshua",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Joshua, Jayson",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Jayson Joshua",
+      "locale": null,
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "dcd0bb08-f1ae-4116-8403-fcb2a24d1cef",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 74,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Wil Anspach",
+    "sort-name": "Anspach, Wil",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Will Anspachas",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Will Anspachas",
+      "locale": "en",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Greazy Wil",
+      "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+      "name": "Greazy Wil",
+      "locale": "en",
+      "type": "Artist name",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Will Anspach",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "Will Anspach",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "d621980a-19ca-4a0f-bb71-2d9a993ff8fe",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 74,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Chris Athens",
+    "sort-name": "Athens, Chris",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "bf6df721-f32c-4762-8c2e-a292c5e282a0",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Stony Brook",
+     "sort-name": "Stony Brook",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "end-area": {
+     "id": "58d2816b-daf9-4fc5-962c-06967f14a5e5",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Austin",
+     "sort-name": "Austin",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "disambiguation": "mastering",
+    "life-span": {
+     "begin": "1964",
+     "end": "2026-03",
+     "ended": true
+    },
+    "aliases": [
+     {
+      "sort-name": "Athenes, Chris",
+      "name": "Chris Athenes",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Athen, Chris",
+      "name": "Chris Athen",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Athers, Chris",
+      "name": "Chris Athers",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Athens, George",
+      "name": "George Athens",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Athens, Christopher",
+      "name": "Christopher Athens",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Masters, Chris Athens",
+      "name": "Chris Athens Masters",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     },
+     {
+      "sort-name": "Chris \"The Master\" Athens",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "Chris \"The Master\" Athens",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "d667a70b-dcf1-457a-9e88-aaa5714d5884",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 74,
+    "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+    "name": "Bernie Grundman",
+    "sort-name": "Grundman, Bernie",
+    "gender": "male",
+    "country": "US",
+    "area": {
+     "id": "489ce91b-6658-3307-9877-795b68554c98",
+     "type": "Country",
+     "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+     "name": "United States",
+     "sort-name": "United States",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "begin-area": {
+     "id": "3e80aaa7-9b71-450f-8147-0ecf101d8f1a",
+     "type": "City",
+     "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+     "name": "Minneapolis",
+     "sort-name": "Minneapolis",
+     "life-span": {
+      "ended": null
+     }
+    },
+    "isnis": [
+     "0000000049291890"
+    ],
+    "life-span": {
+     "begin": "1943-12-16",
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Bernie Grundman Mastering",
+      "name": "Bernie Grundman Mastering",
+      "locale": null,
+      "type": null,
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   },
+   {
+    "id": "f123bfb1-3aa1-4b45-8a8e-344aba9afdfc",
+    "type": "Person",
+    "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+    "score": 74,
+    "name": "Sammy Witte",
+    "sort-name": "Witte, Sammy",
+    "ipis": [
+     "00851816329"
+    ],
+    "life-span": {
+     "ended": null
+    },
+    "aliases": [
+     {
+      "sort-name": "Sammy Whitte",
+      "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+      "name": "Sammy Whitte",
+      "locale": null,
+      "type": "Search hint",
+      "primary": null,
+      "begin-date": null,
+      "end-date": null
+     }
+    ]
+   }
+  ]
+ }
+}

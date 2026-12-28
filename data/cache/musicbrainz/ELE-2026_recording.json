@@ -1,0 +1,396 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/56c5e58b-c62b-4d86-bc75-f1501fd2f98f?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-27",
+ "reply": {
+  "length": 433000,
+  "aliases": [],
+  "video": false,
+  "id": "56c5e58b-c62b-4d86-bc75-f1501fd2f98f",
+  "artist-credit": [
+   {
+    "artist": {
+     "disambiguation": "",
+     "name": "Tame Impala",
+     "sort-name": "Tame Impala",
+     "type": "Person",
+     "aliases": [],
+     "country": "AU",
+     "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "joinphrase": "",
+    "name": "Tame Impala"
+   }
+  ],
+  "first-release-date": "2025-07-17",
+  "disambiguation": "",
+  "relations": [
+   {
+    "begin": null,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "source-credit": "",
+    "target-type": "artist",
+    "target-credit": "",
+    "type": "mix",
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "b0ad6d5e-44f1-41a3-a452-1c378d350cb8",
+     "country": "AU",
+     "type": "Person",
+     "sort-name": "Parker, Kevin",
+     "name": "Kevin Parker",
+     "disambiguation": "Australian singer and producer"
+    },
+    "ended": false,
+    "direction": "backward",
+    "attribute-ids": {},
+    "attributes": [],
+    "attribute-values": {},
+    "end": null
+   },
+   {
+    "direction": "backward",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "attributes": [],
+    "end": null,
+    "begin": null,
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "target-type": "artist",
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "artist": {
+     "id": "b0ad6d5e-44f1-41a3-a452-1c378d350cb8",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "AU",
+     "sort-name": "Parker, Kevin",
+     "type": "Person",
+     "disambiguation": "Australian singer and producer",
+     "name": "Kevin Parker"
+    },
+    "type": "producer"
+   },
+   {
+    "begin": null,
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "target-credit": "",
+    "target-type": "artist",
+    "source-credit": "",
+    "artist": {
+     "country": "AU",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "b0ad6d5e-44f1-41a3-a452-1c378d350cb8",
+     "disambiguation": "Australian singer and producer",
+     "name": "Kevin Parker",
+     "sort-name": "Parker, Kevin",
+     "type": "Person"
+    },
+    "ended": false,
+    "type": "recording",
+    "direction": "backward",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "attributes": [],
+    "end": null
+   },
+   {
+    "begin": null,
+    "url": {
+     "id": "8cd024d3-d16d-458d-b955-7b0f5420d8f9",
+     "resource": "https://open.spotify.com/track/1Iw5iLfAwDvS6frI82gMoV"
+    },
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "type": "free streaming",
+    "ended": false,
+    "source-credit": "",
+    "target-credit": "",
+    "target-type": "url",
+    "attribute-ids": {},
+    "direction": "forward",
+    "end": null,
+    "attributes": [],
+    "attribute-values": {}
+   },
+   {
+    "attribute-ids": {},
+    "direction": "forward",
+    "end": null,
+    "attributes": [],
+    "attribute-values": {},
+    "url": {
+     "id": "90bc6cc3-d182-4d8b-bf7a-25491e6675c1",
+     "resource": "https://open.spotify.com/track/3McBKxKZLXbE4czUezk5QG"
+    },
+    "begin": null,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "type": "free streaming",
+    "ended": false,
+    "source-credit": "",
+    "target-type": "url",
+    "target-credit": ""
+   },
+   {
+    "attributes": [],
+    "attribute-values": {},
+    "end": null,
+    "direction": "forward",
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-credit": "",
+    "target-type": "url",
+    "type": "free streaming",
+    "ended": false,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "url": {
+     "resource": "https://open.spotify.com/track/7fLYOlthh2owNFQqrYUffE",
+     "id": "676c0a41-b798-472c-9010-a321a432c86e"
+    },
+    "begin": null
+   },
+   {
+    "source-credit": "",
+    "target-credit": "",
+    "target-type": "url",
+    "type": "free streaming",
+    "ended": false,
+    "begin": null,
+    "url": {
+     "resource": "https://www.deezer.com/track/3471443921",
+     "id": "3293424b-a71e-46e7-8bb2-01f49b2832bc"
+    },
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "attributes": [],
+    "attribute-values": {},
+    "end": null,
+    "direction": "forward",
+    "attribute-ids": {}
+   },
+   {
+    "source-credit": "",
+    "target-credit": "",
+    "target-type": "url",
+    "type": "free streaming",
+    "ended": false,
+    "begin": null,
+    "url": {
+     "id": "1d52e9a1-8f23-4398-a498-2d1e8b4b222f",
+     "resource": "https://www.deezer.com/track/3602329412"
+    },
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "attributes": [],
+    "attribute-values": {},
+    "end": null,
+    "direction": "forward",
+    "attribute-ids": {}
+   },
+   {
+    "type": "purchase for download",
+    "ended": false,
+    "source-credit": "",
+    "target-credit": "",
+    "target-type": "url",
+    "url": {
+     "id": "f238c0f7-472a-41d3-9e6d-537f7bf960eb",
+     "resource": "https://music.apple.com/gb/song/1827093360"
+    },
+    "begin": null,
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "end": null,
+    "attributes": [],
+    "attribute-values": {},
+    "attribute-ids": {},
+    "direction": "forward"
+   },
+   {
+    "end": null,
+    "attribute-values": {},
+    "attributes": [],
+    "attribute-ids": {},
+    "direction": "forward",
+    "ended": false,
+    "type": "purchase for download",
+    "target-type": "url",
+    "target-credit": "",
+    "source-credit": "",
+    "url": {
+     "id": "5fa882b9-3772-4993-8319-1b4c0f446013",
+     "resource": "https://music.apple.com/us/song/1836226739"
+    },
+    "begin": null,
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1"
+   },
+   {
+    "type": "streaming",
+    "ended": false,
+    "source-credit": "",
+    "target-type": "url",
+    "target-credit": "",
+    "url": {
+     "resource": "https://music.apple.com/gb/song/1827093360",
+     "id": "f238c0f7-472a-41d3-9e6d-537f7bf960eb"
+    },
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "begin": null,
+    "end": null,
+    "attributes": [],
+    "attribute-values": {},
+    "attribute-ids": {},
+    "direction": "forward"
+   },
+   {
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "url": {
+     "resource": "https://music.apple.com/us/song/1836226739",
+     "id": "5fa882b9-3772-4993-8319-1b4c0f446013"
+    },
+    "begin": null,
+    "target-type": "url",
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "type": "streaming",
+    "direction": "forward",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "attributes": [],
+    "end": null
+   },
+   {
+    "begin": null,
+    "url": {
+     "resource": "https://tidal.com/track/449482126",
+     "id": "96298a2f-535d-40a8-8af2-52c5cf9dc4d4"
+    },
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "target-credit": "",
+    "target-type": "url",
+    "source-credit": "",
+    "ended": false,
+    "type": "streaming",
+    "direction": "forward",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "attributes": [],
+    "end": null
+   },
+   {
+    "type": "streaming",
+    "ended": false,
+    "source-credit": "",
+    "target-type": "url",
+    "target-credit": "",
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "url": {
+     "id": "e1c7cdad-7229-4897-bbcf-550d3822cd11",
+     "resource": "https://tidal.com/track/466933858"
+    },
+    "begin": null,
+    "end": null,
+    "attributes": [],
+    "attribute-values": {},
+    "attribute-ids": {},
+    "direction": "forward"
+   },
+   {
+    "begin": null,
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "type": "performance",
+    "ended": false,
+    "source-credit": "",
+    "target-type": "work",
+    "target-credit": "",
+    "attribute-ids": {},
+    "direction": "forward",
+    "end": null,
+    "work": {
+     "language": "eng",
+     "id": "c52290af-3f59-4571-a09e-1e46b2b74fb1",
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "attributes": [],
+     "disambiguation": "",
+     "iswcs": [
+      "T-335.579.781-4"
+     ],
+     "languages": [
+      "eng"
+     ],
+     "type": "Song",
+     "relations": [
+      {
+       "attributes": [],
+       "attribute-values": {},
+       "end": null,
+       "direction": "backward",
+       "attribute-ids": {},
+       "source-credit": "",
+       "target-credit": "",
+       "target-type": "artist",
+       "type": "composer",
+       "artist": {
+        "type": "Person",
+        "sort-name": "Parker, Kevin",
+        "name": "Kevin Parker",
+        "disambiguation": "Australian singer and producer",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "b0ad6d5e-44f1-41a3-a452-1c378d350cb8",
+        "country": "AU"
+       },
+       "ended": false,
+       "begin": null,
+       "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+      },
+      {
+       "source-credit": "",
+       "target-credit": "",
+       "target-type": "artist",
+       "type": "lyricist",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "b0ad6d5e-44f1-41a3-a452-1c378d350cb8",
+        "country": "AU",
+        "sort-name": "Parker, Kevin",
+        "type": "Person",
+        "disambiguation": "Australian singer and producer",
+        "name": "Kevin Parker"
+       },
+       "ended": false,
+       "begin": null,
+       "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+       "attributes": [],
+       "attribute-values": {},
+       "end": null,
+       "direction": "backward",
+       "attribute-ids": {}
+      },
+      {
+       "begin": null,
+       "url": {
+        "resource": "https://genius.com/Tame-impala-end-of-summer-lyrics",
+        "id": "e42138bd-40a6-4780-ae88-0ec2cad4e36c"
+       },
+       "type-id": "e38e65aa-75e0-42ba-ace0-072aeb91a538",
+       "ended": false,
+       "type": "lyrics",
+       "target-type": "url",
+       "target-credit": "",
+       "source-credit": "",
+       "attribute-ids": {},
+       "direction": "backward",
+       "end": null,
+       "attribute-values": {},
+       "attributes": []
+      }
+     ],
+     "title": "End of Summer"
+    },
+    "attributes": [],
+    "attribute-values": {}
+   }
+  ],
+  "title": "End of Summer",
+  "isrcs": [
+   "USQX92502794"
+  ]
+ }
+}

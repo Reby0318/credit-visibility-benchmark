@@ -1,0 +1,508 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=a58d3200-fafe-4f8e-b316-568101570856&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "release-count": 2,
+  "release-offset": 0,
+  "releases": [
+   {
+    "status": "Official",
+    "country": "AU",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "joinphrase": "",
+      "artist": {
+       "type": "Other",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "country": null,
+       "sort-name": "Various Artists",
+       "name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "disambiguation": "add compilations to this artist"
+      }
+     }
+    ],
+    "disambiguation": "",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "",
+       "type-id": "88ee6ae7-f413-3490-a1d2-54f6a9f0838c",
+       "name": "FP",
+       "label-code": null,
+       "sort-name": "FP",
+       "id": "9d7a0c54-e23b-4121-9a1d-5c411550ea05",
+       "type": "Reissue Production"
+      }
+     }
+    ],
+    "id": "d074f2eb-9cfe-4d93-bced-13e2b2c5c81b",
+    "quality": "normal",
+    "release-group": {
+     "secondary-types": [
+      "Compilation"
+     ],
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "joinphrase": "",
+       "artist": {
+        "country": null,
+        "sort-name": "Various Artists",
+        "type": "Other",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "disambiguation": "add compilations to this artist",
+        "name": "Various Artists"
+       }
+      }
+     ],
+     "disambiguation": "",
+     "title": "The Post COVID‐19 Mixtape “Acoustic Edition”",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "primary-type": "Album",
+     "id": "2031d3f1-b35f-4afe-8fb6-a14ef2b650b0",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "first-release-date": "2020-11-20"
+    },
+    "relations": [
+     {
+      "type": "free streaming",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "resource": "https://open.spotify.com/album/6XkDr00dMvkdDNFYaJJVNw",
+       "id": "21335f19-a345-482e-9e31-c7567f16afe6"
+      },
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {}
+     },
+     {
+      "attribute-values": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "url": {
+       "id": "4fa6b1cb-9d3f-4a55-8159-d5ff5396b51f",
+       "resource": "https://www.deezer.com/album/186271942"
+      },
+      "attributes": [],
+      "attribute-ids": {},
+      "type": "free streaming"
+     }
+    ],
+    "asin": null,
+    "packaging": "None",
+    "date": "2020-11-20",
+    "cover-art-archive": {
+     "artwork": true,
+     "back": false,
+     "count": 1,
+     "darkened": false,
+     "front": true
+    },
+    "title": "The Post COVID‐19 Mixtape “Acoustic Edition”",
+    "barcode": "602435537818",
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "Australia",
+       "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+       "iso-3166-1-codes": [
+        "AU"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Australia"
+      },
+      "date": "2020-11-20"
+     },
+     {
+      "date": "2020-11-20",
+      "area": {
+       "sort-name": "Cambodia",
+       "iso-3166-1-codes": [
+        "KH"
+       ],
+       "type": null,
+       "id": "ee26e886-87f5-33a2-8e8e-f9591490426d",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Cambodia"
+      }
+     },
+     {
+      "date": "2020-11-20",
+      "area": {
+       "iso-3166-1-codes": [
+        "HK"
+       ],
+       "type": null,
+       "id": "0373cdff-eac8-3fbc-92dc-36a607da06d1",
+       "iso-3166-2-codes": [
+        "CN-91"
+       ],
+       "sort-name": "Hong Kong",
+       "name": "Hong Kong",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Indonesia",
+       "sort-name": "Indonesia",
+       "iso-3166-1-codes": [
+        "ID"
+       ],
+       "type": null,
+       "id": "d3a68bd0-7419-3f99-a5bd-204d6e057089"
+      },
+      "date": "2020-11-20"
+     },
+     {
+      "date": "2020-11-20",
+      "area": {
+       "iso-3166-1-codes": [
+        "JP"
+       ],
+       "type": null,
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+       "sort-name": "Japan",
+       "name": "Japan",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "MY"
+       ],
+       "id": "305d19c7-c040-349c-8d5f-6ac75d2d2a09",
+       "sort-name": "Malaysia",
+       "name": "Malaysia",
+       "type-id": null,
+       "disambiguation": ""
+      },
+      "date": "2020-11-20"
+     },
+     {
+      "date": "2020-11-20",
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "New Zealand",
+       "sort-name": "New Zealand",
+       "id": "8524c7d9-f472-3890-a458-f28d5081d9c4",
+       "type": null,
+       "iso-3166-1-codes": [
+        "NZ"
+       ]
+      }
+     },
+     {
+      "date": "2020-11-20",
+      "area": {
+       "id": "786532a5-2e36-315a-bdf2-221dc1b64b72",
+       "type": null,
+       "iso-3166-1-codes": [
+        "PH"
+       ],
+       "sort-name": "Philippines",
+       "name": "Philippines",
+       "disambiguation": "",
+       "type-id": null
+      }
+     },
+     {
+      "area": {
+       "name": "Singapore",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "aa344640-fd57-3960-afb4-84d0d3b69d3d",
+       "iso-3166-1-codes": [
+        "SG"
+       ],
+       "type": null,
+       "sort-name": "Singapore"
+      },
+      "date": "2020-11-20"
+     },
+     {
+      "date": "2020-11-20",
+      "area": {
+       "sort-name": "South Korea",
+       "id": "b9f7d640-46e8-313e-b158-ded6d18593b3",
+       "iso-3166-1-codes": [
+        "KR"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "type-id": null,
+       "name": "South Korea"
+      }
+     },
+     {
+      "area": {
+       "id": "41637cec-9a4f-389c-86d2-fc6abf3357b5",
+       "iso-3166-1-codes": [
+        "TW"
+       ],
+       "type": null,
+       "sort-name": "Taiwan",
+       "iso-3166-2-codes": [
+        "CN-71"
+       ],
+       "name": "Taiwan",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2020-11-20"
+     },
+     {
+      "area": {
+       "id": "ce209e56-cda5-358e-96db-830e3405b675",
+       "iso-3166-1-codes": [
+        "TH"
+       ],
+       "type": null,
+       "sort-name": "Thailand",
+       "name": "Thailand",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2020-11-20"
+     },
+     {
+      "date": "2020-11-20",
+      "area": {
+       "name": "Vietnam",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "VN"
+       ],
+       "id": "0158e991-c3c6-374a-9b9d-024bbaff6980",
+       "sort-name": "Vietnam"
+      }
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b"
+   },
+   {
+    "cover-art-archive": {
+     "count": 1,
+     "back": false,
+     "front": true,
+     "darkened": false,
+     "artwork": true
+    },
+    "title": "Joanne (Where Do You Think You’re Goin’?) (piano version)",
+    "barcode": "00602567288978",
+    "release-events": [
+     {
+      "date": "2018-01-26",
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f"
+      }
+     },
+     {
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "New Zealand",
+       "sort-name": "New Zealand",
+       "id": "8524c7d9-f472-3890-a458-f28d5081d9c4",
+       "type": null,
+       "iso-3166-1-codes": [
+        "NZ"
+       ]
+      },
+      "date": "2018-01-26"
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "relations": [
+     {
+      "type": "free streaming",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "resource": "https://open.spotify.com/album/5jqcNriHl28rS3LlmoP1fg",
+       "id": "6fb2bfb0-b967-405d-9014-2de788f2267d"
+      },
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url"
+     },
+     {
+      "attributes": [],
+      "url": {
+       "id": "13354b60-0ce9-4811-9710-8f69d9e7aa30",
+       "resource": "https://www.deezer.com/album/55552852"
+      },
+      "attribute-ids": {},
+      "type": "free streaming",
+      "direction": "forward",
+      "target-type": "url",
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "end": null
+     },
+     {
+      "type": "purchase for download",
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://itunes.apple.com/nz/album/id1338975322",
+       "id": "9ea7a349-a725-40eb-b693-3f0b2de95ced"
+      },
+      "attributes": [],
+      "end": null,
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "begin": null,
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "direction": "forward",
+      "target-type": "url"
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "type": "streaming",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "id": "19e4d055-1f2b-4f17-8699-c2d88e840372",
+       "resource": "https://tidal.com/album/83726828"
+      }
+     }
+    ],
+    "asin": null,
+    "packaging": "None",
+    "date": "2018-01-26",
+    "label-info": [
+     {
+      "label": {
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "part of UMG Recordings, Inc.",
+       "name": "Interscope Records",
+       "sort-name": "Interscope Records",
+       "label-code": 6406,
+       "type": "Original Production",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2"
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "id": "e5185217-05d9-4d4b-867e-ba71feee5f4b",
+    "release-group": {
+     "first-release-date": "2018-01-26",
+     "secondary-type-ids": [
+      "0c60f497-ff81-3818-befd-abfc84a4858b"
+     ],
+     "primary-type": "Single",
+     "id": "9737dd2f-2659-4f2d-96e2-8b59ab1c5238",
+     "title": "Joanne (Where Do You Think You’re Goin’?) (piano version)",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "disambiguation": "",
+     "artist-credit": [
+      {
+       "name": "Lady Gaga",
+       "joinphrase": "",
+       "artist": {
+        "name": "Lady Gaga",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "type": "Person",
+        "id": "650e7db6-b795-4eb5-a702-5ea2fc46c848",
+        "country": "US",
+        "sort-name": "Lady Gaga"
+       }
+      }
+     ],
+     "secondary-types": [
+      "Remix"
+     ]
+    },
+    "status": "Official",
+    "country": "XW",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "name": "Lady Gaga",
+      "joinphrase": "",
+      "artist": {
+       "name": "Lady Gaga",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "type": "Person",
+       "id": "650e7db6-b795-4eb5-a702-5ea2fc46c848",
+       "country": "US",
+       "sort-name": "Lady Gaga"
+      }
+     }
+    ],
+    "disambiguation": "",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    }
+   }
+  ]
+ }
+}

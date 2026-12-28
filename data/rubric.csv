@@ -1,0 +1,33 @@
+criterion,why_it_matters,platform,score,evidence,source
+Shows songwriters,Writers can be seen,Spotify,2,"Credits show ""producers and engineers to songwriters and featured artists"" when the label sends them",S7
+Shows songwriters,Writers can be seen,Apple Music,2,"Credits include ""composition and lyrics""",S9
+Shows songwriters,Writers can be seen,TIDAL,2,Credit pages cover songwriters and lyricists (2019 launch notice),S12
+Shows songwriters,Writers can be seen,YouTube Music,2,"Credits page ""displays writers, producers, and performers""",S13
+Shows producers,Producers can be seen,Spotify,2,Producers are named in the credits help page,S7
+Shows producers,Producers can be seen,Apple Music,2,"Credits include ""production and engineering roles""",S9
+Shows producers,Producers can be seen,TIDAL,2,Credit pages cover producers,S12
+Shows producers,Producers can be seen,YouTube Music,2,Producers are named in the help page,S13
+Shows mix and mastering engineers,Engineers can be seen,Spotify,2,Engineers added to Song Credits in November 2025,S6
+Shows mix and mastering engineers,Engineers can be seen,Apple Music,2,Accepts Mixing Engineer and Mastering Engineer as roles,S10
+Shows mix and mastering engineers,Engineers can be seen,TIDAL,2,Credit pages cover mixing engineers,S12
+Shows mix and mastering engineers,Engineers can be seen,YouTube Music,0,"Help page lists writers, producers and performers only; an outside check found no engineers",S13; S14
+Names can be tapped,A name leads to more music,Spotify,1,Only songwriters with a Songwriter Page are clickable; SongDNA adds a Premium-only mobile view,S7; S8
+Names can be tapped,A name leads to more music,Apple Music,0,An outside check in October 2026 found no linked credit names on web or iPhone,S14
+Names can be tapped,A name leads to more music,TIDAL,2,"An outside check in October 2026 found every credited name linked, engineers included",S14
+Names can be tapped,A name leads to more music,YouTube Music,0,An outside check in October 2026 found no linked credit names,S14
+List one person's work by role,Answers 'what else did they mix?',Spotify,1,Written By playlists cover some songwriters; nothing found for engineers,S7
+List one person's work by role,Answers 'what else did they mix?',Apple Music,0,Nothing found in Apple's credits help pages,S9; S11
+List one person's work by role,Answers 'what else did they mix?',TIDAL,2,Choosing a role filters the list to songs made in that role (2019 launch notice),S12
+List one person's work by role,Answers 'what else did they mix?',YouTube Music,0,Nothing found in the credits help page,S13
+Credits open without paying,Anyone can check a credit,Spotify,1,Credits have no stated paywall; SongDNA is Premium only,S7; S8
+Credits open without paying,Anyone can check a credit,Apple Music,2,"Web credits work ""even if you don't subscribe""",S11
+Credits open without paying,Anyone can check a credit,TIDAL,2,An outside check could read credits on the web without signing in,S14
+Credits open without paying,Anyone can check a credit,YouTube Music,,Help page neither states a paywall nor confirms free access,S13
+Published way to fix a credit,Errors can be corrected,Spotify,2,Resend through the label or distributor; updates usually show within 7 days,S7
+Published way to fix a credit,Errors can be corrected,Apple Music,2,Labels and distributors can redeliver credits; allow up to five business days,S10
+Published way to fix a credit,Errors can be corrected,TIDAL,,"TIDAL's help center refused automated reading, so this wasn't checked",-
+Published way to fix a credit,Errors can be corrected,YouTube Music,2,Help page sends people to the label or distributor,S13
+Documented search by credit,Answers 'songs mixed by X' in one step,Spotify,0,"Search help lists filters such as artist, label, year and genre; none for writer, producer or engineer",S15
+Documented search by credit,Answers 'songs mixed by X' in one step,Apple Music,,No Apple help page about search by credit was found,-
+Documented search by credit,Answers 'songs mixed by X' in one step,TIDAL,,"TIDAL's help center refused automated reading, so this wasn't checked",-
+Documented search by credit,Answers 'songs mixed by X' in one step,YouTube Music,,No help page about search by credit was found,-

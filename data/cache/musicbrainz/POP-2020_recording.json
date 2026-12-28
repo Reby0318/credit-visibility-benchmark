@@ -1,0 +1,607 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/e3d04cc6-b6e8-4942-b7c5-85645a02a6bf?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "relations": [
+   {
+    "attribute-ids": {},
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "type": "engineer",
+    "source-credit": "",
+    "target-type": "artist",
+    "attributes": [],
+    "attribute-values": {},
+    "begin": null,
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "id": "f9ea4ae7-c83a-4229-847e-2fa913e792b8",
+     "country": null,
+     "sort-name": "Shumaker, Ethan",
+     "disambiguation": "",
+     "name": "Ethan Shumaker"
+    },
+    "target-credit": "",
+    "direction": "backward",
+    "ended": false,
+    "end": null
+   },
+   {
+    "type": "mix",
+    "source-credit": "",
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "direction": "backward",
+    "ended": false,
+    "end": null,
+    "target-type": "artist",
+    "attributes": [
+     "assistant"
+    ],
+    "begin": null,
+    "attribute-values": {},
+    "target-credit": "",
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "country": null,
+     "id": "cf91acbf-d59c-4de8-aaa3-fc544b67673e",
+     "sort-name": "Desmarais, Scott",
+     "disambiguation": "",
+     "name": "Scott Desmarais"
+    }
+   },
+   {
+    "source-credit": "",
+    "type": "mix",
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "end": null,
+    "ended": false,
+    "direction": "backward",
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Robin Florent",
+     "disambiguation": "",
+     "sort-name": "Florent, Robin",
+     "country": "US",
+     "id": "248b4fd7-1874-4ed0-9e4e-88b7a002b13d"
+    },
+    "target-credit": "",
+    "begin": null,
+    "attribute-values": {},
+    "target-type": "artist",
+    "attributes": [
+     "assistant"
+    ]
+   },
+   {
+    "direction": "backward",
+    "end": null,
+    "ended": false,
+    "target-type": "artist",
+    "attributes": [],
+    "target-credit": "",
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Chris Galland",
+     "disambiguation": "",
+     "sort-name": "Galland, Chris",
+     "id": "71093284-80f6-4175-b7b9-0e9aded64e9c",
+     "country": null
+    },
+    "attribute-values": {},
+    "begin": null,
+    "source-credit": "",
+    "type": "mix",
+    "attribute-ids": {},
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe"
+   },
+   {
+    "begin": null,
+    "attribute-values": {},
+    "artist": {
+     "id": "54c1f74e-2cd7-481d-9d31-7808fc2dbf05",
+     "country": "US",
+     "sort-name": "Marroquin, Manny",
+     "disambiguation": "",
+     "name": "Manny Marroquin",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person"
+    },
+    "target-credit": "",
+    "attributes": [],
+    "target-type": "artist",
+    "ended": false,
+    "end": null,
+    "direction": "backward",
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "attribute-ids": {},
+    "type": "mix",
+    "source-credit": ""
+   },
+   {
+    "end": null,
+    "ended": false,
+    "direction": "backward",
+    "attribute-values": {},
+    "begin": null,
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "US | record producer, singer, songwriter",
+     "name": "Ricky Reed",
+     "country": "US",
+     "id": "a2bf9d57-6c7a-405f-8440-b212e20931e6",
+     "sort-name": "Reed, Ricky"
+    },
+    "target-credit": "",
+    "target-type": "artist",
+    "attributes": [],
+    "type": "producer",
+    "source-credit": "",
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "attribute-ids": {}
+   },
+   {
+    "direction": "backward",
+    "ended": false,
+    "end": null,
+    "target-type": "artist",
+    "attributes": [
+     "co"
+    ],
+    "artist": {
+     "type-id": null,
+     "type": null,
+     "sort-name": "Tele",
+     "country": null,
+     "id": "41584730-1a09-44ff-b0ce-a92b3934d714",
+     "name": "Tele",
+     "disambiguation": "producer"
+    },
+    "target-credit": "",
+    "attribute-values": {},
+    "begin": null,
+    "source-credit": "",
+    "type": "producer",
+    "attribute-ids": {
+     "co": "ac6f6b4c-a4ec-4483-a04e-9f425a914573"
+    },
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0"
+   },
+   {
+    "type-id": "36c50022-44e0-488d-994b-33f11d20301e",
+    "attribute-ids": {},
+    "type": "programming",
+    "source-credit": "",
+    "attribute-values": {},
+    "begin": null,
+    "artist": {
+     "country": "US",
+     "id": "a2bf9d57-6c7a-405f-8440-b212e20931e6",
+     "sort-name": "Reed, Ricky",
+     "disambiguation": "US | record producer, singer, songwriter",
+     "name": "Ricky Reed",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person"
+    },
+    "target-credit": "",
+    "target-type": "artist",
+    "attributes": [],
+    "ended": false,
+    "end": null,
+    "direction": "backward"
+   },
+   {
+    "direction": "backward",
+    "end": null,
+    "ended": false,
+    "target-type": "artist",
+    "attributes": [],
+    "attribute-values": {},
+    "begin": null,
+    "artist": {
+     "name": "Tele",
+     "disambiguation": "producer",
+     "sort-name": "Tele",
+     "country": null,
+     "id": "41584730-1a09-44ff-b0ce-a92b3934d714",
+     "type": null,
+     "type-id": null
+    },
+    "target-credit": "",
+    "type": "programming",
+    "source-credit": "",
+    "attribute-ids": {},
+    "type-id": "36c50022-44e0-488d-994b-33f11d20301e"
+   },
+   {
+    "target-type": "artist",
+    "attributes": [],
+    "target-credit": "",
+    "artist": {
+     "sort-name": "Lizzo",
+     "country": "US",
+     "id": "8fb5370b-9568-4b61-9da5-2aa12c9928db",
+     "name": "Lizzo",
+     "disambiguation": "American rapper, singer and actress",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person"
+    },
+    "attribute-values": {},
+    "begin": null,
+    "direction": "backward",
+    "ended": false,
+    "end": null,
+    "attribute-ids": {},
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "source-credit": "",
+    "type": "vocal"
+   },
+   {
+    "source-credit": "",
+    "type": "free streaming",
+    "url": {
+     "id": "d18e2b3a-2034-44af-a7a9-902589ac3d41",
+     "resource": "https://music.youtube.com/watch?v=pzFPNctITis"
+    },
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "attribute-ids": {},
+    "end": null,
+    "ended": false,
+    "direction": "forward",
+    "target-credit": "",
+    "begin": null,
+    "attribute-values": {},
+    "target-type": "url",
+    "attributes": []
+   },
+   {
+    "url": {
+     "resource": "https://open.spotify.com/track/42uPUPiTW2UhLmq3PKisi7",
+     "id": "f1dcb7a4-4ed1-4d82-b003-37cb48295319"
+    },
+    "source-credit": "",
+    "type": "free streaming",
+    "attribute-ids": {},
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "direction": "forward",
+    "ended": false,
+    "end": null,
+    "target-type": "url",
+    "attributes": [],
+    "target-credit": "",
+    "begin": null,
+    "attribute-values": {}
+   },
+   {
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "attribute-ids": {},
+    "type": "free streaming",
+    "source-credit": "",
+    "url": {
+     "id": "b23df6db-23e7-4352-a48e-cb0e9526ac7d",
+     "resource": "https://www.deezer.com/track/2412116385"
+    },
+    "attribute-values": {},
+    "begin": null,
+    "target-credit": "",
+    "attributes": [],
+    "target-type": "url",
+    "ended": false,
+    "end": null,
+    "direction": "forward"
+   },
+   {
+    "begin": null,
+    "attribute-values": {},
+    "target-credit": "",
+    "target-type": "url",
+    "attributes": [],
+    "ended": false,
+    "end": null,
+    "direction": "forward",
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "attribute-ids": {},
+    "type": "streaming",
+    "source-credit": "",
+    "url": {
+     "id": "9393a81c-43c2-4d72-b922-57ed790d3042",
+     "resource": "https://tidal.com/track/310972194"
+    }
+   },
+   {
+    "type": "performance",
+    "source-credit": "",
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "attribute-ids": {},
+    "work": {
+     "disambiguation": "",
+     "attributes": [],
+     "id": "173ffc24-dc5e-412e-ac92-212f8350e207",
+     "language": "eng",
+     "iswcs": [
+      "T-923.166.887-4"
+     ],
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "languages": [
+      "eng"
+     ],
+     "type": "Song",
+     "relations": [
+      {
+       "attribute-ids": {},
+       "type-id": "a442b140-830b-30b0-a4aa-2e36f098b6aa",
+       "source-credit": "",
+       "type": "publishing",
+       "target-type": "artist",
+       "attributes": [],
+       "target-credit": "Jesse St. John Geller",
+       "artist": {
+        "disambiguation": "",
+        "name": "Jesse Saint John",
+        "id": "a9f67897-8a80-43da-926f-ab71e42da310",
+        "country": "US",
+        "sort-name": "Saint John, Jesse",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "attribute-values": {},
+       "begin": null,
+       "direction": "backward",
+       "ended": false,
+       "end": null
+      },
+      {
+       "target-credit": "",
+       "artist": {
+        "disambiguation": "",
+        "name": "Steven Cheung",
+        "id": "0e7f4e2f-0b64-4d3f-a2fe-677fd9880c35",
+        "country": null,
+        "sort-name": "Cheung, Steven",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "begin": null,
+       "attribute-values": {},
+       "target-type": "artist",
+       "attributes": [],
+       "end": null,
+       "ended": false,
+       "direction": "backward",
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attribute-ids": {},
+       "source-credit": "",
+       "type": "writer"
+      },
+      {
+       "type": "writer",
+       "source-credit": "",
+       "attribute-ids": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "direction": "backward",
+       "end": null,
+       "ended": false,
+       "target-type": "artist",
+       "attributes": [],
+       "attribute-values": {},
+       "begin": null,
+       "target-credit": "Melissa “Lizzo” Jefferson",
+       "artist": {
+        "id": "8fb5370b-9568-4b61-9da5-2aa12c9928db",
+        "country": "US",
+        "sort-name": "Lizzo",
+        "disambiguation": "American rapper, singer and actress",
+        "name": "Lizzo",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person"
+       }
+      },
+      {
+       "direction": "backward",
+       "ended": false,
+       "end": null,
+       "attributes": [],
+       "target-type": "artist",
+       "target-credit": "Eric Frederic",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "sort-name": "Reed, Ricky",
+        "id": "a2bf9d57-6c7a-405f-8440-b212e20931e6",
+        "country": "US",
+        "name": "Ricky Reed",
+        "disambiguation": "US | record producer, singer, songwriter"
+       },
+       "begin": null,
+       "attribute-values": {},
+       "source-credit": "",
+       "type": "writer",
+       "attribute-ids": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68"
+      },
+      {
+       "attributes": [],
+       "target-type": "artist",
+       "begin": null,
+       "attribute-values": {},
+       "artist": {
+        "id": "a9f67897-8a80-43da-926f-ab71e42da310",
+        "country": "US",
+        "sort-name": "Saint John, Jesse",
+        "disambiguation": "",
+        "name": "Jesse Saint John",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person"
+       },
+       "target-credit": "",
+       "direction": "backward",
+       "end": null,
+       "ended": false,
+       "attribute-ids": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "type": "writer",
+       "source-credit": ""
+      },
+      {
+       "attribute-ids": {},
+       "type-id": "ca9c9f46-11bd-423a-b134-9109cbebe9d7",
+       "url": {
+        "resource": "https://www.allmusic.com/song/mt0057213656",
+        "id": "3a83ddf0-286b-4cab-9866-3ed279dba47f"
+       },
+       "source-credit": "",
+       "type": "allmusic",
+       "target-type": "url",
+       "attributes": [],
+       "target-credit": "",
+       "attribute-values": {},
+       "begin": null,
+       "direction": "backward",
+       "end": null,
+       "ended": false
+      },
+      {
+       "direction": "backward",
+       "ended": false,
+       "end": null,
+       "attributes": [],
+       "target-type": "url",
+       "begin": null,
+       "attribute-values": {},
+       "target-credit": "",
+       "url": {
+        "id": "2376a14c-c499-42a5-b590-98af0b3e1db7",
+        "resource": "https://genius.com/Lizzo-truth-hurts-lyrics"
+       },
+       "type": "lyrics",
+       "source-credit": "",
+       "attribute-ids": {},
+       "type-id": "e38e65aa-75e0-42ba-ace0-072aeb91a538"
+      },
+      {
+       "target-type": "url",
+       "attributes": [],
+       "target-credit": "",
+       "begin": null,
+       "attribute-values": {},
+       "direction": "backward",
+       "end": null,
+       "ended": false,
+       "attribute-ids": {},
+       "type-id": "190ea031-4355-405d-a43e-53eb4c5c4ada",
+       "url": {
+        "resource": "https://www.whosampled.com/Lizzo/Truth-Hurts/",
+        "id": "aee5781c-99f5-4c2d-ab98-d8da59909366"
+       },
+       "source-credit": "",
+       "type": "other databases"
+      },
+      {
+       "source-credit": "",
+       "type": "songfacts",
+       "url": {
+        "id": "da12e306-af7e-4f88-9993-0fdf943cce5a",
+        "resource": "https://www.songfacts.com/facts/lizzo/truth-hurts"
+       },
+       "type-id": "80402bbc-1aec-41d1-a5be-b599b89bc3c3",
+       "attribute-ids": {},
+       "end": null,
+       "ended": false,
+       "direction": "backward",
+       "target-credit": "",
+       "attribute-values": {},
+       "begin": null,
+       "target-type": "url",
+       "attributes": []
+      },
+      {
+       "attribute-ids": {},
+       "type-id": "587fdd8f-080e-46a9-97af-6425ebbcb3a2",
+       "url": {
+        "resource": "https://www.wikidata.org/wiki/Q65034919",
+        "id": "eb312c8b-6fed-4a27-952b-d8e0006d718f"
+       },
+       "source-credit": "",
+       "type": "wikidata",
+       "target-type": "url",
+       "attributes": [],
+       "target-credit": "",
+       "begin": null,
+       "attribute-values": {},
+       "direction": "backward",
+       "end": null,
+       "ended": false
+      }
+     ],
+     "title": "Truth Hurts"
+    },
+    "end": null,
+    "ended": false,
+    "direction": "forward",
+    "attribute-values": {},
+    "begin": null,
+    "target-credit": "",
+    "target-type": "work",
+    "attributes": []
+   }
+  ],
+  "title": "Truth Hurts",
+  "length": 173325,
+  "artist-credit": [
+   {
+    "joinphrase": "",
+    "name": "Lizzo",
+    "artist": {
+     "type": "Person",
+     "name": "Lizzo",
+     "country": "US",
+     "sort-name": "Lizzo",
+     "aliases": [
+      {
+       "begin": null,
+       "primary": null,
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "locale": null,
+       "type": "Legal name",
+       "end": null,
+       "ended": false,
+       "name": "Melissa Viviane Jefferson",
+       "sort-name": "Jefferson, Melissa Viviane"
+      },
+      {
+       "primary": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "begin": null,
+       "ended": false,
+       "end": null,
+       "type": "Search hint",
+       "locale": null,
+       "sort-name": "리조",
+       "name": "리조"
+      }
+     ],
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "American rapper, singer and actress",
+     "id": "8fb5370b-9568-4b61-9da5-2aa12c9928db"
+    }
+   }
+  ],
+  "aliases": [],
+  "isrcs": [
+   "USAT21703896"
+  ],
+  "video": false,
+  "first-release-date": "2016-03-09",
+  "id": "e3d04cc6-b6e8-4942-b7c5-85645a02a6bf",
+  "disambiguation": "explicit"
+ }
+}

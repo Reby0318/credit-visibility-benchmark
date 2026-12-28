@@ -1,0 +1,1469 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=c331d058-2b33-4c5d-9b66-82ae6cce9142&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "release-count": 6,
+  "release-offset": 0,
+  "releases": [
+   {
+    "asin": null,
+    "date": "2022-05-27",
+    "packaging": "None",
+    "relations": [
+     {
+      "url": {
+       "id": "058770f7-6eb0-4f4f-90b5-124937a62348",
+       "resource": "https://www.deezer.com/album/322019377"
+      },
+      "attributes": [],
+      "attribute-ids": {},
+      "type": "free streaming",
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "attribute-values": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null
+     },
+     {
+      "type": "purchase for download",
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://mora.jp/package/43000006/00602448038302/",
+       "id": "af4d55fd-a81b-44b5-953d-82e586f46eaa"
+      },
+      "attributes": [],
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url"
+     },
+     {
+      "target-type": "url",
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "end": null,
+      "url": {
+       "id": "57a58b75-d865-483e-9949-f9ca6936fc1f",
+       "resource": "https://mora.jp/package/43000006/00602448038302_L/"
+      },
+      "attributes": [],
+      "type": "purchase for download",
+      "attribute-ids": {}
+     },
+     {
+      "url": {
+       "id": "4e07efb8-d214-4c79-b18a-a915e5440278",
+       "resource": "https://tidal.com/album/230890860"
+      },
+      "attributes": [],
+      "attribute-ids": {},
+      "type": "streaming",
+      "target-type": "url",
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "end": null
+     }
+    ],
+    "release-events": [
+     {
+      "area": {
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type": null,
+       "sort-name": "[Worldwide]"
+      },
+      "date": "2022-05-27"
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "title": "Mr. Morale & the Big Steppers",
+    "cover-art-archive": {
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "back": false,
+     "count": 1
+    },
+    "barcode": "00602448038302",
+    "disambiguation": "extended, explicit",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "country": "XW",
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "type": "Person",
+       "sort-name": "Lamar, Kendrick",
+       "country": "US",
+       "name": "Kendrick Lamar",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "joinphrase": "",
+      "name": "Kendrick Lamar"
+     }
+    ],
+    "release-group": {
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Kendrick Lamar",
+        "country": "US",
+        "sort-name": "Lamar, Kendrick",
+        "type": "Person",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077"
+       },
+       "name": "Kendrick Lamar"
+      }
+     ],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "id": "6bd70eee-bd46-4738-851a-f50c19d8d6db",
+     "title": "Mr. Morale & the Big Steppers",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2022-05-13",
+     "secondary-type-ids": []
+    },
+    "label-info": [
+     {
+      "label": {
+       "type": "Original Production",
+       "id": "c0629488-2aa2-4b46-9de8-decb27147444",
+       "label-code": 6406,
+       "sort-name": "Aftermath Entertainment",
+       "name": "Aftermath Entertainment",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "US rap"
+      },
+      "catalog-number": null
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "type": "Original Production",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "sort-name": "Interscope Records",
+       "label-code": 6406,
+       "name": "Interscope Records",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "part of UMG Recordings, Inc."
+      }
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "type": null,
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "label-code": null,
+       "sort-name": "pgLang",
+       "name": "pgLang",
+       "type-id": null,
+       "disambiguation": ""
+      }
+     },
+     {
+      "label": {
+       "type": "Original Production",
+       "id": "56d2501f-12b7-4cfd-b8f8-e95189ea27f5",
+       "label-code": null,
+       "sort-name": "Top Dawg Entertainment",
+       "name": "Top Dawg Entertainment",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": ""
+      },
+      "catalog-number": null
+     }
+    ],
+    "quality": "normal",
+    "id": "13689b6c-5c3e-41b5-9da4-2eb6a7e859aa"
+   },
+   {
+    "disambiguation": "explicit",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "country": "XW",
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Lamar, Kendrick",
+       "country": "US",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "type": "Person",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Kendrick Lamar"
+      },
+      "joinphrase": "",
+      "name": "Kendrick Lamar"
+     }
+    ],
+    "release-group": {
+     "artist-credit": [
+      {
+       "name": "Kendrick Lamar",
+       "joinphrase": "",
+       "artist": {
+        "name": "Kendrick Lamar",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "type": "Person",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "country": "US",
+        "sort-name": "Lamar, Kendrick"
+       }
+      }
+     ],
+     "secondary-types": [],
+     "disambiguation": "",
+     "primary-type": "Single",
+     "id": "f8b154ec-1f40-4d30-9b63-ab09d91a6578",
+     "title": "The Heart, Part 5",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "first-release-date": "2022-05-09",
+     "secondary-type-ids": []
+    },
+    "label-info": [
+     {
+      "label": {
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "US rap",
+       "name": "Aftermath Entertainment",
+       "label-code": 6406,
+       "sort-name": "Aftermath Entertainment",
+       "type": "Original Production",
+       "id": "c0629488-2aa2-4b46-9de8-decb27147444"
+      },
+      "catalog-number": null
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "name": "Interscope Records",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "part of UMG Recordings, Inc.",
+       "type": "Original Production",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "label-code": 6406,
+       "sort-name": "Interscope Records"
+      }
+     },
+     {
+      "label": {
+       "name": "pgLang",
+       "type-id": null,
+       "disambiguation": "",
+       "type": null,
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "sort-name": "pgLang",
+       "label-code": null
+      },
+      "catalog-number": null
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "",
+       "name": "Top Dawg Entertainment",
+       "sort-name": "Top Dawg Entertainment",
+       "label-code": null,
+       "type": "Original Production",
+       "id": "56d2501f-12b7-4cfd-b8f8-e95189ea27f5"
+      }
+     }
+    ],
+    "id": "4eb4bcaf-e814-4a62-aea5-d8552b953737",
+    "quality": "normal",
+    "asin": null,
+    "date": "2022-05-09",
+    "packaging": "None",
+    "relations": [
+     {
+      "artist": {
+       "name": "Michelle Mancini",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "type": "Person",
+       "id": "eae4045a-c2dc-4cf7-be06-6dec0c708c3e",
+       "country": "US",
+       "sort-name": "Mancini, Michelle"
+      },
+      "attribute-ids": {},
+      "type": "mastering",
+      "attributes": [],
+      "end": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "attribute-values": {},
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "direction": "backward",
+      "target-type": "artist"
+     },
+     {
+      "end": null,
+      "type-id": "823656dd-0309-4247-b282-b92d287d59c5",
+      "attribute-values": {},
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward",
+      "type": "discography entry",
+      "attribute-ids": {},
+      "url": {
+       "resource": "https://www.universal-music.co.jp/kendrick-lamar/products/00602445936151/",
+       "id": "c8fa7e3f-93e9-4d31-a2a2-4ec1ae2594d9"
+      },
+      "attributes": []
+     },
+     {
+      "attribute-values": {},
+      "type-id": "823656dd-0309-4247-b282-b92d287d59c5",
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "attributes": [],
+      "url": {
+       "id": "3a7e1e50-65f9-4ddf-985f-0e9f5e8ba4ce",
+       "resource": "https://www.universalmusic.it/popular-music/album/the-heart-part-5_35553711746/"
+      },
+      "attribute-ids": {},
+      "type": "discography entry"
+     },
+     {
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "type": "free streaming",
+      "url": {
+       "id": "628c6994-bc5f-4328-afaf-453bc4b9bfce",
+       "resource": "https://open.spotify.com/album/5XClh485CRBIIKaNXWWt7Z"
+      },
+      "attributes": []
+     },
+     {
+      "url": {
+       "resource": "https://www.deezer.com/album/317021227",
+       "id": "cf034a5d-ee71-4092-a38d-301ce9cecc9a"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "attribute-ids": {},
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "attribute-values": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null
+     },
+     {
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "url": {
+       "resource": "https://mora.jp/package/43000006/00602445936151/",
+       "id": "606e9c31-445f-465a-b15d-264c422da4cd"
+      },
+      "attributes": [],
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {}
+     },
+     {
+      "type": "purchase for download",
+      "attribute-ids": {},
+      "url": {
+       "id": "84b3a63a-dfb4-4435-ad09-50b70cd20347",
+       "resource": "https://mora.jp/package/43000006/00602445936151_L/"
+      },
+      "attributes": [],
+      "end": null,
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "target-type": "url",
+      "direction": "forward"
+     },
+     {
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "attributes": [],
+      "url": {
+       "resource": "https://www.beatport.com/release/the-heart-part-5/5301439",
+       "id": "87db8087-0ff9-4cfb-87d4-dda01013183e"
+      },
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward"
+     },
+     {
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward",
+      "type": "purchase for download",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "id": "9369a221-e344-44e1-8619-480b58c1cb2b",
+       "resource": "https://www.qobuz.com/us-en/album/the-heart-part-5-explicit-version-kendrick-lamar/a2llaxehstj7b"
+      }
+     },
+     {
+      "attribute-ids": {},
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "id": "1189c62a-2844-4036-843b-c09e962c87c0",
+       "resource": "https://tidal.com/album/227993065"
+      },
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {}
+     },
+     {
+      "attribute-values": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "attributes": [],
+      "url": {
+       "id": "87db8087-0ff9-4cfb-87d4-dda01013183e",
+       "resource": "https://www.beatport.com/release/the-heart-part-5/5301439"
+      },
+      "attribute-ids": {},
+      "type": "streaming"
+     },
+     {
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "attribute-values": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "attributes": [],
+      "url": {
+       "id": "9369a221-e344-44e1-8619-480b58c1cb2b",
+       "resource": "https://www.qobuz.com/us-en/album/the-heart-part-5-explicit-version-kendrick-lamar/a2llaxehstj7b"
+      },
+      "type": "streaming",
+      "attribute-ids": {}
+     }
+    ],
+    "release-events": [
+     {
+      "date": "2022-05-09",
+      "area": {
+       "disambiguation": "",
+       "type-id": null,
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type": null
+      }
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "title": "The Heart, Part 5",
+    "cover-art-archive": {
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "count": 1,
+     "back": false
+    },
+    "barcode": "00602445936151"
+   },
+   {
+    "disambiguation": "",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "country": "DE",
+    "status": "Bootleg",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "country": "US",
+       "sort-name": "Lamar, Kendrick",
+       "type": "Person",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Kendrick Lamar"
+      },
+      "name": "Kendrick Lamar"
+     }
+    ],
+    "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Mr. Morale & the Big Steppers",
+     "id": "6bd70eee-bd46-4738-851a-f50c19d8d6db",
+     "primary-type": "Album",
+     "secondary-type-ids": [],
+     "first-release-date": "2022-05-13",
+     "artist-credit": [
+      {
+       "name": "Kendrick Lamar",
+       "artist": {
+        "type": "Person",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "country": "US",
+        "sort-name": "Lamar, Kendrick",
+        "name": "Kendrick Lamar",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": ""
+       },
+       "joinphrase": ""
+      }
+     ],
+     "secondary-types": [],
+     "disambiguation": ""
+    },
+    "label-info": [
+     {
+      "label": {
+       "label-code": null,
+       "sort-name": "Aftermath Entertainment",
+       "type": "Bootleg Production",
+       "id": "2214da5b-8182-4524-9dae-f2e47f686178",
+       "type-id": "fdac9b96-359b-3488-9322-ad99c2473636",
+       "disambiguation": "bootlegs of the real label",
+       "name": "Aftermath Entertainment"
+      },
+      "catalog-number": "KENDRICKSTEPPERS2022"
+     },
+     {
+      "catalog-number": "KENDRICKSTEPPERS2022",
+      "label": {
+       "sort-name": "Interscope Records",
+       "label-code": null,
+       "id": "5831fe08-45f0-4a37-9c95-153911ce9716",
+       "type": "Bootleg Production",
+       "disambiguation": "bootlegs of the real Interscope Records",
+       "type-id": "fdac9b96-359b-3488-9322-ad99c2473636",
+       "name": "Interscope Records"
+      }
+     },
+     {
+      "catalog-number": "KENDRICKSTEPPERS2022",
+      "label": {
+       "type-id": null,
+       "disambiguation": "bootlegs of the real label",
+       "name": "pgLang",
+       "label-code": null,
+       "sort-name": "pgLang",
+       "type": null,
+       "id": "38c5a3ed-544e-4909-8eb7-02ca7d73db31"
+      }
+     },
+     {
+      "label": {
+       "type": "Bootleg Production",
+       "id": "a6db7674-48ca-4b5d-ab4c-c1709682f2a0",
+       "label-code": null,
+       "sort-name": "Top Dawg Entertainment",
+       "name": "Top Dawg Entertainment",
+       "type-id": "fdac9b96-359b-3488-9322-ad99c2473636",
+       "disambiguation": "bootlegs of the real label"
+      },
+      "catalog-number": "KENDRICKSTEPPERS2022"
+     }
+    ],
+    "quality": "normal",
+    "id": "83fe12c1-d3b2-4b2f-b597-bd273c33d70c",
+    "asin": null,
+    "date": "2022-09",
+    "packaging": "Cardboard/Paper Sleeve",
+    "relations": [
+     {
+      "end": null,
+      "attribute-values": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "target-type": "url",
+      "direction": "forward",
+      "attribute-ids": {},
+      "type": "discogs",
+      "url": {
+       "id": "a4cb3e81-5cf7-4704-a2cf-341f7b07c2da",
+       "resource": "https://www.discogs.com/release/24442280"
+      },
+      "attributes": []
+     }
+    ],
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Germany",
+       "sort-name": "Germany",
+       "iso-3166-1-codes": [
+        "DE"
+       ],
+       "type": null,
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad"
+      },
+      "date": "2022-09"
+     }
+    ],
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "title": "Mr. Morale & the Big Steppers",
+    "cover-art-archive": {
+     "count": 0,
+     "back": false,
+     "front": false,
+     "darkened": false,
+     "artwork": false
+    },
+    "barcode": ""
+   },
+   {
+    "date": "2022-05-27",
+    "packaging": "None",
+    "asin": null,
+    "relations": [
+     {
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-values": {},
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "url": {
+       "id": "6a6c7ffe-a1a0-4deb-8a7e-cb5254f21dc0",
+       "resource": "https://www.discogs.com/release/23406293"
+      },
+      "attributes": [],
+      "attribute-ids": {},
+      "type": "discogs"
+     },
+     {
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "attributes": [],
+      "url": {
+       "id": "88888ef2-dfc4-4841-8b4c-227f8c4bc8c4",
+       "resource": "https://mora.jp/package/43000006/00602448038692/"
+      },
+      "end": null,
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "target-type": "url",
+      "direction": "forward"
+     },
+     {
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "url": {
+       "resource": "https://music.apple.com/us/album/1626195790",
+       "id": "b978e603-aed5-49b7-81c7-cf533d1d446c"
+      },
+      "attributes": [],
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url"
+     },
+     {
+      "target-type": "url",
+      "direction": "forward",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "url": {
+       "resource": "https://www.hdtracks.com/#/album/628f7f974968e9241ca9b085",
+       "id": "9d5ce91e-829e-48c9-a879-072b5b5eef5f"
+      },
+      "attributes": [],
+      "attribute-ids": {},
+      "type": "purchase for download"
+     },
+     {
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "url": {
+       "id": "80e5e9af-f5f9-443d-bac2-3bffc1ad5b47",
+       "resource": "https://www.qobuz.com/us-en/album/mr-morale-the-big-steppers-explicit-version-kendrick-lamar/bol3685y6tlfc"
+      },
+      "attribute-ids": {},
+      "type": "purchase for download"
+     },
+     {
+      "attributes": [],
+      "url": {
+       "resource": "https://music.apple.com/us/album/1626195790",
+       "id": "b978e603-aed5-49b7-81c7-cf533d1d446c"
+      },
+      "attribute-ids": {},
+      "type": "streaming",
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null
+     },
+     {
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "attribute-values": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "attributes": [],
+      "url": {
+       "resource": "https://tidal.com/album/230909380",
+       "id": "d7ae66c3-beae-49ec-b426-4703ea15a1f3"
+      },
+      "attribute-ids": {},
+      "type": "streaming"
+     },
+     {
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "attributes": [],
+      "url": {
+       "resource": "https://www.hdtracks.com/#/album/628f7f974968e9241ca9b085",
+       "id": "9d5ce91e-829e-48c9-a879-072b5b5eef5f"
+      },
+      "type": "streaming",
+      "attribute-ids": {}
+     },
+     {
+      "attributes": [],
+      "url": {
+       "resource": "https://www.qobuz.com/us-en/album/mr-morale-the-big-steppers-explicit-version-kendrick-lamar/bol3685y6tlfc",
+       "id": "80e5e9af-f5f9-443d-bac2-3bffc1ad5b47"
+      },
+      "attribute-ids": {},
+      "type": "streaming",
+      "target-type": "url",
+      "direction": "forward",
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "attribute-values": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "[Worldwide]",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "[Worldwide]"
+      },
+      "date": "2022-05-27"
+     }
+    ],
+    "barcode": "00602448038692",
+    "title": "Mr. Morale & the Big Steppers",
+    "cover-art-archive": {
+     "artwork": true,
+     "back": false,
+     "count": 1,
+     "darkened": false,
+     "front": true
+    },
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "disambiguation": "extended, explicit",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "sort-name": "Lamar, Kendrick",
+       "country": "US",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "type": "Person",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Kendrick Lamar"
+      },
+      "name": "Kendrick Lamar"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "XW",
+    "status": "Official",
+    "release-group": {
+     "disambiguation": "",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Kendrick Lamar",
+        "country": "US",
+        "sort-name": "Lamar, Kendrick",
+        "type": "Person",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077"
+       },
+       "name": "Kendrick Lamar"
+      }
+     ],
+     "secondary-types": [],
+     "secondary-type-ids": [],
+     "first-release-date": "2022-05-13",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Mr. Morale & the Big Steppers",
+     "id": "6bd70eee-bd46-4738-851a-f50c19d8d6db",
+     "primary-type": "Album"
+    },
+    "id": "88af3793-bfaa-40a7-9766-9d4c167b66c2",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "label-code": 6406,
+       "sort-name": "Aftermath Entertainment",
+       "id": "c0629488-2aa2-4b46-9de8-decb27147444",
+       "type": "Original Production",
+       "disambiguation": "US rap",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Aftermath Entertainment"
+      }
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "label-code": 6406,
+       "sort-name": "Interscope Records",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "type": "Original Production",
+       "disambiguation": "part of UMG Recordings, Inc.",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Interscope Records"
+      }
+     },
+     {
+      "label": {
+       "sort-name": "pgLang",
+       "label-code": null,
+       "type": null,
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "pgLang"
+      },
+      "catalog-number": null
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "name": "Top Dawg Entertainment",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "",
+       "type": "Original Production",
+       "id": "56d2501f-12b7-4cfd-b8f8-e95189ea27f5",
+       "label-code": null,
+       "sort-name": "Top Dawg Entertainment"
+      }
+     }
+    ]
+   },
+   {
+    "release-events": [
+     {
+      "date": "2022-05-09",
+      "area": null
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "cover-art-archive": {
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "count": 1,
+     "back": false
+    },
+    "title": "The Heart, Part 5",
+    "barcode": "00602445936168",
+    "asin": null,
+    "packaging": "None",
+    "date": "2022-05-09",
+    "relations": [
+     {
+      "type": "discogs",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "id": "e6272c79-8c7b-4cfc-9776-c006c5ef5e7e",
+       "resource": "https://www.discogs.com/release/23163062"
+      },
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "attribute-values": {},
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc"
+     },
+     {
+      "end": null,
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "begin": null,
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "url": {
+       "id": "b18d7dd2-da97-484a-8b34-172b56a20cbf",
+       "resource": "https://mora.jp/package/43000006/00602445936168/"
+      },
+      "attributes": []
+     },
+     {
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "attributes": [],
+      "url": {
+       "id": "e019f856-9aa0-4611-ba7d-71ee3a90e862",
+       "resource": "https://music.apple.com/us/album/1623071775"
+      },
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "type": "purchase for download",
+      "attribute-ids": {},
+      "url": {
+       "id": "032bfe50-2613-4247-8fa3-330b49586414",
+       "resource": "https://us.7digital.com/artist/kendrick-lamar/release/the-heart-part-5-explicit-21504959"
+      },
+      "attributes": []
+     },
+     {
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "url": {
+       "resource": "https://www.prostudiomasters.com/album/page/130870",
+       "id": "78a95ed8-c645-4189-bbfc-84b22df544aa"
+      },
+      "attributes": [],
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {}
+     },
+     {
+      "target-type": "url",
+      "direction": "forward",
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "end": null,
+      "url": {
+       "resource": "https://www.qobuz.com/gb-en/album/the-heart-part-5-explicit-version-kendrick-lamar/yn30g13rny8db",
+       "id": "b03e1601-a1c3-408f-970f-dc8d4d89f4e2"
+      },
+      "attributes": [],
+      "type": "purchase for download",
+      "attribute-ids": {}
+     },
+     {
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "url": {
+       "resource": "https://www.qobuz.com/us-en/album/the-heart-part-5-explicit-version-kendrick-lamar/yn30g13rny8db",
+       "id": "382e938c-0c35-4d67-8892-2aed151e4d82"
+      },
+      "attributes": [],
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     },
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url",
+      "attribute-ids": {},
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "id": "e019f856-9aa0-4611-ba7d-71ee3a90e862",
+       "resource": "https://music.apple.com/us/album/1623071775"
+      }
+     },
+     {
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "type": "streaming",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "id": "6db23c7c-ab49-4664-b261-6e8765d6425a",
+       "resource": "https://tidal.com/album/227992833"
+      }
+     },
+     {
+      "direction": "forward",
+      "target-type": "url",
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "end": null,
+      "attributes": [],
+      "url": {
+       "id": "382e938c-0c35-4d67-8892-2aed151e4d82",
+       "resource": "https://www.qobuz.com/us-en/album/the-heart-part-5-explicit-version-kendrick-lamar/yn30g13rny8db"
+      },
+      "attribute-ids": {},
+      "type": "streaming"
+     }
+    ],
+    "release-group": {
+     "disambiguation": "",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "country": "US",
+        "sort-name": "Lamar, Kendrick",
+        "type": "Person",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Kendrick Lamar"
+       },
+       "name": "Kendrick Lamar"
+      }
+     ],
+     "secondary-types": [],
+     "first-release-date": "2022-05-09",
+     "secondary-type-ids": [],
+     "primary-type": "Single",
+     "id": "f8b154ec-1f40-4d30-9b63-ab09d91a6578",
+     "title": "The Heart, Part 5",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9"
+    },
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "US rap",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Aftermath Entertainment",
+       "sort-name": "Aftermath Entertainment",
+       "label-code": 6406,
+       "id": "c0629488-2aa2-4b46-9de8-decb27147444",
+       "type": "Original Production"
+      }
+     },
+     {
+      "label": {
+       "disambiguation": "part of UMG Recordings, Inc.",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Interscope Records",
+       "label-code": 6406,
+       "sort-name": "Interscope Records",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "type": "Original Production"
+      },
+      "catalog-number": null
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "pgLang",
+       "sort-name": "pgLang",
+       "label-code": null,
+       "type": null,
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb"
+      }
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "",
+       "name": "Top Dawg Entertainment",
+       "sort-name": "Top Dawg Entertainment",
+       "label-code": null,
+       "type": "Original Production",
+       "id": "56d2501f-12b7-4cfd-b8f8-e95189ea27f5"
+      }
+     }
+    ],
+    "quality": "normal",
+    "id": "b1a8bf21-6d81-42c5-a73a-f193f5358503",
+    "disambiguation": "explicit",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "country": null,
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "name": "Kendrick Lamar",
+      "joinphrase": "",
+      "artist": {
+       "name": "Kendrick Lamar",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "type": "Person",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "country": "US",
+       "sort-name": "Lamar, Kendrick"
+      }
+     }
+    ]
+   },
+   {
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Kendrick Lamar",
+       "sort-name": "Lamar, Kendrick",
+       "country": "US",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "type": "Person"
+      },
+      "name": "Kendrick Lamar"
+     }
+    ],
+    "status": "Official",
+    "country": "XW",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "disambiguation": "extended, explicit",
+    "id": "e30c5440-4974-47cd-8275-5a6f104bb698",
+    "quality": "normal",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "disambiguation": "US rap",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Aftermath Entertainment",
+       "label-code": 6406,
+       "sort-name": "Aftermath Entertainment",
+       "id": "c0629488-2aa2-4b46-9de8-decb27147444",
+       "type": "Original Production"
+      }
+     },
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "part of UMG Recordings, Inc.",
+       "name": "Interscope Records",
+       "label-code": 6406,
+       "sort-name": "Interscope Records",
+       "type": "Original Production",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2"
+      }
+     },
+     {
+      "label": {
+       "name": "pgLang",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "df31a9a8-4583-4a49-a4f7-9a3cee1c45eb",
+       "type": null,
+       "label-code": null,
+       "sort-name": "pgLang"
+      },
+      "catalog-number": null
+     },
+     {
+      "label": {
+       "name": "Top Dawg Entertainment",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "",
+       "type": "Original Production",
+       "id": "56d2501f-12b7-4cfd-b8f8-e95189ea27f5",
+       "label-code": null,
+       "sort-name": "Top Dawg Entertainment"
+      },
+      "catalog-number": null
+     }
+    ],
+    "release-group": {
+     "disambiguation": "",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "sort-name": "Lamar, Kendrick",
+        "country": "US",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "type": "Person",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Kendrick Lamar"
+       },
+       "name": "Kendrick Lamar"
+      }
+     ],
+     "first-release-date": "2022-05-13",
+     "secondary-type-ids": [],
+     "id": "6bd70eee-bd46-4738-851a-f50c19d8d6db",
+     "primary-type": "Album",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Mr. Morale & the Big Steppers"
+    },
+    "relations": [
+     {
+      "attribute-ids": {},
+      "type": "free streaming",
+      "url": {
+       "id": "5e967c53-c0a7-4156-9574-b2ded4b7d4d8",
+       "resource": "https://open.spotify.com/album/79ONNoS4M9tfIA1mYLBYVX"
+      },
+      "attributes": [],
+      "begin": null,
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "attribute-values": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee"
+     }
+    ],
+    "packaging": "None",
+    "date": "2022-05-27",
+    "asin": null,
+    "barcode": "00602448038708",
+    "cover-art-archive": {
+     "artwork": true,
+     "count": 1,
+     "back": false,
+     "darkened": false,
+     "front": true
+    },
+    "title": "Mr. Morale & the Big Steppers",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f"
+      },
+      "date": "2022-05-27"
+     }
+    ]
+   }
+  ]
+ }
+}

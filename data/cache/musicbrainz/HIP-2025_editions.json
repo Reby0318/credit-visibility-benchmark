@@ -1,0 +1,1176 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=167b0a18-8923-4f64-82dd-30fb57e6216f&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "release-count": 7,
+  "release-offset": 0,
+  "releases": [
+   {
+    "country": "DE",
+    "status": "Official",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "disambiguation": "add compilations to this artist",
+       "type": "Other",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "country": null,
+       "sort-name": "Various Artists"
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "disambiguation": "",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "label-info": [
+     {
+      "catalog-number": "0602488513227",
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "Germany",
+       "name": "Polystar",
+       "label-code": 4324,
+       "sort-name": "Polystar",
+       "type": "Imprint",
+       "id": "7fdf4b1f-37fb-4d5e-9445-b17b0a6930e4"
+      }
+     }
+    ],
+    "id": "8d4f9719-2320-4d3d-9956-fe614cdd82ca",
+    "quality": "normal",
+    "release-group": {
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "first-release-date": "2024-11-08",
+     "title": "Bravo: The Hits 2024",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "primary-type": "Album",
+     "id": "e273d505-065c-4fbb-b569-2ea882de11b8",
+     "disambiguation": "",
+     "artist-credit": [
+      {
+       "name": "Various Artists",
+       "joinphrase": "",
+       "artist": {
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "type": "Other",
+        "sort-name": "Various Artists",
+        "country": null,
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86"
+       }
+      }
+     ],
+     "secondary-types": [
+      "Compilation"
+     ]
+    },
+    "relations": [],
+    "asin": null,
+    "date": "2024",
+    "packaging": null,
+    "title": "Bravo: The Hits 2024",
+    "cover-art-archive": {
+     "artwork": true,
+     "count": 2,
+     "back": true,
+     "darkened": false,
+     "front": true
+    },
+    "barcode": "0602488513227",
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "Germany",
+       "iso-3166-1-codes": [
+        "DE"
+       ],
+       "type": null,
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Germany"
+      },
+      "date": "2024"
+     }
+    ],
+    "packaging-id": null
+   },
+   {
+    "title": "Bravo: The Hits 2024",
+    "cover-art-archive": {
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "count": 1,
+     "back": false
+    },
+    "barcode": null,
+    "release-events": [
+     {
+      "area": {
+       "name": "Europe",
+       "disambiguation": "",
+       "type-id": null,
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "sort-name": "Europe"
+      },
+      "date": "2024-11-08"
+     }
+    ],
+    "packaging-id": null,
+    "relations": [
+     {
+      "type": "purchase for download",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "id": "b423a89c-88e2-4fa4-becc-ed48dac30186",
+       "resource": "https://music.apple.com/ch/album/1773378871"
+      },
+      "end": null,
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "begin": null,
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "direction": "forward",
+      "target-type": "url"
+     },
+     {
+      "attributes": [],
+      "url": {
+       "id": "d14d0b09-0695-4bc4-9000-da060a2c044f",
+       "resource": "https://www.qobuz.com/ch-de/album/bravo-the-hits-2024-various-artists/y4qjcuimozula"
+      },
+      "type": "purchase for download",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": ""
+     },
+     {
+      "url": {
+       "id": "b423a89c-88e2-4fa4-becc-ed48dac30186",
+       "resource": "https://music.apple.com/ch/album/1773378871"
+      },
+      "attributes": [],
+      "attribute-ids": {},
+      "type": "streaming",
+      "direction": "forward",
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "begin": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "end": null
+     },
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url",
+      "type": "streaming",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "id": "d14d0b09-0695-4bc4-9000-da060a2c044f",
+       "resource": "https://www.qobuz.com/ch-de/album/bravo-the-hits-2024-various-artists/y4qjcuimozula"
+      }
+     }
+    ],
+    "asin": null,
+    "date": "2024-11-08",
+    "packaging": null,
+    "label-info": [
+     {
+      "label": {
+       "type": "Imprint",
+       "id": "7fdf4b1f-37fb-4d5e-9445-b17b0a6930e4",
+       "label-code": 4324,
+       "sort-name": "Polystar",
+       "name": "Polystar",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "disambiguation": "Germany"
+      },
+      "catalog-number": null
+     }
+    ],
+    "id": "9a5d5baf-847a-467d-b5b4-cc9f67efb164",
+    "quality": "normal",
+    "release-group": {
+     "primary-type": "Album",
+     "id": "e273d505-065c-4fbb-b569-2ea882de11b8",
+     "title": "Bravo: The Hits 2024",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "first-release-date": "2024-11-08",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "secondary-types": [
+      "Compilation"
+     ],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "name": "Various Artists",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "disambiguation": "add compilations to this artist",
+        "type": "Other",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "country": null,
+        "sort-name": "Various Artists"
+       },
+       "name": "Various Artists"
+      }
+     ],
+     "disambiguation": ""
+    },
+    "country": "XE",
+    "status": "Official",
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "name": "Various Artists",
+       "sort-name": "Various Artists",
+       "country": null,
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "type": "Other"
+      }
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "disambiguation": "",
+    "text-representation": {
+     "language": "mul",
+     "script": "Latn"
+    }
+   },
+   {
+    "cover-art-archive": {
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "back": false,
+     "count": 1
+    },
+    "title": "Not Like Us",
+    "barcode": "",
+    "release-events": [
+     {
+      "date": "2024-05-04",
+      "area": {
+       "sort-name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "disambiguation": "",
+       "type-id": null,
+       "name": "[Worldwide]"
+      }
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "relations": [
+     {
+      "url": {
+       "resource": "https://www.youtube.com/watch?v=T6eK-2OQtew",
+       "id": "ac5e853a-ff15-4a6a-bb38-68f889f4c89c"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "begin": "2024-05-04",
+      "ended": false,
+      "target-credit": "",
+      "source-credit": ""
+     }
+    ],
+    "asin": null,
+    "packaging": "None",
+    "date": "2024-05-04",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "part of UMG Recordings, Inc.",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "name": "Interscope Records",
+       "sort-name": "Interscope Records",
+       "label-code": 6406,
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "type": "Original Production"
+      },
+      "catalog-number": "[none]"
+     }
+    ],
+    "quality": "normal",
+    "id": "9da5903b-0f7b-42e7-a48f-eb44cf7adaf9",
+    "release-group": {
+     "disambiguation": "",
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Kendrick Lamar",
+        "sort-name": "Lamar, Kendrick",
+        "country": "US",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "type": "Person"
+       },
+       "name": "Kendrick Lamar"
+      }
+     ],
+     "secondary-types": [],
+     "first-release-date": "2024-05-04",
+     "secondary-type-ids": [],
+     "primary-type": "Single",
+     "id": "564b9cea-cde5-46b5-bc66-2eb707920ee1",
+     "title": "Not Like Us",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9"
+    },
+    "status": "Official",
+    "country": "XW",
+    "artist-credit": [
+     {
+      "name": "Kendrick Lamar",
+      "artist": {
+       "type": "Person",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "country": "US",
+       "sort-name": "Lamar, Kendrick",
+       "name": "Kendrick Lamar",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": ""
+      },
+      "joinphrase": ""
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "disambiguation": "YouTube release",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    }
+   },
+   {
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "release-events": [
+     {
+      "area": {
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "sort-name": "[Worldwide]",
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2024-05-05"
+     }
+    ],
+    "barcode": "00602465779974",
+    "title": "Not Like Us",
+    "cover-art-archive": {
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "count": 1,
+     "back": false
+    },
+    "date": "2024-05-05",
+    "packaging": "None",
+    "asin": null,
+    "relations": [
+     {
+      "ended": true,
+      "target-credit": "Kendrick Lamar",
+      "source-credit": "",
+      "begin": "2024",
+      "direction": "backward",
+      "target-type": "artist",
+      "end": "2024",
+      "type-id": "730b5251-7432-4896-8fc6-e1cba943bfe1",
+      "attribute-values": {},
+      "type": "copyright",
+      "attribute-ids": {},
+      "attributes": [],
+      "artist": {
+       "name": "Kendrick Lamar",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "type": "Person",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "country": "US",
+       "sort-name": "Lamar, Kendrick"
+      }
+     },
+     {
+      "attributes": [],
+      "attribute-ids": {},
+      "type": "phonographic copyright",
+      "artist": {
+       "country": "US",
+       "sort-name": "Lamar, Kendrick",
+       "type": "Person",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Kendrick Lamar"
+      },
+      "direction": "backward",
+      "target-type": "artist",
+      "begin": "2024",
+      "target-credit": "Kendrick Lamar",
+      "ended": true,
+      "source-credit": "",
+      "attribute-values": {},
+      "type-id": "01d3488d-8d2a-4cff-9226-5250404db4dc",
+      "end": "2024"
+     },
+     {
+      "attributes": [],
+      "url": {
+       "id": "9439c448-23e0-4dc0-8cf9-2dbaa0dad19c",
+       "resource": "https://www.universalmusic.it/popular-music/album/not-like-us_37252616686/"
+      },
+      "attribute-ids": {},
+      "type": "discography entry",
+      "attribute-values": {},
+      "type-id": "823656dd-0309-4247-b282-b92d287d59c5",
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "type": "free streaming",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "id": "3ea4d7a9-1fa9-4630-abe8-11a6d1ad0436",
+       "resource": "https://open.spotify.com/album/5JjnoGJyOxfSZUZtk2rRwZ"
+      },
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {}
+     },
+     {
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "type": "free streaming",
+      "attributes": [],
+      "url": {
+       "id": "192db117-b5ef-498e-b363-a52ee4246108",
+       "resource": "https://www.deezer.com/album/582140742"
+      }
+     },
+     {
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "attributes": [],
+      "url": {
+       "id": "6a0be5c3-5bd3-44cf-9e5b-8115de37f712",
+       "resource": "https://mora.jp/package/43000006/00602465779974/"
+      },
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url"
+     },
+     {
+      "attributes": [],
+      "url": {
+       "resource": "https://www.beatport.com/release/not-like-us/5213683",
+       "id": "1abf5bd3-6db7-4c97-8d13-820e7dcb7358"
+      },
+      "type": "purchase for download",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "begin": null,
+      "target-credit": "",
+      "ended": false,
+      "source-credit": ""
+     },
+     {
+      "attributes": [],
+      "url": {
+       "resource": "https://www.qobuz.com/us-en/album/not-like-us-kendrick-lamar/v4pyykyf14aoc",
+       "id": "da03116e-ae08-4901-abac-a8ce97406cd4"
+      },
+      "type": "purchase for download",
+      "attribute-ids": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null
+     },
+     {
+      "type": "streaming",
+      "attribute-ids": {},
+      "url": {
+       "id": "aa867bcf-bcec-49af-bdd8-4b220b1011be",
+       "resource": "https://tidal.com/album/361396453"
+      },
+      "attributes": [],
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {}
+     },
+     {
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {},
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward",
+      "type": "streaming",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "resource": "https://www.beatport.com/release/not-like-us/5213683",
+       "id": "1abf5bd3-6db7-4c97-8d13-820e7dcb7358"
+      }
+     },
+     {
+      "type": "streaming",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "resource": "https://www.qobuz.com/us-en/album/not-like-us-kendrick-lamar/v4pyykyf14aoc",
+       "id": "da03116e-ae08-4901-abac-a8ce97406cd4"
+      },
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "begin": null,
+      "target-type": "url",
+      "direction": "forward",
+      "end": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-values": {}
+     }
+    ],
+    "release-group": {
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "name": "Kendrick Lamar",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Kendrick Lamar",
+        "country": "US",
+        "sort-name": "Lamar, Kendrick",
+        "type": "Person",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "disambiguation": "",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "title": "Not Like Us",
+     "id": "564b9cea-cde5-46b5-bc66-2eb707920ee1",
+     "primary-type": "Single",
+     "secondary-type-ids": [],
+     "first-release-date": "2024-05-04"
+    },
+    "id": "a3631980-cdac-4d12-854f-8ba8b95808c4",
+    "quality": "normal",
+    "label-info": [
+     {
+      "label": {
+       "name": "Interscope Records",
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "part of UMG Recordings, Inc.",
+       "type": "Original Production",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2",
+       "label-code": 6406,
+       "sort-name": "Interscope Records"
+      },
+      "catalog-number": null
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "disambiguation": "explicit",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "type": "Person",
+       "sort-name": "Lamar, Kendrick",
+       "country": "US",
+       "name": "Kendrick Lamar",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "name": "Kendrick Lamar"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "XW",
+    "status": "Official"
+   },
+   {
+    "asin": null,
+    "packaging": null,
+    "date": "2024",
+    "relations": [],
+    "release-events": [
+     {
+      "area": null,
+      "date": "2024"
+     }
+    ],
+    "packaging-id": null,
+    "cover-art-archive": {
+     "artwork": false,
+     "darkened": false,
+     "front": false,
+     "count": 0,
+     "back": false
+    },
+    "title": "Civil War",
+    "barcode": null,
+    "disambiguation": "",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Bootleg",
+    "country": null,
+    "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "disambiguation": "add compilations to this artist",
+       "type": "Other",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "country": null,
+       "sort-name": "Various Artists"
+      },
+      "name": "Various Artists"
+     }
+    ],
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "title": "Civil War",
+     "id": "0c6b04e2-afc1-4890-b235-0afeea81722d",
+     "primary-type": "Album",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "first-release-date": "2024",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "country": null,
+        "sort-name": "Various Artists",
+        "type": "Other",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "disambiguation": "add compilations to this artist",
+        "name": "Various Artists"
+       },
+       "name": "Various Artists"
+      }
+     ],
+     "disambiguation": ""
+    },
+    "label-info": [],
+    "quality": "normal",
+    "id": "d4b5d53e-35c4-42f0-9e96-8211d65c2e06"
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "Germany",
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+       "iso-3166-1-codes": [
+        "DE"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "type-id": null,
+       "name": "Germany"
+      },
+      "date": "2024-11-08"
+     }
+    ],
+    "packaging-id": null,
+    "title": "Bravo: The Hits 2024",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "count": 14,
+     "back": true,
+     "artwork": true
+    },
+    "barcode": "0602488513180",
+    "asin": null,
+    "date": "2024-11-08",
+    "packaging": null,
+    "relations": [
+     {
+      "attribute-ids": {},
+      "type": "discogs",
+      "attributes": [],
+      "url": {
+       "resource": "https://www.discogs.com/release/32218614",
+       "id": "d580e29a-bddf-4776-a17b-fc24677b79b9"
+      },
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "begin": null,
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "type-id": "4a78823c-1c53-4176-a5f3-58026c76f2bc",
+      "attribute-values": {}
+     }
+    ],
+    "release-group": {
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "first-release-date": "2024-11-08",
+     "title": "Bravo: The Hits 2024",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "primary-type": "Album",
+     "id": "e273d505-065c-4fbb-b569-2ea882de11b8",
+     "disambiguation": "",
+     "artist-credit": [
+      {
+       "artist": {
+        "name": "Various Artists",
+        "disambiguation": "add compilations to this artist",
+        "type-id": "ac897045-5043-3294-969b-187360e45d86",
+        "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+        "type": "Other",
+        "sort-name": "Various Artists",
+        "country": null
+       },
+       "joinphrase": "",
+       "name": "Various Artists"
+      }
+     ],
+     "secondary-types": [
+      "Compilation"
+     ]
+    },
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "Germany",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "name": "Polystar",
+       "sort-name": "Polystar",
+       "label-code": 4324,
+       "id": "7fdf4b1f-37fb-4d5e-9445-b17b0a6930e4",
+       "type": "Imprint"
+      },
+      "catalog-number": "0602488513180"
+     }
+    ],
+    "quality": "normal",
+    "id": "dc906866-0cf2-4e26-a066-32a3337b6ba9",
+    "disambiguation": "",
+    "text-representation": {
+     "script": "Latn",
+     "language": "mul"
+    },
+    "country": "DE",
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "type": "Other",
+       "sort-name": "Various Artists",
+       "country": null,
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86"
+      },
+      "joinphrase": "",
+      "name": "Various Artists"
+     }
+    ]
+   },
+   {
+    "release-group": {
+     "secondary-type-ids": [],
+     "first-release-date": "2024-05-04",
+     "title": "Not Like Us",
+     "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+     "primary-type": "Single",
+     "id": "564b9cea-cde5-46b5-bc66-2eb707920ee1",
+     "disambiguation": "",
+     "secondary-types": [],
+     "artist-credit": [
+      {
+       "joinphrase": "",
+       "artist": {
+        "country": "US",
+        "sort-name": "Lamar, Kendrick",
+        "type": "Person",
+        "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "",
+        "name": "Kendrick Lamar"
+       },
+       "name": "Kendrick Lamar"
+      }
+     ]
+    },
+    "quality": "normal",
+    "id": "de74b543-fb5b-4c35-8530-efb277f5cad1",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "7aaa37fe-2def-3476-b359-80245850062d",
+       "disambiguation": "part of UMG Recordings, Inc.",
+       "name": "Interscope Records",
+       "sort-name": "Interscope Records",
+       "label-code": 6406,
+       "type": "Original Production",
+       "id": "2182a316-c4bd-4605-936a-5e2fac52bdd2"
+      }
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "disambiguation": "explicit",
+    "artist-credit": [
+     {
+      "name": "Kendrick Lamar",
+      "joinphrase": "",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "",
+       "name": "Kendrick Lamar",
+       "country": "US",
+       "sort-name": "Lamar, Kendrick",
+       "type": "Person",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077"
+      }
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "country": null,
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "release-events": [
+     {
+      "area": null,
+      "date": "2024-05-05"
+     }
+    ],
+    "barcode": "00602465779967",
+    "cover-art-archive": {
+     "darkened": false,
+     "front": true,
+     "count": 1,
+     "back": false,
+     "artwork": true
+    },
+    "title": "Not Like Us",
+    "packaging": "None",
+    "date": "2024-05-05",
+    "asin": null,
+    "relations": [
+     {
+      "attribute-ids": {},
+      "type": "copyright",
+      "attributes": [],
+      "artist": {
+       "type": "Person",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "country": "US",
+       "sort-name": "Lamar, Kendrick",
+       "name": "Kendrick Lamar",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": ""
+      },
+      "target-credit": "Kendrick Lamar",
+      "source-credit": "",
+      "ended": true,
+      "begin": "2024",
+      "target-type": "artist",
+      "direction": "backward",
+      "end": "2024",
+      "type-id": "730b5251-7432-4896-8fc6-e1cba943bfe1",
+      "attribute-values": {}
+     },
+     {
+      "begin": "2024",
+      "target-credit": "Kendrick Lamar",
+      "ended": true,
+      "source-credit": "",
+      "target-type": "artist",
+      "direction": "backward",
+      "end": "2024",
+      "attribute-values": {},
+      "type-id": "01d3488d-8d2a-4cff-9226-5250404db4dc",
+      "type": "phonographic copyright",
+      "attribute-ids": {},
+      "attributes": [],
+      "artist": {
+       "name": "Kendrick Lamar",
+       "disambiguation": "",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "381086ea-f511-4aba-bdf9-71c753dc5077",
+       "type": "Person",
+       "sort-name": "Lamar, Kendrick",
+       "country": "US"
+      }
+     },
+     {
+      "type": "purchase for download",
+      "attribute-ids": {},
+      "url": {
+       "id": "6594c70d-c9a1-4a78-842a-2d89887910ef",
+       "resource": "https://www.e-onkyo.com/music/album/uml00602465779967/"
+      },
+      "attributes": [],
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": true,
+      "direction": "forward",
+      "target-type": "url",
+      "end": "2024-10-16",
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4"
+     },
+     {
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "attributes": [],
+      "url": {
+       "resource": "https://mora.jp/package/43000006/00602465779967/",
+       "id": "0520423a-f7d2-4b1a-9d73-0f9b081f8b83"
+      },
+      "attribute-ids": {},
+      "type": "purchase for download"
+     },
+     {
+      "url": {
+       "id": "55002faf-fb7a-4bfe-8fc9-183c204e124b",
+       "resource": "https://music.apple.com/us/album/1744776162"
+      },
+      "attributes": [],
+      "type": "purchase for download",
+      "attribute-ids": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "end": null,
+      "target-type": "url",
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null
+     },
+     {
+      "url": {
+       "id": "b641b91e-7861-4275-bc0b-a7e2b643b649",
+       "resource": "https://www.prostudiomasters.com/album/page/256763"
+      },
+      "attributes": [],
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "attribute-values": {},
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "url": {
+       "id": "6d25a497-f82d-4f9b-b07e-e0a29be02cc1",
+       "resource": "https://www.qobuz.com/us-en/album/not-like-us-kendrick-lamar/ffypvspgmlqaa"
+      },
+      "attributes": [],
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "direction": "forward",
+      "target-type": "url",
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false,
+      "begin": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "attribute-values": {},
+      "end": null
+     },
+     {
+      "url": {
+       "id": "55002faf-fb7a-4bfe-8fc9-183c204e124b",
+       "resource": "https://music.apple.com/us/album/1744776162"
+      },
+      "attributes": [],
+      "type": "streaming",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "direction": "forward",
+      "target-type": "url",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "ended": false
+     },
+     {
+      "begin": null,
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "direction": "forward",
+      "target-type": "url",
+      "end": null,
+      "attribute-values": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attribute-ids": {},
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "resource": "https://tidal.com/album/361394617",
+       "id": "249832c1-0dad-4a5b-a5af-4cfd544ccfd6"
+      }
+     },
+     {
+      "end": null,
+      "attribute-values": {},
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "begin": null,
+      "target-credit": "",
+      "ended": false,
+      "source-credit": "",
+      "direction": "forward",
+      "target-type": "url",
+      "type": "streaming",
+      "attribute-ids": {},
+      "attributes": [],
+      "url": {
+       "resource": "https://www.qobuz.com/us-en/album/not-like-us-kendrick-lamar/ffypvspgmlqaa",
+       "id": "6d25a497-f82d-4f9b-b07e-e0a29be02cc1"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

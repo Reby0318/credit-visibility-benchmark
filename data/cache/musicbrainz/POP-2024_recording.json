@@ -1,0 +1,957 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/4ddebe69-6db5-4338-97d3-299cfdc72fb2?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "aliases": [],
+  "disambiguation": "",
+  "isrcs": [
+   "USSM12209777",
+   "USSM12300148"
+  ],
+  "length": 200453,
+  "id": "4ddebe69-6db5-4338-97d3-299cfdc72fb2",
+  "title": "Flowers",
+  "first-release-date": "2023-01-13",
+  "relations": [
+   {
+    "attribute-values": {},
+    "target-type": "artist",
+    "source-credit": "",
+    "attribute-ids": {},
+    "begin": null,
+    "type": "engineer",
+    "attributes": [],
+    "direction": "backward",
+    "target-credit": "",
+    "ended": false,
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "end": null,
+    "artist": {
+     "sort-name": "Rajaratnam, Brian",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": null,
+     "type": "Person",
+     "name": "Brian Rajaratnam",
+     "id": "0206a1aa-ee62-4077-9c0b-40f8c6d2114b",
+     "disambiguation": ""
+    }
+   },
+   {
+    "end": null,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "artist": {
+     "type": "Person",
+     "country": "US",
+     "sort-name": "Johnson, Tyler",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "US producer and songwriter",
+     "name": "Tyler Johnson",
+     "id": "ea9aa6dd-35a0-4558-8fe1-e1f3f3132920"
+    },
+    "ended": false,
+    "attribute-credits": {
+     "guitar": "guitars"
+    },
+    "target-credit": "",
+    "direction": "backward",
+    "begin": null,
+    "attributes": [
+     "guitar"
+    ],
+    "type": "instrument",
+    "target-type": "artist",
+    "attribute-ids": {
+     "guitar": "63021302-86cd-4aee-80df-2270d54f4978"
+    },
+    "source-credit": "",
+    "attribute-values": {}
+   },
+   {
+    "direction": "backward",
+    "begin": null,
+    "type": "instrument",
+    "attributes": [
+     "synthesizer"
+    ],
+    "target-type": "artist",
+    "source-credit": "",
+    "attribute-ids": {
+     "synthesizer": "4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "end": null,
+    "artist": {
+     "id": "ea9aa6dd-35a0-4558-8fe1-e1f3f3132920",
+     "name": "Tyler Johnson",
+     "disambiguation": "US producer and songwriter",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Johnson, Tyler",
+     "country": "US",
+     "type": "Person"
+    },
+    "ended": false,
+    "attribute-credits": {
+     "synthesizer": "synths"
+    },
+    "target-credit": ""
+   },
+   {
+    "target-credit": "",
+    "attribute-credits": {
+     "Wurlitzer electric piano": "Wurlitzer"
+    },
+    "ended": false,
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Johnson, Tyler",
+     "country": "US",
+     "type": "Person",
+     "id": "ea9aa6dd-35a0-4558-8fe1-e1f3f3132920",
+     "name": "Tyler Johnson",
+     "disambiguation": "US producer and songwriter"
+    },
+    "end": null,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attribute-values": {},
+    "attribute-ids": {
+     "Wurlitzer electric piano": "faf35fe4-cbd2-497b-a5a3-40bc2c59c446"
+    },
+    "source-credit": "",
+    "target-type": "artist",
+    "attributes": [
+     "Wurlitzer electric piano"
+    ],
+    "type": "instrument",
+    "begin": null,
+    "direction": "backward"
+   },
+   {
+    "artist": {
+     "sort-name": "Kid Harpoon",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "country": "GB",
+     "name": "Kid Harpoon",
+     "id": "7b98b4c7-37e2-4dd0-9290-7312c55aa8da",
+     "disambiguation": ""
+    },
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "end": null,
+    "ended": false,
+    "target-credit": "",
+    "attribute-credits": {},
+    "direction": "backward",
+    "type": "instrument",
+    "attributes": [
+     "bass"
+    ],
+    "begin": null,
+    "source-credit": "",
+    "attribute-ids": {
+     "bass": "6505f98c-f698-4406-8bf4-8ca43d05c36f"
+    },
+    "target-type": "artist",
+    "attribute-values": {}
+   },
+   {
+    "begin": null,
+    "attributes": [
+     "drums (drum set)"
+    ],
+    "type": "instrument",
+    "direction": "backward",
+    "attribute-values": {},
+    "target-type": "artist",
+    "attribute-ids": {
+     "drums (drum set)": "12092505-6ee1-46af-a15a-b5b468b6b155"
+    },
+    "source-credit": "",
+    "end": null,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "artist": {
+     "id": "7b98b4c7-37e2-4dd0-9290-7312c55aa8da",
+     "name": "Kid Harpoon",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Kid Harpoon",
+     "type": "Person",
+     "country": "GB"
+    },
+    "attribute-credits": {
+     "drums (drum set)": "drums"
+    },
+    "target-credit": "",
+    "ended": false
+   },
+   {
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "end": null,
+    "artist": {
+     "disambiguation": "",
+     "name": "Kid Harpoon",
+     "id": "7b98b4c7-37e2-4dd0-9290-7312c55aa8da",
+     "type": "Person",
+     "country": "GB",
+     "sort-name": "Kid Harpoon",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "attribute-credits": {
+     "guitar": "guitars"
+    },
+    "target-credit": "",
+    "ended": false,
+    "begin": null,
+    "type": "instrument",
+    "attributes": [
+     "guitar"
+    ],
+    "direction": "backward",
+    "attribute-values": {},
+    "target-type": "artist",
+    "source-credit": "",
+    "attribute-ids": {
+     "guitar": "63021302-86cd-4aee-80df-2270d54f4978"
+    }
+   },
+   {
+    "artist": {
+     "country": "GB",
+     "type": "Person",
+     "sort-name": "Kid Harpoon",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Kid Harpoon",
+     "id": "7b98b4c7-37e2-4dd0-9290-7312c55aa8da"
+    },
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "end": null,
+    "target-credit": "",
+    "attribute-credits": {},
+    "ended": false,
+    "type": "instrument",
+    "attributes": [
+     "percussion"
+    ],
+    "begin": null,
+    "direction": "backward",
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {
+     "percussion": "8e9abdf1-0afc-4544-b201-c6fa768d01f4"
+    },
+    "target-type": "artist"
+   },
+   {
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Kid Harpoon",
+     "type": "Person",
+     "country": "GB",
+     "id": "7b98b4c7-37e2-4dd0-9290-7312c55aa8da",
+     "name": "Kid Harpoon",
+     "disambiguation": ""
+    },
+    "end": null,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "target-credit": "",
+    "attribute-credits": {
+     "synthesizer": "synths"
+    },
+    "ended": false,
+    "attributes": [
+     "synthesizer"
+    ],
+    "type": "instrument",
+    "begin": null,
+    "direction": "backward",
+    "attribute-values": {},
+    "attribute-ids": {
+     "synthesizer": "4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    "source-credit": "",
+    "target-type": "artist"
+   },
+   {
+    "direction": "backward",
+    "attributes": [
+     "percussion"
+    ],
+    "type": "instrument",
+    "begin": null,
+    "attribute-ids": {
+     "percussion": "8e9abdf1-0afc-4544-b201-c6fa768d01f4"
+    },
+    "source-credit": "",
+    "target-type": "artist",
+    "attribute-values": {},
+    "artist": {
+     "sort-name": "MILEY",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "US",
+     "type": "Person",
+     "name": "MILEY",
+     "id": "7e9bd05a-117f-4cce-87bc-e011527a8b18",
+     "disambiguation": "Cyrus"
+    },
+    "end": null,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "ended": false,
+    "target-credit": "Miley Cyrus",
+    "attribute-credits": {
+     "percussion": "mouth percussion"
+    }
+   },
+   {
+    "target-credit": "",
+    "attribute-credits": {},
+    "ended": false,
+    "artist": {
+     "disambiguation": "",
+     "id": "c359f7ee-cbcb-4cff-97e0-c1d944b97080",
+     "name": "Rob Moose",
+     "type": "Person",
+     "country": "US",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Moose, Rob"
+    },
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "end": null,
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {
+     "strings": "32eca297-dde6-45d0-9305-ae479947c2a8"
+    },
+    "target-type": "artist",
+    "type": "instrument",
+    "attributes": [
+     "strings"
+    ],
+    "begin": null,
+    "direction": "backward"
+   },
+   {
+    "target-type": "artist",
+    "attribute-ids": {
+     "Rhodes piano": "aa3b54ec-9cc8-409c-a2d9-f960e65bf5f5"
+    },
+    "source-credit": "",
+    "attribute-values": {},
+    "direction": "backward",
+    "begin": null,
+    "attributes": [
+     "Rhodes piano"
+    ],
+    "type": "instrument",
+    "ended": false,
+    "attribute-credits": {
+     "Rhodes piano": "Rhodes"
+    },
+    "target-credit": "",
+    "end": null,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "artist": {
+     "disambiguation": "songwriter",
+     "id": "76c5e552-688e-4e9d-afa0-36e77526495a",
+     "name": "Michael Pollack",
+     "country": "US",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Pollack, Michael"
+    }
+   },
+   {
+    "begin": null,
+    "type": "instrument",
+    "attributes": [
+     "additional",
+     "keyboard"
+    ],
+    "direction": "backward",
+    "attribute-values": {},
+    "target-type": "artist",
+    "source-credit": "",
+    "attribute-ids": {
+     "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f",
+     "keyboard": "95b0c3d2-9606-4ef5-a019-9b7437f3adda"
+    },
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "end": null,
+    "artist": {
+     "sort-name": "Showalter, Doug",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "country": "US",
+     "name": "Doug Showalter",
+     "id": "f3036e90-3c61-4245-8c86-60bda0a61407",
+     "disambiguation": ""
+    },
+    "attribute-credits": {
+     "keyboard": "keys"
+    },
+    "target-credit": "",
+    "ended": false
+   },
+   {
+    "direction": "backward",
+    "attributes": [],
+    "type": "mix",
+    "begin": null,
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-type": "artist",
+    "attribute-values": {},
+    "artist": {
+     "country": "GB",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Stent, Mark “Spike”",
+     "disambiguation": "producer, engineer",
+     "id": "141ec521-1e17-4807-9eec-a6f3c9f6f5bd",
+     "name": "Mark “Spike” Stent"
+    },
+    "end": null,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "ended": false,
+    "target-credit": ""
+   },
+   {
+    "direction": "backward",
+    "attributes": [
+     "assistant"
+    ],
+    "type": "mix",
+    "begin": null,
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    },
+    "source-credit": "",
+    "target-type": "artist",
+    "attribute-values": {},
+    "artist": {
+     "disambiguation": "",
+     "name": "Matt Wolach",
+     "id": "d4d63513-4e75-49bb-b2d9-c3b2e850ec83",
+     "country": null,
+     "type": "Person",
+     "sort-name": "Wolach, Matt",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "end": null,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "ended": false,
+    "target-credit": ""
+   },
+   {
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "end": null,
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Johnson, Tyler",
+     "type": "Person",
+     "country": "US",
+     "id": "ea9aa6dd-35a0-4558-8fe1-e1f3f3132920",
+     "name": "Tyler Johnson",
+     "disambiguation": "US producer and songwriter"
+    },
+    "ended": false,
+    "target-credit": "",
+    "direction": "backward",
+    "begin": null,
+    "type": "producer",
+    "attributes": [],
+    "target-type": "artist",
+    "source-credit": "",
+    "attribute-ids": {},
+    "attribute-values": {}
+   },
+   {
+    "begin": null,
+    "type": "producer",
+    "attributes": [],
+    "direction": "backward",
+    "attribute-values": {},
+    "target-type": "artist",
+    "source-credit": "",
+    "attribute-ids": {},
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "end": null,
+    "artist": {
+     "name": "Kid Harpoon",
+     "id": "7b98b4c7-37e2-4dd0-9290-7312c55aa8da",
+     "disambiguation": "",
+     "sort-name": "Kid Harpoon",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "country": "GB"
+    },
+    "target-credit": "",
+    "ended": false
+   },
+   {
+    "attribute-values": {},
+    "target-type": "artist",
+    "attribute-ids": {},
+    "source-credit": "",
+    "begin": null,
+    "attributes": [],
+    "type": "vocal",
+    "direction": "backward",
+    "target-credit": "Miley Cyrus",
+    "ended": false,
+    "end": null,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "artist": {
+     "sort-name": "MILEY",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "US",
+     "type": "Person",
+     "name": "MILEY",
+     "id": "7e9bd05a-117f-4cce-87bc-e011527a8b18",
+     "disambiguation": "Cyrus"
+    }
+   },
+   {
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-type": "url",
+    "attribute-values": {},
+    "direction": "forward",
+    "url": {
+     "id": "88d19d61-dd13-42a8-8bed-a8b26f1acad9",
+     "resource": "https://open.spotify.com/track/4DHcnVTT87F0zZhRPYmZ3B"
+    },
+    "attributes": [],
+    "type": "free streaming",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "end": null,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c"
+   },
+   {
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-type": "url",
+    "attribute-values": {},
+    "direction": "forward",
+    "url": {
+     "id": "33c61a50-20c8-42ec-84ff-77f632a2d0cd",
+     "resource": "https://www.deezer.com/track/2182389137"
+    },
+    "attributes": [],
+    "type": "free streaming",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "end": null,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c"
+   },
+   {
+    "url": {
+     "id": "37c04407-dafd-4f35-8302-cf6b0bbf03b9",
+     "resource": "https://www.youtube.com/watch?v=d_456Kvj7Nk"
+    },
+    "direction": "forward",
+    "begin": null,
+    "attributes": [],
+    "type": "free streaming",
+    "target-type": "url",
+    "attribute-ids": {},
+    "source-credit": "",
+    "attribute-values": {},
+    "end": null,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "ended": false,
+    "target-credit": ""
+   },
+   {
+    "target-credit": "",
+    "ended": false,
+    "type-id": "bc21877b-e993-42ed-a7ce-9187ec9b638f",
+    "end": null,
+    "attribute-values": {},
+    "target-type": "url",
+    "source-credit": "",
+    "attribute-ids": {},
+    "begin": null,
+    "type": "other databases",
+    "attributes": [],
+    "url": {
+     "id": "d1b5abcc-6fa1-4eb8-85d0-94f5158b40fd",
+     "resource": "https://www.whosampled.com/Miley-Cyrus/Flowers/"
+    },
+    "direction": "forward"
+   },
+   {
+    "type": "purchase for download",
+    "attributes": [],
+    "begin": null,
+    "direction": "forward",
+    "url": {
+     "id": "e0bcf2c5-384a-4986-a165-136434145778",
+     "resource": "https://open.qobuz.com/track/200804904"
+    },
+    "attribute-values": {},
+    "source-credit": "",
+    "attribute-ids": {},
+    "target-type": "url",
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "end": null,
+    "target-credit": "",
+    "ended": false
+   },
+   {
+    "begin": null,
+    "attributes": [],
+    "type": "streaming",
+    "url": {
+     "id": "e0bcf2c5-384a-4986-a165-136434145778",
+     "resource": "https://open.qobuz.com/track/200804904"
+    },
+    "direction": "forward",
+    "attribute-values": {},
+    "target-type": "url",
+    "attribute-ids": {},
+    "source-credit": "",
+    "end": null,
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "target-credit": "",
+    "ended": false
+   },
+   {
+    "attribute-values": {},
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-type": "url",
+    "attributes": [],
+    "type": "streaming",
+    "begin": null,
+    "direction": "forward",
+    "url": {
+     "resource": "https://tidal.com/track/280736997",
+     "id": "b8abdbfc-0f38-447a-bf72-33066307e7da"
+    },
+    "target-credit": "",
+    "ended": false,
+    "end": null,
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122"
+   },
+   {
+    "target-credit": "",
+    "ended": false,
+    "end": null,
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-type": "work",
+    "attributes": [],
+    "type": "performance",
+    "begin": null,
+    "direction": "forward",
+    "work": {
+     "id": "5ce43a90-760d-4737-9d7e-800434879dab",
+     "disambiguation": "",
+     "relations": [
+      {
+       "ended": false,
+       "target-credit": "Gregory Aldae Hein",
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "artist": {
+        "sort-name": "Aldae",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": null,
+        "type": "Person",
+        "name": "Aldae",
+        "id": "335a7d8e-ee65-4b77-9f9d-f9eddf5e3042",
+        "disambiguation": "singer"
+       },
+       "target-type": "artist",
+       "source-credit": "",
+       "attribute-ids": {},
+       "attribute-values": {},
+       "direction": "backward",
+       "begin": null,
+       "type": "writer",
+       "attributes": []
+      },
+      {
+       "attributes": [],
+       "type": "writer",
+       "begin": null,
+       "direction": "backward",
+       "attribute-values": {},
+       "attribute-ids": {},
+       "source-credit": "",
+       "target-type": "artist",
+       "artist": {
+        "disambiguation": "Cyrus",
+        "name": "MILEY",
+        "id": "7e9bd05a-117f-4cce-87bc-e011527a8b18",
+        "type": "Person",
+        "country": "US",
+        "sort-name": "MILEY",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       },
+       "end": null,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "target-credit": "Miley Cyrus",
+       "ended": false
+      },
+      {
+       "type": "writer",
+       "attributes": [],
+       "begin": null,
+       "direction": "backward",
+       "attribute-values": {},
+       "source-credit": "",
+       "attribute-ids": {},
+       "target-type": "artist",
+       "artist": {
+        "id": "76c5e552-688e-4e9d-afa0-36e77526495a",
+        "name": "Michael Pollack",
+        "disambiguation": "songwriter",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "sort-name": "Pollack, Michael",
+        "country": "US",
+        "type": "Person"
+       },
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "target-credit": "",
+       "ended": false
+      },
+      {
+       "ended": false,
+       "target-credit": "",
+       "end": null,
+       "type-id": "ca9c9f46-11bd-423a-b134-9109cbebe9d7",
+       "attribute-ids": {},
+       "source-credit": "",
+       "target-type": "url",
+       "attribute-values": {},
+       "direction": "backward",
+       "url": {
+        "id": "05e8ccd8-2f0f-496d-8ecf-f7e07c4b5b96",
+        "resource": "https://www.allmusic.com/song/mt0061920371"
+       },
+       "attributes": [],
+       "type": "allmusic",
+       "begin": null
+      },
+      {
+       "url": {
+        "id": "0542ba15-f411-45a5-9810-3c19f7744b77",
+        "resource": "https://genius.com/Miley-cyrus-flowers-lyrics"
+       },
+       "direction": "backward",
+       "begin": null,
+       "type": "lyrics",
+       "attributes": [],
+       "target-type": "url",
+       "source-credit": "",
+       "attribute-ids": {},
+       "attribute-values": {},
+       "type-id": "e38e65aa-75e0-42ba-ace0-072aeb91a538",
+       "end": null,
+       "ended": false,
+       "target-credit": ""
+      },
+      {
+       "end": null,
+       "type-id": "80402bbc-1aec-41d1-a5be-b599b89bc3c3",
+       "target-credit": "",
+       "ended": false,
+       "begin": null,
+       "attributes": [],
+       "type": "songfacts",
+       "url": {
+        "id": "480715fe-f97d-4395-afa6-bc134acc73f9",
+        "resource": "https://www.songfacts.com/facts/miley-cyrus/flowers"
+       },
+       "direction": "backward",
+       "attribute-values": {},
+       "target-type": "url",
+       "attribute-ids": {},
+       "source-credit": ""
+      },
+      {
+       "type": "wikidata",
+       "attributes": [],
+       "begin": null,
+       "direction": "backward",
+       "url": {
+        "id": "85b357b6-fe60-4f17-a9c6-902614f72b18",
+        "resource": "https://www.wikidata.org/wiki/Q115945493"
+       },
+       "attribute-values": {},
+       "source-credit": "",
+       "attribute-ids": {},
+       "target-type": "url",
+       "type-id": "587fdd8f-080e-46a9-97af-6425ebbcb3a2",
+       "end": null,
+       "target-credit": "",
+       "ended": false
+      },
+      {
+       "end": null,
+       "type-id": "c1dca2cd-194c-36dd-93f8-6a359167e992",
+       "ended": false,
+       "target-credit": "",
+       "work": {
+        "id": "6603b8b5-12b1-4705-a445-9227a27d997f",
+        "disambiguation": "",
+        "languages": [],
+        "type-id": null,
+        "attributes": [],
+        "type": null,
+        "iswcs": [],
+        "language": null,
+        "title": "Polkamania!"
+       },
+       "ordering-key": 3,
+       "direction": "backward",
+       "begin": null,
+       "attributes": [],
+       "type": "medley",
+       "target-type": "work",
+       "attribute-ids": {},
+       "source-credit": "",
+       "attribute-values": {}
+      }
+     ],
+     "languages": [
+      "eng"
+     ],
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "attributes": [],
+     "type": "Song",
+     "iswcs": [
+      "T-315.068.833-4"
+     ],
+     "language": "eng",
+     "title": "Flowers"
+    }
+   }
+  ],
+  "artist-credit": [
+   {
+    "artist": {
+     "aliases": [
+      {
+       "locale": "en",
+       "ended": false,
+       "name": "Ashley O",
+       "begin": null,
+       "type": "Artist name",
+       "primary": false,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null,
+       "sort-name": "O, Ashley"
+      },
+      {
+       "locale": "en",
+       "ended": true,
+       "name": "Destiny Hope Cyrus",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "end": "2008",
+       "sort-name": "Cyrus, Destiny Hope",
+       "begin": "1992-11-23",
+       "type": "Legal name",
+       "primary": false
+      },
+      {
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null,
+       "sort-name": "Montana, Hannah",
+       "begin": null,
+       "type": "Artist name",
+       "primary": false,
+       "locale": "en",
+       "ended": false,
+       "name": "Hannah Montana"
+      },
+      {
+       "sort-name": "MILEY",
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": true,
+       "type": "Artist name",
+       "begin": "2026",
+       "name": "MILEY",
+       "ended": false,
+       "locale": "en"
+      },
+      {
+       "ended": false,
+       "locale": null,
+       "name": "Miley",
+       "begin": "2020",
+       "primary": null,
+       "type": "Artist name",
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "sort-name": "Miley"
+      },
+      {
+       "locale": null,
+       "ended": true,
+       "name": "Miley Cyrus",
+       "begin": null,
+       "type": "Artist name",
+       "primary": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": "2026",
+       "sort-name": "Cyrus, Miley"
+      },
+      {
+       "type": "Legal name",
+       "primary": false,
+       "begin": "2008",
+       "sort-name": "Cyrus, Miley Ray",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "end": null,
+       "name": "Miley Ray Cyrus",
+       "locale": "en",
+       "ended": false
+      },
+      {
+       "name": "Miley Ray Hemsworth",
+       "ended": true,
+       "locale": "en",
+       "sort-name": "Hemsworth, Miley Ray",
+       "end": "2020-01-28",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "primary": false,
+       "type": "Legal name",
+       "begin": "2018-12-23"
+      },
+      {
+       "name": "マイリー・サイラス",
+       "ended": false,
+       "locale": "ja",
+       "primary": true,
+       "type": "Artist name",
+       "begin": null,
+       "sort-name": "マイリー・サイラス",
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+      }
+     ],
+     "disambiguation": "Cyrus",
+     "id": "7e9bd05a-117f-4cce-87bc-e011527a8b18",
+     "name": "MILEY",
+     "country": "US",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "MILEY"
+    },
+    "joinphrase": "",
+    "name": "Miley Cyrus"
+   }
+  ],
+  "video": false
+ }
+}

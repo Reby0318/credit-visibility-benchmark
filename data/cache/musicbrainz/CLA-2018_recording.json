@@ -1,0 +1,339 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/708b5ad0-be21-4fc1-80cd-d951be69c0fe?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "relations": [
+   {
+    "direction": "backward",
+    "target-type": "artist",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-values": {},
+    "type-id": "0748fa55-56b5-4ad5-8ce8-15b97f82a0c2",
+    "end": null,
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "balance",
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "engineer",
+     "name": "Mark Donahue",
+     "country": "US",
+     "sort-name": "Donahue, Mark",
+     "type": "Person",
+     "id": "c6e5b66f-130c-46b8-99f7-593dc24de77a"
+    }
+   },
+   {
+    "attribute-values": {},
+    "type-id": "234670ce-5f22-4fd0-921b-ef1662695c5d",
+    "end": "2013-06-09",
+    "direction": "backward",
+    "target-type": "artist",
+    "begin": "2013-06-07",
+    "target-credit": "",
+    "source-credit": "",
+    "ended": true,
+    "artist": {
+     "id": "25a960b3-4840-4ad8-91f1-f5837f9ea1ee",
+     "type": "Person",
+     "sort-name": "Honeck, Manfred",
+     "country": "AT",
+     "name": "Manfred Honeck",
+     "disambiguation": "conductor",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "attributes": [],
+    "type": "conductor",
+    "attribute-ids": {}
+   },
+   {
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Dirk Sobotka",
+     "country": "US",
+     "sort-name": "Sobotka, Dirk",
+     "type": "Person",
+     "id": "562d2e83-7983-45e8-ad71-93e476a894b0"
+    },
+    "type": "editor",
+    "attribute-ids": {},
+    "attributes": [],
+    "end": null,
+    "attribute-values": {},
+    "type-id": "40dff87a-e475-4aa6-b615-9935b564d756",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "target-type": "artist",
+    "direction": "backward"
+   },
+   {
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "attribute-values": {},
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "begin": null,
+    "artist": {
+     "country": "US",
+     "sort-name": "Donahue, Mark",
+     "type": "Person",
+     "id": "c6e5b66f-130c-46b8-99f7-593dc24de77a",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "engineer",
+     "name": "Mark Donahue"
+    },
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "mix"
+   },
+   {
+    "artist": {
+     "name": "Pittsburgh Symphony Orchestra",
+     "disambiguation": "",
+     "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+     "id": "8a6d633e-f768-474a-9dea-14c6bf2f3ec4",
+     "type": "Orchestra",
+     "sort-name": "Pittsburgh Symphony Orchestra",
+     "country": "US"
+    },
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "performing orchestra",
+    "type-id": "3b6616c5-88ba-4341-b4ee-81ce1e6d7ebb",
+    "attribute-values": {},
+    "end": "2013-06-09",
+    "direction": "backward",
+    "target-type": "artist",
+    "target-credit": "",
+    "source-credit": "",
+    "ended": true,
+    "begin": "2013-06-07"
+   },
+   {
+    "end": null,
+    "attribute-values": {},
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "begin": null,
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "direction": "backward",
+    "target-type": "artist",
+    "artist": {
+     "id": "562d2e83-7983-45e8-ad71-93e476a894b0",
+     "type": "Person",
+     "sort-name": "Sobotka, Dirk",
+     "country": "US",
+     "name": "Dirk Sobotka",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "type": "producer",
+    "attribute-ids": {},
+    "attributes": []
+   },
+   {
+    "work": {
+     "relations": [
+      {
+       "end": "1937-07",
+       "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+       "attribute-values": {},
+       "source-credit": "",
+       "target-credit": "",
+       "ended": true,
+       "begin": "1937-04",
+       "target-type": "artist",
+       "direction": "backward",
+       "artist": {
+        "name": "Дмитрий Дмитриевич Шостакович",
+        "disambiguation": "composer",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "519dd32e-8f30-4380-8826-7aa99169e1bb",
+        "type": "Person",
+        "sort-name": "Shostakovich, Dmitri Dmitrievich",
+        "country": "RU"
+       },
+       "type": "composer",
+       "attribute-ids": {},
+       "attributes": []
+      },
+      {
+       "attribute-values": {},
+       "type-id": "51975ed8-bbfa-486b-9f28-5947f4370299",
+       "work": {
+        "attributes": [],
+        "iswcs": [],
+        "id": "fbfe0233-3c44-406c-ae79-bf22d16a4362",
+        "type": null,
+        "languages": [],
+        "title": "Symphony no. 5 in D minor, op. 47: I. Moderato - Allegro non troppo - Moderato",
+        "disambiguation": "for piano 4 hands",
+        "type-id": null,
+        "language": null
+       },
+       "end": null,
+       "target-type": "work",
+       "direction": "forward",
+       "begin": null,
+       "ended": false,
+       "target-credit": "",
+       "source-credit": "",
+       "attributes": [],
+       "type": "arrangement",
+       "attribute-ids": {}
+      },
+      {
+       "work": {
+        "attributes": [],
+        "languages": [],
+        "title": "Symphony no. 5 in D minor, op. 47",
+        "id": "c3b8d09b-4dfd-3502-ac57-eef529e711ee",
+        "iswcs": [],
+        "type": "Symphony",
+        "disambiguation": "",
+        "type-id": "174314aa-0aa4-30cf-96a6-50b281d8d208",
+        "language": null
+       },
+       "type-id": "ca8d3642-ce5f-49f8-91f2-125d72524e6a",
+       "attribute-values": {},
+       "end": null,
+       "direction": "backward",
+       "target-type": "work",
+       "target-credit": "",
+       "ended": false,
+       "source-credit": "",
+       "begin": null,
+       "attributes": [],
+       "ordering-key": 1,
+       "attribute-ids": {},
+       "type": "parts"
+      }
+     ],
+     "type-id": null,
+     "language": "zxx",
+     "disambiguation": "",
+     "title": "Symphony no. 5 in D minor, op. 47: I. Moderato - Allegro non troppo - Moderato",
+     "languages": [
+      "zxx"
+     ],
+     "type": null,
+     "id": "b58b24b0-e49d-3102-b970-6eeaff51069d",
+     "iswcs": [],
+     "attributes": []
+    },
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "attribute-values": {},
+    "end": "2013-06-09",
+    "target-type": "work",
+    "direction": "forward",
+    "ended": true,
+    "target-credit": "",
+    "source-credit": "",
+    "begin": "2013-06-07",
+    "attributes": [
+     "live"
+    ],
+    "attribute-ids": {
+     "live": "70007db6-a8bc-46d7-a770-80e6a0bb551a"
+    },
+    "type": "performance"
+   }
+  ],
+  "artist-credit": [
+   {
+    "artist": {
+     "country": "US",
+     "name": "Pittsburgh Symphony Orchestra",
+     "disambiguation": "",
+     "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+     "aliases": [
+      {
+       "locale": null,
+       "type": null,
+       "begin": null,
+       "ended": false,
+       "sort-name": "Pittsburg Symphony Orchestra",
+       "name": "Pittsburg Symphony Orchestra",
+       "primary": null,
+       "type-id": null,
+       "end": null
+      },
+      {
+       "locale": "ja",
+       "ended": false,
+       "sort-name": "ピッツバーグ交響楽団",
+       "type": "Artist name",
+       "begin": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": false,
+       "name": "ピッツバーグ交響楽団",
+       "end": null
+      }
+     ],
+     "id": "8a6d633e-f768-474a-9dea-14c6bf2f3ec4",
+     "type": "Orchestra",
+     "sort-name": "Pittsburgh Symphony Orchestra"
+    },
+    "joinphrase": ", ",
+    "name": "Pittsburgh Symphony Orchestra"
+   },
+   {
+    "name": "Manfred Honeck",
+    "artist": {
+     "type": "Person",
+     "aliases": [
+      {
+       "locale": "ja",
+       "type": "Artist name",
+       "begin": null,
+       "ended": false,
+       "sort-name": "ホーネック",
+       "primary": false,
+       "name": "ホーネック",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null
+      },
+      {
+       "locale": "ja",
+       "ended": false,
+       "sort-name": "ホーネック, マンフレート",
+       "type": "Artist name",
+       "begin": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "primary": false,
+       "name": "マンフレート・ホーネック",
+       "end": null
+      }
+     ],
+     "id": "25a960b3-4840-4ad8-91f1-f5837f9ea1ee",
+     "sort-name": "Honeck, Manfred",
+     "country": "AT",
+     "name": "Manfred Honeck",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "conductor"
+    },
+    "joinphrase": ""
+   }
+  ],
+  "isrcs": [
+   "USFKZ1700016"
+  ],
+  "length": 1036000,
+  "disambiguation": "",
+  "title": "Symphony no. 5 in D minor, op. 47: 1. Moderato – Allegro non troppo",
+  "aliases": [],
+  "id": "708b5ad0-be21-4fc1-80cd-d951be69c0fe",
+  "first-release-date": "2017-08-18",
+  "video": false
+ }
+}

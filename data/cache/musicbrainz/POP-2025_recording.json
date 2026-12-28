@@ -1,0 +1,858 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/d3efc8d3-90e7-4696-8eda-2cab5ebc050d?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "artist-credit": [
+   {
+    "name": "Sabrina Carpenter",
+    "artist": {
+     "type": "Person",
+     "id": "1882fe91-cdd9-49c9-9956-8e06a3810bd4",
+     "aliases": [
+      {
+       "locale": "en",
+       "begin": "1999-05-11",
+       "type": "Legal name",
+       "sort-name": "Carpenter, Sabrina Annlynn",
+       "ended": false,
+       "name": "Sabrina Annlynn Carpenter",
+       "primary": false,
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "end": null
+      },
+      {
+       "type": "Artist name",
+       "begin": null,
+       "ended": false,
+       "sort-name": "Carpenter, Sabrina",
+       "locale": "ja",
+       "end": null,
+       "primary": true,
+       "name": "サブリナ・カーペンター",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+      }
+     ],
+     "sort-name": "Carpenter, Sabrina",
+     "country": "US",
+     "name": "Sabrina Carpenter",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": ""
+    },
+    "joinphrase": ""
+   }
+  ],
+  "relations": [
+   {
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "attribute-values": {},
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "begin": null,
+    "artist": {
+     "type": "Person",
+     "id": "91e4a2f7-b787-4076-889a-301bbda35a26",
+     "country": "US",
+     "sort-name": "Bunetta, Julian",
+     "name": "Julian Bunetta",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": ""
+    },
+    "attributes": [],
+    "type": "engineer",
+    "attribute-ids": {}
+   },
+   {
+    "artist": {
+     "disambiguation": "mastering engineer",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Nathan Dantzler",
+     "sort-name": "Dantzler, Nathan",
+     "country": "US",
+     "id": "65748f30-a329-4867-8132-b7e9575a63e2",
+     "type": "Person"
+    },
+    "attributes": [
+     "task"
+    ],
+    "type": "engineer",
+    "attribute-ids": {
+     "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+    },
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "attribute-values": {
+     "task": "mastering"
+    },
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "begin": null
+   },
+   {
+    "attributes": [],
+    "type": "engineer",
+    "attribute-ids": {},
+    "artist": {
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Jeff Gunnell",
+     "sort-name": "Gunnell, Jeff",
+     "country": null,
+     "id": "46e68604-6dbd-4851-ac5f-dbf888a2a0f9",
+     "type": "Person"
+    },
+    "direction": "backward",
+    "target-type": "artist",
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "begin": null,
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "attribute-values": {},
+    "end": null
+   },
+   {
+    "artist": {
+     "type": "Person",
+     "id": "ac2331bc-b5d4-4923-a82c-429da6e94216",
+     "country": null,
+     "sort-name": "Tate, Harrison",
+     "name": "Harrison Tate",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": ""
+    },
+    "attributes": [
+     "assistant",
+     "task"
+    ],
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44",
+     "task": "39867b3b-0f1e-40d5-b602-4f3936b7f486"
+    },
+    "type": "engineer",
+    "attribute-values": {
+     "task": "mastering"
+    },
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false
+   },
+   {
+    "end": null,
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "target-type": "artist",
+    "direction": "backward",
+    "artist": {
+     "type": "Person",
+     "id": "91e4a2f7-b787-4076-889a-301bbda35a26",
+     "country": "US",
+     "sort-name": "Bunetta, Julian",
+     "name": "Julian Bunetta",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": ""
+    },
+    "type": "instrument",
+    "attribute-credits": {
+     "bass guitar": "bass"
+    },
+    "attribute-ids": {
+     "bass guitar": "17f9f065-2312-4a24-8309-6f6dd63e2e33"
+    },
+    "attributes": [
+     "bass guitar"
+    ]
+   },
+   {
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "begin": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attribute-values": {},
+    "type": "instrument",
+    "attribute-credits": {
+     "drum machine": "drums"
+    },
+    "attribute-ids": {
+     "drum machine": "ce0eed13-58d8-4744-8ad0-b7d6182a2d0f"
+    },
+    "attributes": [
+     "drum machine"
+    ],
+    "artist": {
+     "name": "Julian Bunetta",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "type": "Person",
+     "id": "91e4a2f7-b787-4076-889a-301bbda35a26",
+     "country": "US",
+     "sort-name": "Bunetta, Julian"
+    }
+   },
+   {
+    "attribute-ids": {
+     "guitar": "63021302-86cd-4aee-80df-2270d54f4978"
+    },
+    "attribute-credits": {},
+    "type": "instrument",
+    "attributes": [
+     "guitar"
+    ],
+    "artist": {
+     "id": "91e4a2f7-b787-4076-889a-301bbda35a26",
+     "type": "Person",
+     "sort-name": "Bunetta, Julian",
+     "country": "US",
+     "name": "Julian Bunetta",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "begin": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attribute-values": {}
+   },
+   {
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "begin": null,
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Julian Bunetta",
+     "country": "US",
+     "sort-name": "Bunetta, Julian",
+     "type": "Person",
+     "id": "91e4a2f7-b787-4076-889a-301bbda35a26"
+    },
+    "attributes": [
+     "keyboard"
+    ],
+    "attribute-ids": {
+     "keyboard": "95b0c3d2-9606-4ef5-a019-9b7437f3adda"
+    },
+    "attribute-credits": {
+     "keyboard": "keyboards"
+    },
+    "type": "instrument"
+   },
+   {
+    "direction": "backward",
+    "target-type": "artist",
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "begin": null,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attribute-values": {},
+    "end": null,
+    "attributes": [
+     "percussion"
+    ],
+    "type": "instrument",
+    "attribute-credits": {},
+    "attribute-ids": {
+     "percussion": "8e9abdf1-0afc-4544-b201-c6fa768d01f4"
+    },
+    "artist": {
+     "name": "Julian Bunetta",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "91e4a2f7-b787-4076-889a-301bbda35a26",
+     "type": "Person",
+     "sort-name": "Bunetta, Julian",
+     "country": "US"
+    }
+   },
+   {
+    "attribute-values": {},
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "end": null,
+    "target-type": "artist",
+    "direction": "backward",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "artist": {
+     "type": "Person",
+     "id": "91e4a2f7-b787-4076-889a-301bbda35a26",
+     "country": "US",
+     "sort-name": "Bunetta, Julian",
+     "name": "Julian Bunetta",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": ""
+    },
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "mix"
+   },
+   {
+    "end": null,
+    "attribute-values": {},
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "begin": null,
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "backward",
+    "target-type": "artist",
+    "artist": {
+     "name": "Jeff Gunnell",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "46e68604-6dbd-4851-ac5f-dbf888a2a0f9",
+     "type": "Person",
+     "sort-name": "Gunnell, Jeff",
+     "country": null
+    },
+    "type": "mix",
+    "attribute-ids": {},
+    "attributes": []
+   },
+   {
+    "artist": {
+     "sort-name": "Bunetta, Julian",
+     "country": "US",
+     "id": "91e4a2f7-b787-4076-889a-301bbda35a26",
+     "type": "Person",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Julian Bunetta"
+    },
+    "type": "producer",
+    "attribute-ids": {},
+    "attributes": [],
+    "end": null,
+    "attribute-values": {},
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "direction": "backward",
+    "target-type": "artist"
+   },
+   {
+    "attributes": [],
+    "type": "programming",
+    "attribute-ids": {},
+    "artist": {
+     "country": "US",
+     "sort-name": "Bunetta, Julian",
+     "type": "Person",
+     "id": "91e4a2f7-b787-4076-889a-301bbda35a26",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Julian Bunetta"
+    },
+    "target-type": "artist",
+    "direction": "backward",
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "begin": null,
+    "type-id": "36c50022-44e0-488d-994b-33f11d20301e",
+    "attribute-values": {},
+    "end": null
+   },
+   {
+    "direction": "backward",
+    "target-type": "artist",
+    "ended": false,
+    "target-credit": "",
+    "source-credit": "",
+    "begin": null,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-values": {},
+    "end": null,
+    "attributes": [
+     "background vocals"
+    ],
+    "attribute-ids": {
+     "background vocals": "75052401-7340-4e5b-a71d-ea024a128849"
+    },
+    "type": "vocal",
+    "attribute-credits": {},
+    "artist": {
+     "id": "4d41868f-8901-4e77-bbd9-ead5bb7831ee",
+     "type": "Person",
+     "sort-name": "Allen, Amy",
+     "country": "US",
+     "name": "Amy Allen",
+     "disambiguation": "songwriter, singer, producer, multi-instrumentalist",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    }
+   },
+   {
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-values": {},
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "begin": null,
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "name": "Sabrina Carpenter",
+     "country": "US",
+     "sort-name": "Carpenter, Sabrina",
+     "type": "Person",
+     "id": "1882fe91-cdd9-49c9-9956-8e06a3810bd4"
+    },
+    "attributes": [
+     "lead vocals"
+    ],
+    "type": "vocal",
+    "attribute-credits": {},
+    "attribute-ids": {
+     "lead vocals": "8e2a3255-87c2-4809-a174-98cb3704f1a5"
+    }
+   },
+   {
+    "artist": {
+     "name": "Sabrina Carpenter",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "",
+     "type": "Person",
+     "id": "1882fe91-cdd9-49c9-9956-8e06a3810bd4",
+     "country": "US",
+     "sort-name": "Carpenter, Sabrina"
+    },
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "vocal",
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-values": {},
+    "end": null,
+    "direction": "backward",
+    "target-type": "artist",
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "begin": null
+   },
+   {
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "attribute-values": {},
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "attribute-ids": {
+     "background vocals": "75052401-7340-4e5b-a71d-ea024a128849"
+    },
+    "attribute-credits": {},
+    "type": "vocal",
+    "attributes": [
+     "background vocals"
+    ],
+    "artist": {
+     "type": "Person",
+     "id": "df5fc94a-c6bc-4bfb-aad1-f1a09894b1eb",
+     "country": "US",
+     "sort-name": "Jones, Steph",
+     "name": "Steph Jones",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "US country/pop-rock songwriter"
+    }
+   },
+   {
+    "attributes": [],
+    "url": {
+     "id": "38496369-fb9d-4c06-9df4-ecace6ee9bae",
+     "resource": "https://music.youtube.com/watch?v=aB86Ub8dubQ"
+    },
+    "type": "free streaming",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "end": null,
+    "target-type": "url",
+    "direction": "forward",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false
+   },
+   {
+    "type": "free streaming",
+    "attribute-ids": {},
+    "url": {
+     "resource": "https://www.deezer.com/track/2743578151",
+     "id": "7e01bef0-5dbc-4ea9-933d-284ccb209a48"
+    },
+    "attributes": [],
+    "end": null,
+    "attribute-values": {},
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "begin": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "target-type": "url",
+    "direction": "forward"
+   },
+   {
+    "attribute-values": {},
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "end": null,
+    "target-type": "url",
+    "direction": "forward",
+    "begin": null,
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "url": {
+     "resource": "https://www.youtube.com/watch?v=kIft-LUHHVA",
+     "id": "75930f3c-85b1-484c-8e61-9d45b482a0a5"
+    },
+    "attributes": [],
+    "attribute-ids": {},
+    "type": "free streaming"
+   },
+   {
+    "attribute-ids": {},
+    "type": "other databases",
+    "attributes": [],
+    "url": {
+     "resource": "https://www.offiziellecharts.de/charts/titel-details-2443610",
+     "id": "a89cbb87-ddbc-46a9-b55f-cbee294b5e57"
+    },
+    "begin": null,
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "direction": "forward",
+    "target-type": "url",
+    "end": null,
+    "attribute-values": {},
+    "type-id": "bc21877b-e993-42ed-a7ce-9187ec9b638f"
+   },
+   {
+    "attribute-ids": {},
+    "type": "purchase for download",
+    "attributes": [],
+    "url": {
+     "id": "a8ee847d-6e15-44b2-8b86-4212ebb9d89b",
+     "resource": "https://music.apple.com/fr/song/1819699861"
+    },
+    "end": null,
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "attribute-values": {},
+    "target-credit": "",
+    "ended": false,
+    "source-credit": "",
+    "begin": null,
+    "direction": "forward",
+    "target-type": "url"
+   },
+   {
+    "attributes": [],
+    "url": {
+     "id": "0ab632a1-64fa-482d-904f-0510de713358",
+     "resource": "https://tidal.com/track/356276483"
+    },
+    "attribute-ids": {},
+    "type": "streaming",
+    "attribute-values": {},
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "end": null,
+    "target-type": "url",
+    "direction": "forward",
+    "begin": null,
+    "target-credit": "",
+    "ended": false,
+    "source-credit": ""
+   },
+   {
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "work": {
+     "relations": [
+      {
+       "attributes": [],
+       "attribute-ids": {},
+       "type": "writer",
+       "artist": {
+        "name": "Amy Allen",
+        "disambiguation": "songwriter, singer, producer, multi-instrumentalist",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "4d41868f-8901-4e77-bbd9-ead5bb7831ee",
+        "type": "Person",
+        "sort-name": "Allen, Amy",
+        "country": "US"
+       },
+       "direction": "backward",
+       "target-type": "artist",
+       "ended": false,
+       "target-credit": "",
+       "source-credit": "",
+       "begin": null,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attribute-values": {},
+       "end": null
+      },
+      {
+       "ended": false,
+       "target-credit": "",
+       "source-credit": "",
+       "begin": null,
+       "direction": "backward",
+       "target-type": "artist",
+       "end": null,
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "attribute-values": {},
+       "attribute-ids": {},
+       "type": "writer",
+       "attributes": [],
+       "artist": {
+        "id": "91e4a2f7-b787-4076-889a-301bbda35a26",
+        "type": "Person",
+        "sort-name": "Bunetta, Julian",
+        "country": "US",
+        "name": "Julian Bunetta",
+        "disambiguation": "",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       }
+      },
+      {
+       "artist": {
+        "type": "Person",
+        "id": "1882fe91-cdd9-49c9-9956-8e06a3810bd4",
+        "country": "US",
+        "sort-name": "Carpenter, Sabrina",
+        "name": "Sabrina Carpenter",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": ""
+       },
+       "attributes": [],
+       "attribute-ids": {},
+       "type": "writer",
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "end": null,
+       "target-type": "artist",
+       "direction": "backward",
+       "begin": null,
+       "target-credit": "",
+       "source-credit": "",
+       "ended": false
+      },
+      {
+       "artist": {
+        "name": "Steph Jones",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "US country/pop-rock songwriter",
+        "type": "Person",
+        "id": "df5fc94a-c6bc-4bfb-aad1-f1a09894b1eb",
+        "country": "US",
+        "sort-name": "Jones, Steph"
+       },
+       "attribute-ids": {},
+       "type": "writer",
+       "attributes": [],
+       "end": null,
+       "attribute-values": {},
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "begin": null,
+       "ended": false,
+       "target-credit": "",
+       "source-credit": "",
+       "direction": "backward",
+       "target-type": "artist"
+      },
+      {
+       "direction": "backward",
+       "target-type": "url",
+       "ended": false,
+       "target-credit": "",
+       "source-credit": "",
+       "begin": null,
+       "type-id": "e38e65aa-75e0-42ba-ace0-072aeb91a538",
+       "attribute-values": {},
+       "end": null,
+       "url": {
+        "resource": "https://genius.com/Sabrina-carpenter-espresso-lyrics",
+        "id": "25550b81-4fa5-4a9d-98d3-d0171a3d0a52"
+       },
+       "attributes": [],
+       "type": "lyrics",
+       "attribute-ids": {}
+      },
+      {
+       "url": {
+        "resource": "https://www.wikidata.org/wiki/Q125450571",
+        "id": "702be41b-7fba-475a-9cf8-13cd64a84f4b"
+       },
+       "attributes": [],
+       "type": "wikidata",
+       "attribute-ids": {},
+       "attribute-values": {},
+       "type-id": "587fdd8f-080e-46a9-97af-6425ebbcb3a2",
+       "end": null,
+       "direction": "backward",
+       "target-type": "url",
+       "begin": null,
+       "ended": false,
+       "target-credit": "",
+       "source-credit": ""
+      },
+      {
+       "end": null,
+       "type-id": "6bb1df6b-57f3-434d-8a39-5dc363d2eb78",
+       "work": {
+        "type": "Song",
+        "iswcs": [],
+        "id": "4742aecd-178b-45f6-adf8-1e120d0c6f83",
+        "title": "Espresso With Sugar",
+        "languages": [],
+        "attributes": [],
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "language": null,
+        "disambiguation": ""
+       },
+       "attribute-values": {},
+       "target-credit": "",
+       "ended": false,
+       "source-credit": "",
+       "begin": null,
+       "target-type": "work",
+       "direction": "forward",
+       "type": "based on",
+       "attribute-ids": {},
+       "attributes": []
+      },
+      {
+       "begin": null,
+       "ended": false,
+       "target-credit": "",
+       "source-credit": "",
+       "target-type": "work",
+       "direction": "forward",
+       "end": null,
+       "attribute-values": {},
+       "work": {
+        "type": "Song",
+        "id": "af78111d-c5b5-4294-917c-9e1b58629267",
+        "iswcs": [],
+        "title": "Domingo: Vow Renewal",
+        "languages": [],
+        "attributes": [],
+        "language": null,
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "disambiguation": "SNL50 song parody"
+       },
+       "type-id": "7440b539-19ab-4243-8c03-4f5942ca2218",
+       "attribute-ids": {
+        "parody": "d73de9d3-934b-419c-8c83-2e48a5773b14"
+       },
+       "type": "other version",
+       "attributes": [
+        "parody"
+       ]
+      },
+      {
+       "direction": "forward",
+       "target-type": "work",
+       "target-credit": "",
+       "source-credit": "",
+       "ended": false,
+       "begin": null,
+       "type-id": "7440b539-19ab-4243-8c03-4f5942ca2218",
+       "work": {
+        "title": "Espresso (Japanese version)",
+        "languages": [],
+        "type": "Song",
+        "iswcs": [],
+        "id": "9b924cfc-23e4-40e5-828b-7075eb0b3c45",
+        "attributes": [],
+        "language": null,
+        "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+        "disambiguation": ""
+       },
+       "attribute-values": {},
+       "end": null,
+       "attributes": [
+        "translated"
+       ],
+       "type": "other version",
+       "attribute-ids": {
+        "translated": "ed11fcb1-5a18-4e1d-b12c-633ed19c8ee1"
+       }
+      }
+     ],
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "language": "eng",
+     "disambiguation": "",
+     "type": "Song",
+     "id": "3df075f7-65b4-401a-ac28-d8113963cd58",
+     "iswcs": [
+      "T-324.746.006-2"
+     ],
+     "title": "Espresso",
+     "languages": [
+      "eng"
+     ],
+     "attributes": []
+    },
+    "attribute-values": {},
+    "end": null,
+    "target-type": "work",
+    "direction": "forward",
+    "target-credit": "",
+    "source-credit": "",
+    "ended": false,
+    "begin": null,
+    "attributes": [],
+    "type": "performance",
+    "attribute-ids": {}
+   }
+  ],
+  "isrcs": [
+   "USUM72403305"
+  ],
+  "disambiguation": "explicit",
+  "length": 175453,
+  "title": "Espresso",
+  "id": "d3efc8d3-90e7-4696-8eda-2cab5ebc050d",
+  "aliases": [],
+  "first-release-date": "2024-04-11",
+  "video": false
+ }
+}

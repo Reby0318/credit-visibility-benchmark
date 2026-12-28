@@ -1,0 +1,59 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/cdf91988-0ca6-44f2-90c2-d63a62d56b62?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "title": "Twinkle Twinkle Little Me",
+  "id": "cdf91988-0ca6-44f2-90c2-d63a62d56b62",
+  "aliases": [],
+  "video": false,
+  "first-release-date": "2023-10-27",
+  "relations": [],
+  "artist-credit": [
+   {
+    "name": "Samara Joy",
+    "artist": {
+     "type": "Person",
+     "aliases": [
+      {
+       "end": null,
+       "primary": false,
+       "name": "Samara Joy McLendon",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "begin": "1998",
+       "type": "Legal name",
+       "sort-name": "McLendon, Samara Joy",
+       "ended": false,
+       "locale": "en_US"
+      }
+     ],
+     "id": "bf9bd7ab-57f1-426e-bf4f-2da6103b9c17",
+     "sort-name": "Joy, Samara",
+     "country": "US",
+     "name": "Samara Joy",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": ""
+    },
+    "joinphrase": " feat. "
+   },
+   {
+    "name": "Sullivan Fortner",
+    "artist": {
+     "aliases": [],
+     "id": "23ce0f88-b868-42e4-8550-c2285808d24b",
+     "type": "Person",
+     "sort-name": "Fortner, Sullivan",
+     "country": "US",
+     "name": "Sullivan Fortner",
+     "disambiguation": "",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "joinphrase": ""
+   }
+  ],
+  "isrcs": [
+   "USUG12306821"
+  ],
+  "disambiguation": "",
+  "length": 242306
+ }
+}

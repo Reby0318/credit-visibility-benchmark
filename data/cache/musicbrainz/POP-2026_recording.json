@@ -1,0 +1,858 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/0ae5ee0e-084e-458b-87ba-76cef24cfff3?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "isrcs": [
+   "GBUM72401610"
+  ],
+  "disambiguation": "explicit",
+  "first-release-date": "2024-06-18",
+  "title": "Messy",
+  "video": false,
+  "artist-credit": [
+   {
+    "name": "Lola Young",
+    "joinphrase": "",
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3",
+     "type": "Person",
+     "aliases": [
+      {
+       "end": null,
+       "ended": false,
+       "primary": null,
+       "locale": null,
+       "sort-name": "Young, Lola Emily Mary",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "type": "Legal name",
+       "name": "Lola Emily Mary Young",
+       "begin": null
+      }
+     ],
+     "name": "Lola Young",
+     "disambiguation": "",
+     "sort-name": "Young, Lola",
+     "country": "GB"
+    }
+   }
+  ],
+  "id": "0ae5ee0e-084e-458b-87ba-76cef24cfff3",
+  "aliases": [],
+  "relations": [
+   {
+    "artist": {
+     "name": "Will Brown",
+     "id": "a3d22b8b-8be7-4814-808d-888ccd050da1",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Brown, Will",
+     "country": null,
+     "disambiguation": "Songwriter/producer"
+    },
+    "attribute-credits": {},
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "backward",
+    "end": null,
+    "ended": false,
+    "attribute-ids": {
+     "drums (drum set)": "12092505-6ee1-46af-a15a-b5b468b6b155"
+    },
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attributes": [
+     "drums (drum set)"
+    ],
+    "type": "instrument",
+    "target-type": "artist",
+    "begin": null
+   },
+   {
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "backward",
+    "artist": {
+     "disambiguation": "Songwriter/producer",
+     "sort-name": "Brown, Will",
+     "country": null,
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "a3d22b8b-8be7-4814-808d-888ccd050da1",
+     "type": "Person",
+     "name": "Will Brown"
+    },
+    "attribute-credits": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attributes": [
+     "keyboard"
+    ],
+    "type": "instrument",
+    "target-type": "artist",
+    "begin": null,
+    "end": null,
+    "ended": false,
+    "attribute-ids": {
+     "keyboard": "95b0c3d2-9606-4ef5-a019-9b7437f3adda"
+    },
+    "attribute-values": {}
+   },
+   {
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "backward",
+    "artist": {
+     "name": "Will Brown",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "a3d22b8b-8be7-4814-808d-888ccd050da1",
+     "type": "Person",
+     "sort-name": "Brown, Will",
+     "country": null,
+     "disambiguation": "Songwriter/producer"
+    },
+    "attribute-credits": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "type": "instrument",
+    "attributes": [
+     "synthesizer"
+    ],
+    "target-type": "artist",
+    "begin": null,
+    "end": null,
+    "ended": false,
+    "attribute-ids": {
+     "synthesizer": "4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    "attribute-values": {}
+   },
+   {
+    "target-type": "artist",
+    "begin": null,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attributes": [
+     "acoustic bass guitar"
+    ],
+    "type": "instrument",
+    "attribute-ids": {
+     "acoustic bass guitar": "15861569-249d-4b24-8ce4-d0b001b1f978"
+    },
+    "attribute-values": {},
+    "end": null,
+    "ended": false,
+    "direction": "backward",
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-credits": {},
+    "artist": {
+     "country": null,
+     "sort-name": "Dickinson, Conor",
+     "disambiguation": "",
+     "name": "Conor Dickinson",
+     "type": "Person",
+     "id": "e1e050c2-8f1d-4f0c-8665-330c6cc96336",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    }
+   },
+   {
+    "attribute-credits": {},
+    "artist": {
+     "name": "Conor Dickinson",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "e1e050c2-8f1d-4f0c-8665-330c6cc96336",
+     "type": "Person",
+     "sort-name": "Dickinson, Conor",
+     "country": null,
+     "disambiguation": ""
+    },
+    "direction": "backward",
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-ids": {
+     "acoustic guitar": "00beaf8e-a781-431c-8130-7c2871696b7d"
+    },
+    "attribute-values": {},
+    "end": null,
+    "ended": false,
+    "target-type": "artist",
+    "begin": null,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "type": "instrument",
+    "attributes": [
+     "acoustic guitar"
+    ]
+   },
+   {
+    "attribute-values": {},
+    "attribute-ids": {
+     "electric guitar": "7ee8ebf5-3aed-4fc8-8004-49f4a8c45a87"
+    },
+    "ended": false,
+    "end": null,
+    "begin": null,
+    "target-type": "artist",
+    "attributes": [
+     "electric guitar"
+    ],
+    "type": "instrument",
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attribute-credits": {},
+    "artist": {
+     "country": "US",
+     "sort-name": "Lang, Carter",
+     "disambiguation": "",
+     "name": "Carter Lang",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "24d311f8-da82-4068-896b-ca061deaccb6"
+    },
+    "direction": "backward",
+    "source-credit": "",
+    "target-credit": ""
+   },
+   {
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "attribute-ids": {
+     "keyboard": "95b0c3d2-9606-4ef5-a019-9b7437f3adda"
+    },
+    "attributes": [
+     "keyboard"
+    ],
+    "type": "instrument",
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "begin": null,
+    "target-type": "artist",
+    "artist": {
+     "sort-name": "Lang, Carter",
+     "country": "US",
+     "disambiguation": "",
+     "name": "Carter Lang",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "24d311f8-da82-4068-896b-ca061deaccb6",
+     "type": "Person"
+    },
+    "attribute-credits": {},
+    "direction": "backward",
+    "source-credit": "",
+    "target-credit": ""
+   },
+   {
+    "begin": null,
+    "target-type": "artist",
+    "attributes": [
+     "percussion"
+    ],
+    "type": "instrument",
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attribute-values": {},
+    "attribute-ids": {
+     "percussion": "8e9abdf1-0afc-4544-b201-c6fa768d01f4"
+    },
+    "ended": false,
+    "end": null,
+    "direction": "backward",
+    "source-credit": "",
+    "target-credit": "",
+    "attribute-credits": {},
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "24d311f8-da82-4068-896b-ca061deaccb6",
+     "type": "Person",
+     "name": "Carter Lang",
+     "disambiguation": "",
+     "sort-name": "Lang, Carter",
+     "country": "US"
+    }
+   },
+   {
+    "end": null,
+    "ended": false,
+    "attribute-ids": {
+     "synthesizer": "4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attributes": [
+     "synthesizer"
+    ],
+    "type": "instrument",
+    "target-type": "artist",
+    "begin": null,
+    "artist": {
+     "disambiguation": "",
+     "sort-name": "Lang, Carter",
+     "country": "US",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "24d311f8-da82-4068-896b-ca061deaccb6",
+     "type": "Person",
+     "name": "Carter Lang"
+    },
+    "attribute-credits": {},
+    "source-credit": "",
+    "target-credit": "",
+    "direction": "backward"
+   },
+   {
+    "artist": {
+     "country": "CA",
+     "sort-name": "Monsune",
+     "disambiguation": "Toronto",
+     "name": "Monsune",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "a096f30d-094f-4b0f-9667-829b6be176a0"
+    },
+    "attribute-credits": {},
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "backward",
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "attribute-ids": {
+     "keyboard": "95b0c3d2-9606-4ef5-a019-9b7437f3adda"
+    },
+    "attributes": [
+     "keyboard"
+    ],
+    "type": "instrument",
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "begin": null,
+    "target-type": "artist"
+   },
+   {
+    "artist": {
+     "disambiguation": "",
+     "country": null,
+     "sort-name": "Solomonophonic",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "a0248fd8-3dd1-43e7-8235-394ee92c14cc",
+     "name": "Solomonophonic"
+    },
+    "attribute-credits": {},
+    "direction": "backward",
+    "source-credit": "",
+    "target-credit": "Jared Solomon",
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "attribute-ids": {
+     "bass guitar": "17f9f065-2312-4a24-8309-6f6dd63e2e33"
+    },
+    "attributes": [
+     "bass guitar"
+    ],
+    "type": "instrument",
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "begin": null,
+    "target-type": "artist"
+   },
+   {
+    "end": null,
+    "ended": false,
+    "attribute-ids": {
+     "electric guitar": "7ee8ebf5-3aed-4fc8-8004-49f4a8c45a87"
+    },
+    "attribute-values": {},
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "type": "instrument",
+    "attributes": [
+     "electric guitar"
+    ],
+    "target-type": "artist",
+    "begin": null,
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "a0248fd8-3dd1-43e7-8235-394ee92c14cc",
+     "name": "Solomonophonic",
+     "disambiguation": "",
+     "country": null,
+     "sort-name": "Solomonophonic"
+    },
+    "attribute-credits": {},
+    "direction": "backward",
+    "target-credit": "Jared Solomon",
+    "source-credit": ""
+   },
+   {
+    "attribute-credits": {},
+    "artist": {
+     "type": "Person",
+     "id": "a0248fd8-3dd1-43e7-8235-394ee92c14cc",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Solomonophonic",
+     "disambiguation": "",
+     "country": null,
+     "sort-name": "Solomonophonic"
+    },
+    "source-credit": "",
+    "target-credit": "Jared Solomon",
+    "direction": "backward",
+    "attribute-ids": {
+     "synthesizer": "4a29230c-5ab5-4eff-ac59-4a253f3561a0"
+    },
+    "attribute-values": {},
+    "end": null,
+    "ended": false,
+    "target-type": "artist",
+    "begin": null,
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "attributes": [
+     "synthesizer"
+    ],
+    "type": "instrument"
+   },
+   {
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "attributes": [],
+    "type": "mix",
+    "target-type": "artist",
+    "begin": null,
+    "end": null,
+    "ended": false,
+    "attribute-ids": {},
+    "attribute-values": {},
+    "direction": "backward",
+    "source-credit": "",
+    "target-credit": "",
+    "artist": {
+     "sort-name": "Phillips, Nathan",
+     "country": "US",
+     "disambiguation": "mixer/engineer",
+     "name": "Nathan Phillips",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "45bcab04-fb84-4744-a729-7e795fb9e943",
+     "type": "Person"
+    }
+   },
+   {
+    "artist": {
+     "disambiguation": "",
+     "country": "US",
+     "sort-name": "Lang, Carter",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "24d311f8-da82-4068-896b-ca061deaccb6",
+     "name": "Carter Lang"
+    },
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "backward",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "ended": false,
+    "end": null,
+    "begin": null,
+    "target-type": "artist",
+    "type": "producer",
+    "attributes": [],
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0"
+   },
+   {
+    "type": "producer",
+    "attributes": [],
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "begin": null,
+    "target-type": "artist",
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "attribute-ids": {},
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "backward",
+    "artist": {
+     "country": null,
+     "sort-name": "manuka.",
+     "disambiguation": "",
+     "name": "manuka.",
+     "type": "Group",
+     "id": "36b84e77-a212-477e-8132-d0bdba7a709a",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+    }
+   },
+   {
+    "direction": "backward",
+    "source-credit": "",
+    "target-credit": "",
+    "artist": {
+     "disambiguation": "Toronto",
+     "country": "CA",
+     "sort-name": "Monsune",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "a096f30d-094f-4b0f-9667-829b6be176a0",
+     "name": "Monsune"
+    },
+    "type": "producer",
+    "attributes": [],
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "begin": null,
+    "target-type": "artist",
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "attribute-ids": {}
+   },
+   {
+    "artist": {
+     "name": "Solomonophonic",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "a0248fd8-3dd1-43e7-8235-394ee92c14cc",
+     "country": null,
+     "sort-name": "Solomonophonic",
+     "disambiguation": ""
+    },
+    "source-credit": "",
+    "target-credit": "",
+    "direction": "backward",
+    "attribute-ids": {
+     "executive": "e0039285-6667-4f94-80d6-aa6520c6d359"
+    },
+    "attribute-values": {},
+    "end": null,
+    "ended": false,
+    "target-type": "artist",
+    "begin": null,
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "type": "producer",
+    "attributes": [
+     "executive"
+    ]
+   },
+   {
+    "type": "producer",
+    "attributes": [],
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "begin": null,
+    "target-type": "artist",
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "attribute-ids": {},
+    "direction": "backward",
+    "source-credit": "",
+    "target-credit": "",
+    "artist": {
+     "country": null,
+     "sort-name": "Solomonophonic",
+     "disambiguation": "",
+     "name": "Solomonophonic",
+     "type": "Person",
+     "id": "a0248fd8-3dd1-43e7-8235-394ee92c14cc",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    }
+   },
+   {
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "a096f30d-094f-4b0f-9667-829b6be176a0",
+     "type": "Person",
+     "name": "Monsune",
+     "disambiguation": "Toronto",
+     "sort-name": "Monsune",
+     "country": "CA"
+    },
+    "direction": "backward",
+    "target-credit": "",
+    "source-credit": "",
+    "end": null,
+    "ended": false,
+    "attribute-ids": {},
+    "attribute-values": {},
+    "type-id": "36c50022-44e0-488d-994b-33f11d20301e",
+    "attributes": [],
+    "type": "programming",
+    "target-type": "artist",
+    "begin": null
+   },
+   {
+    "direction": "backward",
+    "source-credit": "",
+    "target-credit": "Jared Solomon",
+    "artist": {
+     "disambiguation": "",
+     "country": null,
+     "sort-name": "Solomonophonic",
+     "type": "Person",
+     "id": "a0248fd8-3dd1-43e7-8235-394ee92c14cc",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "name": "Solomonophonic"
+    },
+    "attributes": [],
+    "type": "programming",
+    "type-id": "36c50022-44e0-488d-994b-33f11d20301e",
+    "begin": null,
+    "target-type": "artist",
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "attribute-ids": {}
+   },
+   {
+    "attribute-values": {},
+    "attribute-ids": {},
+    "ended": false,
+    "end": null,
+    "begin": null,
+    "target-type": "artist",
+    "attributes": [],
+    "type": "vocal",
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "artist": {
+     "disambiguation": "",
+     "sort-name": "Young, Lola",
+     "country": "GB",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3",
+     "type": "Person",
+     "name": "Lola Young"
+    },
+    "source-credit": "",
+    "target-credit": "",
+    "direction": "backward"
+   },
+   {
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "forward",
+    "attributes": [],
+    "type": "free streaming",
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "url": {
+     "resource": "https://audiomack.com/polystar-68cd18b51e0fe/song/messy-6415828",
+     "id": "38133bf5-f079-4535-a0ea-f5fec1e6028f"
+    },
+    "begin": null,
+    "target-type": "url",
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "attribute-ids": {}
+   },
+   {
+    "end": null,
+    "ended": false,
+    "attribute-ids": {},
+    "attribute-values": {},
+    "url": {
+     "resource": "https://music.youtube.com/watch?v=Y03n19YRXD4",
+     "id": "0f72e7eb-651e-43ce-a880-6386e799b043"
+    },
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "attributes": [],
+    "type": "free streaming",
+    "target-type": "url",
+    "begin": null,
+    "direction": "forward",
+    "source-credit": "",
+    "target-credit": ""
+   },
+   {
+    "source-credit": "",
+    "target-credit": "",
+    "direction": "forward",
+    "target-type": "url",
+    "begin": null,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "url": {
+     "resource": "https://open.spotify.com/track/2tANjmFSxNKOEyEebg5Vj3",
+     "id": "c9b2d57a-4ec5-43f4-85ec-3d2388efcbe0"
+    },
+    "attributes": [],
+    "type": "free streaming",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "end": null,
+    "ended": false
+   },
+   {
+    "type": "free streaming",
+    "attributes": [],
+    "url": {
+     "id": "0af5840b-c5c0-4216-a994-1b0f13be83ad",
+     "resource": "https://www.deezer.com/track/2815968782"
+    },
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "begin": null,
+    "target-type": "url",
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "attribute-ids": {},
+    "direction": "forward",
+    "source-credit": "",
+    "target-credit": ""
+   },
+   {
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "attribute-ids": {},
+    "type": "other databases",
+    "attributes": [],
+    "url": {
+     "id": "b9b2ddbb-43e1-4d76-992d-17ee59272ee8",
+     "resource": "https://www.offiziellecharts.de/charts/titel-details-2458271"
+    },
+    "type-id": "bc21877b-e993-42ed-a7ce-9187ec9b638f",
+    "begin": null,
+    "target-type": "url",
+    "direction": "forward",
+    "source-credit": "",
+    "target-credit": ""
+   },
+   {
+    "url": {
+     "id": "ce04a2aa-73e8-4ee4-a934-c3355db8a684",
+     "resource": "https://open.qobuz.com/track/433974437"
+    },
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "attributes": [],
+    "type": "purchase for download",
+    "target-type": "url",
+    "begin": null,
+    "end": null,
+    "ended": false,
+    "attribute-ids": {},
+    "attribute-values": {},
+    "direction": "forward",
+    "source-credit": "",
+    "target-credit": ""
+   },
+   {
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "forward",
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "url": {
+     "resource": "https://music.amazon.com/tracks/B0HQ54Z2Q5",
+     "id": "c4de5fd1-fb4c-4700-ab76-ccccee64fa3a"
+    },
+    "attributes": [],
+    "type": "streaming",
+    "target-type": "url",
+    "begin": null,
+    "end": null,
+    "ended": false,
+    "attribute-ids": {},
+    "attribute-values": {}
+   },
+   {
+    "attribute-ids": {},
+    "attribute-values": {},
+    "end": null,
+    "ended": false,
+    "target-type": "url",
+    "begin": null,
+    "url": {
+     "id": "9b64e0c2-3498-48d3-b5c9-462dbdc6b934",
+     "resource": "https://music.apple.com/de/song/1821775425"
+    },
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "type": "streaming",
+    "attributes": [],
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "forward"
+   },
+   {
+    "direction": "forward",
+    "target-credit": "",
+    "source-credit": "",
+    "type": "streaming",
+    "attributes": [],
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "url": {
+     "id": "d5a42747-93fb-40da-b481-97cda97c16df",
+     "resource": "https://tidal.com/track/369342744"
+    },
+    "begin": null,
+    "target-type": "url",
+    "ended": false,
+    "end": null,
+    "attribute-values": {},
+    "attribute-ids": {}
+   },
+   {
+    "target-credit": "",
+    "source-credit": "",
+    "direction": "forward",
+    "work": {
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "id": "e06ab9fd-607b-4ca2-b7af-7f1ba30c02a8",
+     "attributes": [],
+     "type": "Song",
+     "relations": [
+      {
+       "source-credit": "",
+       "target-credit": "",
+       "direction": "backward",
+       "artist": {
+        "sort-name": "Dickinson, Conor",
+        "country": null,
+        "disambiguation": "",
+        "name": "Conor Dickinson",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "e1e050c2-8f1d-4f0c-8665-330c6cc96336",
+        "type": "Person"
+       },
+       "type": "writer",
+       "attributes": [],
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "begin": null,
+       "target-type": "artist",
+       "ended": false,
+       "end": null,
+       "attribute-values": {},
+       "attribute-ids": {}
+      },
+      {
+       "type": "writer",
+       "attributes": [],
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "begin": null,
+       "target-type": "artist",
+       "ended": false,
+       "end": null,
+       "attribute-values": {},
+       "attribute-ids": {},
+       "direction": "backward",
+       "source-credit": "",
+       "target-credit": "",
+       "artist": {
+        "name": "Lola Young",
+        "id": "43b896c5-5652-4b04-bde1-2e4224bc99b3",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "sort-name": "Young, Lola",
+        "country": "GB",
+        "disambiguation": ""
+       }
+      }
+     ],
+     "language": "eng",
+     "disambiguation": "",
+     "languages": [
+      "eng"
+     ],
+     "title": "Messy",
+     "iswcs": []
+    },
+    "target-type": "work",
+    "begin": null,
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "type": "performance",
+    "attributes": [],
+    "attribute-ids": {},
+    "attribute-values": {},
+    "end": null,
+    "ended": false
+   }
+  ],
+  "length": 284068
+ }
+}

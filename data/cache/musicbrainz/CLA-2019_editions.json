@@ -1,0 +1,1645 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=cc49952d-5138-4168-84ef-1291f027e3fe&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "release-offset": 0,
+  "releases": [
+   {
+    "date": "2025-03-28",
+    "artist-credit": [
+     {
+      "name": "Dmitri Shostakovich",
+      "artist": {
+       "country": "RU",
+       "id": "519dd32e-8f30-4380-8826-7aa99169e1bb",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "composer",
+       "name": "Дмитрий Дмитриевич Шостакович",
+       "sort-name": "Shostakovich, Dmitri Dmitrievich",
+       "type": "Person"
+      },
+      "joinphrase": "; "
+     },
+     {
+      "artist": {
+       "country": "CN",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "841236a2-176d-4032-a371-b2539f18ddca",
+       "disambiguation": "pianist",
+       "name": "王羽佳",
+       "sort-name": "Wang, Yuja",
+       "type": "Person"
+      },
+      "joinphrase": ", ",
+      "name": "Yuja Wang"
+     },
+     {
+      "name": "Baiba Skride",
+      "artist": {
+       "name": "Baiba Skride",
+       "disambiguation": "violinist",
+       "type": "Person",
+       "sort-name": "Skride, Baiba",
+       "country": "LV",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "2f7c41b1-152b-4c53-8efd-54cd229789ac"
+      },
+      "joinphrase": ", "
+     },
+     {
+      "name": "Yo-Yo Ma",
+      "artist": {
+       "country": "FR",
+       "id": "62fe877d-b7a5-43e8-952e-2610d7614bff",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Yo‐Yo Ma",
+       "disambiguation": "cellist",
+       "type": "Person",
+       "sort-name": "Ma, Yo‐Yo"
+      },
+      "joinphrase": ", "
+     },
+     {
+      "joinphrase": ", ",
+      "artist": {
+       "country": "US",
+       "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "name": "Boston Symphony Orchestra",
+       "disambiguation": "",
+       "type": "Orchestra",
+       "sort-name": "Boston Symphony Orchestra"
+      },
+      "name": "Boston Symphony Orchestra"
+     },
+     {
+      "name": "Andris Nelsons",
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "conductor",
+       "name": "Andris Nelsons",
+       "sort-name": "Nelsons, Andris",
+       "type": "Person",
+       "country": "LV",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874"
+      }
+     }
+    ],
+    "id": "07a5402b-216a-43ca-9ce5-42730692754f",
+    "asin": null,
+    "quality": "normal",
+    "release-group": {
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "name": "Shostakovich",
+       "joinphrase": "; ",
+       "artist": {
+        "id": "519dd32e-8f30-4380-8826-7aa99169e1bb",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "RU",
+        "sort-name": "Shostakovich, Dmitri Dmitrievich",
+        "type": "Person",
+        "disambiguation": "composer",
+        "name": "Дмитрий Дмитриевич Шостакович"
+       }
+      },
+      {
+       "name": "Yuja Wang",
+       "joinphrase": ", ",
+       "artist": {
+        "name": "王羽佳",
+        "disambiguation": "pianist",
+        "type": "Person",
+        "sort-name": "Wang, Yuja",
+        "country": "CN",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "841236a2-176d-4032-a371-b2539f18ddca"
+       }
+      },
+      {
+       "artist": {
+        "type": "Person",
+        "sort-name": "Skride, Baiba",
+        "name": "Baiba Skride",
+        "disambiguation": "violinist",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "2f7c41b1-152b-4c53-8efd-54cd229789ac",
+        "country": "LV"
+       },
+       "joinphrase": ", ",
+       "name": "Baiba Skride"
+      },
+      {
+       "name": "Yo‐Yo Ma",
+       "artist": {
+        "type": "Person",
+        "sort-name": "Ma, Yo‐Yo",
+        "name": "Yo‐Yo Ma",
+        "disambiguation": "cellist",
+        "id": "62fe877d-b7a5-43e8-952e-2610d7614bff",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "FR"
+       },
+       "joinphrase": ", "
+      },
+      {
+       "joinphrase": ", ",
+       "artist": {
+        "sort-name": "Boston Symphony Orchestra",
+        "type": "Orchestra",
+        "disambiguation": "",
+        "name": "Boston Symphony Orchestra",
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+        "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+        "country": "US"
+       },
+       "name": "Boston Symphony Orchestra"
+      },
+      {
+       "artist": {
+        "sort-name": "Nelsons, Andris",
+        "type": "Person",
+        "disambiguation": "conductor",
+        "name": "Andris Nelsons",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+        "country": "LV"
+       },
+       "joinphrase": "",
+       "name": "Andris Nelsons"
+      }
+     ],
+     "id": "0ba573ff-9055-466e-9753-6ebdc7674634",
+     "first-release-date": "2025-03-28",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "disambiguation": "",
+     "primary-type": "Album",
+     "title": "Symphonies / Concertos / Lady Macbeth of Mtsensk District"
+    },
+    "disambiguation": "",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "packaging": "None",
+    "status": "Official",
+    "title": "Symphonies / Concertos / Lady Macbeth of Mtsensk District",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": null,
+    "release-events": [
+     {
+      "date": "2025-03-28",
+      "area": null
+     }
+    ],
+    "barcode": "0028948666706",
+    "cover-art-archive": {
+     "artwork": true,
+     "count": 2,
+     "back": false,
+     "front": true,
+     "darkened": false
+    },
+    "text-representation": {
+     "script": "Latn",
+     "language": "ita"
+    },
+    "label-info": [
+     {
+      "label": {
+       "name": "Deutsche Grammophon",
+       "disambiguation": "",
+       "type": "Imprint",
+       "label-code": 173,
+       "sort-name": "Deutsche Grammophon",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "5a584032-dcef-41bb-9f8b-19540116fb1c"
+      },
+      "catalog-number": null
+     }
+    ],
+    "relations": [
+     {
+      "direction": "forward",
+      "attribute-ids": {},
+      "attributes": [],
+      "attribute-values": {},
+      "end": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "url": {
+       "resource": "https://www.qobuz.com/gb-en/album/shostakovich-symphonies-concertos-lady-macbeth-of-mtsensk-district-andris-nelsons-baiba-skride-boston-symphony-orchestra-yo-yo-ma-yuja-wang/zwc6i9kxp8iaa",
+       "id": "f8e5e7cb-9704-4190-8a58-c450615cd90e"
+      },
+      "begin": null,
+      "source-credit": "",
+      "target-type": "url",
+      "target-credit": "",
+      "type": "purchase for download",
+      "ended": false
+     }
+    ]
+   },
+   {
+    "status": "Official",
+    "title": "Symphonies nos. 4 & 11 “The Year 1905”",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-group": {
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "id": "aeffe707-165e-416d-aacf-07e3477bf1d8",
+     "artist-credit": [
+      {
+       "name": "Dmitri Shostakovich",
+       "artist": {
+        "sort-name": "Shostakovich, Dmitri Dmitrievich",
+        "type": "Person",
+        "disambiguation": "composer",
+        "name": "Дмитрий Дмитриевич Шостакович",
+        "id": "519dd32e-8f30-4380-8826-7aa99169e1bb",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "RU"
+       },
+       "joinphrase": "; "
+      },
+      {
+       "joinphrase": ", ",
+       "artist": {
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+        "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+        "country": "US",
+        "sort-name": "Boston Symphony Orchestra",
+        "type": "Orchestra",
+        "disambiguation": "",
+        "name": "Boston Symphony Orchestra"
+       },
+       "name": "Boston Symphony Orchestra"
+      },
+      {
+       "name": "Andris Nelsons",
+       "artist": {
+        "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "LV",
+        "sort-name": "Nelsons, Andris",
+        "type": "Person",
+        "disambiguation": "conductor",
+        "name": "Andris Nelsons"
+       },
+       "joinphrase": ""
+      }
+     ],
+     "first-release-date": "2018-07-06",
+     "disambiguation": "",
+     "secondary-types": [
+      "Live"
+     ],
+     "primary-type": "Album",
+     "title": "Symphonies nos. 4 & 11 “The Year 1905”"
+    },
+    "disambiguation": "",
+    "packaging": null,
+    "packaging-id": null,
+    "artist-credit": [
+     {
+      "name": "Dmitri Shostakovich",
+      "joinphrase": "; ",
+      "artist": {
+       "country": "RU",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "519dd32e-8f30-4380-8826-7aa99169e1bb",
+       "disambiguation": "composer",
+       "name": "Дмитрий Дмитриевич Шостакович",
+       "sort-name": "Shostakovich, Dmitri Dmitrievich",
+       "type": "Person"
+      }
+     },
+     {
+      "name": "Boston Symphony Orchestra",
+      "joinphrase": ", ",
+      "artist": {
+       "sort-name": "Boston Symphony Orchestra",
+       "type": "Orchestra",
+       "disambiguation": "",
+       "name": "Boston Symphony Orchestra",
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+       "country": "US"
+      }
+     },
+     {
+      "name": "Andris Nelsons",
+      "joinphrase": "",
+      "artist": {
+       "country": "LV",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+       "disambiguation": "conductor",
+       "name": "Andris Nelsons",
+       "sort-name": "Nelsons, Andris",
+       "type": "Person"
+      }
+     }
+    ],
+    "id": "0839a3c8-d894-44a7-94d0-39ca4dd71ee7",
+    "asin": null,
+    "quality": "normal",
+    "date": "2018-07-18",
+    "label-info": [
+     {
+      "catalog-number": "UCCG-1802",
+      "label": {
+       "id": "5a584032-dcef-41bb-9f8b-19540116fb1c",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "label-code": 173,
+       "sort-name": "Deutsche Grammophon",
+       "name": "Deutsche Grammophon",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "relations": [
+     {
+      "attribute-values": {},
+      "attributes": [
+       "executive"
+      ],
+      "end": null,
+      "direction": "backward",
+      "attribute-ids": {
+       "executive": "e0039285-6667-4f94-80d6-aa6520c6d359"
+      },
+      "target-type": "artist",
+      "target-credit": "",
+      "source-credit": "",
+      "ended": false,
+      "artist": {
+       "disambiguation": "engineer/producer",
+       "name": "Sid McLauchlan",
+       "sort-name": "McLauchlan, Sid",
+       "type": "Person",
+       "country": null,
+       "id": "3bf94a9c-0a53-4be8-b258-3a3699f79d73",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "type": "producer",
+      "begin": null,
+      "type-id": "8bf377ba-8d71-4ecc-97f2-7bb2d8a2a75f"
+     }
+    ],
+    "barcode": null,
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "back": false
+    },
+    "release-events": [
+     {
+      "date": "2018-07-18",
+      "area": {
+       "sort-name": "Japan",
+       "type": null,
+       "disambiguation": "",
+       "name": "Japan",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "JP"
+       ],
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c"
+      }
+     }
+    ],
+    "country": "JP"
+   },
+   {
+    "cover-art-archive": {
+     "front": true,
+     "darkened": false,
+     "back": false,
+     "count": 1,
+     "artwork": true
+    },
+    "barcode": "00028948666706",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "",
+       "name": "Deutsche Grammophon",
+       "label-code": 173,
+       "sort-name": "Deutsche Grammophon",
+       "type": "Imprint",
+       "id": "5a584032-dcef-41bb-9f8b-19540116fb1c",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded"
+      },
+      "catalog-number": null
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "relations": [
+     {
+      "url": {
+       "resource": "https://music.apple.com/gb/album/1786772340",
+       "id": "d62771eb-db66-4598-b1da-0bf36cec029f"
+      },
+      "begin": null,
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "target-credit": "",
+      "target-type": "url",
+      "source-credit": "",
+      "ended": false,
+      "type": "purchase for download",
+      "direction": "forward",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "attributes": [],
+      "end": null
+     },
+     {
+      "type": "streaming",
+      "ended": false,
+      "source-credit": "",
+      "target-type": "url",
+      "target-credit": "",
+      "begin": null,
+      "url": {
+       "resource": "https://music.apple.com/gb/album/1786772340",
+       "id": "d62771eb-db66-4598-b1da-0bf36cec029f"
+      },
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "end": null,
+      "attributes": [],
+      "attribute-values": {},
+      "attribute-ids": {},
+      "direction": "forward"
+     },
+     {
+      "begin": null,
+      "url": {
+       "id": "d7f7042d-44dd-42f6-a0e7-3be03342a178",
+       "resource": "https://tidal.com/album/425306922"
+      },
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "ended": false,
+      "type": "streaming",
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "attribute-ids": {},
+      "direction": "forward",
+      "end": null,
+      "attribute-values": {},
+      "attributes": []
+     }
+    ],
+    "country": null,
+    "release-events": [
+     {
+      "area": null,
+      "date": "2025-03-28"
+     }
+    ],
+    "disambiguation": "",
+    "release-group": {
+     "title": "Symphonies / Concertos / Lady Macbeth of Mtsensk District",
+     "primary-type": "Album",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "first-release-date": "2025-03-28",
+     "id": "0ba573ff-9055-466e-9753-6ebdc7674634",
+     "artist-credit": [
+      {
+       "name": "Shostakovich",
+       "artist": {
+        "name": "Дмитрий Дмитриевич Шостакович",
+        "disambiguation": "composer",
+        "type": "Person",
+        "sort-name": "Shostakovich, Dmitri Dmitrievich",
+        "country": "RU",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "519dd32e-8f30-4380-8826-7aa99169e1bb"
+       },
+       "joinphrase": "; "
+      },
+      {
+       "name": "Yuja Wang",
+       "joinphrase": ", ",
+       "artist": {
+        "name": "王羽佳",
+        "disambiguation": "pianist",
+        "type": "Person",
+        "sort-name": "Wang, Yuja",
+        "country": "CN",
+        "id": "841236a2-176d-4032-a371-b2539f18ddca",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+       }
+      },
+      {
+       "name": "Baiba Skride",
+       "joinphrase": ", ",
+       "artist": {
+        "country": "LV",
+        "id": "2f7c41b1-152b-4c53-8efd-54cd229789ac",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Baiba Skride",
+        "disambiguation": "violinist",
+        "type": "Person",
+        "sort-name": "Skride, Baiba"
+       }
+      },
+      {
+       "artist": {
+        "name": "Yo‐Yo Ma",
+        "disambiguation": "cellist",
+        "type": "Person",
+        "sort-name": "Ma, Yo‐Yo",
+        "country": "FR",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "62fe877d-b7a5-43e8-952e-2610d7614bff"
+       },
+       "joinphrase": ", ",
+       "name": "Yo‐Yo Ma"
+      },
+      {
+       "artist": {
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+        "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+        "country": "US",
+        "type": "Orchestra",
+        "sort-name": "Boston Symphony Orchestra",
+        "name": "Boston Symphony Orchestra",
+        "disambiguation": ""
+       },
+       "joinphrase": ", ",
+       "name": "Boston Symphony Orchestra"
+      },
+      {
+       "name": "Andris Nelsons",
+       "joinphrase": "",
+       "artist": {
+        "country": "LV",
+        "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Andris Nelsons",
+        "disambiguation": "conductor",
+        "type": "Person",
+        "sort-name": "Nelsons, Andris"
+       }
+      }
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ]
+    },
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "status": "Official",
+    "title": "Symphonies / Concertos / Lady Macbeth of Mtsensk District",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "date": "2025-03-28",
+    "id": "72ac182c-7271-48a3-94a1-b13b75cd0c11",
+    "artist-credit": [
+     {
+      "name": "Shostakovich",
+      "joinphrase": "; ",
+      "artist": {
+       "country": "RU",
+       "id": "519dd32e-8f30-4380-8826-7aa99169e1bb",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "composer",
+       "name": "Дмитрий Дмитриевич Шостакович",
+       "sort-name": "Shostakovich, Dmitri Dmitrievich",
+       "type": "Person"
+      }
+     },
+     {
+      "name": "Yuja Wang",
+      "artist": {
+       "id": "841236a2-176d-4032-a371-b2539f18ddca",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "CN",
+       "type": "Person",
+       "sort-name": "Wang, Yuja",
+       "name": "王羽佳",
+       "disambiguation": "pianist"
+      },
+      "joinphrase": ", "
+     },
+     {
+      "name": "Baiba Skride",
+      "joinphrase": ", ",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "2f7c41b1-152b-4c53-8efd-54cd229789ac",
+       "country": "LV",
+       "type": "Person",
+       "sort-name": "Skride, Baiba",
+       "name": "Baiba Skride",
+       "disambiguation": "violinist"
+      }
+     },
+     {
+      "joinphrase": ", ",
+      "artist": {
+       "name": "Yo‐Yo Ma",
+       "disambiguation": "cellist",
+       "type": "Person",
+       "sort-name": "Ma, Yo‐Yo",
+       "country": "FR",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "62fe877d-b7a5-43e8-952e-2610d7614bff"
+      },
+      "name": "Yo‐Yo Ma"
+     },
+     {
+      "name": "Boston Symphony Orchestra",
+      "artist": {
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+       "country": "US",
+       "sort-name": "Boston Symphony Orchestra",
+       "type": "Orchestra",
+       "disambiguation": "",
+       "name": "Boston Symphony Orchestra"
+      },
+      "joinphrase": ", "
+     },
+     {
+      "name": "Andris Nelsons",
+      "joinphrase": "",
+      "artist": {
+       "country": "LV",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+       "name": "Andris Nelsons",
+       "disambiguation": "conductor",
+       "type": "Person",
+       "sort-name": "Nelsons, Andris"
+      }
+     }
+    ],
+    "asin": null,
+    "quality": "normal"
+   },
+   {
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "name": "Dmitri Shostakovich",
+      "joinphrase": "; ",
+      "artist": {
+       "sort-name": "Shostakovich, Dmitri Dmitrievich",
+       "type": "Person",
+       "disambiguation": "composer",
+       "name": "Дмитрий Дмитриевич Шостакович",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "519dd32e-8f30-4380-8826-7aa99169e1bb",
+       "country": "RU"
+      }
+     },
+     {
+      "name": "Boston Symphony Orchestra",
+      "artist": {
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+       "country": "US",
+       "sort-name": "Boston Symphony Orchestra",
+       "type": "Orchestra",
+       "disambiguation": "",
+       "name": "Boston Symphony Orchestra"
+      },
+      "joinphrase": ", "
+     },
+     {
+      "artist": {
+       "country": "LV",
+       "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "conductor",
+       "name": "Andris Nelsons",
+       "sort-name": "Nelsons, Andris",
+       "type": "Person"
+      },
+      "joinphrase": "",
+      "name": "Andris Nelsons"
+     }
+    ],
+    "id": "bc3d894d-05b3-4bf3-94d6-9d3729998950",
+    "asin": null,
+    "date": "2018-07-06",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "title": "Symphonies nos. 4 & 11 “The Year 1905”",
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "release-group": {
+     "title": "Symphonies nos. 4 & 11 “The Year 1905”",
+     "primary-type": "Album",
+     "secondary-types": [
+      "Live"
+     ],
+     "disambiguation": "",
+     "first-release-date": "2018-07-06",
+     "artist-credit": [
+      {
+       "name": "Dmitri Shostakovich",
+       "joinphrase": "; ",
+       "artist": {
+        "disambiguation": "composer",
+        "name": "Дмитрий Дмитриевич Шостакович",
+        "sort-name": "Shostakovich, Dmitri Dmitrievich",
+        "type": "Person",
+        "country": "RU",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "519dd32e-8f30-4380-8826-7aa99169e1bb"
+       }
+      },
+      {
+       "name": "Boston Symphony Orchestra",
+       "artist": {
+        "sort-name": "Boston Symphony Orchestra",
+        "type": "Orchestra",
+        "disambiguation": "",
+        "name": "Boston Symphony Orchestra",
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+        "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+        "country": "US"
+       },
+       "joinphrase": ", "
+      },
+      {
+       "artist": {
+        "country": "LV",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+        "name": "Andris Nelsons",
+        "disambiguation": "conductor",
+        "type": "Person",
+        "sort-name": "Nelsons, Andris"
+       },
+       "joinphrase": "",
+       "name": "Andris Nelsons"
+      }
+     ],
+     "id": "aeffe707-165e-416d-aacf-07e3477bf1d8",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ]
+    },
+    "disambiguation": "",
+    "release-events": [
+     {
+      "date": "2018-07-06",
+      "area": {
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "type-id": null,
+       "type": null,
+       "sort-name": "Europe",
+       "name": "Europe",
+       "disambiguation": ""
+      }
+     },
+     {
+      "date": "2018-07-06",
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "MX"
+       ],
+       "id": "3e08b2cd-69f3-317c-b1e4-e71be581839e",
+       "disambiguation": "",
+       "name": "Mexico",
+       "sort-name": "Mexico",
+       "type": null
+      }
+     }
+    ],
+    "country": "XE",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "",
+       "name": "Deutsche Grammophon",
+       "sort-name": "Deutsche Grammophon",
+       "label-code": 173,
+       "type": "Imprint",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "5a584032-dcef-41bb-9f8b-19540116fb1c"
+      },
+      "catalog-number": null
+     }
+    ],
+    "relations": [
+     {
+      "attribute-values": {},
+      "attributes": [],
+      "end": null,
+      "direction": "backward",
+      "attribute-ids": {},
+      "target-type": "artist",
+      "target-credit": "",
+      "source-credit": "",
+      "artist": {
+       "id": "60f665a6-19f7-4b41-b128-07465e36dc5c",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "country": "GB",
+       "sort-name": "WLP Ltd",
+       "type": "Other",
+       "disambiguation": "",
+       "name": "WLP Ltd"
+      },
+      "ended": false,
+      "type": "booklet editor",
+      "begin": null,
+      "type-id": "74518a6b-589d-460e-8dd7-a8383851040a"
+     },
+     {
+      "source-credit": "",
+      "target-type": "artist",
+      "target-credit": "",
+      "type": "design",
+      "ended": false,
+      "artist": {
+       "country": "GB",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "6a4670f4-0438-4e60-a1bd-e987fc66caa1",
+       "disambiguation": "creative director/photographer, White Label Productions Ltd.",
+       "name": "Paul Marc Mitchell",
+       "sort-name": "Mitchell, Paul Marc",
+       "type": "Person"
+      },
+      "begin": null,
+      "type-id": "9c02ea37-7680-4fb5-8555-e330c7aa885b",
+      "attributes": [],
+      "attribute-values": {},
+      "end": null,
+      "direction": "backward",
+      "attribute-ids": {}
+     },
+     {
+      "type-id": "01323b4f-7aba-410c-8c91-cb224b963a40",
+      "begin": null,
+      "type": "liner notes",
+      "artist": {
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "3f67f8dc-4963-4492-90ca-e584b94fdb54",
+       "disambiguation": "liner notes translator",
+       "name": "Dennis Collins",
+       "sort-name": "Collins, Dennis",
+       "type": "Person"
+      },
+      "ended": false,
+      "source-credit": "",
+      "target-credit": "",
+      "target-type": "artist",
+      "attribute-ids": {
+       "translator": "25dfb08e-9b99-44db-b30c-1d6ec6747af8"
+      },
+      "direction": "backward",
+      "end": null,
+      "attributes": [
+       "translator"
+      ],
+      "attribute-values": {}
+     },
+     {
+      "type-id": "01323b4f-7aba-410c-8c91-cb224b963a40",
+      "begin": null,
+      "source-credit": "",
+      "target-credit": "",
+      "target-type": "artist",
+      "type": "liner notes",
+      "artist": {
+       "type": "Person",
+       "sort-name": "Frobenius, Christiane",
+       "name": "Christiane Frobenius",
+       "disambiguation": "liner notes translator",
+       "id": "5f51199d-a719-4767-b89b-814c9320ffe6",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": null
+      },
+      "ended": false,
+      "direction": "backward",
+      "attribute-ids": {
+       "translator": "25dfb08e-9b99-44db-b30c-1d6ec6747af8"
+      },
+      "attributes": [
+       "translator"
+      ],
+      "attribute-values": {},
+      "end": null
+     },
+     {
+      "direction": "backward",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "attributes": [],
+      "end": null,
+      "type-id": "01323b4f-7aba-410c-8c91-cb224b963a40",
+      "begin": null,
+      "target-type": "artist",
+      "target-credit": "",
+      "source-credit": "",
+      "artist": {
+       "disambiguation": "",
+       "name": "Harlow Robinson",
+       "sort-name": "Robinson, Harlow",
+       "type": "Person",
+       "country": "US",
+       "id": "e7f9ba51-b91f-4a9a-b2ce-27162db369fa",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      },
+      "ended": false,
+      "type": "liner notes"
+     },
+     {
+      "end": null,
+      "attributes": [],
+      "attribute-values": {},
+      "attribute-ids": {},
+      "direction": "backward",
+      "type": "liner notes",
+      "ended": false,
+      "artist": {
+       "id": "bfbe2dde-1c5e-4e8b-992c-6ea1f204ead1",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": null,
+       "type": "Person",
+       "sort-name": "Uritsky, Vyacheslav",
+       "name": "Vyacheslav Uritsky",
+       "disambiguation": ""
+      },
+      "source-credit": "",
+      "target-credit": "",
+      "target-type": "artist",
+      "type-id": "01323b4f-7aba-410c-8c91-cb224b963a40",
+      "begin": null
+     },
+     {
+      "attribute-ids": {},
+      "direction": "backward",
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "begin": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "artist": {
+       "country": "US",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "1a90880f-5e85-418b-82d2-d4b1db37e544",
+       "name": "Tim Martyn",
+       "disambiguation": "engineer",
+       "type": "Person",
+       "sort-name": "Martyn, Tim"
+      },
+      "ended": false,
+      "type": "mastering",
+      "target-credit": "",
+      "target-type": "artist",
+      "source-credit": ""
+     },
+     {
+      "type": "photography",
+      "artist": {
+       "id": "c89838ef-9818-478d-8269-c5311cd85bb4",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "NL",
+       "sort-name": "Borggreve, Marco",
+       "type": "Person",
+       "disambiguation": "photographer",
+       "name": "Marco Borggreve"
+      },
+      "ended": false,
+      "source-credit": "",
+      "target-type": "artist",
+      "target-credit": "",
+      "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf",
+      "begin": null,
+      "end": null,
+      "attributes": [],
+      "attribute-values": {},
+      "attribute-ids": {},
+      "direction": "backward"
+     },
+     {
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "attribute-ids": {},
+      "direction": "backward",
+      "artist": {
+       "name": "Robert Kirzinger",
+       "disambiguation": "",
+       "type": "Person",
+       "sort-name": "Kirzinger, Robert",
+       "country": null,
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "dcb2d629-e9c1-47c5-8a9d-7855077f453e"
+      },
+      "ended": false,
+      "type": "photography",
+      "target-credit": "",
+      "target-type": "artist",
+      "source-credit": "",
+      "begin": null,
+      "type-id": "0b58dc9b-9c49-4b19-bb58-9c06d41c8fbf"
+     },
+     {
+      "source-credit": "",
+      "target-credit": "",
+      "target-type": "artist",
+      "type": "producer",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "3bf94a9c-0a53-4be8-b258-3a3699f79d73",
+       "country": null,
+       "type": "Person",
+       "sort-name": "McLauchlan, Sid",
+       "name": "Sid McLauchlan",
+       "disambiguation": "engineer/producer"
+      },
+      "ended": false,
+      "type-id": "8bf377ba-8d71-4ecc-97f2-7bb2d8a2a75f",
+      "begin": null,
+      "attributes": [
+       "executive"
+      ],
+      "attribute-values": {},
+      "end": null,
+      "direction": "backward",
+      "attribute-ids": {
+       "executive": "e0039285-6667-4f94-80d6-aa6520c6d359"
+      }
+     },
+     {
+      "ended": false,
+      "type": "free streaming",
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "url": {
+       "resource": "https://open.spotify.com/album/0p9Am9aQ0KJFGPzl7vHxpA",
+       "id": "01c758c7-2085-4b2f-ada4-3c2cfb58ca20"
+      },
+      "begin": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "attribute-ids": {},
+      "direction": "forward"
+     },
+     {
+      "attribute-ids": {},
+      "direction": "forward",
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "url": {
+       "resource": "https://www.deezer.com/album/67273002",
+       "id": "68833417-d90a-4d9a-b89d-a77fa9dc054d"
+      },
+      "begin": null,
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "ended": false,
+      "type": "free streaming",
+      "target-credit": "",
+      "target-type": "url",
+      "source-credit": ""
+     }
+    ],
+    "cover-art-archive": {
+     "back": false,
+     "darkened": false,
+     "front": true,
+     "artwork": true,
+     "count": 2
+    },
+    "barcode": "028948352234"
+   },
+   {
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "title": "Symphonies nos. 4 & 11 “The Year 1905”",
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "disambiguation": "",
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ],
+     "id": "aeffe707-165e-416d-aacf-07e3477bf1d8",
+     "artist-credit": [
+      {
+       "artist": {
+        "country": "RU",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "519dd32e-8f30-4380-8826-7aa99169e1bb",
+        "name": "Дмитрий Дмитриевич Шостакович",
+        "disambiguation": "composer",
+        "type": "Person",
+        "sort-name": "Shostakovich, Dmitri Dmitrievich"
+       },
+       "joinphrase": "; ",
+       "name": "Dmitri Shostakovich"
+      },
+      {
+       "artist": {
+        "disambiguation": "",
+        "name": "Boston Symphony Orchestra",
+        "sort-name": "Boston Symphony Orchestra",
+        "type": "Orchestra",
+        "country": "US",
+        "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5"
+       },
+       "joinphrase": ", ",
+       "name": "Boston Symphony Orchestra"
+      },
+      {
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+        "country": "LV",
+        "sort-name": "Nelsons, Andris",
+        "type": "Person",
+        "disambiguation": "conductor",
+        "name": "Andris Nelsons"
+       },
+       "joinphrase": "",
+       "name": "Andris Nelsons"
+      }
+     ],
+     "secondary-types": [
+      "Live"
+     ],
+     "disambiguation": "",
+     "first-release-date": "2018-07-06",
+     "title": "Symphonies nos. 4 & 11 “The Year 1905”",
+     "primary-type": "Album"
+    },
+    "quality": "normal",
+    "id": "d0b5a690-6e98-4a17-afb8-59cf72f448e1",
+    "artist-credit": [
+     {
+      "name": "Dmitri Shostakovich",
+      "joinphrase": "; ",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "519dd32e-8f30-4380-8826-7aa99169e1bb",
+       "country": "RU",
+       "type": "Person",
+       "sort-name": "Shostakovich, Dmitri Dmitrievich",
+       "name": "Дмитрий Дмитриевич Шостакович",
+       "disambiguation": "composer"
+      }
+     },
+     {
+      "artist": {
+       "type": "Orchestra",
+       "sort-name": "Boston Symphony Orchestra",
+       "name": "Boston Symphony Orchestra",
+       "disambiguation": "",
+       "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "country": "US"
+      },
+      "joinphrase": ", ",
+      "name": "Boston Symphony Orchestra"
+     },
+     {
+      "name": "Andris Nelsons",
+      "joinphrase": "",
+      "artist": {
+       "name": "Andris Nelsons",
+       "disambiguation": "conductor",
+       "type": "Person",
+       "sort-name": "Nelsons, Andris",
+       "country": "LV",
+       "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      }
+     }
+    ],
+    "asin": null,
+    "date": "2018-07-06",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "label-info": [
+     {
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "5a584032-dcef-41bb-9f8b-19540116fb1c",
+       "name": "Deutsche Grammophon",
+       "disambiguation": "",
+       "type": "Imprint",
+       "label-code": 173,
+       "sort-name": "Deutsche Grammophon"
+      },
+      "catalog-number": null
+     }
+    ],
+    "relations": [
+     {
+      "attribute-ids": {},
+      "direction": "backward",
+      "end": null,
+      "attributes": [],
+      "attribute-values": {},
+      "begin": null,
+      "type-id": "84453d28-c3e8-4864-9aae-25aa968bcf9e",
+      "type": "mastering",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "1a90880f-5e85-418b-82d2-d4b1db37e544",
+       "country": "US",
+       "sort-name": "Martyn, Tim",
+       "type": "Person",
+       "disambiguation": "engineer",
+       "name": "Tim Martyn"
+      },
+      "ended": false,
+      "source-credit": "",
+      "target-credit": "",
+      "target-type": "artist"
+     },
+     {
+      "attribute-ids": {
+       "executive": "e0039285-6667-4f94-80d6-aa6520c6d359"
+      },
+      "direction": "backward",
+      "end": null,
+      "attribute-values": {},
+      "attributes": [
+       "executive"
+      ],
+      "begin": null,
+      "type-id": "8bf377ba-8d71-4ecc-97f2-7bb2d8a2a75f",
+      "ended": false,
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "3bf94a9c-0a53-4be8-b258-3a3699f79d73",
+       "country": null,
+       "sort-name": "McLauchlan, Sid",
+       "type": "Person",
+       "disambiguation": "engineer/producer",
+       "name": "Sid McLauchlan"
+      },
+      "type": "producer",
+      "target-type": "artist",
+      "target-credit": "",
+      "source-credit": ""
+     },
+     {
+      "ended": false,
+      "type": "purchase for download",
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "url": {
+       "resource": "https://itunes.apple.com/mx/album/id1391153135",
+       "id": "e0347c72-7fdf-4166-81d9-5e411c31fb73"
+      },
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "begin": null,
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "attribute-ids": {},
+      "direction": "forward"
+     }
+    ],
+    "barcode": "028948352241",
+    "cover-art-archive": {
+     "count": 1,
+     "artwork": true,
+     "front": true,
+     "darkened": false,
+     "back": false
+    },
+    "release-events": [
+     {
+      "date": "2018-07-06",
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "MX"
+       ],
+       "id": "3e08b2cd-69f3-317c-b1e4-e71be581839e",
+       "sort-name": "Mexico",
+       "type": null,
+       "disambiguation": "",
+       "name": "Mexico"
+      }
+     }
+    ],
+    "country": "MX"
+   },
+   {
+    "barcode": "00028948666690",
+    "cover-art-archive": {
+     "artwork": true,
+     "count": 1,
+     "back": false,
+     "darkened": false,
+     "front": true
+    },
+    "relations": [
+     {
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "attribute-ids": {},
+      "direction": "forward",
+      "ended": false,
+      "type": "free streaming",
+      "target-type": "url",
+      "target-credit": "",
+      "source-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "url": {
+       "id": "6704aad9-2121-4665-b1d7-28568a764552",
+       "resource": "https://open.spotify.com/album/7CREZmKkA28IN0Ql6MSAtL"
+      },
+      "begin": null
+     },
+     {
+      "ended": false,
+      "type": "free streaming",
+      "target-credit": "",
+      "target-type": "url",
+      "source-credit": "",
+      "type-id": "08445ccf-7b99-4438-9f9a-fb9ac18099ee",
+      "url": {
+       "resource": "https://www.deezer.com/album/686578131",
+       "id": "5081569d-eecf-4d8f-9ff3-35488e76994b"
+      },
+      "begin": null,
+      "end": null,
+      "attribute-values": {},
+      "attributes": [],
+      "attribute-ids": {},
+      "direction": "forward"
+     },
+     {
+      "url": {
+       "resource": "https://tidal.com/album/425303176",
+       "id": "80767877-34ae-46f9-afb3-4828d2c5e1b3"
+      },
+      "begin": null,
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "type": "streaming",
+      "ended": false,
+      "source-credit": "",
+      "target-credit": "",
+      "target-type": "url",
+      "attribute-ids": {},
+      "direction": "forward",
+      "end": null,
+      "attributes": [],
+      "attribute-values": {}
+     }
+    ],
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "id": "5a584032-dcef-41bb-9f8b-19540116fb1c",
+       "name": "Deutsche Grammophon",
+       "disambiguation": "",
+       "type": "Imprint",
+       "sort-name": "Deutsche Grammophon",
+       "label-code": 173
+      }
+     }
+    ],
+    "text-representation": {
+     "script": "Latn",
+     "language": null
+    },
+    "country": null,
+    "release-events": [
+     {
+      "area": null,
+      "date": "2025-03-28"
+     }
+    ],
+    "disambiguation": "",
+    "release-group": {
+     "primary-type": "Album",
+     "title": "Symphonies / Concertos / Lady Macbeth of Mtsensk District",
+     "first-release-date": "2025-03-28",
+     "disambiguation": "",
+     "secondary-types": [
+      "Compilation"
+     ],
+     "artist-credit": [
+      {
+       "joinphrase": "; ",
+       "artist": {
+        "country": "RU",
+        "id": "519dd32e-8f30-4380-8826-7aa99169e1bb",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Дмитрий Дмитриевич Шостакович",
+        "disambiguation": "composer",
+        "type": "Person",
+        "sort-name": "Shostakovich, Dmitri Dmitrievich"
+       },
+       "name": "Shostakovich"
+      },
+      {
+       "joinphrase": ", ",
+       "artist": {
+        "country": "CN",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "841236a2-176d-4032-a371-b2539f18ddca",
+        "name": "王羽佳",
+        "disambiguation": "pianist",
+        "type": "Person",
+        "sort-name": "Wang, Yuja"
+       },
+       "name": "Yuja Wang"
+      },
+      {
+       "artist": {
+        "type": "Person",
+        "sort-name": "Skride, Baiba",
+        "name": "Baiba Skride",
+        "disambiguation": "violinist",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "2f7c41b1-152b-4c53-8efd-54cd229789ac",
+        "country": "LV"
+       },
+       "joinphrase": ", ",
+       "name": "Baiba Skride"
+      },
+      {
+       "name": "Yo‐Yo Ma",
+       "joinphrase": ", ",
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "62fe877d-b7a5-43e8-952e-2610d7614bff",
+        "country": "FR",
+        "type": "Person",
+        "sort-name": "Ma, Yo‐Yo",
+        "name": "Yo‐Yo Ma",
+        "disambiguation": "cellist"
+       }
+      },
+      {
+       "name": "Boston Symphony Orchestra",
+       "artist": {
+        "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+        "country": "US",
+        "sort-name": "Boston Symphony Orchestra",
+        "type": "Orchestra",
+        "disambiguation": "",
+        "name": "Boston Symphony Orchestra"
+       },
+       "joinphrase": ", "
+      },
+      {
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+        "country": "LV",
+        "sort-name": "Nelsons, Andris",
+        "type": "Person",
+        "disambiguation": "conductor",
+        "name": "Andris Nelsons"
+       },
+       "joinphrase": "",
+       "name": "Andris Nelsons"
+      }
+     ],
+     "id": "0ba573ff-9055-466e-9753-6ebdc7674634",
+     "secondary-type-ids": [
+      "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+    },
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "packaging": "None",
+    "title": "Symphonies / Concertos / Lady Macbeth of Mtsensk District",
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "date": "2025-03-28",
+    "asin": null,
+    "artist-credit": [
+     {
+      "joinphrase": "; ",
+      "artist": {
+       "country": "RU",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "519dd32e-8f30-4380-8826-7aa99169e1bb",
+       "name": "Дмитрий Дмитриевич Шостакович",
+       "disambiguation": "composer",
+       "type": "Person",
+       "sort-name": "Shostakovich, Dmitri Dmitrievich"
+      },
+      "name": "Shostakovich"
+     },
+     {
+      "artist": {
+       "country": "CN",
+       "id": "841236a2-176d-4032-a371-b2539f18ddca",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "disambiguation": "pianist",
+       "name": "王羽佳",
+       "sort-name": "Wang, Yuja",
+       "type": "Person"
+      },
+      "joinphrase": ", ",
+      "name": "Yuja Wang"
+     },
+     {
+      "name": "Baiba Skride",
+      "joinphrase": ", ",
+      "artist": {
+       "name": "Baiba Skride",
+       "disambiguation": "violinist",
+       "type": "Person",
+       "sort-name": "Skride, Baiba",
+       "country": "LV",
+       "id": "2f7c41b1-152b-4c53-8efd-54cd229789ac",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      }
+     },
+     {
+      "name": "Yo‐Yo Ma",
+      "joinphrase": ", ",
+      "artist": {
+       "type": "Person",
+       "sort-name": "Ma, Yo‐Yo",
+       "name": "Yo‐Yo Ma",
+       "disambiguation": "cellist",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "62fe877d-b7a5-43e8-952e-2610d7614bff",
+       "country": "FR"
+      }
+     },
+     {
+      "artist": {
+       "sort-name": "Boston Symphony Orchestra",
+       "type": "Orchestra",
+       "disambiguation": "",
+       "name": "Boston Symphony Orchestra",
+       "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "country": "US"
+      },
+      "joinphrase": ", ",
+      "name": "Boston Symphony Orchestra"
+     },
+     {
+      "artist": {
+       "country": "LV",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+       "disambiguation": "conductor",
+       "name": "Andris Nelsons",
+       "sort-name": "Nelsons, Andris",
+       "type": "Person"
+      },
+      "joinphrase": "",
+      "name": "Andris Nelsons"
+     }
+    ],
+    "id": "ecb1d14e-a54b-497a-8761-1e891a426ff9",
+    "quality": "normal"
+   }
+  ],
+  "release-count": 6
+ }
+}

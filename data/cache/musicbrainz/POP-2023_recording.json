@@ -1,0 +1,711 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/a7720370-b5a1-49b0-983a-85081f0bcbfe?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "length": 224000,
+  "title": "Easy on Me",
+  "relations": [
+   {
+    "artist": {
+     "disambiguation": "US‐based Canadian violinist, composer, conductor and arranger",
+     "name": "David Campbell",
+     "id": "c4fe833e-0f24-42ad-ae2b-b9d088c282b4",
+     "country": "US",
+     "sort-name": "Campbell, David",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "attribute-ids": {},
+    "attribute-values": {},
+    "target-type": "artist",
+    "direction": "backward",
+    "end": null,
+    "begin": null,
+    "attributes": [],
+    "type": "conductor",
+    "type-id": "234670ce-5f22-4fd0-921b-ef1662695c5d",
+    "ended": false,
+    "target-credit": "",
+    "source-credit": ""
+   },
+   {
+    "attribute-values": {},
+    "attribute-ids": {},
+    "artist": {
+     "name": "Julian Burg",
+     "id": "a6816669-ac0f-4bdb-98f4-4311c5b7831d",
+     "disambiguation": "",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Burg, Julian",
+     "country": "US"
+    },
+    "direction": "backward",
+    "target-type": "artist",
+    "end": null,
+    "begin": null,
+    "ended": false,
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "type": "engineer",
+    "attributes": [],
+    "source-credit": "",
+    "target-credit": ""
+   },
+   {
+    "begin": null,
+    "end": null,
+    "source-credit": "",
+    "target-credit": "",
+    "attributes": [],
+    "ended": false,
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "type": "engineer",
+    "direction": "backward",
+    "target-type": "artist",
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "sort-name": "Kurstin, Greg",
+     "country": "US",
+     "name": "Greg Kurstin",
+     "id": "ef2a8c11-a35a-4c61-b750-5cb29c1223f4",
+     "disambiguation": "songwriter, multi-instrumentalist and engineer"
+    },
+    "attribute-ids": {},
+    "attribute-values": {}
+   },
+   {
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "ended": false,
+    "type": "engineer",
+    "attributes": [
+     "additional"
+    ],
+    "source-credit": "",
+    "target-credit": "",
+    "end": null,
+    "begin": null,
+    "attribute-values": {},
+    "artist": {
+     "disambiguation": "",
+     "name": "Alex Pasco",
+     "id": "2c7decec-5c33-4760-a3d5-a31aab610cc2",
+     "country": "US",
+     "sort-name": "Pasco, Alex",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "attribute-ids": {
+     "additional": "0a5341f8-3b1d-4f99-a0c6-26b7f4e42c7f"
+    },
+    "direction": "backward",
+    "target-type": "artist"
+   },
+   {
+    "begin": null,
+    "end": null,
+    "source-credit": "",
+    "target-credit": "Matt Scatchell",
+    "type-id": "5dcc52af-7064-4051-8d62-7d80f4c3c907",
+    "ended": false,
+    "type": "engineer",
+    "attributes": [],
+    "direction": "backward",
+    "target-type": "artist",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "artist": {
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "US",
+     "sort-name": "Scatchell, Matthew",
+     "name": "Matthew Scatchell",
+     "id": "f2288742-fcde-4f09-969b-1246cdb8612f",
+     "disambiguation": ""
+    }
+   },
+   {
+    "attributes": [
+     "drums (drum set)"
+    ],
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "ended": false,
+    "type": "instrument",
+    "source-credit": "",
+    "attribute-credits": {
+     "drums (drum set)": "kick drum"
+    },
+    "target-credit": "",
+    "end": null,
+    "begin": null,
+    "artist": {
+     "disambiguation": "songwriter, multi-instrumentalist and engineer",
+     "id": "ef2a8c11-a35a-4c61-b750-5cb29c1223f4",
+     "name": "Greg Kurstin",
+     "sort-name": "Kurstin, Greg",
+     "country": "US",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person"
+    },
+    "attribute-ids": {
+     "drums (drum set)": "12092505-6ee1-46af-a15a-b5b468b6b155"
+    },
+    "attribute-values": {},
+    "direction": "backward",
+    "target-type": "artist"
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "attribute-values": {},
+    "artist": {
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Kurstin, Greg",
+     "country": "US",
+     "id": "ef2a8c11-a35a-4c61-b750-5cb29c1223f4",
+     "name": "Greg Kurstin",
+     "disambiguation": "songwriter, multi-instrumentalist and engineer"
+    },
+    "attribute-ids": {
+     "piano": "b3eac5f9-7859-4416-ac39-7154e2e8d348"
+    },
+    "target-credit": "",
+    "source-credit": "",
+    "attribute-credits": {},
+    "type": "instrument",
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "ended": false,
+    "attributes": [
+     "piano"
+    ],
+    "begin": null,
+    "end": null
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "attribute-values": {},
+    "artist": {
+     "id": "ef2a8c11-a35a-4c61-b750-5cb29c1223f4",
+     "name": "Greg Kurstin",
+     "disambiguation": "songwriter, multi-instrumentalist and engineer",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Kurstin, Greg",
+     "country": "US"
+    },
+    "attribute-ids": {
+     "bass guitar": "17f9f065-2312-4a24-8309-6f6dd63e2e33"
+    },
+    "target-credit": "",
+    "attribute-credits": {},
+    "source-credit": "",
+    "type": "instrument",
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "ended": false,
+    "attributes": [
+     "bass guitar"
+    ],
+    "begin": null,
+    "end": null
+   },
+   {
+    "attribute-values": {},
+    "artist": {
+     "disambiguation": "US‐based Canadian violinist, composer, conductor and arranger",
+     "name": "David Campbell",
+     "id": "c4fe833e-0f24-42ad-ae2b-b9d088c282b4",
+     "sort-name": "Campbell, David",
+     "country": "US",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "attribute-ids": {
+     "strings": "32eca297-dde6-45d0-9305-ae479947c2a8"
+    },
+    "target-type": "artist",
+    "direction": "backward",
+    "type": "instrument arranger",
+    "type-id": "4820daa1-98d6-4f8b-aa4b-6895c5b79b27",
+    "ended": false,
+    "attributes": [
+     "strings"
+    ],
+    "target-credit": "",
+    "attribute-credits": {},
+    "source-credit": "",
+    "end": null,
+    "begin": null
+   },
+   {
+    "target-type": "artist",
+    "direction": "backward",
+    "attribute-values": {},
+    "artist": {
+     "sort-name": "Elmhirst, Tom",
+     "country": "GB",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "mixing engineer",
+     "name": "Tom Elmhirst",
+     "id": "b88029e2-befc-4e13-958f-6414f933b66d"
+    },
+    "attribute-ids": {},
+    "target-credit": "",
+    "source-credit": "",
+    "type": "mix",
+    "ended": false,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "attributes": [],
+    "begin": null,
+    "end": null
+   },
+   {
+    "direction": "backward",
+    "target-type": "artist",
+    "attribute-values": {},
+    "artist": {
+     "id": "ef2a8c11-a35a-4c61-b750-5cb29c1223f4",
+     "name": "Greg Kurstin",
+     "disambiguation": "songwriter, multi-instrumentalist and engineer",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "sort-name": "Kurstin, Greg",
+     "country": "US"
+    },
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0",
+    "type": "producer",
+    "attributes": [],
+    "begin": null,
+    "end": null
+   },
+   {
+    "end": null,
+    "begin": null,
+    "attributes": [
+     "strings"
+    ],
+    "ended": false,
+    "type-id": "a01ee869-80a8-45ef-9447-c59e91aa7926",
+    "type": "recording",
+    "source-credit": "",
+    "attribute-credits": {},
+    "target-credit": "",
+    "artist": {
+     "country": "US",
+     "sort-name": "Churchyard, Steve",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "disambiguation": "",
+     "id": "ea21f05f-b245-40da-9def-16dc9d23f5a0",
+     "name": "Steve Churchyard"
+    },
+    "attribute-ids": {
+     "strings": "32eca297-dde6-45d0-9305-ae479947c2a8"
+    },
+    "attribute-values": {},
+    "direction": "backward",
+    "target-type": "artist"
+   },
+   {
+    "attribute-values": {},
+    "artist": {
+     "country": "GB",
+     "sort-name": "Adele",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "disambiguation": "UK soul/jazz singer",
+     "name": "Adele",
+     "id": "cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493"
+    },
+    "attribute-ids": {},
+    "direction": "backward",
+    "target-type": "artist",
+    "ended": false,
+    "type-id": "0fdbe3c6-7700-4a31-ae54-b53f06ae1cfa",
+    "type": "vocal",
+    "attributes": [],
+    "source-credit": "",
+    "target-credit": "",
+    "end": null,
+    "begin": null
+   },
+   {
+    "url": {
+     "resource": "https://open.spotify.com/track/0gplL1WMoJ6iYaPgMCL0gX",
+     "id": "4ead2704-b75e-4ded-9c61-67ef7181e22f"
+    },
+    "attribute-values": {},
+    "attribute-ids": {},
+    "direction": "forward",
+    "target-type": "url",
+    "end": null,
+    "begin": null,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "ended": false,
+    "type": "free streaming",
+    "attributes": [],
+    "source-credit": "",
+    "target-credit": ""
+   },
+   {
+    "attribute-values": {},
+    "attribute-ids": {},
+    "direction": "forward",
+    "target-type": "url",
+    "url": {
+     "id": "4322eabe-523c-4f8a-8bd6-3e5b4d7f6d18",
+     "resource": "https://www.deezer.com/track/1522223672"
+    },
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "ended": false,
+    "type": "free streaming",
+    "attributes": [],
+    "source-credit": "",
+    "target-credit": "",
+    "end": null,
+    "begin": null
+   },
+   {
+    "url": {
+     "resource": "https://www.deezer.com/track/1557137102",
+     "id": "3fd5b258-e7f8-4738-81be-7fa28f84aab3"
+    },
+    "direction": "forward",
+    "target-type": "url",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "begin": null,
+    "end": null,
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "type": "free streaming",
+    "attributes": []
+   },
+   {
+    "direction": "forward",
+    "target-type": "url",
+    "attribute-ids": {},
+    "attribute-values": {},
+    "url": {
+     "resource": "https://music.apple.com/us/song/1590036021",
+     "id": "e2862f75-e78e-411b-9e62-a80841e2bcd2"
+    },
+    "source-credit": "",
+    "target-credit": "",
+    "attributes": [],
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "ended": false,
+    "type": "streaming",
+    "begin": null,
+    "end": null
+   },
+   {
+    "end": null,
+    "begin": null,
+    "type": "streaming",
+    "ended": false,
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "attributes": [],
+    "target-credit": "",
+    "source-credit": "",
+    "url": {
+     "id": "e43045b6-6e9a-40d6-b9bd-21f7792cad1c",
+     "resource": "https://tidal.com/track/201294726"
+    },
+    "attribute-values": {},
+    "attribute-ids": {},
+    "target-type": "url",
+    "direction": "forward"
+   },
+   {
+    "direction": "forward",
+    "target-type": "url",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "url": {
+     "resource": "https://tidal.com/track/205573155",
+     "id": "9d4ef25e-f008-4ced-b98e-62d20bf9db96"
+    },
+    "source-credit": "",
+    "target-credit": "",
+    "ended": false,
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "type": "streaming",
+    "attributes": [],
+    "begin": null,
+    "end": null
+   },
+   {
+    "type": "performance",
+    "ended": true,
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "attributes": [],
+    "target-credit": "",
+    "source-credit": "",
+    "end": "2021",
+    "begin": "2021",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "work": {
+     "id": "2a202a4e-99ac-4cb2-87ea-164519f77141",
+     "iswcs": [
+      "T-307.425.970-0"
+     ],
+     "type": "Song",
+     "languages": [
+      "eng"
+     ],
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "language": "eng",
+     "attributes": [],
+     "title": "Easy on Me",
+     "relations": [
+      {
+       "target-credit": "Adele Adkins",
+       "source-credit": "",
+       "type": "writer",
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "ended": false,
+       "attributes": [],
+       "begin": null,
+       "end": null,
+       "target-type": "artist",
+       "direction": "backward",
+       "attribute-values": {},
+       "attribute-ids": {},
+       "artist": {
+        "disambiguation": "UK soul/jazz singer",
+        "id": "cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493",
+        "name": "Adele",
+        "sort-name": "Adele",
+        "country": "GB",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person"
+       }
+      },
+      {
+       "end": null,
+       "begin": null,
+       "attributes": [],
+       "type": "writer",
+       "type-id": "a255bca1-b157-4518-9108-7b147dc3fc68",
+       "ended": false,
+       "target-credit": "",
+       "source-credit": "",
+       "artist": {
+        "sort-name": "Kurstin, Greg",
+        "country": "US",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "disambiguation": "songwriter, multi-instrumentalist and engineer",
+        "name": "Greg Kurstin",
+        "id": "ef2a8c11-a35a-4c61-b750-5cb29c1223f4"
+       },
+       "attribute-ids": {},
+       "attribute-values": {},
+       "target-type": "artist",
+       "direction": "backward"
+      },
+      {
+       "attribute-ids": {},
+       "attribute-values": {},
+       "target-type": "url",
+       "direction": "backward",
+       "url": {
+        "id": "2047b70c-af6d-44ba-a950-f0f6ecf4acad",
+        "resource": "https://genius.com/Adele-easy-on-me-lyrics"
+       },
+       "attributes": [],
+       "type": "lyrics",
+       "type-id": "e38e65aa-75e0-42ba-ace0-072aeb91a538",
+       "ended": false,
+       "target-credit": "",
+       "source-credit": "",
+       "end": null,
+       "begin": null
+      },
+      {
+       "attribute-ids": {},
+       "attribute-values": {},
+       "target-type": "url",
+       "direction": "backward",
+       "url": {
+        "resource": "https://www.musixmatch.com/lyrics/Adele-3/Easy-On-Me",
+        "id": "909f61ca-e25b-497f-8d7a-383a91b83b83"
+       },
+       "attributes": [],
+       "type": "lyrics",
+       "type-id": "e38e65aa-75e0-42ba-ace0-072aeb91a538",
+       "ended": false,
+       "target-credit": "",
+       "source-credit": "",
+       "end": null,
+       "begin": null
+      },
+      {
+       "url": {
+        "resource": "https://secondhandsongs.com/work/265618",
+        "id": "6f5e3053-d352-41b2-8a08-c7e80c921a6a"
+       },
+       "attribute-ids": {},
+       "attribute-values": {},
+       "direction": "backward",
+       "target-type": "url",
+       "end": null,
+       "begin": null,
+       "attributes": [],
+       "ended": false,
+       "type-id": "b80dff64-9560-445a-b824-c8b432d77a52",
+       "type": "secondhandsongs",
+       "source-credit": "",
+       "target-credit": ""
+      },
+      {
+       "attribute-ids": {},
+       "attribute-values": {},
+       "direction": "backward",
+       "target-type": "url",
+       "url": {
+        "id": "8cb3ee56-9711-4f8e-8fe7-b463f082ec7b",
+        "resource": "https://www.wikidata.org/wiki/Q108805763"
+       },
+       "attributes": [],
+       "ended": false,
+       "type-id": "587fdd8f-080e-46a9-97af-6425ebbcb3a2",
+       "type": "wikidata",
+       "source-credit": "",
+       "target-credit": "",
+       "end": null,
+       "begin": null
+      }
+     ],
+     "disambiguation": ""
+    },
+    "target-type": "work",
+    "direction": "forward"
+   }
+  ],
+  "disambiguation": "",
+  "aliases": [
+   {
+    "begin": null,
+    "end": null,
+    "name": "Easy On Me",
+    "locale": null,
+    "primary": null,
+    "ended": false,
+    "type-id": null,
+    "type": null,
+    "sort-name": "Easy On Me"
+   }
+  ],
+  "first-release-date": "2021-10-14",
+  "video": false,
+  "isrcs": [
+   "USSM12105970"
+  ],
+  "id": "a7720370-b5a1-49b0-983a-85081f0bcbfe",
+  "artist-credit": [
+   {
+    "artist": {
+     "name": "Adele",
+     "id": "cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493",
+     "disambiguation": "UK soul/jazz singer",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "aliases": [
+      {
+       "begin": null,
+       "end": null,
+       "primary": false,
+       "locale": "en_GB",
+       "name": "Adele",
+       "sort-name": "Adele",
+       "type": null,
+       "ended": false,
+       "type-id": null
+      },
+      {
+       "ended": false,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "type": "Artist name",
+       "sort-name": "阿黛尔",
+       "name": "Adele",
+       "locale": "zh_Hans",
+       "primary": true,
+       "end": null,
+       "begin": null
+      },
+      {
+       "name": "Adele Adkins",
+       "primary": null,
+       "locale": null,
+       "type": "Legal name",
+       "ended": false,
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "sort-name": "Adele Adkins",
+       "begin": null,
+       "end": null
+      },
+      {
+       "end": null,
+       "begin": null,
+       "sort-name": "Adkins, Adele Laurie Blue",
+       "type": "Legal name",
+       "ended": false,
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "primary": null,
+       "locale": null,
+       "name": "Adele Laurie Blue Adkins"
+      },
+      {
+       "name": "Adèle",
+       "locale": null,
+       "primary": null,
+       "ended": false,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "type": "Search hint",
+       "sort-name": "Adèle",
+       "begin": null,
+       "end": null
+      },
+      {
+       "primary": true,
+       "locale": "ja",
+       "name": "アデル",
+       "sort-name": "アデル",
+       "type": "Artist name",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "ended": false,
+       "begin": null,
+       "end": null
+      },
+      {
+       "sort-name": "아델",
+       "type": "Search hint",
+       "ended": false,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "primary": null,
+       "locale": null,
+       "name": "아델",
+       "end": null,
+       "begin": null
+      }
+     ],
+     "country": "GB",
+     "sort-name": "Adele"
+    },
+    "name": "Adele",
+    "joinphrase": ""
+   }
+  ]
+ }
+}

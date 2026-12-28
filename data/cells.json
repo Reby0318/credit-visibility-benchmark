@@ -1,0 +1,757 @@
+{
+ "any|Primary Artist|Pop": [
+  "Executive Scorecard",
+  "B6",
+  1.0
+ ],
+ "any|Primary Artist|Hip-Hop": [
+  "Executive Scorecard",
+  "C6",
+  1.0
+ ],
+ "any|Primary Artist|Classical": [
+  "Executive Scorecard",
+  "D6",
+  1.0
+ ],
+ "any|Primary Artist|Jazz": [
+  "Executive Scorecard",
+  "E6",
+  0.9
+ ],
+ "any|Primary Artist|Electronic": [
+  "Executive Scorecard",
+  "F6",
+  1.0
+ ],
+ "any|Primary Artist|All": [
+  "Executive Scorecard",
+  "G6",
+  0.98
+ ],
+ "any|Primary Artist|low": [
+  "Executive Scorecard",
+  "H6",
+  0.8950431352816304
+ ],
+ "any|Primary Artist|high": [
+  "Executive Scorecard",
+  "I6",
+  0.9964608319110235
+ ],
+ "any|Primary Artist|n": [
+  "Executive Scorecard",
+  "J6",
+  50
+ ],
+ "any|Featured Artists|Pop": [
+  "Executive Scorecard",
+  "B7",
+  "No cases"
+ ],
+ "any|Featured Artists|Hip-Hop": [
+  "Executive Scorecard",
+  "C7",
+  0.6
+ ],
+ "any|Featured Artists|Classical": [
+  "Executive Scorecard",
+  "D7",
+  "No cases"
+ ],
+ "any|Featured Artists|Jazz": [
+  "Executive Scorecard",
+  "E7",
+  1.0
+ ],
+ "any|Featured Artists|Electronic": [
+  "Executive Scorecard",
+  "F7",
+  0.6666666666666666
+ ],
+ "any|Featured Artists|All": [
+  "Executive Scorecard",
+  "G7",
+  0.6666666666666666
+ ],
+ "any|Featured Artists|low": [
+  "Executive Scorecard",
+  "H7",
+  0.35419734749908977
+ ],
+ "any|Featured Artists|high": [
+  "Executive Scorecard",
+  "I7",
+  0.879418401317257
+ ],
+ "any|Featured Artists|n": [
+  "Executive Scorecard",
+  "J7",
+  9
+ ],
+ "any|Songwriters/Composers|Pop": [
+  "Executive Scorecard",
+  "B8",
+  1.0
+ ],
+ "any|Songwriters/Composers|Hip-Hop": [
+  "Executive Scorecard",
+  "C8",
+  0.9
+ ],
+ "any|Songwriters/Composers|Classical": [
+  "Executive Scorecard",
+  "D8",
+  0.9
+ ],
+ "any|Songwriters/Composers|Jazz": [
+  "Executive Scorecard",
+  "E8",
+  0.4
+ ],
+ "any|Songwriters/Composers|Electronic": [
+  "Executive Scorecard",
+  "F8",
+  0.8
+ ],
+ "any|Songwriters/Composers|All": [
+  "Executive Scorecard",
+  "G8",
+  0.8
+ ],
+ "any|Songwriters/Composers|low": [
+  "Executive Scorecard",
+  "H8",
+  0.6696262789551477
+ ],
+ "any|Songwriters/Composers|high": [
+  "Executive Scorecard",
+  "I8",
+  0.8875637005402612
+ ],
+ "any|Songwriters/Composers|n": [
+  "Executive Scorecard",
+  "J8",
+  50
+ ],
+ "any|Producers|Pop": [
+  "Executive Scorecard",
+  "B9",
+  1.0
+ ],
+ "any|Producers|Hip-Hop": [
+  "Executive Scorecard",
+  "C9",
+  1.0
+ ],
+ "any|Producers|Classical": [
+  "Executive Scorecard",
+  "D9",
+  0.3
+ ],
+ "any|Producers|Jazz": [
+  "Executive Scorecard",
+  "E9",
+  0.3
+ ],
+ "any|Producers|Electronic": [
+  "Executive Scorecard",
+  "F9",
+  0.8
+ ],
+ "any|Producers|All": [
+  "Executive Scorecard",
+  "G9",
+  0.68
+ ],
+ "any|Producers|low": [
+  "Executive Scorecard",
+  "H9",
+  0.5418944286372394
+ ],
+ "any|Producers|high": [
+  "Executive Scorecard",
+  "I9",
+  0.792419559060006
+ ],
+ "any|Producers|n": [
+  "Executive Scorecard",
+  "J9",
+  50
+ ],
+ "any|Mix/Mastering Engineers|Pop": [
+  "Executive Scorecard",
+  "B10",
+  1.0
+ ],
+ "any|Mix/Mastering Engineers|Hip-Hop": [
+  "Executive Scorecard",
+  "C10",
+  0.9
+ ],
+ "any|Mix/Mastering Engineers|Classical": [
+  "Executive Scorecard",
+  "D10",
+  0.3
+ ],
+ "any|Mix/Mastering Engineers|Jazz": [
+  "Executive Scorecard",
+  "E10",
+  0.3
+ ],
+ "any|Mix/Mastering Engineers|Electronic": [
+  "Executive Scorecard",
+  "F10",
+  0.8
+ ],
+ "any|Mix/Mastering Engineers|All": [
+  "Executive Scorecard",
+  "G10",
+  0.66
+ ],
+ "any|Mix/Mastering Engineers|low": [
+  "Executive Scorecard",
+  "H10",
+  0.5215356854148285
+ ],
+ "any|Mix/Mastering Engineers|high": [
+  "Executive Scorecard",
+  "I10",
+  0.7756323036493895
+ ],
+ "any|Mix/Mastering Engineers|n": [
+  "Executive Scorecard",
+  "J10",
+  50
+ ],
+ "any|Record Label|Pop": [
+  "Executive Scorecard",
+  "B11",
+  1.0
+ ],
+ "any|Record Label|Hip-Hop": [
+  "Executive Scorecard",
+  "C11",
+  1.0
+ ],
+ "any|Record Label|Classical": [
+  "Executive Scorecard",
+  "D11",
+  1.0
+ ],
+ "any|Record Label|Jazz": [
+  "Executive Scorecard",
+  "E11",
+  0.9
+ ],
+ "any|Record Label|Electronic": [
+  "Executive Scorecard",
+  "F11",
+  1.0
+ ],
+ "any|Record Label|All": [
+  "Executive Scorecard",
+  "G11",
+  0.98
+ ],
+ "any|Record Label|low": [
+  "Executive Scorecard",
+  "H11",
+  0.8950431352816304
+ ],
+ "any|Record Label|high": [
+  "Executive Scorecard",
+  "I11",
+  0.9964608319110235
+ ],
+ "any|Record Label|n": [
+  "Executive Scorecard",
+  "J11",
+  50
+ ],
+ "any|ISRC|Pop": [
+  "Executive Scorecard",
+  "B12",
+  1.0
+ ],
+ "any|ISRC|Hip-Hop": [
+  "Executive Scorecard",
+  "C12",
+  1.0
+ ],
+ "any|ISRC|Classical": [
+  "Executive Scorecard",
+  "D12",
+  0.8
+ ],
+ "any|ISRC|Jazz": [
+  "Executive Scorecard",
+  "E12",
+  0.5
+ ],
+ "any|ISRC|Electronic": [
+  "Executive Scorecard",
+  "F12",
+  1.0
+ ],
+ "any|ISRC|All": [
+  "Executive Scorecard",
+  "G12",
+  0.86
+ ],
+ "any|ISRC|low": [
+  "Executive Scorecard",
+  "H12",
+  0.738135428014719
+ ],
+ "any|ISRC|high": [
+  "Executive Scorecard",
+  "I12",
+  0.9304925473797714
+ ],
+ "any|ISRC|n": [
+  "Executive Scorecard",
+  "J12",
+  50
+ ],
+ "any|Release Date|Pop": [
+  "Executive Scorecard",
+  "B13",
+  1.0
+ ],
+ "any|Release Date|Hip-Hop": [
+  "Executive Scorecard",
+  "C13",
+  1.0
+ ],
+ "any|Release Date|Classical": [
+  "Executive Scorecard",
+  "D13",
+  1.0
+ ],
+ "any|Release Date|Jazz": [
+  "Executive Scorecard",
+  "E13",
+  0.9
+ ],
+ "any|Release Date|Electronic": [
+  "Executive Scorecard",
+  "F13",
+  1.0
+ ],
+ "any|Release Date|All": [
+  "Executive Scorecard",
+  "G13",
+  0.98
+ ],
+ "any|Release Date|low": [
+  "Executive Scorecard",
+  "H13",
+  0.8950431352816304
+ ],
+ "any|Release Date|high": [
+  "Executive Scorecard",
+  "I13",
+  0.9964608319110235
+ ],
+ "any|Release Date|n": [
+  "Executive Scorecard",
+  "J13",
+  50
+ ],
+ "gap|Pop|commercial": [
+  "Executive Scorecard",
+  "B17",
+  1.0
+ ],
+ "gap|Pop|creator": [
+  "Executive Scorecard",
+  "C17",
+  1.0
+ ],
+ "gap|Pop|gap": [
+  "Executive Scorecard",
+  "D17",
+  0.0
+ ],
+ "gap|Hip-Hop|commercial": [
+  "Executive Scorecard",
+  "B18",
+  1.0
+ ],
+ "gap|Hip-Hop|creator": [
+  "Executive Scorecard",
+  "C18",
+  0.9333333333333332
+ ],
+ "gap|Hip-Hop|gap": [
+  "Executive Scorecard",
+  "D18",
+  6.666666666666677
+ ],
+ "gap|Classical|commercial": [
+  "Executive Scorecard",
+  "B19",
+  0.95
+ ],
+ "gap|Classical|creator": [
+  "Executive Scorecard",
+  "C19",
+  0.5
+ ],
+ "gap|Classical|gap": [
+  "Executive Scorecard",
+  "D19",
+  44.99999999999999
+ ],
+ "gap|Jazz|commercial": [
+  "Executive Scorecard",
+  "B20",
+  0.8
+ ],
+ "gap|Jazz|creator": [
+  "Executive Scorecard",
+  "C20",
+  0.3333333333333333
+ ],
+ "gap|Jazz|gap": [
+  "Executive Scorecard",
+  "D20",
+  46.66666666666667
+ ],
+ "gap|Electronic|commercial": [
+  "Executive Scorecard",
+  "B21",
+  1.0
+ ],
+ "gap|Electronic|creator": [
+  "Executive Scorecard",
+  "C21",
+  0.8000000000000002
+ ],
+ "gap|Electronic|gap": [
+  "Executive Scorecard",
+  "D21",
+  19.999999999999986
+ ],
+ "gap|All 50|commercial": [
+  "Executive Scorecard",
+  "B22",
+  0.95
+ ],
+ "gap|All 50|creator": [
+  "Executive Scorecard",
+  "C22",
+  0.7133333333333334
+ ],
+ "gap|All 50|gap": [
+  "Executive Scorecard",
+  "D22",
+  23.666666666666657
+ ],
+ "mb|Primary Artist": [
+  "Executive Scorecard",
+  "B27",
+  0.98
+ ],
+ "mbtrack|Primary Artist": [
+  "Executive Scorecard",
+  "C27",
+  0.98
+ ],
+ "wikidata|Primary Artist": [
+  "Executive Scorecard",
+  "D27",
+  0.46
+ ],
+ "mb|Featured Artists": [
+  "Executive Scorecard",
+  "B28",
+  0.6666666666666666
+ ],
+ "mbtrack|Featured Artists": [
+  "Executive Scorecard",
+  "C28",
+  0.6666666666666666
+ ],
+ "wikidata|Featured Artists": [
+  "Executive Scorecard",
+  "D28",
+  0.3333333333333333
+ ],
+ "mb|Songwriters/Composers": [
+  "Executive Scorecard",
+  "B29",
+  0.8
+ ],
+ "mbtrack|Songwriters/Composers": [
+  "Executive Scorecard",
+  "C29",
+  0.8
+ ],
+ "wikidata|Songwriters/Composers": [
+  "Executive Scorecard",
+  "D29",
+  0.3
+ ],
+ "mb|Producers": [
+  "Executive Scorecard",
+  "B30",
+  0.68
+ ],
+ "mbtrack|Producers": [
+  "Executive Scorecard",
+  "C30",
+  0.64
+ ],
+ "wikidata|Producers": [
+  "Executive Scorecard",
+  "D30",
+  0.26
+ ],
+ "mb|Mix/Mastering Engineers": [
+  "Executive Scorecard",
+  "B31",
+  0.66
+ ],
+ "mbtrack|Mix/Mastering Engineers": [
+  "Executive Scorecard",
+  "C31",
+  0.58
+ ],
+ "mb|Record Label": [
+  "Executive Scorecard",
+  "B32",
+  0.98
+ ],
+ "mbtrack|Record Label": [
+  "Executive Scorecard",
+  "C32",
+  0.98
+ ],
+ "wikidata|Record Label": [
+  "Executive Scorecard",
+  "D32",
+  0.36
+ ],
+ "mb|ISRC": [
+  "Executive Scorecard",
+  "B33",
+  0.86
+ ],
+ "mbtrack|ISRC": [
+  "Executive Scorecard",
+  "C33",
+  0.86
+ ],
+ "wikidata|ISRC": [
+  "Executive Scorecard",
+  "D33",
+  0.24
+ ],
+ "mb|Release Date": [
+  "Executive Scorecard",
+  "B34",
+  0.98
+ ],
+ "mbtrack|Release Date": [
+  "Executive Scorecard",
+  "C34",
+  0.98
+ ],
+ "wikidata|Release Date": [
+  "Executive Scorecard",
+  "D34",
+  0.42
+ ],
+ "search|writer|n": [
+  "Executive Scorecard",
+  "B38",
+  44
+ ],
+ "search|writer|exact": [
+  "Executive Scorecard",
+  "C38",
+  0.29545454545454547
+ ],
+ "search|writer|alias": [
+  "Executive Scorecard",
+  "D38",
+  0.75
+ ],
+ "search|writer|linked": [
+  "Executive Scorecard",
+  "E38",
+  0.75
+ ],
+ "search|producer|n": [
+  "Executive Scorecard",
+  "B39",
+  20
+ ],
+ "search|producer|exact": [
+  "Executive Scorecard",
+  "C39",
+  0.5
+ ],
+ "search|producer|alias": [
+  "Executive Scorecard",
+  "D39",
+  0.6
+ ],
+ "search|producer|linked": [
+  "Executive Scorecard",
+  "E39",
+  0.75
+ ],
+ "search|mixer|n": [
+  "Executive Scorecard",
+  "B40",
+  14
+ ],
+ "search|mixer|exact": [
+  "Executive Scorecard",
+  "C40",
+  0.5
+ ],
+ "search|mixer|alias": [
+  "Executive Scorecard",
+  "D40",
+  0.5714285714285714
+ ],
+ "search|mixer|linked": [
+  "Executive Scorecard",
+  "E40",
+  0.7857142857142857
+ ],
+ "search|composer|n": [
+  "Executive Scorecard",
+  "B41",
+  7
+ ],
+ "search|composer|exact": [
+  "Executive Scorecard",
+  "C41",
+  0.7142857142857143
+ ],
+ "search|composer|alias": [
+  "Executive Scorecard",
+  "D41",
+  0.8571428571428571
+ ],
+ "search|composer|linked": [
+  "Executive Scorecard",
+  "E41",
+  0.8571428571428571
+ ],
+ "search|conductor|n": [
+  "Executive Scorecard",
+  "B42",
+  5
+ ],
+ "search|conductor|exact": [
+  "Executive Scorecard",
+  "C42",
+  0.8
+ ],
+ "search|conductor|alias": [
+  "Executive Scorecard",
+  "D42",
+  0.8
+ ],
+ "search|conductor|linked": [
+  "Executive Scorecard",
+  "E42",
+  0.8
+ ],
+ "search|all|n": [
+  "Executive Scorecard",
+  "B43",
+  90
+ ],
+ "search|all|exact": [
+  "Executive Scorecard",
+  "C43",
+  0.43333333333333335
+ ],
+ "search|all|alias": [
+  "Executive Scorecard",
+  "D43",
+  0.7
+ ],
+ "search|all|linked": [
+  "Executive Scorecard",
+  "E43",
+  0.7666666666666667
+ ],
+ "pie|Found|n": [
+  "Executive Scorecard",
+  "B48",
+  101
+ ],
+ "pie|Found": [
+  "Executive Scorecard",
+  "C48",
+  0.6733333333333333
+ ],
+ "pie|Found on album only|n": [
+  "Executive Scorecard",
+  "B49",
+  6
+ ],
+ "pie|Found on album only": [
+  "Executive Scorecard",
+  "C49",
+  0.04
+ ],
+ "pie|Missing|n": [
+  "Executive Scorecard",
+  "B50",
+  43
+ ],
+ "pie|Missing": [
+  "Executive Scorecard",
+  "C50",
+  0.2866666666666667
+ ],
+ "ux|Spotify|score": [
+  "Product UX & Search Rubric",
+  "C13",
+  0.6875
+ ],
+ "ux|Apple Music|score": [
+  "Product UX & Search Rubric",
+  "D13",
+  0.7142857142857143
+ ],
+ "ux|TIDAL|score": [
+  "Product UX & Search Rubric",
+  "E13",
+  1.0
+ ],
+ "ux|YouTube Music|score": [
+  "Product UX & Search Rubric",
+  "F13",
+  0.5
+ ],
+ "ux|Spotify|max": [
+  "Product UX & Search Rubric",
+  "C14",
+  16
+ ],
+ "ux|Apple Music|max": [
+  "Product UX & Search Rubric",
+  "D14",
+  14
+ ],
+ "ux|TIDAL|max": [
+  "Product UX & Search Rubric",
+  "E14",
+  12
+ ],
+ "ux|YouTube Music|max": [
+  "Product UX & Search Rubric",
+  "F14",
+  12
+ ]
+}

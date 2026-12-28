@@ -1,0 +1,130 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/9065f590-f983-4075-a288-a11662a36e4d?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "title": "All Blues",
+  "first-release-date": "2018-12-05",
+  "relations": [],
+  "artist-credit": [
+   {
+    "name": "Chick Corea",
+    "artist": {
+     "name": "Chick Corea",
+     "id": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+     "disambiguation": "jazz pianist",
+     "aliases": [
+      {
+       "type": "Legal name",
+       "primary": null,
+       "begin": null,
+       "sort-name": "Corea, Armando Anthony",
+       "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+       "end": null,
+       "name": "Armando Anthony Corea",
+       "locale": null,
+       "ended": false
+      },
+      {
+       "locale": null,
+       "ended": false,
+       "name": "C. Corea",
+       "begin": null,
+       "type": null,
+       "primary": null,
+       "type-id": null,
+       "end": null,
+       "sort-name": "Corea, C."
+      },
+      {
+       "name": "チック・コリア",
+       "ended": false,
+       "locale": "ja",
+       "primary": true,
+       "type": "Artist name",
+       "begin": null,
+       "sort-name": "チック・コリア",
+       "end": null,
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc"
+      }
+     ],
+     "sort-name": "Corea, Chick",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "US",
+     "type": "Person"
+    },
+    "joinphrase": ", "
+   },
+   {
+    "name": "Christian McBride",
+    "artist": {
+     "name": "Christian McBride",
+     "id": "6035000d-b53b-4b01-b5a0-a7572c34e806",
+     "disambiguation": "American jazz bassist",
+     "aliases": [],
+     "sort-name": "McBride, Christian",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "type": "Person",
+     "country": "US"
+    },
+    "joinphrase": ", "
+   },
+   {
+    "name": "Brian Blade",
+    "artist": {
+     "disambiguation": "US jazz drummer, composer, and session musician",
+     "aliases": [
+      {
+       "name": "ブライアン・ブレイド",
+       "locale": "ja",
+       "ended": false,
+       "sort-name": "ブライアン・ブレイド",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "end": null,
+       "type": "Artist name",
+       "primary": true,
+       "begin": null
+      }
+     ],
+     "name": "Brian Blade",
+     "id": "4d54e19b-f78d-4d2b-bdcd-a8d0348d6e6f",
+     "country": "US",
+     "type": "Person",
+     "sort-name": "Blade, Brian",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "joinphrase": ""
+   }
+  ],
+  "video": false,
+  "aliases": [
+   {
+    "sort-name": "All Blues (Trilogy 2, Live)",
+    "end": null,
+    "type-id": null,
+    "primary": null,
+    "type": null,
+    "begin": null,
+    "name": "All Blues (Trilogy 2, Live)",
+    "ended": false,
+    "locale": null
+   },
+   {
+    "type": null,
+    "primary": null,
+    "begin": null,
+    "sort-name": "All Blues (live)",
+    "type-id": null,
+    "end": null,
+    "name": "All Blues (live)",
+    "locale": null,
+    "ended": false
+   }
+  ],
+  "isrcs": [
+   "QZDXE1800063"
+  ],
+  "disambiguation": "",
+  "length": 695120,
+  "id": "9065f590-f983-4075-a288-a11662a36e4d"
+ }
+}

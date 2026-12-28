@@ -1,0 +1,666 @@
+{
+ "url": "https://musicbrainz.org/ws/2/release?recording=cdfcb59a-5a40-4adf-bf72-5c14c1e7b01f&limit=100&fmt=json&inc=artist-credits+labels+release-groups+artist-rels+url-rels",
+ "fetched": "2026-12-26",
+ "reply": {
+  "releases": [
+   {
+    "barcode": "028948670444",
+    "label-info": [
+     {
+      "label": {
+       "disambiguation": "",
+       "sort-name": "Deutsche Grammophon",
+       "label-code": 173,
+       "id": "5a584032-dcef-41bb-9f8b-19540116fb1c",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "type": "Imprint",
+       "name": "Deutsche Grammophon"
+      },
+      "catalog-number": "486 7044"
+     }
+    ],
+    "disambiguation": "",
+    "title": "Turangalîla‐Symphonie",
+    "packaging": null,
+    "status-id": null,
+    "date": "2024-12-05",
+    "id": "18c95404-d788-4c68-a5f0-8eb0799b940e",
+    "release-events": [
+     {
+      "date": "2024-12-05",
+      "area": null
+     }
+    ],
+    "packaging-id": null,
+    "text-representation": {
+     "script": null,
+     "language": null
+    },
+    "quality": "normal",
+    "country": null,
+    "status": null,
+    "cover-art-archive": {
+     "back": false,
+     "darkened": false,
+     "artwork": false,
+     "front": false,
+     "count": 0
+    },
+    "release-group": {
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ],
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "artist-credit": [
+      {
+       "artist": {
+        "disambiguation": "composer and organist",
+        "country": "FR",
+        "sort-name": "Messiaen, Olivier",
+        "type": "Person",
+        "id": "c6e5c5f4-984e-432a-87b8-b6afa288bca1",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Olivier Messiaen"
+       },
+       "name": "Messiaen",
+       "joinphrase": "; "
+      },
+      {
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+        "type": "Person",
+        "name": "Andris Nelsons",
+        "disambiguation": "conductor",
+        "sort-name": "Nelsons, Andris",
+        "country": "LV"
+       },
+       "name": "Andris Nelsons",
+       "joinphrase": ", "
+      },
+      {
+       "joinphrase": ", ",
+       "name": "Boston Symphony Orchestra",
+       "artist": {
+        "country": "US",
+        "sort-name": "Boston Symphony Orchestra",
+        "disambiguation": "",
+        "name": "Boston Symphony Orchestra",
+        "type": "Orchestra",
+        "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5"
+       }
+      },
+      {
+       "artist": {
+        "disambiguation": "pianist",
+        "country": "CN",
+        "sort-name": "Wang, Yuja",
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "841236a2-176d-4032-a371-b2539f18ddca",
+        "name": "王羽佳"
+       },
+       "name": "Yuja Wang",
+       "joinphrase": ", "
+      },
+      {
+       "artist": {
+        "disambiguation": "ondes Martenot player",
+        "country": null,
+        "sort-name": "Lartigau, Cécile",
+        "type": "Person",
+        "id": "59218d99-4212-4a7c-8d3c-326cc4d54bff",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Cécile Lartigau"
+       },
+       "joinphrase": "",
+       "name": "Cécile Lartigau"
+      }
+     ],
+     "id": "b4ea0dc2-1574-44b3-a881-b36bb4d44399",
+     "secondary-types": [
+      "Live"
+     ],
+     "primary-type": "Album",
+     "first-release-date": "2024-12-05",
+     "title": "Turangalîla‐Symphonie",
+     "disambiguation": ""
+    },
+    "artist-credit": [
+     {
+      "name": "Messiaen",
+      "joinphrase": "; ",
+      "artist": {
+       "name": "Olivier Messiaen",
+       "type": "Person",
+       "id": "c6e5c5f4-984e-432a-87b8-b6afa288bca1",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "country": "FR",
+       "sort-name": "Messiaen, Olivier",
+       "disambiguation": "composer and organist"
+      }
+     },
+     {
+      "joinphrase": ", ",
+      "name": "Andris Nelsons",
+      "artist": {
+       "name": "Andris Nelsons",
+       "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "sort-name": "Nelsons, Andris",
+       "country": "LV",
+       "disambiguation": "conductor"
+      }
+     },
+     {
+      "name": "Boston Symphony Orchestra",
+      "joinphrase": ", ",
+      "artist": {
+       "type": "Orchestra",
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+       "name": "Boston Symphony Orchestra",
+       "disambiguation": "",
+       "country": "US",
+       "sort-name": "Boston Symphony Orchestra"
+      }
+     },
+     {
+      "artist": {
+       "sort-name": "Wang, Yuja",
+       "country": "CN",
+       "disambiguation": "pianist",
+       "name": "王羽佳",
+       "id": "841236a2-176d-4032-a371-b2539f18ddca",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person"
+      },
+      "name": "Yuja Wang",
+      "joinphrase": ", "
+     },
+     {
+      "artist": {
+       "sort-name": "Lartigau, Cécile",
+       "country": null,
+       "disambiguation": "ondes Martenot player",
+       "name": "Cécile Lartigau",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "59218d99-4212-4a7c-8d3c-326cc4d54bff",
+       "type": "Person"
+      },
+      "joinphrase": "",
+      "name": "Cécile Lartigau"
+     }
+    ],
+    "asin": null,
+    "relations": []
+   },
+   {
+    "artist-credit": [
+     {
+      "name": "Olivier Messiaen",
+      "joinphrase": "; ",
+      "artist": {
+       "id": "c6e5c5f4-984e-432a-87b8-b6afa288bca1",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "name": "Olivier Messiaen",
+       "disambiguation": "composer and organist",
+       "sort-name": "Messiaen, Olivier",
+       "country": "FR"
+      }
+     },
+     {
+      "artist": {
+       "disambiguation": "pianist",
+       "country": "CN",
+       "sort-name": "Wang, Yuja",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "841236a2-176d-4032-a371-b2539f18ddca",
+       "name": "王羽佳"
+      },
+      "joinphrase": ", ",
+      "name": "Yuja Wang"
+     },
+     {
+      "name": "Cécile Lartigau",
+      "joinphrase": ", ",
+      "artist": {
+       "country": null,
+       "sort-name": "Lartigau, Cécile",
+       "disambiguation": "ondes Martenot player",
+       "name": "Cécile Lartigau",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "59218d99-4212-4a7c-8d3c-326cc4d54bff"
+      }
+     },
+     {
+      "joinphrase": ", ",
+      "name": "Boston Symphony Orchestra",
+      "artist": {
+       "sort-name": "Boston Symphony Orchestra",
+       "country": "US",
+       "disambiguation": "",
+       "name": "Boston Symphony Orchestra",
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+       "type": "Orchestra"
+      }
+     },
+     {
+      "joinphrase": "",
+      "name": "Andris Nelsons",
+      "artist": {
+       "country": "LV",
+       "sort-name": "Nelsons, Andris",
+       "disambiguation": "conductor",
+       "name": "Andris Nelsons",
+       "type": "Person",
+       "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      }
+     }
+    ],
+    "asin": null,
+    "cover-art-archive": {
+     "front": true,
+     "count": 1,
+     "artwork": true,
+     "back": false,
+     "darkened": false
+    },
+    "release-group": {
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ],
+     "artist-credit": [
+      {
+       "name": "Messiaen",
+       "joinphrase": "; ",
+       "artist": {
+        "name": "Olivier Messiaen",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "c6e5c5f4-984e-432a-87b8-b6afa288bca1",
+        "type": "Person",
+        "sort-name": "Messiaen, Olivier",
+        "country": "FR",
+        "disambiguation": "composer and organist"
+       }
+      },
+      {
+       "artist": {
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+        "type": "Person",
+        "name": "Andris Nelsons",
+        "disambiguation": "conductor",
+        "sort-name": "Nelsons, Andris",
+        "country": "LV"
+       },
+       "joinphrase": ", ",
+       "name": "Andris Nelsons"
+      },
+      {
+       "name": "Boston Symphony Orchestra",
+       "joinphrase": ", ",
+       "artist": {
+        "name": "Boston Symphony Orchestra",
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+        "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+        "type": "Orchestra",
+        "sort-name": "Boston Symphony Orchestra",
+        "country": "US",
+        "disambiguation": ""
+       }
+      },
+      {
+       "name": "Yuja Wang",
+       "joinphrase": ", ",
+       "artist": {
+        "name": "王羽佳",
+        "type": "Person",
+        "id": "841236a2-176d-4032-a371-b2539f18ddca",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "CN",
+        "sort-name": "Wang, Yuja",
+        "disambiguation": "pianist"
+       }
+      },
+      {
+       "joinphrase": "",
+       "name": "Cécile Lartigau",
+       "artist": {
+        "name": "Cécile Lartigau",
+        "type": "Person",
+        "id": "59218d99-4212-4a7c-8d3c-326cc4d54bff",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": null,
+        "sort-name": "Lartigau, Cécile",
+        "disambiguation": "ondes Martenot player"
+       }
+      }
+     ],
+     "id": "b4ea0dc2-1574-44b3-a881-b36bb4d44399",
+     "first-release-date": "2024-12-05",
+     "primary-type": "Album",
+     "title": "Turangalîla‐Symphonie",
+     "secondary-types": [
+      "Live"
+     ],
+     "disambiguation": ""
+    },
+    "relations": [
+     {
+      "type": "streaming",
+      "attributes": [],
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "url": {
+       "id": "a0ed3c96-4d55-4bf3-99cd-658739ed39ef",
+       "resource": "https://app.idagio.com/albums/messiaen-turangalila-symphonie-7F16DEC5-F11D-4943-9F89-6CEF387E0665"
+      },
+      "begin": null,
+      "target-type": "url",
+      "ended": false,
+      "end": null,
+      "attribute-values": {},
+      "attribute-ids": {},
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": ""
+     }
+    ],
+    "release-events": [
+     {
+      "area": null,
+      "date": "2024-12-05"
+     }
+    ],
+    "packaging-id": null,
+    "status": "Official",
+    "country": null,
+    "text-representation": {
+     "language": null,
+     "script": "Latn"
+    },
+    "quality": "normal",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "date": "2024-12-05",
+    "id": "66c731ba-9302-4f23-8cdd-3098188aa558",
+    "label-info": [
+     {
+      "label": {
+       "name": "Deutsche Grammophon",
+       "type": "Imprint",
+       "id": "5a584032-dcef-41bb-9f8b-19540116fb1c",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 173,
+       "sort-name": "Deutsche Grammophon",
+       "disambiguation": ""
+      },
+      "catalog-number": null
+     }
+    ],
+    "barcode": "00028948670451",
+    "disambiguation": "",
+    "packaging": null,
+    "title": "Turangalîla-Symphonie"
+   },
+   {
+    "release-events": [
+     {
+      "area": null,
+      "date": "2024-12-06"
+     }
+    ],
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "quality": "normal",
+    "text-representation": {
+     "language": null,
+     "script": "Latn"
+    },
+    "country": null,
+    "status": "Official",
+    "release-group": {
+     "first-release-date": "2024-12-05",
+     "primary-type": "Album",
+     "title": "Turangalîla‐Symphonie",
+     "secondary-types": [
+      "Live"
+     ],
+     "disambiguation": "",
+     "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+     "secondary-type-ids": [
+      "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+     ],
+     "artist-credit": [
+      {
+       "name": "Messiaen",
+       "joinphrase": "; ",
+       "artist": {
+        "type": "Person",
+        "id": "c6e5c5f4-984e-432a-87b8-b6afa288bca1",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Olivier Messiaen",
+        "disambiguation": "composer and organist",
+        "country": "FR",
+        "sort-name": "Messiaen, Olivier"
+       }
+      },
+      {
+       "artist": {
+        "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "type": "Person",
+        "name": "Andris Nelsons",
+        "disambiguation": "conductor",
+        "sort-name": "Nelsons, Andris",
+        "country": "LV"
+       },
+       "joinphrase": ", ",
+       "name": "Andris Nelsons"
+      },
+      {
+       "name": "Boston Symphony Orchestra",
+       "joinphrase": ", ",
+       "artist": {
+        "sort-name": "Boston Symphony Orchestra",
+        "country": "US",
+        "disambiguation": "",
+        "name": "Boston Symphony Orchestra",
+        "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+        "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+        "type": "Orchestra"
+       }
+      },
+      {
+       "artist": {
+        "sort-name": "Wang, Yuja",
+        "country": "CN",
+        "disambiguation": "pianist",
+        "name": "王羽佳",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "841236a2-176d-4032-a371-b2539f18ddca",
+        "type": "Person"
+       },
+       "joinphrase": ", ",
+       "name": "Yuja Wang"
+      },
+      {
+       "joinphrase": "",
+       "name": "Cécile Lartigau",
+       "artist": {
+        "type": "Person",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "59218d99-4212-4a7c-8d3c-326cc4d54bff",
+        "name": "Cécile Lartigau",
+        "disambiguation": "ondes Martenot player",
+        "country": null,
+        "sort-name": "Lartigau, Cécile"
+       }
+      }
+     ],
+     "id": "b4ea0dc2-1574-44b3-a881-b36bb4d44399"
+    },
+    "cover-art-archive": {
+     "count": 1,
+     "front": true,
+     "artwork": true,
+     "back": false,
+     "darkened": false
+    },
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "c6e5c5f4-984e-432a-87b8-b6afa288bca1",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "name": "Olivier Messiaen",
+       "disambiguation": "composer and organist",
+       "sort-name": "Messiaen, Olivier",
+       "country": "FR"
+      },
+      "joinphrase": "; ",
+      "name": "Messiaen"
+     },
+     {
+      "joinphrase": ", ",
+      "name": "Andris Nelsons",
+      "artist": {
+       "disambiguation": "conductor",
+       "country": "LV",
+       "sort-name": "Nelsons, Andris",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "14ced464-fd2f-4140-8fc6-c433bdd1c874",
+       "name": "Andris Nelsons"
+      }
+     },
+     {
+      "joinphrase": ", ",
+      "name": "Boston Symphony Orchestra",
+      "artist": {
+       "type": "Orchestra",
+       "id": "6ed6a493-0300-428d-82da-91c62b4d50aa",
+       "type-id": "a0b36c92-3eb1-3839-a4f9-4799823f54a5",
+       "name": "Boston Symphony Orchestra",
+       "disambiguation": "",
+       "country": "US",
+       "sort-name": "Boston Symphony Orchestra"
+      }
+     },
+     {
+      "name": "Yuja Wang",
+      "joinphrase": ", ",
+      "artist": {
+       "country": "CN",
+       "sort-name": "Wang, Yuja",
+       "disambiguation": "pianist",
+       "name": "王羽佳",
+       "type": "Person",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "841236a2-176d-4032-a371-b2539f18ddca"
+      }
+     },
+     {
+      "joinphrase": "",
+      "name": "Cécile Lartigau",
+      "artist": {
+       "id": "59218d99-4212-4a7c-8d3c-326cc4d54bff",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "name": "Cécile Lartigau",
+       "disambiguation": "ondes Martenot player",
+       "sort-name": "Lartigau, Cécile",
+       "country": null
+      }
+     }
+    ],
+    "asin": null,
+    "relations": [
+     {
+      "ended": false,
+      "end": null,
+      "attribute-values": {},
+      "attribute-ids": {},
+      "type": "purchase for download",
+      "attributes": [],
+      "type-id": "98e08c20-8402-4163-8970-53504bb6a1e4",
+      "url": {
+       "resource": "https://music.apple.com/us/album/1777784342",
+       "id": "a5445b1f-5a8a-4e80-9a2a-84e9486f1030"
+      },
+      "begin": null,
+      "target-type": "url",
+      "source-credit": "",
+      "target-credit": "",
+      "direction": "forward"
+     },
+     {
+      "direction": "forward",
+      "target-credit": "",
+      "source-credit": "",
+      "target-type": "url",
+      "begin": null,
+      "url": {
+       "id": "a5445b1f-5a8a-4e80-9a2a-84e9486f1030",
+       "resource": "https://music.apple.com/us/album/1777784342"
+      },
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb",
+      "attributes": [],
+      "type": "streaming",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "end": null,
+      "ended": false
+     },
+     {
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": "",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "ended": false,
+      "end": null,
+      "begin": null,
+      "target-type": "url",
+      "type": "streaming",
+      "attributes": [],
+      "url": {
+       "resource": "https://tidal.com/album/402591134",
+       "id": "adb62ff3-fb25-464d-9677-79cccb929139"
+      },
+      "type-id": "320adf26-96fa-4183-9045-1f5f32f833cb"
+     }
+    ],
+    "disambiguation": "",
+    "label-info": [
+     {
+      "catalog-number": null,
+      "label": {
+       "name": "Deutsche Grammophon",
+       "type": "Imprint",
+       "id": "5a584032-dcef-41bb-9f8b-19540116fb1c",
+       "type-id": "b6285b2a-3514-3d43-80df-fcf528824ded",
+       "label-code": 173,
+       "sort-name": "Deutsche Grammophon",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "barcode": "00028948670468",
+    "title": "Turangalîla‐Symphonie",
+    "packaging": "None",
+    "date": "2024-12-06",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "id": "c39be1c6-3b3d-4d09-b006-1d5842b56fba"
+   }
+  ],
+  "release-count": 3,
+  "release-offset": 0
+ }
+}

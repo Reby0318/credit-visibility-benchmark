@@ -1,0 +1,487 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/aadeced3-ae64-4ef7-afce-2d72cfddfd80?fmt=json&inc=aliases+artist-credits+isrcs+artist-rels+work-rels+work-level-rels+url-rels",
+ "fetched": "2026-12-27",
+ "reply": {
+  "relations": [
+   {
+    "type": "instrument",
+    "artist": {
+     "sort-name": "Manning, Roger Joseph, Jr.",
+     "type": "Person",
+     "disambiguation": "American keyboardist and singer/songwriter",
+     "name": "Roger Joseph Manning Jr.",
+     "id": "968a9b10-cacd-4d80-b3a9-a923c30d256b",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "US"
+    },
+    "ended": false,
+    "source-credit": "",
+    "target-credit": "Roger Joseph Manning Jr.",
+    "target-type": "artist",
+    "type-id": "59054b12-01ac-43ee-a618-285fd397e461",
+    "begin": null,
+    "end": null,
+    "attributes": [
+     "percussion"
+    ],
+    "attribute-values": {},
+    "attribute-ids": {
+     "percussion": "8e9abdf1-0afc-4544-b201-c6fa768d01f4"
+    },
+    "direction": "backward",
+    "attribute-credits": {
+     "percussion": "bottle"
+    }
+   },
+   {
+    "direction": "backward",
+    "attribute-ids": {},
+    "attributes": [],
+    "attribute-values": {},
+    "end": null,
+    "begin": null,
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "source-credit": "",
+    "target-type": "artist",
+    "target-credit": "Justice",
+    "type": "mix",
+    "artist": {
+     "id": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "country": "FR",
+     "type": "Group",
+     "sort-name": "Justice",
+     "name": "Justice",
+     "disambiguation": "French electro house, Gaspard Augé & Xavier de Rosnay"
+    },
+    "ended": false
+   },
+   {
+    "target-credit": "Vincent Taurelle",
+    "target-type": "artist",
+    "source-credit": "",
+    "artist": {
+     "id": "5b74945d-262a-439f-822a-8e576bc896f6",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+     "country": "FR",
+     "type": "Person",
+     "sort-name": "Taurelle, Vincent",
+     "name": "Vincent Taurelle",
+     "disambiguation": ""
+    },
+    "ended": false,
+    "type": "mix",
+    "type-id": "3e3102e1-1896-4f50-b5b2-dd9824e46efe",
+    "begin": null,
+    "attribute-values": {},
+    "attributes": [
+     "assistant"
+    ],
+    "end": null,
+    "direction": "backward",
+    "attribute-ids": {
+     "assistant": "8c4196b1-7053-4b16-921a-f22b2898ed44"
+    }
+   },
+   {
+    "attributes": [],
+    "attribute-values": {},
+    "end": null,
+    "direction": "backward",
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-credit": "Justice",
+    "target-type": "artist",
+    "type": "producer",
+    "artist": {
+     "country": "FR",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "id": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+     "disambiguation": "French electro house, Gaspard Augé & Xavier de Rosnay",
+     "name": "Justice",
+     "sort-name": "Justice",
+     "type": "Group"
+    },
+    "ended": false,
+    "begin": null,
+    "type-id": "5c0ceac3-feb4-41f0-868d-dc06f6e27fc0"
+   },
+   {
+    "attribute-ids": {},
+    "direction": "forward",
+    "end": null,
+    "attributes": [],
+    "attribute-values": {},
+    "begin": null,
+    "url": {
+     "id": "45ed896d-a66d-46a8-9174-02ca85528469",
+     "resource": "https://open.spotify.com/track/0ccoGCaOFCxI6pHixrQpKj"
+    },
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "type": "free streaming",
+    "ended": false,
+    "source-credit": "",
+    "target-credit": "",
+    "target-type": "url"
+   },
+   {
+    "end": null,
+    "attributes": [],
+    "attribute-values": {},
+    "attribute-ids": {},
+    "direction": "forward",
+    "type": "free streaming",
+    "ended": false,
+    "source-credit": "",
+    "target-credit": "",
+    "target-type": "url",
+    "url": {
+     "resource": "https://open.spotify.com/track/3aQ9MHkMeL7Yu7jpyF62xn",
+     "id": "2985892d-345b-4782-b0e3-e63e804c8ec2"
+    },
+    "begin": null,
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c"
+   },
+   {
+    "ended": false,
+    "type": "free streaming",
+    "target-type": "url",
+    "target-credit": "",
+    "source-credit": "",
+    "url": {
+     "id": "c2a7f250-1fc5-4b48-9ce9-1c1fadd5f443",
+     "resource": "https://www.deezer.com/track/2593814512"
+    },
+    "type-id": "7e41ef12-a124-4324-afdb-fdbae687a89c",
+    "begin": null,
+    "end": null,
+    "attribute-values": {},
+    "attributes": [],
+    "attribute-ids": {},
+    "direction": "forward"
+   },
+   {
+    "end": null,
+    "attributes": [],
+    "attribute-values": {},
+    "attribute-ids": {},
+    "direction": "forward",
+    "type": "purchase for download",
+    "ended": false,
+    "source-credit": "",
+    "target-credit": "",
+    "target-type": "url",
+    "type-id": "92777657-504c-4acb-bd33-51a201bd57e1",
+    "url": {
+     "id": "829ff474-23a4-435f-a721-145ccda59043",
+     "resource": "https://etjusticepourtous.bandcamp.com/track/neverender-with-tame-impala"
+    },
+    "begin": null
+   },
+   {
+    "target-credit": "",
+    "target-type": "url",
+    "source-credit": "",
+    "ended": false,
+    "type": "streaming",
+    "begin": null,
+    "url": {
+     "id": "3523da9c-e8d3-4ddf-9e78-aaad8b87b22a",
+     "resource": "https://music.apple.com/gb/song/1724935211"
+    },
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "attribute-values": {},
+    "attributes": [],
+    "end": null,
+    "direction": "forward",
+    "attribute-ids": {}
+   },
+   {
+    "url": {
+     "id": "9ec23b77-76dc-4d48-b351-b4a57b10a8e0",
+     "resource": "https://tidal.com/track/359489765"
+    },
+    "begin": null,
+    "type-id": "b5f3058a-666c-406f-aafb-f9249fc7b122",
+    "type": "streaming",
+    "ended": false,
+    "source-credit": "",
+    "target-type": "url",
+    "target-credit": "",
+    "attribute-ids": {},
+    "direction": "forward",
+    "end": null,
+    "attributes": [],
+    "attribute-values": {}
+   },
+   {
+    "direction": "forward",
+    "attribute-ids": {},
+    "work": {
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "id": "5dc28749-e8bd-4e77-963d-92671fdfb836",
+     "language": "eng",
+     "title": "Neverender",
+     "relations": [
+      {
+       "source-credit": "",
+       "target-credit": "G. Augé",
+       "target-type": "artist",
+       "type": "composer",
+       "artist": {
+        "id": "11a76588-288c-4862-bf6b-9a6bb0e735f6",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "FR",
+        "type": "Person",
+        "sort-name": "Augé, Gaspard",
+        "name": "Gaspard Augé",
+        "disambiguation": ""
+       },
+       "ended": false,
+       "begin": null,
+       "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+       "attributes": [],
+       "attribute-values": {},
+       "end": null,
+       "direction": "backward",
+       "attribute-ids": {}
+      },
+      {
+       "begin": null,
+       "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+       "artist": {
+        "type": "Person",
+        "sort-name": "Parker, Kevin",
+        "name": "Kevin Parker",
+        "disambiguation": "Australian singer and producer",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "b0ad6d5e-44f1-41a3-a452-1c378d350cb8",
+        "country": "AU"
+       },
+       "ended": false,
+       "type": "composer",
+       "target-credit": "K. Parker",
+       "target-type": "artist",
+       "source-credit": "",
+       "attribute-ids": {},
+       "direction": "backward",
+       "end": null,
+       "attribute-values": {},
+       "attributes": []
+      },
+      {
+       "end": null,
+       "attributes": [],
+       "attribute-values": {},
+       "attribute-ids": {},
+       "direction": "backward",
+       "type": "composer",
+       "artist": {
+        "country": "FR",
+        "id": "10361de3-1b9f-4da5-854b-4a4dc8a12faf",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "name": "Xavier de Rosnay",
+        "disambiguation": "",
+        "type": "Person",
+        "sort-name": "Rosnay, Xavier de"
+       },
+       "ended": false,
+       "source-credit": "",
+       "target-type": "artist",
+       "target-credit": "X. de Rosnay",
+       "begin": null,
+       "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f"
+      },
+      {
+       "artist": {
+        "name": "Gaspard Augé",
+        "disambiguation": "",
+        "type": "Person",
+        "sort-name": "Augé, Gaspard",
+        "country": "FR",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "11a76588-288c-4862-bf6b-9a6bb0e735f6"
+       },
+       "ended": false,
+       "type": "lyricist",
+       "target-type": "artist",
+       "target-credit": "",
+       "source-credit": "",
+       "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+       "begin": null,
+       "end": null,
+       "attribute-values": {},
+       "attributes": [],
+       "attribute-ids": {},
+       "direction": "backward"
+      },
+      {
+       "end": null,
+       "attribute-values": {},
+       "attributes": [],
+       "attribute-ids": {},
+       "direction": "backward",
+       "ended": false,
+       "artist": {
+        "id": "b0ad6d5e-44f1-41a3-a452-1c378d350cb8",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "country": "AU",
+        "type": "Person",
+        "sort-name": "Parker, Kevin",
+        "name": "Kevin Parker",
+        "disambiguation": "Australian singer and producer"
+       },
+       "type": "lyricist",
+       "target-credit": "",
+       "target-type": "artist",
+       "source-credit": "",
+       "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+       "begin": null
+      },
+      {
+       "source-credit": "",
+       "target-credit": "",
+       "target-type": "artist",
+       "type": "lyricist",
+       "ended": false,
+       "artist": {
+        "sort-name": "Rosnay, Xavier de",
+        "type": "Person",
+        "disambiguation": "",
+        "name": "Xavier de Rosnay",
+        "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+        "id": "10361de3-1b9f-4da5-854b-4a4dc8a12faf",
+        "country": "FR"
+       },
+       "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+       "begin": null,
+       "attributes": [],
+       "attribute-values": {},
+       "end": null,
+       "direction": "backward",
+       "attribute-ids": {}
+      },
+      {
+       "attribute-values": {},
+       "attributes": [],
+       "end": null,
+       "direction": "backward",
+       "attribute-ids": {},
+       "target-type": "url",
+       "target-credit": "",
+       "source-credit": "",
+       "ended": false,
+       "type": "lyrics",
+       "type-id": "e38e65aa-75e0-42ba-ace0-072aeb91a538",
+       "url": {
+        "resource": "https://genius.com/Justice-and-tame-impala-neverender-lyrics",
+        "id": "5710fe52-b49b-4087-8a05-6359cde38bc8"
+       },
+       "begin": null
+      },
+      {
+       "target-type": "url",
+       "target-credit": "",
+       "source-credit": "",
+       "ended": false,
+       "type": "wikidata",
+       "url": {
+        "resource": "https://www.wikidata.org/wiki/Q132535150",
+        "id": "9567b738-858b-4241-aacb-ec78d295939f"
+       },
+       "type-id": "587fdd8f-080e-46a9-97af-6425ebbcb3a2",
+       "begin": null,
+       "attribute-values": {},
+       "attributes": [],
+       "end": null,
+       "direction": "backward",
+       "attribute-ids": {}
+      }
+     ],
+     "type": "Song",
+     "languages": [
+      "eng"
+     ],
+     "iswcs": [
+      "T-321.523.704-6"
+     ],
+     "attributes": [],
+     "disambiguation": ""
+    },
+    "attributes": [],
+    "attribute-values": {},
+    "end": null,
+    "begin": null,
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "source-credit": "",
+    "target-type": "work",
+    "target-credit": "",
+    "type": "performance",
+    "ended": false
+   }
+  ],
+  "isrcs": [
+   "FR8EU2300010"
+  ],
+  "title": "Neverender",
+  "disambiguation": "",
+  "first-release-date": "2024-04-25",
+  "artist-credit": [
+   {
+    "name": "Justice",
+    "artist": {
+     "name": "Justice",
+     "disambiguation": "French electro house, Gaspard Augé & Xavier de Rosnay",
+     "type": "Group",
+     "sort-name": "Justice",
+     "aliases": [
+      {
+       "type": "Search hint",
+       "primary": null,
+       "sort-name": "Justice (3)",
+       "ended": false,
+       "end": null,
+       "name": "Justice (3)",
+       "begin": null,
+       "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+       "locale": null
+      },
+      {
+       "locale": null,
+       "begin": null,
+       "type-id": null,
+       "name": "Jus†ice",
+       "sort-name": "Jus†ice",
+       "type": null,
+       "primary": null,
+       "end": null,
+       "ended": false
+      }
+     ],
+     "country": "FR",
+     "id": "860b2707-6153-4e3a-aa57-74d2b42c55b5",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+    },
+    "joinphrase": " & "
+   },
+   {
+    "name": "Tame Impala",
+    "joinphrase": "",
+    "artist": {
+     "name": "Tame Impala",
+     "disambiguation": "",
+     "type": "Person",
+     "sort-name": "Tame Impala",
+     "aliases": [],
+     "country": "AU",
+     "id": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    }
+   }
+  ],
+  "id": "aadeced3-ae64-4ef7-afce-2d72cfddfd80",
+  "video": false,
+  "aliases": [],
+  "length": 266493
+ }
+}
