@@ -1,4 +1,4 @@
-"""Step 6. Check the finished files the way a sceptical reader would. Reports only what it reads back from disk.
+"""Step 8. Check the finished files the way a sceptical reader would. Reports only what it reads back from disk.
 
 Run: .venv/bin/python audit.py
 """
@@ -8,15 +8,29 @@ from collect import ROOT
 from workbook import CARD, GRID, RUBRIC, SEARCH
 
 XLSX, DECK = ROOT / "outputs/dsp_credit_benchmark.xlsx", ROOT / "outputs/DSP_DISCOVERY_STRATEGY_DECK.md"
-WRITTEN = (DECK, ROOT / "outputs/CREDIT_VISIBILITY_BRIEF.html", ROOT / "outputs/INTERVIEW_OUTLINE.md")
+WRITTEN = (DECK, ROOT / "outputs/CREDIT_VISIBILITY_BRIEF.html", ROOT / "outputs/INTERVIEW_OUTLINE.md", ROOT / "outputs/CREDIT_VISIBILITY_SLIDES.pptx", ROOT / "outputs/PROJECT_PANEL.html")
 ERRORS = ("#REF!", "#DIV/0!", "#VALUE!", "#NAME?", "#N/A", "#NUM!", "#NULL!")
 FIX = {"build": ".venv/bin/python workbook.py && .venv/bin/python deck.py && .venv/bin/python brief.py", "sample": "restore data/sample.csv, then .venv/bin/python score.py && .venv/bin/python workbook.py && .venv/bin/python deck.py && .venv/bin/python brief.py"}
 results = []
+FIX = {k: v + " && .venv/bin/python slides.py && .venv/bin/python panel.py" for k, v in FIX.items()}
 
 
 def check(name, ok, seen, fix="build"):
     results.append(ok)
     print(f"  {'PASS' if ok else 'FAIL'}  {name}: {seen}" + ("" if ok else f"\n        Fix: {FIX[fix]}"))
+
+
+def words(path):
+    """Everything a reader sees, without the styling."""
+    if path.suffix != ".pptx":
+        return re.sub(r"<style>.*?</style>|<[^>]+>", "", path.read_text(), flags=re.S)
+    from pptx import Presentation
+    out = []
+    for s in Presentation(path).slides:
+        for x in s.shapes:
+            out += [x.text_frame.text] if x.has_text_frame else [c.text for r in x.table.rows for c in r.cells] if x.has_table else [f"{v:.0%}" for p in x.chart.series for v in p.values]
+        out.append(s.notes_slide.notes_text_frame.text)
+    return "\n".join(out)
 
 
 def recalculate():
@@ -30,6 +44,10 @@ def recalculate():
         if m and hasattr(cell, "value"):
             out[m[1].upper().replace("''", "'"), m[2]] = cell.value[0, 0]
     return out
+
+
+def rows_all(sheet):
+    return [r for r in sheet.iter_rows(min_row=6, values_only=True) if r[0]]
 
 
 def main():
@@ -80,19 +98,24 @@ def main():
     everything = json.loads((ROOT / "data/deck_claims.json").read_text())
     have = {str(r[0]) for r in saved["Sources & Method"].iter_rows(min_row=8, values_only=True) if r[0]}
     for path in WRITTEN:
-        text, claims, off = re.sub(r"<style>.*?</style>|<[^>]+>", "", path.read_text(), flags=re.S), everything[path.name], []
+        text, claims, off = words(path), everything[path.name], []
         for c in claims["cells"]:
             v = saved[c["sheet"]][c["cell"]].value
             shown = f"{v:.0%}" if c["as"] == "pct" else f"{v:.0f}"
             if shown != c["shown"]:
                 off.append((c, shown))
         check(f"{path.name}: every number equals its workbook cell", not off, f"{len(claims['cells'])} numbers traced" + (f", first {off[:2]}" if off else ""))
-        known = {c["shown"] for c in claims["cells"] if c["as"] == "pct"} | set(claims["external"])
+        known = {c["shown"] for c in claims["cells"] if c["as"] == "pct"} | set(claims["external"]) | ({r[4] for r in rows_all(saved[GRID])} if path.suffix == ".html" else set())  # one track is called "10%"
         found = re.findall(r"\d+(?:\.\d+)?%", text)
         loose = [p for p in found if p not in known]
         check(f"{path.name}: no percentage without a cell or a cited source", not loose, f"{len(found)} percentages, {len(loose)} unexplained {loose[:5]}")
         cited = set(re.findall(r"\[(S\d+)\]", text))
         check(f"{path.name}: sources listed, nothing left unfilled", cited <= have and "{{" not in text, f"{len(cited)} cited, {len(have)} listed")
+    head = [c.value for c in saved[GRID][5]]
+    sheet = {(r[0], head[c]): r[c] for r in rows_all(saved[GRID]) for c in range(6, 14)}
+    panel = re.findall(r'data-id="([^"]+)" data-field="([^"]+)" data-status="([^"]+)"', WRITTEN[-1].read_text())
+    wrong = [p for p in panel if sheet.get(p[:2]) != p[2]]
+    check("PROJECT_PANEL.html: every track credit equals the workbook", len(panel) == 150 and not wrong, f"{len(panel)} credits compared, {len(wrong)} differ")
     print(f"\n{sum(results)} of {len(results)} checks passed.")
     sys.exit(0 if all(results) else 1)
 

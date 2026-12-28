@@ -13,6 +13,8 @@
 
 ## Open it
 Double-click `Start.command`, then choose a number. Or open the files directly:
+- **[Review panel](outputs/PROJECT_PANEL.html): start here.** Flip through the slides, look up any track and open every file
+- [PowerPoint](outputs/CREDIT_VISIBILITY_SLIDES.pptx): 12 slides with speaker notes
 - [Workbook](outputs/dsp_credit_benchmark.xlsx): scorecard, track-by-track matrix, product rubric, search test, sources
 - [Strategy deck](outputs/DSP_DISCOVERY_STRATEGY_DECK.md): 11 slides with recommendations and a 90-day pilot
 - [Brief](outputs/CREDIT_VISIBILITY_BRIEF.html): the short version, ready to print
@@ -37,6 +39,7 @@ I expected hip-hop and electronic to be weakest. They weren't.
 | Build the workbook with live formulas | `workbook.py` |
 | Write the deck from workbook cells | `deck.py` |
 | Write the brief and the interview outline the same way | `brief.py` |
+| Write the PowerPoint, then the review panel that shows it | `slides.py`, `panel.py` |
 | Check the files, including a second calculation of every formula | `audit.py` |
 
 The 50 tracks are in `data/sample.csv`, the right answers in `data/answer_key.csv`, and all 25 sources in `data/sources.csv`. The rules and reasons are in [the method notes](docs/METHOD.md).

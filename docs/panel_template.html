@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credit Visibility Benchmark: review panel</title>
+<style>
+:root { color-scheme: light; --ink:#1F2A44; --soft:#56617A; --rule:#D5DAE3; --pale:#EEF2F8; --blue:#1757AC; }
+* { box-sizing: border-box; }
+body { margin: 0; display: grid; grid-template-columns: 290px minmax(0, 1fr); min-height: 100vh; font: 15px/1.5 Arial, Helvetica, sans-serif; color: var(--ink); background: #fff; }
+nav { background: var(--pale); padding: 22px 14px; height: 100vh; position: sticky; top: 0; overflow-y: auto; }
+nav h1 { font-size: 17px; line-height: 1.3; margin: 0 8px 18px; }
+nav h2 { font-size: 13px; color: var(--soft); margin: 20px 8px 6px; }
+button, select { font: inherit; color: inherit; cursor: pointer; }
+nav button { display: flex; gap: 10px; width: 100%; text-align: left; border: 0; background: none; border-radius: 6px; padding: 7px 8px; font-size: 14px; line-height: 1.35; }
+nav button span { color: var(--soft); min-width: 17px; text-align: right; font-variant-numeric: tabular-nums; }
+nav button:hover { background: #DFE6F1; } nav button[aria-current] { background: var(--ink); color: #fff; } nav button[aria-current] span { color: #C5D3EA; }
+:focus-visible { outline: 3px solid #257DE0; outline-offset: 2px; }
+main { padding: 26px 32px 48px; min-width: 0; } main > div[hidden], .page[hidden] { display: none; }
+h2.view { font-size: 25px; margin: 0 0 6px; } .lead { color: var(--soft); margin: 0 0 18px; max-width: 70ch; }
+.page { container-type: inline-size; max-width: 1180px; }
+.slide { --u: 1cqw; position: relative; aspect-ratio: 16 / 9; border: 1px solid var(--rule); overflow: hidden; line-height: 1.2; }
+.slide > * { position: absolute; margin: 0; } .slide p { line-height: 1.2; font-size: 0; } .slide a { color: var(--blue); }
+.slide table { border-collapse: collapse; table-layout: fixed; } .slide td, .slide th { padding: 0 .9cqw; text-align: left; vertical-align: middle; }
+.key { display: flex; justify-content: center; gap: 2cqw; font-size: 1.46cqw; margin-bottom: 1cqw; } .key i { display: inline-block; width: 1cqw; height: 1cqw; margin-right: .5cqw; }
+.chart { display: flex; flex-direction: column; justify-content: space-between; } .group { display: grid; grid-template-columns: 14cqw 1fr; gap: 1cqw; align-items: center; } .group b { font-weight: 400; font-size: 1.46cqw; text-align: right; }
+.bar { display: flex; align-items: center; gap: .6cqw; font-size: 1.46cqw; line-height: 1; margin: .15cqw 0; } .group .bar i { height: 1.75cqw; flex: none; }
+.notes { max-width: 80ch; margin: 16px 0 0; }
+.move { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; } .move button, select { border: 1px solid var(--rule); background: #fff; border-radius: 6px; padding: 7px 14px; } .move button:hover:enabled { background: var(--pale); } .move button:disabled { color: #9AA3B5; cursor: default; }
+.move small { color: var(--soft); }
+.wide { overflow-x: auto; margin-top: 14px; } .wide table { border-collapse: collapse; width: 100%; min-width: 860px; font-size: 14px; }
+.wide th, .wide td { text-align: left; vertical-align: top; padding: 10px 14px 10px 0; border-bottom: 1px solid var(--rule); } .wide td:first-child { width: 22%; } .wide td:last-child { white-space: nowrap; }
+.wide td strong, .wide td b, .wide td small { display: block; } .wide td small { color: var(--soft); font-size: 13px; }
+.wide b { width: fit-content; font-size: 13px; font-weight: 700; border-radius: 4px; padding: 1px 7px; margin-bottom: 4px; } .found { background: #D9F0E1; color: #14532D; } .album { background: #FDF0CC; color: #7A4B00; } .missing { background: #F9D9D6; color: #8A1C13; }
+article { border-top: 1px solid var(--rule); padding: 18px 0; max-width: 80ch; } article h3 { margin: 0; font-size: 18px; } article p { margin: 4px 0; } .size { color: var(--soft); } article ul { margin: 8px 0 0; padding-left: 20px; } a { color: var(--blue); }
+@media (max-width: 800px) { body { display: block; } nav { height: auto; max-height: 42vh; } main { padding: 18px 14px 40px; } .move small { display: none; } }
+@media print { @page { size: 13.333in 7.5in; margin: 0; } body { display: block; } nav, .move, .notes, #tracks, #files { display: none !important; } main { padding: 0; } #slides, .page { display: block !important; } .page { max-width: none; break-after: page; } .slide { border: 0; } * { print-color-adjust: exact; -webkit-print-color-adjust: exact; } }
+</style>
+</head>
+<body>
+<nav aria-label="What's in the project">
+<h1>Credit Visibility Benchmark</h1>
+<h2>Slides</h2>
+{{menu}}
+<h2>Look things up</h2>
+<button data-view="tracks">The 50 tracks</button>
+<button data-view="files">All files and topics</button>
+</nav>
+<main>
+<div id="slides">
+<div class="move"><button id="back">Back</button><span id="where" aria-live="polite"></span><button id="next">Next</button><small>The arrow keys work too.</small></div>
+{{stage}}
+</div>
+<div id="tracks" hidden>
+<h2 class="view">The 50 tracks</h2>
+<p class="lead">Who made each recording, according to MusicBrainz and Wikidata. "Missing" means neither has an entry, not that nobody did the job.</p>
+<label>Genre <select id="genre"><option value="">All</option>{{genres}}</select></label>
+<div class="wide"><table><thead><tr><th>Track</th>{{heads}}<th>Check it</th></tr></thead><tbody>{{rows}}</tbody></table></div>
+</div>
+<div id="files" hidden>
+<h2 class="view">All files and topics</h2>
+<p class="lead">Click a name to open the file. Keep this page in the outputs folder so the links work.</p>
+{{files}}
+</div>
+</main>
+<script>
+const total = {{count}}, $ = id => document.getElementById(id), buttons = document.querySelectorAll("nav button");
+let now = 1;
+function open(view, n) {
+  for (const v of ["slides", "tracks", "files"]) $(v).hidden = v !== view;
+  if (view === "slides") {
+    now = Math.min(total, Math.max(1, n));
+    for (let k = 1; k <= total; k++) $("s" + k).hidden = k !== now;
+    $("where").textContent = `Slide ${now} of ${total}`;
+    $("back").disabled = now === 1; $("next").disabled = now === total;
+  }
+  for (const b of buttons) {
+    const on = view === "slides" ? +b.dataset.slide === now : b.dataset.view === view;
+    on ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current");
+  }
+  history.replaceState(null, "", "#" + (view === "slides" ? now : view));
+}
+for (const b of buttons) b.onclick = () => { open(b.dataset.view || "slides", +b.dataset.slide); scrollTo(0, innerWidth <= 800 ? document.querySelector("main").offsetTop : 0); };
+$("back").onclick = () => open("slides", now - 1);
+$("next").onclick = () => open("slides", now + 1);
+$("genre").onchange = e => { for (const r of document.querySelectorAll("#tracks tbody tr")) r.hidden = e.target.value && r.dataset.genre !== e.target.value; };
+addEventListener("keydown", e => { if ($("slides").hidden || e.target.matches("select")) return; if (e.key === "ArrowRight") open("slides", now + 1); if (e.key === "ArrowLeft") open("slides", now - 1); });
+const start = location.hash.slice(1);
+["tracks", "files"].includes(start) ? open(start) : open("slides", +start || 1);
+</script>
+</body>
+</html>

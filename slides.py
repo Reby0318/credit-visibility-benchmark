@@ -162,7 +162,7 @@ def build():
     box(s, .7, 6.75, 11.9, .4, ["Rebecca Wu, December 2026. Based on 50 Grammy-winning recordings."], size=12, color=BEFORE)
 
     # 2
-    s = new("Services now show credits they don't control", "The UK government study found songwriter credits on 33% to 100% of distributors' catalogs [S1]. Spotify's credits come from labels and distributors [S6]. The listener study [S3] was read as an abstract only.", "Sources: UK Intellectual Property Office [S1], Spotify for Artists [S6], CHI 2019 [S3]")
+    s = new("Services now show credits they don't control", "The UK government study found songwriter credits on 33% to 100% of distributors' catalogs, and no writer information on 20% of played recordings [S1]. Spotify's credits come from labels and distributors [S6]. The listener study [S3] was read as an abstract only.", "Sources: UK Intellectual Property Office [S1], Spotify for Artists [S6], CHI 2019 [S3]")
     for n, (big, head, body) in enumerate([("20%", "of played recordings had no writer information", "UK government study, 2026 [S1]"),
                                            ("Nov 2025", "Spotify widened its credits", "Producers, engineers, writers and featured artists, but only when labels and distributors deliver them [S6]"),
                                            ("27", "listeners told researchers what makes search good", "Whether it worked, and how much effort it took [S3]")]):
